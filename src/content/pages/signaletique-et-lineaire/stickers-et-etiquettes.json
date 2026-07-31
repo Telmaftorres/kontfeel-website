@@ -1,0 +1,192 @@
+{
+  "seoTitle": "Stickers et étiquettes | KONTFEEL",
+  "seoDescription": "Stickers et étiquettes sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Stickers et étiquettes",
+      "subheading": "L'adhésif sur mesure qui prolonge votre marque du packaging au rayon",
+      "intro": "Stickers et étiquettes rassemblent les **supports adhésifs personnalisés** qui habillent vos produits, vos packagings et vos surfaces de vente. Conçus sur mesure et imprimés à votre image, ils renforcent l'impact de vos références et **prolongent votre identité** jusque dans les rayons. Des petites séries artisanales aux productions industrielles, deux familles complémentaires couvrent tous les besoins.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/etiquettes-en-rouleau.jpg",
+      "imageAlt": "Étiquettes adhésives en rouleau personnalisées Kontfeel pour stickers et étiquettes sur mesure"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Stickers et étiquettes",
+      "products": [
+        {
+          "title": "Etiquette en rouleau",
+          "image": "/assets/produits/etiquettes-en-rouleau.jpg",
+          "imageAlt": "Etiquette en rouleau",
+          "description": "Découvrez nos étiquettes en rouleaux personnalisées pour valoriser vos produits. Disponibles en divers matériaux et finitions, elles assurent une application rapide, manuelle ou automatisée, et renforcent l'impact visuel de vos packagings. Contactez-nous ",
+          "href": "/impression/etiquette-en-rouleau"
+        },
+        {
+          "title": "Stickers en relief personnalisé",
+          "image": "/assets/produits/Stickers%20doming%20personnalis%C3%A9.png",
+          "imageAlt": "Stickers en relief personnalisé",
+          "description": "Kontfeel crée sur mesure des Stickers autocollants en relief (doming impression) à usages professionnels et promotionnels. ",
+          "href": "/impression/stickers-en-relief-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>Cette gamme regroupe les supports adhésifs personnalisables qui habillent vos produits, vos packagings et vos surfaces de vente. Conçus sur mesure et imprimés à votre image, stickers et étiquettes renforcent l'impact visuel de vos références et prolongent votre identité de marque jusque dans les rayons, sur des séries artisanales comme sur des productions industrielles.</p><p>Deux familles complémentaires répondent à des usages distincts :</p><ul><li><strong>Étiquettes en rouleau</strong> : disponibles en différents formats, matières et finitions (mat, brillant, métallisé), elles se posent en application manuelle ou automatisée et valorisent tout type de packaging.</li><li><strong>Stickers en relief (doming)</strong> : autocollants recouverts d'une résine qui crée un effet 3D et encapsule l'impression. Réalisés en vinyle blanc avec impression quadri numérique et colle renforcée, ils conviennent aux usages professionnels comme promotionnels.</li></ul><p>Chaque référence est <strong>personnalisable</strong> et adaptable aux dimensions de votre choix, pour coller au plus près de votre besoin. De la conception à la fabrication, ces supports offrent une solution simple pour signaler, valoriser et différencier vos produits sur le point de vente.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Étiquettes en rouleau ou stickers en relief : que choisir ?",
+      "subtitle": "Deux familles d'adhésifs personnalisables, deux usages complémentaires sur le point de vente.",
+      "columns": [
+        {
+          "label": "Étiquettes en rouleau"
+        },
+        {
+          "label": "Stickers en relief (doming)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Différentes matières disponibles selon le format"
+            },
+            {
+              "value": "Vinyle blanc recouvert d'une résine"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions",
+          "cells": [
+            {
+              "value": "Mat, brillant ou métallisé"
+            },
+            {
+              "value": "Effet 3D : la résine encapsule et bombe l'impression"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Imprimée à votre image, formats variés"
+            },
+            {
+              "value": "Impression quadri numérique"
+            }
+          ]
+        },
+        {
+          "criterion": "Pose / adhérence",
+          "cells": [
+            {
+              "value": "Application manuelle ou automatisée"
+            },
+            {
+              "value": "Colle renforcée"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage privilégié",
+          "cells": [
+            {
+              "value": "Valoriser tout type de packaging"
+            },
+            {
+              "value": "Usages professionnels comme promotionnels"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dimensions au choix, à votre identité de marque"
+            },
+            {
+              "value": "Dimensions au choix, à votre identité de marque"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stickers et étiquettes",
+      "items": [
+        {
+          "question": "Quelle différence entre une étiquette en rouleau et un sticker en relief ?",
+          "answer": "L'étiquette en rouleau se pose à plat sur un packaging, en application manuelle ou automatisée, avec une finition mate, brillante ou métallisée. Le sticker en relief, ou doming, est recouvert d'une résine qui crée un effet 3D et encapsule l'impression : il est réalisé en vinyle blanc avec impression quadri numérique et colle renforcée."
+        },
+        {
+          "question": "Les stickers et étiquettes sont-ils personnalisables sur mesure ?",
+          "answer": "Oui. Chaque référence est personnalisable et adaptable aux dimensions de votre choix, imprimée à votre image pour coller au plus près de votre besoin et prolonger votre identité de marque jusque dans les rayons."
+        },
+        {
+          "question": "Ces adhésifs conviennent-ils aux petites comme aux grandes séries ?",
+          "answer": "Oui. Conçus sur mesure, stickers et étiquettes s'adaptent aussi bien à des séries artisanales qu'à des productions industrielles, pour signaler, valoriser et différencier vos produits sur le point de vente."
+        },
+        {
+          "question": "Vos supports imprimés sont-ils éco-responsables ?",
+          "answer": "Kontfeel privilégie une fabrication maîtrisée et responsable : impression à l'encre végétale, sans solvants nocifs, dans un atelier certifié Imprim'Vert, et fabrication française. Le bureau d'études vous accompagne et un BAT (bon à tirer) est validé avant lancement de la production."
+        },
+        {
+          "question": "Comment obtenir un devis pour des stickers ou étiquettes personnalisés ?",
+          "answer": "Décrivez votre besoin (format, matière, finition, quantité) via notre demande de devis : nos équipes établissent une proposition sur mesure sous 24 à 48 heures, avec un interlocuteur unique dédié à votre projet."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet stickers et étiquettes ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

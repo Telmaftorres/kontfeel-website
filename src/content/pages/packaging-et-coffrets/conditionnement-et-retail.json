@@ -1,0 +1,202 @@
+{
+  "seoTitle": "Conditionnement et retail — Cartonnette, emballage personnalisé | KONTFEEL",
+  "seoDescription": "Le packaging produit pour le retail : cartonnette imprimée, emballage personnalisé, packaging unitaire. Compact, économique, série courte ou longue.",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Conditionnement et retail",
+      "subheading": "Le packaging produit qui donne une identité à votre article en rayon",
+      "intro": "Ici, le packaging est **destiné au point de vente** : ni cadeau, ni outil commercial, mais l'emballage qui habille et vend votre produit en rayon. Cartonnette, emballage primaire et conditionnement unitaire imprimés sur mesure donnent une **identité forte** à chaque référence. De quoi se démarquer dès le linéaire, en petite comme en grande série.",
+      "image": "/assets/produits/Cartonnette-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Cartonnette personnalisée pour retail",
+      "gallery": [
+        "/assets/produits/Cartonnette-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/cartonnette-emballage.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Petite ou grande série",
+          "green": false
+        },
+        {
+          "text": "Impression HD",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Conditionnement et emballage retail",
+      "subtitle": "Cartonnette et emballage personnalisé — souvent regroupés car partageant la même logique de mise en marché.",
+      "products": [
+        {
+          "title": "Emballages personnalisés et cartonnettes",
+          "image": "/assets/produits/Cartonnette-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Cartonnette et emballage personnalisé",
+          "tag": "Packaging produit",
+          "description": "Cartonnette plate, emballage personnalisé, packaging unitaire sur mesure. Pour habiller votre produit en rayon, série courte ou longue, impression HD.",
+          "href": "/impression/cartonnette",
+          "specs": [
+            {
+              "text": "Cartonnette ou emballage"
+            },
+            {
+              "text": "Petite ou grande série"
+            },
+            {
+              "text": "Impression HD numérique"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cartonnette ou packaging structuré ?",
+      "content": "<p>Quand on parle « conditionnement retail », on parle de <strong>l'emballage qui habille le produit avant qu'il soit vu en rayon</strong> — pas la valise du commercial, pas le coffret cadeau, pas l'étui premium. Sa fonction principale : <strong>identifier le produit, le protéger, lui donner sa première impression visuelle</strong>.</p><p>Deux options selon votre contexte :</p><ul><li><strong>Cartonnette</strong> — format plat, en carton compact, qui sert de support à un produit blister, à un sachet sous emballage ou à un mini-coffret. Économique, série moyenne à longue.</li><li><strong>Emballage personnalisé</strong> — quand vous avez besoin d'une structure plus complexe (calages, ouverture spécifique, double cloche), on conçoit sur mesure.</li></ul><p>Tous nos conditionnements retail sont fabriqués en carton recyclable, imprimés HD numérique pour les petites séries (50 à 500 exemplaires) ou offset pour les volumes plus importants.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Cartonnette ou emballage personnalisé : comment choisir",
+      "subtitle": "Deux approches du conditionnement retail selon votre produit et votre série.",
+      "columns": [
+        {
+          "label": "Cartonnette (back card)"
+        },
+        {
+          "label": "Emballage personnalisé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Format plat en carton compact, positionné à l'arrière du produit ou en cavalier"
+            },
+            {
+              "value": "Structure sur mesure (calages, ouverture spécifique, double cloche)"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Support d'un blister, d'un sachet thermoscellé ou d'un mini-coffret ; produit prêt à vendre"
+            },
+            {
+              "value": "Conditionnement complexe nécessitant une protection ou une mise en scène spécifique"
+            }
+          ]
+        },
+        {
+          "criterion": "Accrochage linéaire",
+          "cells": [
+            {
+              "value": "Trou européen pour suspension sur broche dans le linéaire"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton compact ou carton kraft (fibres bois non blanchies), pâte de bois certifiée PEFC et FSC"
+            },
+            {
+              "value": "Carton recyclable, conçu sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset (longues séries) ou numérique quadri (petites séries), recto seul ou recto/verso"
+            },
+            {
+              "value": "Impression HD numérique (50 à 500 ex.) ou offset pour les volumes plus importants"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions",
+          "cells": [
+            {
+              "value": "Pelliculage, vernis, pantone, découpe à la forme, fenêtre plastique, partie détachable"
+            },
+            {
+              "value": "Selon le cahier des charges (étudié au cas par cas)"
+            }
+          ]
+        },
+        {
+          "criterion": "Éléments de communication",
+          "cells": [
+            {
+              "value": "Logo, descriptif produit, mentions légales, code-barre, puce RFID"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Conditionnement et retail",
+      "items": [
+        {
+          "question": "Comment personnaliser une cartonnette ?",
+          "answer": "Vous choisissez les dimensions exactes, l'épaisseur du carton, l'impression sur une ou deux faces et le système de fixation adapté à votre produit. Un prototype est toujours produit avant le lancement de la série."
+        },
+        {
+          "question": "Quels matériaux et quels usages pour une cartonnette ?",
+          "answer": "La cartonnette se décline en carton compact (plusieurs épaisseurs) ou en carton kraft. Elle peut être complétée par un sac d'emballage ou un blister plastique pour obtenir un produit prêt à vendre, suspendu en linéaire grâce à un trou européen."
+        },
+        {
+          "question": "Quand opter pour un emballage personnalisé plutôt qu'une cartonnette ?",
+          "answer": "La cartonnette, économique, convient aux séries moyennes à longues et aux produits sous blister ou sachet. L'emballage personnalisé s'impose lorsque vous avez besoin d'une structure plus complexe — calages, ouverture spécifique, double cloche — conçue sur mesure pour votre produit."
+        },
+        {
+          "question": "Vos conditionnements sont-ils éco-responsables ?",
+          "answer": "Tous nos conditionnements retail sont fabriqués en carton recyclable. Kontfeel privilégie le carton issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression à l'encre végétale dans un atelier certifié Imprim'Vert, en fabrication française."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un packaging produit à concevoir ?",
+      "body": "Envoyez-nous les dimensions de votre produit et votre série prévue — on conçoit le packaging adapté, prototype 3D inclus avant production.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

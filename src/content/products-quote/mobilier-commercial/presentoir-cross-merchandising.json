@@ -1,0 +1,66 @@
+{
+  "title": "Présentoir cross merchandising",
+  "seoTitle": "Présentoir cross merchandising en métal pour linéaire, personnalisable",
+  "seoDescription": "Découvrez notre présentoir cross merchandising en métal pour linéaire, idéal pour disposer tablettes ou broches. Personnalisez-le selon votre charte graphique !",
+  "parentHref": "/mobilier-commercial/cross-merchandising",
+  "parentLabel": "Cross merchandising",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le présentoir cross merchandising est conçu pour être <strong>fixé directement dans le linéaire de magasin</strong>. Il permet d'implanter des produits sur des étagères ou des broches en en fil métallique selon vos besoins. Les accessoires peuvent être facilement fixés à l'arrière du présentoir et dimensionnés selon vos besoins d'implantation pour un merchandising croisé efficace en point de vente.</p><ul><li>Matière tôle 20/10ème</li><li>Dimensions 80 cm x 20 cm </li><li>Peinture laqué</li><li>Livré avec broches ou tablettes</li></ul><p><strong>Astuce</strong> : Le présentoir cross merchandising de linéaire peut être <strong>réalisé sur mesure</strong>, selon les dimensions de vos produits, avec un système de fixation qui s'adapte à de nombreuses situations : sur des gondoles de magasin et des racks de linéaire en métal. Associez-le à une <a href=\"/plv/cravate-de-lineaire\">signalétique d'allée souple</a> ou à un <a href=\"/plv/joue-lineaire\">habillage de tête de gondole</a> pour renforcer l'impact de votre implantation croisée. Pour en savoir plus, contactez notre équipe de designer PLV.</p><p>Retrouvez nos supports de <a href=\"/plv-lineaire\">PLV linéaire</a> pour mettre en valeur vos produits en rayon.</p>",
+  "image": "/assets/produits/presentoir-cross-merchandising-en-metal.jpg",
+  "imageAlt": "Présentoir cross merchandising",
+  "gallery": [
+    "/assets/produits/presentoir-cross-merchandising-lineaire.jpg",
+    "/assets/produits/presentoir-cross-merchandising-magasin.jpg",
+    "/assets/produits/presentoir-cross-merch.jpg",
+    "/assets/produits/tablette-cross-merchandising.jpg",
+    "/assets/produits/broche-cross-merchandising.jpg",
+    "/assets/produits/presentoir-cross-merchandising.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir cross merchandising",
+      "items": [
+        {
+          "question": "À quoi sert un présentoir cross merchandising ?",
+          "answer": "Il est conçu pour être fixé directement dans le linéaire de magasin et permet d'implanter des produits sur des étagères ou des broches en fil métallique. Le principe du cross merchandising est de sortir un produit de son rayon habituel pour le positionner dans un autre rayon, afin de réaliser des ventes croisées ou additionnelles, perçues par le consommateur comme un service."
+        },
+        {
+          "question": "Dans quelle matière est-il fabriqué et quelles sont ses dimensions ?",
+          "answer": "Le présentoir est réalisé en tôle 20/10ème avec une finition peinture laquée, pour des dimensions de 80 cm x 20 cm. Il est livré avec broches ou tablettes, et les accessoires se fixent facilement à l'arrière du présentoir."
+        },
+        {
+          "question": "Peut-il être réalisé sur mesure ?",
+          "answer": "Oui. Le présentoir cross merchandising de linéaire peut être réalisé sur mesure, selon les dimensions de vos produits, avec un système de fixation qui s'adapte à de nombreuses situations : sur des gondoles de magasin et des racks de linéaire en métal."
+        },
+        {
+          "question": "Avec quels autres supports peut-on l'associer ?",
+          "answer": "Vous pouvez l'associer à une signalétique d'allée souple ou à un habillage de tête de gondole pour renforcer l'impact de votre implantation croisée. Notre équipe de designers PLV vous accompagne pour étudier votre besoin."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — merchandising croisé en magasin",
+      "content": "<p>Mettre en avant l'offre en rayon repose sur de multiples techniques de merchandising : PLV, stop rayon, fronton, kakémono suspendu ou habillage de tablettes. Nos équipes interviennent pour la mise en avant de l'offre afin de permettre aux consommateurs d'identifier plus rapidement la promotion en tête de gondole ou la nouveauté en linéaire. Découvrez notre projet de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">mise en avant de l'offre en rayon</a>, mené pour le secteur Retail &amp; GMS, en conception et fabrication françaises sur mesure.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

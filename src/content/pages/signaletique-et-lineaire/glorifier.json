@@ -1,0 +1,186 @@
+{
+  "seoTitle": "Glorifier produit en magasin sur mesure — PLV fabricant français | KONTFEEL",
+  "seoDescription": "Glorifier sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Glorifier",
+      "subheading": "Le socle qui surélève et met en lumière votre produit phare",
+      "intro": "Le glorifier **surélève une référence phare** pour capter l'attention : podiums, présentoirs et socles isolent le produit et le mettent en lumière, sur un comptoir, en rayon ou en vitrine. Un registre particulièrement prisé des univers **cosmétique, beauté et santé** pour valoriser un lancement ou un produit premium. Chaque support se conçoit sur mesure autour de votre article.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/glorifieur-de-produit-cosmetique.jpg",
+      "imageAlt": "Glorifieur de produit cosmétique en carton sur mesure pour valoriser et mettre en avant un article en magasin — PLV Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Glorifier",
+      "products": [
+        {
+          "title": "Podium cosmétique",
+          "image": "/assets/produits/plv-podium-cosmetique.jpg",
+          "imageAlt": "Podium cosmétique",
+          "description": "Découvrez notre podium cube plexi idéal pour promouvoir vos produits sur des comptoirs de magasins ou pour décorer vos vitrines. Démarquez-vous ➤ ✆ 02 78 77 53 93",
+          "href": "/mobilier-commercial/podium-cosmetique"
+        },
+        {
+          "title": "Présentoir carton cosmétique",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20carton%20pour%20cosmetiques.jpg",
+          "imageAlt": "Présentoir carton cosmétique",
+          "description": "Confiez la fabrication de votre présentoir carton cosmétique à Kontfeel, expert dans la conception sur mesure et de qualité de plv professionnel!",
+          "href": "/plv/presentoir-carton-cosmetique"
+        },
+        {
+          "title": "Présentoir de comptoir plastique",
+          "image": "/assets/produits/presentoir-plastique-de-comptoir-sur-mesure.jpg",
+          "imageAlt": "Présentoir de comptoir plastique",
+          "description": "Kontfeel vous offre des conceptions de présentoirs de comptoir en plastique personnalisées et sur mesure. Adaptez le style et les imprimés à votre image.",
+          "href": "/mobilier-commercial/presentoir-de-comptoir-plastique"
+        },
+        {
+          "title": "Présentoir produits de beauté",
+          "image": "/assets/produits/presentoir-produits%20de%20beaute%20et%20coiffure.jpg",
+          "imageAlt": "Présentoir produits de beauté",
+          "description": "Composée d'un socle et d'un fronton, cette plv en carton est  idéale pour glorifier un produit ou pour accompagner le lancement de produits en magasin.",
+          "href": "/display-plv/presentoir-produits-de-beaute"
+        },
+        {
+          "title": "Socle de présentation en carton",
+          "image": "/assets/produits/socle-de-presentation-carton-plv.jpg",
+          "imageAlt": "Socle de présentation en carton",
+          "description": "Découvrez nos socles de présentation en carton, conçus sur mesure pour mettre en valeur vos produits en magasin. Une PLV personnalisée, robuste, simple à monter et 100 % recyclable pour dynamiser vos ventes.",
+          "href": "/display-plv/socle-de-presentation-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La gamme <strong>Glorifier</strong> regroupe les supports conçus pour mettre un produit en valeur sur le lieu de vente. Podiums, présentoirs et socles surélèvent un article ou une référence phare afin de capter l'attention du consommateur, sur un comptoir, en rayon ou en vitrine de magasin. Ces PLV s'adressent particulièrement aux univers cosmétique, beauté et santé, et accompagnent aussi bien la valorisation d'un produit isolé que le lancement d'une nouvelle gamme.</p><p>Le choix de la matière oriente l'effet recherché. Le plexi (PMMA), imprimé sur 4 faces, apporte une mise en avant d'exception et modulable pour les comptoirs et les vitrines. Le carton micro-cannelure ou rigide, éco-conçu et recyclable, se monte simplement et combine un socle à un fronton personnalisé qui identifie la marque. Chaque support est fabriqué sur mesure et personnalisable à votre image.</p><ul><li>Podium cosmétique en plexi, cubique et modulable</li><li>Présentoir carton cosmétique avec fronton</li><li>Présentoir de comptoir plastique pour produit technologique</li><li>Présentoir produits de beauté à socle et fronton</li><li>Socle de présentation en carton pour rehausser vos articles</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Carton ou plexi pour glorifier un produit ?",
+      "subtitle": "Deux familles de supports selon l'effet recherché.",
+      "columns": [
+        {
+          "label": "Carton éco-conçu"
+        },
+        {
+          "label": "Plexi / plastique"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Principe",
+          "cells": [
+            {
+              "value": "Socle + fronton personnalisé"
+            },
+            {
+              "value": "Podium cubique transparent"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout",
+          "cells": [
+            {
+              "value": "Éco-conçu et recyclable, montage simple"
+            },
+            {
+              "value": "Rendu d'exception, modulable"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Lancement, opération promotionnelle"
+            },
+            {
+              "value": "Mise en avant premium, comptoir, vitrine"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure recyclable"
+            },
+            {
+              "value": "Plexi (PMMA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — glorification cosmétique pour Fleurance Nature",
+      "content": "<p>Spécialiste des cosmétiques bio et sensible à la préservation de l'environnement, <strong>Fleurance Nature</strong> souhaitait un meuble PLV à son image. Kontfeel a développé un display de sol sur mesure aux couleurs chaudes du soleil et de l'été, avec plusieurs étagères et emplacements pour présenter un maximum de produits — un véritable organisateur de cosmétiques adapté aux lèvres, aux yeux et au teint.</p><p>Projet complet : <a href=\"/realisations-plv/le-presentoir-maquillage-un-atout-plv-pour-les-parfumeries\">le présentoir maquillage, un atout PLV pour les parfumeries</a>.</p>"
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Glorifier un produit",
+      "items": [
+        {
+          "question": "Qu'est-ce que « glorifier » un produit en magasin ?",
+          "answer": "C'est surélever et isoler un article ou une référence phare (sur un podium, un présentoir ou un socle) pour capter l'attention du consommateur en comptoir, en rayon ou en vitrine."
+        },
+        {
+          "question": "Quels matériaux pour un présentoir de glorification ?",
+          "answer": "Le carton micro-cannelure ou rigide (éco-conçu, recyclable, socle + fronton personnalisé) ou le plexi (PMMA) pour un rendu premium et modulable."
+        },
+        {
+          "question": "Pour quels secteurs ?",
+          "answer": "Particulièrement les univers cosmétique, beauté et santé, pour valoriser un produit isolé ou accompagner le lancement d'une nouvelle gamme."
+        }
+      ]
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet glorifier ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

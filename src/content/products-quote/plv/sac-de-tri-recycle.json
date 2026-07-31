@@ -1,0 +1,131 @@
+{
+  "title": "Sac de tri recyclé",
+  "seoTitle": "Sac de tri publicitaire recyclé personnalisable pour déchets ou détritus",
+  "seoDescription": "Découvrez nos sacs de tri recyclés Kontfeel  pour déchets et détritus! Nos produits publicitaires sont personnalisés et sur mesure.",
+  "parentHref": "/stand-evenementiel/objets-publicitaires",
+  "parentLabel": "Objets publicitaires",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Notre sac de tri recyclé en bâche est une solution simple et efficace pour gérer vos déchets de manière responsable. Fabriqué à partir de <strong>bâches imprimées</strong>, ce sac est conçu pour stocker tous types de déchets ou détritus. Chaque conception est unique, avec des motifs et des couleurs variés issus de <strong>PLV stand expo</strong> comme des enrouleurs, des kakémonos ou des roll up.</p><ul><li>Matière bâche PVC imprimé</li><li>Dimensions : 80 cm x 50 cm x 50 cm</li><li>Personnalisation sur demande</li><li>Confectionné dans un ESAT en Normandie. </li></ul><p>Que ce soit pour un usage domestique ou professionnel, ce sac de tri en bâche facilite la collecte et le transport de vos déchets grâce à ses lanières et à la <strong>résistance</strong> de la matière. Le plastique permet même de <strong>valoriser des déchets</strong> souillés qui peuvent être valorisés dans les filières appropriées !</p><p>Retrouvez d'autres produits issue de l'upcyling de PLV : <a href=\"/mobilier-commercial/trousse-publicitaire-recyclee\">trousse publicitaire,</a> <a href=\"/mobilier-commercial/pouf-publicitaire-recycle\">pouf publicitaire</a>, <a href=\"/plv/pochette-publicitaire-recyclee\">pochette en matière recyclée</a>…</p>",
+  "image": "/assets/produits/sac-de-tri-recycle.jpg",
+  "imageAlt": "Sac de tri recyclé",
+  "gallery": [
+    "/assets/produits/sac-de-tri-recycle-avec-de-la-bache-pvc.jpg",
+    "/assets/produits/sac-de-tri-recycle-en-bache.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Sac de tri recyclé — caractéristiques",
+      "subtitle": "Les informations clés de ce sac de tri issu de l'upcycling de PLV en bâche.",
+      "columns": [
+        {
+          "label": "Critère"
+        },
+        {
+          "label": "Sac de tri recyclé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Matière"
+            },
+            {
+              "value": "Bâche PVC imprimé (issue de PLV stand expo : enrouleurs, kakémonos, roll up)"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "Dimensions"
+            },
+            {
+              "value": "80 cm x 50 cm x 50 cm"
+            }
+          ]
+        },
+        {
+          "criterion": "Conception",
+          "cells": [
+            {
+              "value": "Conception"
+            },
+            {
+              "value": "Chaque pièce est unique, avec des motifs et couleurs variés"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Personnalisation"
+            },
+            {
+              "value": "Sur demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Usage"
+            },
+            {
+              "value": "Domestique ou professionnel ; stockage et transport de tous types de déchets, y compris souillés"
+            }
+          ]
+        },
+        {
+          "criterion": "Préhension",
+          "cells": [
+            {
+              "value": "Préhension"
+            },
+            {
+              "value": "Lanières, résistance de la matière"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Fabrication"
+            },
+            {
+              "value": "Confectionné dans un ESAT en Normandie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Sac de tri recyclé",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le sac de tri recyclé ?",
+          "answer": "Le sac est fabriqué à partir de bâches PVC imprimées issues de l'upcycling de PLV de stand expo (enrouleurs, kakémonos, roll up). C'est une solution simple et efficace pour gérer ses déchets de manière responsable, en donnant une seconde vie à des supports déjà imprimés."
+        },
+        {
+          "question": "Quelles sont les dimensions du sac de tri ?",
+          "answer": "Le sac mesure 80 cm x 50 cm x 50 cm. Sa contenance et la résistance de la matière permettent de stocker tous types de déchets ou détritus, le plastique valorisant même les déchets souillés vers les filières appropriées."
+        },
+        {
+          "question": "Le sac de tri est-il personnalisable ?",
+          "answer": "Oui, la personnalisation est possible sur demande. Chaque conception est par ailleurs unique, avec des motifs et des couleurs variés selon les bâches réutilisées."
+        },
+        {
+          "question": "À quel usage est destiné ce sac de tri ?",
+          "answer": "Il convient à un usage domestique comme professionnel. Ses lanières et la résistance de la matière facilitent la collecte et le transport des déchets. Il est confectionné dans un ESAT en Normandie."
+        }
+      ]
+    }
+  ]
+}

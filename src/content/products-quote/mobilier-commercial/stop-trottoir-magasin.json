@@ -1,0 +1,142 @@
+{
+  "title": "Stop trottoir magasin",
+  "seoTitle": "Stop trottoir magasin en carton recyclable, PLV sur mesure | Fabricant KONTFEEL",
+  "seoDescription": "Configurez votre PLV stop trottoir pour magasin comme vous le souhaitez. Mettez en avant votre marque avec Kontfeel ! Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/panneau-de-sol-carton",
+  "parentLabel": "Panneaux de sol",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le stop trottoir magasin est fabriqué en carton. PLV 100 % recyclable, le support est plus économique qu'un support en bois, il offre une solution alternative au totem carton en grande distribution par exemple. Pour communiquer sur une promotion ou lors d'un événement important en point de vente, ce panneau chevalet s'adapte parfaitement dans la forme et se personnalise aux dimensions souhaitées. Pour une signalétique verticale plus imposante à l'entrée, découvrez aussi notre <a href=\"/plv/totem-magasin\">colonne d'affichage en carton</a> ou un <a href=\"/plv/panneau-chevalet-en-carton\">grand affichage chevalet</a>.</p><ul><li>Matière carton micro bis</li><li>Impression en quadri sérigraphie</li><li>Dimensions 600x360x990mm</li><li>Remis à plat sous étui carton</li></ul>",
+  "image": "/assets/produits/Impression%20de%20stop%20trottoir%20magasin.jpg",
+  "imageAlt": "Stop trottoir magasin",
+  "gallery": [
+    "/assets/produits/Panneau%20trottoir%20magasin.jpg",
+    "/assets/produits/Stop%20trottoir%20magasin.jpg",
+    "/assets/produits/Stop%20trottoir%20magasin%20en%20carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Stop trottoir magasin carton : quel support choisir ?",
+      "subtitle": "Repères pour situer le stop trottoir magasin en carton parmi nos autres supports de communication en point de vente.",
+      "columns": [
+        {
+          "label": "Stop trottoir magasin (carton)"
+        },
+        {
+          "label": "Habillage TG"
+        },
+        {
+          "label": "PLV vitrine carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro bis, PLV 100 % recyclable"
+            },
+            {
+              "value": "Carton et PVC"
+            },
+            {
+              "value": "Carton entièrement recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Communiquer sur une promotion ou un événement en point de vente"
+            },
+            {
+              "value": "Mettre en avant des produits en tête de linéaire sur une période déterminée"
+            },
+            {
+              "value": "Créer un décor personnalisé en vitrine"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri sérigraphie"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Impression numérique haute définition"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "S'adapte dans la forme et se personnalise aux dimensions souhaitées"
+            },
+            {
+              "value": "Personnalisation de la gondole (fronton, joues de linéaires)"
+            },
+            {
+              "value": "Découpe sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement",
+          "cells": [
+            {
+              "value": "Remis à plat sous étui carton"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le stop trottoir magasin",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le stop trottoir magasin ?",
+          "answer": "Il est fabriqué en carton micro bis. C'est une PLV 100 % recyclable, plus économique qu'un support en bois, qui offre une alternative au totem carton en grande distribution par exemple."
+        },
+        {
+          "question": "Quelles sont les dimensions du stop trottoir magasin ?",
+          "answer": "Le panneau chevalet mesure 600 x 360 x 990 mm. Il s'adapte parfaitement dans la forme et se personnalise aux dimensions souhaitées."
+        },
+        {
+          "question": "Quelle technique d'impression est utilisée et comment est-il livré ?",
+          "answer": "L'impression est réalisée en quadri sérigraphie. Le support est remis à plat sous étui carton."
+        },
+        {
+          "question": "Comment obtenir un stop trottoir personnalisé à mes dimensions ?",
+          "answer": "Le support se personnalise aux dimensions souhaitées et s'adapte dans la forme. Vous obtenez un devis sur mesure sous 24h / 48h ; la fabrication, française et éco-conçue, démarre après validation du bon à tirer (BAT)."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        },
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Panneau passe tête",
+  "seoTitle": "Panneau passe tête en carton",
+  "seoDescription": "Le Panneau passe tête est fabriqué en carton, cette PLV est personnalisable avec une découpe à la forme spécifique pour animer le magasin",
+  "parentHref": "/plv/silhouette-decoupee",
+  "parentLabel": "Silhouettes découpées",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le panneau passe tête est un panneau lisse<strong> imprimé à la demande</strong> qui permet de mettre en avant des visuels à moindre coût avec une qualité d’impression en très haute définition. La PLV passe tête est personnalisable avec une <strong>découpe à la forme</strong> spécifique. Le support carton est également ludique pour une animation commerciale ou lors d’un salon afin d’animer la surface ou le PDV.</p><ul><li>Matière carton micro cannelure</li><li>Format monté 1170 x 310 x 1570 mm</li><li>Impression quadri numérique</li><li>Fourni avec une notice de montage</li></ul><p><strong>Astuce :</strong> Le panneau passe peut-être agrémenté de <strong>décors en pop-up</strong> avec patte à frein pour une mise en relief du support et créer une PLV encore plus attractive en magasin, à l'image de notre <a href=\"/plv/silhouette-pop-up\">silhouette de sol en relief</a></p><p>Retrouvez des modèles de <a href=\"/plv-carton\">PLV magasin</a> pour assurer votre visibilité en GMS</p>",
+  "image": "/assets/produits/panneau-passe-tete-carton.jpg",
+  "imageAlt": "Panneau passe tête",
+  "gallery": [
+    "/assets/produits/plv-panneau-passe-tete.jpg",
+    "/assets/produits/panneau-passe-tete-en-magasin.jpg",
+    "/assets/produits/panneau-passe-tete.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Panneau passe tête face aux autres supports carton à découpe",
+      "subtitle": "Comparatif du panneau passe tête avec deux supports PLV carton de la gamme Kontfeel, à partir des caractéristiques décrites pour chacun.",
+      "columns": [
+        {
+          "label": "Panneau passe tête"
+        },
+        {
+          "label": "Silhouette découpée"
+        },
+        {
+          "label": "Panneau de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro cannelure"
+            },
+            {
+              "value": "Carton (option carton reboard)"
+            },
+            {
+              "value": "Carton recyclé ou PVC rigide"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Découpe à la forme spécifique"
+            },
+            {
+              "value": "Découpe à la forme, option porte-documents, broches ou barquettes"
+            },
+            {
+              "value": "Découpe à la forme, intégration de porte-flyers, pliages"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique, très haute définition"
+            },
+            {
+              "value": "Numérique, offset ou sérigraphie selon les quantités"
+            },
+            {
+              "value": "Imprimé à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Animation commerciale, salon ou point de vente"
+            },
+            {
+              "value": "Vitrine ou comptoir"
+            },
+            {
+              "value": "Comptoir de vente ou caisse"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en place",
+          "cells": [
+            {
+              "value": "Fourni avec notice de montage ; format monté 1170 x 310 x 1570 mm"
+            },
+            {
+              "value": "Livrée avec chevalet ou pied de stabilisation"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Panneau passe tête",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le panneau passe tête ?",
+          "answer": "Le panneau passe tête est réalisé en carton micro cannelure. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Peut-on personnaliser la forme du panneau passe tête ?",
+          "answer": "Oui. Le panneau passe tête est imprimé à la demande en quadri numérique très haute définition et bénéficie d'une découpe à la forme spécifique. Il peut être agrémenté de décors en pop-up avec patte à frein pour une mise en relief du support."
+        },
+        {
+          "question": "Comment se monte le panneau passe tête ?",
+          "answer": "Le panneau passe tête est fourni avec une notice de montage. Son format monté est de 1170 x 310 x 1570 mm."
+        },
+        {
+          "question": "Dans quels contextes utiliser un panneau passe tête ?",
+          "answer": "C'est un support ludique conçu pour animer une surface ou un point de vente, lors d'une animation commerciale ou d'un salon."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une silhouette carton à taille humaine pour Pika Édition",
+      "content": "<p>Pour accompagner un lancement en magasin et en librairie, les éditions Pika ont développé une PLV sous forme de silhouette découpée en carton, aussi appelée standee, à installer en point de vente. Kontfeel en a assuré la conception, la fabrication et la logistique sur mesure, en production intégrée et en fabrication française. Comme le panneau passe tête, ce support carton découpé à la forme illustre l'usage ludique du carton imprimé pour animer un espace de vente. Découvrez le <a href=\"/realisations-plv/plv-silhouette-decoupee-en-carton\">détail de ce standee carton sur mesure</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Elodie Loisel",
+          "quote": "Très bonne expérience, tout s'est très bien passé. Toute l'équipe est à l'écoute et le travail sur nos PLV est mangifique ! Merci pour votre beau travail !"
+        },
+        {
+          "name": "Alexandre Chavatte",
+          "quote": "Je suis passé par Kontfeel pour un besoin de PLV et je n'ai pas été déçu. Très réactif, communication fluide et prix compétitifs, j'ai en plus reçu ma commande rapidement. Je n'hésiterai pas à refaire appel à eux pour mes prochaines PLV et vous les recommande vivement."
+        }
+      ]
+    }
+  ]
+}

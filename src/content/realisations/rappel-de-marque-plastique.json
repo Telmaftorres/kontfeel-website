@@ -1,0 +1,85 @@
+{
+  "title": "Rappel de marque plastique",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "PLV de comptoir",
+  "order": 45,
+  "description": "Confiez l'impression de votre rappel de marque plastique à nos experts en impression numérique avec blanc de soutien.",
+  "challenge": "Confiez l'impression de votre rappel de marque plastique à nos experts en impression numérique avec blanc de soutien.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/RAPPEL-DE-MARQUE-PLEXIGLASS.jpg",
+  "imageAlt": "Rappel de marque plastique",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Rappel de marque pour opticien\n\nNos fabrications de rappel de marque plastique prennent la forme de [bloc plexiglass](https://www.kontfeel.fr/mobilier-commercial/rappel-de-marque-plexi) gravé ou imprimé avec le logo de votre marque pour un rendu très qualitatif. Incontournable en vitrine ou sur les comptoirs des opticiens, le [rappel de marque](https://www.kontfeel.fr/plv/rappel-de-marque) attire le regard et sublime une collection de lunettes ou une marque de chaussure avec une[ PLV personnalisée](https://www.kontfeel.fr/mobilier-commercial/rappel-de-marque-personnalise).\n\nDisponible à partir de 50 exemplaires, nos réalisations de rappel de marque “made in France” sont fabriquées sur PVC transparent mais aussi en carton, en bois ou sur métal selon les usages. Ainsi, nous reflétons votre image de marque grâce à un présentoir totalement sur mesure et personnalisé dans la forme. Vous souhaitez développer votre prochain rappel de marque en plastique ? [Contactez-nous.](https://www.kontfeel.fr/contact)\n\n## Fabrication de présentoir à lunettes\n\nFabricant de présentoir commercial sur mesure, nous concevons votre prochain meuble pour la présentation de lunettes de vue ou de lunettes de soleil pour les magasins d’optique. Nous accompagnons nos clients dans le développement de PLV métalliques mais aussi des meubles spécifiques pour la mise en avant de masques de ski ou de casques de vélo par exemple.\n\nNous imaginons votre prochain mobilier commercial en intégrant des miroirs, de la lumière mais aussi des solutions dynamiques comme des écrans vidéos ou tactiles pour créer une solution originale d’essayage en magasin. Experts dans l’univers du prêt à porter, de la lingerie, du sport ou de l’optique, nos designers proposent la modélisation 3D de votre PLV avec l’objectif d’assurer votre visibilité en point de vente. Vous cherchez un fabricant de présentoir à lunettes ? [Contactez-nous](https://www.kontfeel.fr/contact)."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "De votre logo au bloc imprimé : notre méthode",
+      "subtitle": "La fabrication d'un rappel de marque plastique sur mesure, étape par étape.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & devis sur mesure",
+          "description": "Vous nous transmettez votre logo, l'usage visé (vitrine ou comptoir d'opticien) et la quantité souhaitée — disponible à partir de 50 exemplaires. Nous étudions le format, la matière et la finition adaptés, puis vous adressons un devis sous 24 à 48 h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & PAO",
+          "description": "Notre bureau d'études et notre studio PAO définissent la forme du bloc, calent l'impression quadri renforcée d'un blanc de soutien et préparent les fichiers pour un rendu net du logo sur le PMMA incolore."
+        },
+        {
+          "number": "03",
+          "heading": "Validation avant fabrication",
+          "description": "Vous validez les visuels, le format et le calage colorimétrique sur le BAT (bon à tirer). Rien ne part en production avant votre accord, pour garantir un rendu fidèle à votre image de marque."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Le bloc est produit dans notre atelier en France : impression, découpe au format et finition par flammage des chants. Nous assurons ensuite l'expédition de la série, avec un interlocuteur unique du brief à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — rappel de marque plastique",
+      "items": [
+        {
+          "question": "Pourquoi un bloc en PMMA (plexiglass) pour un rappel de marque ?",
+          "answer": "Le PMMA incolore offre un rendu très qualitatif, transparent et brillant, idéal en vitrine ou sur un comptoir d'opticien : il attire le regard et met en valeur une collection de lunettes sans la masquer. Le logo y est gravé ou imprimé en quadri avec un blanc de soutien, qui assure l'opacité et la lisibilité des couleurs sur le support transparent. La finition par flammage des chants apporte la netteté de bordure attendue sur ce type d'objet de comptoir."
+        },
+        {
+          "question": "Le rappel de marque est-il personnalisable dans la forme et le format ?",
+          "answer": "Oui. Chaque rappel de marque est conçu sur mesure et personnalisé dans la forme : nous adaptons le format à votre logo et à l'emplacement prévu (le bloc présenté ici mesure 150 x 80 x 20 mm). La fabrication est lancée après validation de votre BAT, ce qui permet d'ajuster format et calage avant production."
+        },
+        {
+          "question": "Peut-on décliner ce rappel de marque dans d'autres matériaux ?",
+          "answer": "Oui. Au-delà du plastique transparent (PVC / PMMA), nous fabriquons également des rappels de marque en carton, en bois ou en métal selon les usages. Le choix de la matière se fait en fonction du point de vente, du rendu recherché et du positionnement de votre marque."
+        },
+        {
+          "question": "Ce support convient-il à d'autres secteurs que l'optique ?",
+          "answer": "Le rappel de marque est incontournable chez les opticiens, mais il s'adapte à d'autres univers : il peut tout aussi bien sublimer une marque de chaussures ou de prêt-à-porter. Le principe reste le même — un bloc personnalisé qui ancre votre logo en vitrine ou sur le comptoir."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux constantes de nos fabrications : une <strong>conception entièrement sur mesure</strong> et une <strong>production intégrée en France</strong>. Le bloc en PMMA incolore, imprimé en quadri avec blanc de soutien et fini par flammage des chants, a été pensé pour un usage précis — la vitrine et le comptoir d'opticien — où il valorise une collection de lunettes tout en restant discret par son format compact.</p><p>L'enseignement clé : la valeur d'un rappel de marque tient autant au choix de la matière qu'à la maîtrise de l'impression. Le blanc de soutien sous la quadri garantit la lisibilité du logo sur un support transparent, et la finition des chants soigne le détail attendu sur un objet de comptoir. Parce que le support est sur mesure, la même logique se transpose facilement vers d'autres formes, d'autres formats et d'autres matériaux — PVC transparent, carton, bois ou métal — selon le secteur et l'effet recherché, à partir de 50 exemplaires.</p>"
+    }
+  ]
+}

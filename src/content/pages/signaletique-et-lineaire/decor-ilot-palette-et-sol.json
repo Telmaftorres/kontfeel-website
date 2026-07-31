@@ -1,0 +1,176 @@
+{
+  "seoTitle": "Décor îlot, palette et sol : contour, jupe, habillage bac, sticker | KONTFEEL",
+  "seoDescription": "Habillage d'environnement magasin : contour de palette, jupe de palette, habillage bac frais, sticker de sol, PLV mobile suspendue. Mise en scène globale du point de vente.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Décor îlot, palette et sol",
+      "subheading": "Habiller un environnement, pas un rayon. Cinq supports pour mettre en scène une palette d'opération, un bac frais, une zone au sol ou l'espace aérien du magasin — créer une atmosphère, pas juste une étagère.",
+      "image": "/assets/produits/Habillage palette en carton.jpg",
+      "imageAlt": "Habillage de palette en carton personnalisé",
+      "gallery": [
+        "/assets/produits/Habillage palette en carton.jpg",
+        "/assets/produits/Rouleaux-Jupe-de-palette-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/habillage-bac-frais-avec-impression.jpg",
+        "/assets/produits/Sticker-Sol-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/PLV-mobile-suspendue-en-magasin.png"
+      ],
+      "badges": [
+        {
+          "text": "Mise en scène globale",
+          "green": false
+        },
+        {
+          "text": "Sol, palette, aérien",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 5 supports de décor magasin",
+      "subtitle": "À combiner pour créer une vraie scénographie d'opération autour d'une palette ou d'un îlot.",
+      "products": [
+        {
+          "title": "Contour de palette",
+          "image": "/assets/produits/Habillage palette en carton.jpg",
+          "imageAlt": "Contour de palette carton",
+          "tag": "Palette rigide",
+          "description": "Habillage 4 faces rigide d'une palette posée au sol. Carton ondulé renforcé, impression quadri, pliage simple — habille l'opération promo complète.",
+          "href": "/signaletique-et-lineaire/contour-de-palette",
+          "specs": [
+            {
+              "text": "4 faces rigides"
+            },
+            {
+              "text": "Carton ondulé"
+            },
+            {
+              "text": "Standard 80×120 cm"
+            },
+            {
+              "text": "Impression quadri"
+            }
+          ]
+        },
+        {
+          "title": "Jupe de palette",
+          "image": "/assets/produits/Rouleaux-Jupe-de-palette-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Jupe de palette en rouleau",
+          "tag": "Palette souple",
+          "description": "L'alternative souple au contour rigide. En rouleau, à dérouler autour de la palette. Intissé ou carton ondulé — pose ultra-rapide, parfait pour les opérations courtes.",
+          "href": "/impression/jupe-de-palette",
+          "specs": [
+            {
+              "text": "En rouleau"
+            },
+            {
+              "text": "Intissé ou ondulé"
+            },
+            {
+              "text": "Pose ultra-rapide"
+            },
+            {
+              "text": "Opérations courtes"
+            }
+          ]
+        },
+        {
+          "title": "Habillage bac frais",
+          "image": "/assets/produits/habillage-bac-frais-avec-impression.jpg",
+          "imageAlt": "Habillage de bac frais avec impression",
+          "tag": "Bac réfrigéré",
+          "description": "Ceinture imprimée pour bac frais ou surgelé en libre-service. Donne identité visuelle au rayon frais sans gêner l'accès aux produits.",
+          "href": "/impression/habillage-bacs-frais",
+          "specs": [
+            {
+              "text": "Pour bac frais / surgelé"
+            },
+            {
+              "text": "Ceinture périphérique"
+            },
+            {
+              "text": "Vinyle adhésif ou magnétique"
+            },
+            {
+              "text": "Identité rayon"
+            }
+          ]
+        },
+        {
+          "title": "Sticker de sol personnalisé",
+          "image": "/assets/produits/Sticker-Sol-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Sticker de sol antidérapant personnalisé",
+          "tag": "Direction & balisage",
+          "description": "Adhésif sol antidérapant — guide les flux, pointe vers un produit, marque une zone événementielle. Visible depuis n'importe quel angle du magasin.",
+          "href": "/impression/sticker-de-sol",
+          "specs": [
+            {
+              "text": "Antidérapant"
+            },
+            {
+              "text": "Découpe sur mesure"
+            },
+            {
+              "text": "Guide les flux"
+            },
+            {
+              "text": "Adhésif fort"
+            }
+          ]
+        },
+        {
+          "title": "PLV mobile et suspendue",
+          "image": "/assets/produits/PLV-mobile-suspendue-en-magasin.png",
+          "imageAlt": "PLV mobile suspendue au plafond",
+          "tag": "Espace aérien",
+          "description": "Recto-verso, suspendue au plafond. Visible depuis toute l'allée, signale un événement, une opération ou un rayon — sans aucun encombrement au sol.",
+          "href": "/impression/plv-mobile-suspendue",
+          "specs": [
+            {
+              "text": "Recto-verso"
+            },
+            {
+              "text": "Suspendue au plafond"
+            },
+            {
+              "text": "Visible de loin"
+            },
+            {
+              "text": "Carton ou akylux"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Habiller l'environnement, pas le rayon",
+      "content": "<p>Le « décor de magasin » ne se passe pas en rayon — il se passe <strong>autour</strong> du rayon : sur les palettes posées au sol, sur les bacs frais en îlot, sur le sol lui-même, ou suspendu au plafond. C'est ce qui crée l'<strong>atmosphère</strong> d'une opération de marque, en plus du balisage strict du rayon.</p><p>Cinq surfaces, cinq supports :</p><ul><li><strong>Palette posée au sol</strong> (opération promo, lancement) → un <strong>contour de palette</strong> (rigide, 4 faces) ou une <strong>jupe de palette</strong> (souple, en rouleau, intissé ou ondulé).</li><li><strong>Bac frais en îlot</strong> (rayon frais, surgelés, charcuterie LS) → un <strong>habillage bac frais</strong> imprimé qui ceinture le bac et lui donne identité.</li><li><strong>Sol du magasin</strong> (entrée, allée centrale, devant un rayon) → un <strong>sticker de sol</strong> personnalisé, en option antidérapant.</li><li><strong>Espace aérien</strong> (au-dessus de l'allée) → une <strong>PLV mobile suspendue</strong>, recto-verso, visible de loin.</li></ul><p>Ces supports se combinent : palette habillée + sticker au sol pour pointer dessus + mobile suspendu au-dessus = une <strong>scénographie complète</strong> autour de l'opération.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une opération à scénariser ?",
+      "body": "Plan magasin, palette à habiller, sol à marquer ou plafond à occuper — décrivez-nous la mise en scène et on combine les supports.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

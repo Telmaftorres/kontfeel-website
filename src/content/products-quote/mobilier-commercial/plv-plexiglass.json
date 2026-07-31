@@ -1,0 +1,137 @@
+{
+  "title": "PLV plexiglass",
+  "seoTitle": "PLV Plexiglass: le Présentoir plastique sur mesure et imprimé en HD",
+  "seoDescription": "Kontfeel - Conception et fabrication de PLV en plexiglass sur mesure pour correspondre aux besoins précis de votre entreprise. ",
+  "parentHref": "/plv/porte-document-en-carton",
+  "parentLabel": "Porte-document et brochures",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>La PLV plexiglass sous forme de présentoir plastique est imprimée à la demande. Support de communication à installer sur un comptoir ou une table, nous adaptons PLV plexi selon vos plans et contraintes de dimensions. Pour un usage tout indiqué en zone d'accueil, découvrez aussi le <a href=\"/mobilier-commercial/presentoir-de-comptoir-plastique\">support transparent à poser</a> ou la version <a href=\"/plv/porte-doc-plexi\">pochette plexi pour documents</a>.</p><ul><li>Matière : PETG 3MM - Transparent</li><li>Format 297 x 310 mm + retour de 100 mm</li><li>Impression numérique HD + blanc</li><li>Découpe à la forme + pli à chaud</li></ul>",
+  "image": "/assets/produits/PLV%20plexiglass%20imprim%C3%A9.jpg",
+  "imageAlt": "PLV plexiglass",
+  "gallery": [
+    "/assets/produits/PLV%20plexiglass%20sur%20mesure.jpg",
+    "/assets/produits/Presentoir%20et%20PLV%20plexiglass.jpg",
+    "/assets/produits/PLV%20plexiglass.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV plexiglass : la comparer aux autres supports plastiques",
+      "subtitle": "Repères pour situer la PLV plexiglass parmi nos supports plastiques de comptoir et de point de vente. Le bureau d'études vous oriente vers la solution adaptée à votre projet.",
+      "columns": [
+        {
+          "label": "PLV plexiglass (cette fiche)"
+        },
+        {
+          "label": "Rappel de marque plexi"
+        },
+        {
+          "label": "Présentoir plexi"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PETG 3 mm transparent"
+            },
+            {
+              "value": "Plastique : plexiglass cristal transparent, ou matières opaques blanches, noires ou teintées"
+            },
+            {
+              "value": "Plexiglas (thermoplastique, PMMA)"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir ou table, zone d'accueil"
+            },
+            {
+              "value": "Comptoir ou vitrine de magasin"
+            },
+            {
+              "value": "Point de vente : display sur pieds, présentoir en escalier, présentoir de comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression numérique HD + blanc, découpe à la forme, pli à chaud"
+            },
+            {
+              "value": "Impression quadri en vitrophanie, impression de blanc de soutien, gravure laser, polissage des chants, découpe à la forme"
+            },
+            {
+              "value": "Marquage sérigraphie ou pose de stickers"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "297 x 310 mm + retour de 100 mm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "PLV plexiglass : questions fréquentes",
+      "items": [
+        {
+          "question": "En quelle matière la PLV plexiglass est-elle fabriquée ?",
+          "answer": "Elle est réalisée en PETG 3 mm transparent. Le support est imprimé à la demande et se présente sous forme de présentoir plastique à installer sur un comptoir ou une table."
+        },
+        {
+          "question": "Quel est le format de ce support ?",
+          "answer": "Le format est de 297 x 310 mm avec un retour de 100 mm. Nous adaptons la PLV plexi selon vos plans et vos contraintes de dimensions."
+        },
+        {
+          "question": "Comment la PLV plexiglass est-elle personnalisée ?",
+          "answer": "La personnalisation associe une impression numérique HD avec impression de blanc, une découpe à la forme et un pli à chaud."
+        },
+        {
+          "question": "Comment obtenir un devis et démarrer le projet ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 h à 48 h, avec une étude technique et un contrôle design / PAO avant impression. La fabrication démarre après validation du BAT (bon à tirer), et vous bénéficiez d'un interlocuteur unique pour suivre votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir comptoir sur mesure pour la cosmétique",
+      "content": "<p>Sur le même principe d'un support de communication à poser sur un comptoir, nous concevons des présentoirs adaptés à chaque secteur. Pour la beauté et la cosmétique, nous avons réalisé un <a href=\"/realisations-plv/plv-presentoir-comptoir\">présentoir de comptoir cosmétique sur mesure</a> destiné à présenter des produits avec des empreintes dédiées, de la conception du prototype en carton jusqu'à la fabrication française.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "title": "Totem écran",
+  "seoTitle": "Totem écran PLV dynamique pour une communication impactante",
+  "seoDescription": "Equipé d'un écran parfois tactile, le totem écran permet au public d'accéder à de l’information enrichie et de diffuser du contenu en haute qualité d’image",
+  "parentHref": "/plv-digitale/plv-ecran",
+  "parentLabel": "PLV écrans",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>La PLV dynamique pour une communication impactante</h2><p>Le totem écran est idéal pour communiquer de façon dynamique dans tous vos points de vente, lors d'un salon ou dans le hall d'accueil de votre entreprise. Equipé d'un écran tactile, le totem écran permet au public d'accéder à de l’information enrichie et de diffuser du contenu de la meilleure manière avec une qualité d’image en très haute définition.</p><p>Disponible dans de nombreuses dimensions, le totem écran vous permet de valoriser votre exposition temporaire ou permanente dans votre réseau de point de vente avec une personnalisation complète du châssis du totem vidéo.</p>",
+  "image": "/assets/produits/Totem-Ecran-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Totem écran",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Totem écran ou autre support de PLV digitale ?",
+      "subtitle": "Repères pour situer le totem écran parmi les solutions d'affichage dynamique Kontfeel et choisir le format adapté à votre point de vente.",
+      "columns": [
+        {
+          "label": "Totem écran"
+        },
+        {
+          "label": "Borne tactile"
+        },
+        {
+          "label": "Roll up écran"
+        },
+        {
+          "label": "PLV écran"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Support",
+          "cells": [
+            {
+              "value": "Totem vidéo sur châssis personnalisable, écran standard ou tactile"
+            },
+            {
+              "value": "Borne avec écran interactif sur mesure"
+            },
+            {
+              "value": "Kakémono enrouleur (bâche tissu polyester) + écran intégré"
+            },
+            {
+              "value": "Écran LCD ou LED intégré à une PLV, un mobilier ou un linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Interaction visiteur",
+          "cells": [
+            {
+              "value": "Diffusion de contenu, version tactile possible"
+            },
+            {
+              "value": "Tactile, parcours interactif (catalogue, jeux concours, opt-in)"
+            },
+            {
+              "value": "Diffusion vidéo / spot publicitaire, sans tactile"
+            },
+            {
+              "value": "Diffusion ou interaction selon la version (écran tactile en option)"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Point de vente, salon, exposition, hall d'accueil"
+            },
+            {
+              "value": "Magasin, stand, hall d'accueil, restaurant"
+            },
+            {
+              "value": "Stand, salon, foire, présence permanente en magasin"
+            },
+            {
+              "value": "Présentoir, vitrine, tête de gondole, linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Présence verticale impactante, châssis entièrement personnalisé, nombreuses dimensions"
+            },
+            {
+              "value": "Expérience shopper au bout des doigts, collecte de données"
+            },
+            {
+              "value": "Deux solutions en un (impression grand format + vidéo), facile à transporter"
+            },
+            {
+              "value": "S'intègre directement au mobilier et au point de vente existant"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Châssis du totem entièrement personnalisable à votre image de marque"
+            },
+            {
+              "value": "Habillage et contenus interactifs sur mesure"
+            },
+            {
+              "value": "Visuel imprimé à la demande + contenu vidéo"
+            },
+            {
+              "value": "Habillage de la PLV et contenu diffusé adaptés à la marque"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totem écran",
+      "items": [
+        {
+          "question": "Où installer un totem écran ?",
+          "answer": "Le totem écran est conçu pour communiquer de façon dynamique en point de vente, sur un salon, lors d'une exposition ou dans le hall d'accueil de votre entreprise. Positionné dans un réseau de points de vente ou sur un stand, il capte l'attention des personnes à proximité et valorise une exposition temporaire ou permanente."
+        },
+        {
+          "question": "Le totem écran est-il personnalisable ?",
+          "answer": "Oui. Kontfeel réalise des totems vidéo sur mesure avec une personnalisation complète du châssis, en accord avec votre image de marque. Le support est disponible dans de nombreuses dimensions et peut être équipé d'un écran standard ou tactile selon vos besoins. Notre studio interne (PAO, infographie, modélisation 3D) prend en charge la création des contenus diffusés."
+        },
+        {
+          "question": "Comment se déroule un projet de totem écran avec Kontfeel ?",
+          "answer": "Vous bénéficiez d'un interlocuteur unique tout au long du projet. Après une étude technique et le design / PAO du support, un bon à tirer (BAT) vous est soumis : la fabrication ne démarre qu'une fois ce BAT validé. Le devis sur mesure est établi sous 24 à 48 h."
+        },
+        {
+          "question": "Le totem écran convient-il à une utilisation tactile et à la diffusion de contenu enrichi ?",
+          "answer": "Oui. Équipé d'un écran parfois tactile, le totem écran permet au public d'accéder à de l'information enrichie et de diffuser du contenu (catalogue produit, vidéos promotionnelles). Une fois personnalisé, il devient l'un des vecteurs de communication les plus efficaces pour toucher clients et prospects en point de vente, sur un salon ou en réception."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "seoTitle": "Fabricant de parasol professionnel personnalisable et sur mesure",
+  "seoDescription": "Associé à l'été, à la plage et aux vacances, le parasol publicitaire est un dispositif personnalisable pour produire une théâtralisation estivale en magasin.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Parasols publicitaires",
+      "subheading": "Le mobilier de terrasse qui travaille pour votre marque",
+      "intro": "Parasol rond ou carré jusqu'à **4 m de diamètre**, en toile polyester **anti-UV** imprimée pleine surface à vos couleurs. Idéal pour les terrasses de bars, restos et hôtels, les événements extérieurs et les opérations saisonnières. Votre logo couvre jusqu'à 10 m², visible à 30 m à la ronde.",
+      "image": "/assets/produits/Parasol-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Parasol publicitaire rond personnalisé pour terrasse",
+      "badges": [
+        {
+          "text": "Diamètre 2 à 4 m",
+          "green": false
+        },
+        {
+          "text": "Toile anti-UV",
+          "green": false
+        },
+        {
+          "text": "Impression pleine surface",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Parasols publicitaires",
+      "products": [
+        {
+          "title": "Parasol personnalisée",
+          "image": "/assets/produits/parasol-avec-impression-personnalisee-pour-magasin.png",
+          "imageAlt": "Parasol personnalisée",
+          "description": "Kontfeel, le spécialiste de l'impression personnalisée propose de concevoir sur mesure des parasols publicitaires originaux.",
+          "href": "/impression/parasol-avec-impression-personnalisee"
+        },
+        {
+          "title": "Parasol publicitaire personnalisé",
+          "image": "/assets/produits/Fabricant-parasol-publicitaire-rond-diametre-200-cm.png",
+          "imageAlt": "Parasol publicitaire personnalisé",
+          "description": "Facilement transportable, le parasol publicitaire personnalisé de Kontfeel est sur mesure et de qualité:  idéal pour l'animation en magasin.",
+          "href": "/mobilier-commercial/parasol-publicitaire-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Parasol publicitaire : la PLV qui s'invite en terrasse",
+      "content": "<a href=\"/assets/produits/Parasol-1170x780-Kontfeel_1.jpg\"></a><h2>L'impression à la demande de votre parasol personnalisé</h2><p>Associé à l'été, à la plage et aux vacances, le parasol publicitaire est un dispositif incontournable pour produire une théâtralisation estivale en magasin.</p><p>Disposé au milieu d'un îlot de box palette en point de ventee, ce support publicitaire imprimé sur textile anti-feu est l'équipement indispensable à fournir à vos équipes de vente lors d'un temps fort promo. Nous proposons la fabrication de parasols publicitaires de différentes tailles que vous pouvez valider avec la réalisation d'un modèle imprimé à la demande et à vos couleurs.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Un parasol publicitaire sur mesure à vos couleurs",
+      "content": "<p>Le parasol publicitaire personnalisable s'utilise très facilement pour valoriser vos démonstrations en magasin comme vos produits phares lors de la théâtralisation de votre offre d'été. Il sert aussi de point de contact pour attirer vos futurs clients lors d'une dégustation en point de vente ou sur un salon. En plus d'être qualitatives, nos différentes gammes de parasols sont faciles à installer et garanties. En tant que fabricant de PLV, et notamment de parasol publicitaire, nous vous conseillons sur le support le plus adapté à votre usage.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques du parasol publicitaire",
+      "subtitle": "Les principaux repères de notre gamme de parasols personnalisés.",
+      "columns": [
+        {
+          "label": "Parasol publicitaire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression à la demande, à vos couleurs"
+            }
+          ]
+        },
+        {
+          "criterion": "Support imprimé",
+          "cells": [
+            {
+              "value": "Textile anti-feu"
+            }
+          ]
+        },
+        {
+          "criterion": "Tailles",
+          "cells": [
+            {
+              "value": "Plusieurs tailles disponibles"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Théâtralisation estivale, démonstration en magasin, salon"
+            }
+          ]
+        },
+        {
+          "criterion": "Validation",
+          "cells": [
+            {
+              "value": "Modèle imprimé à la demande avant fabrication"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Française, devis sur mesure sous 24 à 48 h"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Parasols publicitaires",
+      "items": [
+        {
+          "question": "Peut-on personnaliser le parasol à nos couleurs ?",
+          "answer": "Oui, chaque parasol est imprimé à la demande et à vos couleurs. Vous pouvez valider le rendu avec la réalisation d'un modèle imprimé avant le lancement de la fabrication."
+        },
+        {
+          "question": "Pour quels usages le parasol publicitaire est-il adapté ?",
+          "answer": "C'est un support incontournable pour produire une théâtralisation estivale en magasin. Il sert aussi à valoriser vos démonstrations, à mettre en scène vos meilleurs produits l'été ou à créer un point de contact lors d'une dégustation en point de vente ou sur un salon."
+        },
+        {
+          "question": "Le textile résiste-t-il au feu ?",
+          "answer": "Oui, le parasol est imprimé sur un textile anti-feu, adapté aux dispositifs publicitaires utilisés en point de vente et sur les événements professionnels."
+        },
+        {
+          "question": "Plusieurs tailles sont-elles disponibles ?",
+          "answer": "Oui, nous fabriquons des parasols publicitaires de différentes tailles. En tant que fabricant, nous vous conseillons sur le format le plus adapté à votre usage."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de parasol publicitaire ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "PLV chevalet carton",
+  "seoTitle": "PLV chevalet carton imprimé sur mesure pour vitrine et magasin | KONTFEEL",
+  "seoDescription": "Installez une PLV chevalet carton dans votre vitrine de pharmacie. Nous imprimons vos visuels sur mesure. Contactez-nous!",
+  "parentHref": "/plv/panneau-de-sol-carton",
+  "parentLabel": "Panneaux de sol",
+  "siloSlug": "plv-carton",
+  "body": "<p>La PLV chevalet carton sous forme de panneau imprimé est idéale pour afficher un message en magasin. Equipé d'un chevalet double au dos, la PLV installée, en vitrine de pharmacie par exemple, est maintenue dans un faible encombrement. Pour varier les formats d'affichage en officine, découvrez aussi notre <a href=\"/plv/panneau-de-vitrine-pharmacie\">support de vitrine pour pharmacie</a> ou un <a href=\"/plv/stop-rayon-pharmacie\">balisage de linéaire dédié</a>.</p><ul><li>Panneau chevalet rembordé</li><li>Format 660 x 980 x 185 mm</li><li>Impression quadri offset + vernis</li><li>Remis sous étui carton unitaire</li></ul>",
+  "image": "/assets/produits/PLV%20panneau%20chevalet%20carton.jpg",
+  "imageAlt": "PLV chevalet carton",
+  "gallery": [
+    "/assets/produits/PLV%20vitrine%20pharmacie.jpg",
+    "/assets/produits/PLV%20chevalet%20carton.jpg",
+    "/assets/produits/PLV%20carton%20avec%20chevalet%20au%20dos.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV chevalet carton et autres supports de comptoir et de linéaire",
+      "subtitle": "Repères pour situer le panneau chevalet parmi les supports PLV de Kontfeel.",
+      "columns": [
+        {
+          "label": "PLV chevalet carton"
+        },
+        {
+          "label": "Panneau de comptoir"
+        },
+        {
+          "label": "Stop rayon"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Maintien / fixation",
+          "cells": [
+            {
+              "value": "Chevalet double au dos"
+            },
+            {
+              "value": "Selon version (PVC, base électrostatique repositionnable)"
+            },
+            {
+              "value": "Twister, adhésif ou aimant (gondoles métalliques)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton (panneau rembordé)"
+            },
+            {
+              "value": "Carton recyclé ou PVC rigide"
+            },
+            {
+              "value": "Papier ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset + vernis"
+            },
+            {
+              "value": "Imprimé à la demande"
+            },
+            {
+              "value": "Personnalisé à l'image de la marque"
+            }
+          ]
+        },
+        {
+          "criterion": "Emplacement",
+          "cells": [
+            {
+              "value": "Vitrine (ex. pharmacie)"
+            },
+            {
+              "value": "Comptoir de vente, caisse"
+            },
+            {
+              "value": "Linéaire / balisage de rayon"
+            }
+          ]
+        },
+        {
+          "criterion": "Format indiqué",
+          "cells": [
+            {
+              "value": "660 x 980 x 185 mm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la PLV chevalet carton",
+      "items": [
+        {
+          "question": "Comment la PLV chevalet carton se maintient-elle ?",
+          "answer": "Elle est équipée d'un chevalet double au dos. Une fois installée, en vitrine de pharmacie par exemple, elle se maintient seule dans un faible encombrement."
+        },
+        {
+          "question": "Quel format et quelle impression pour ce panneau chevalet ?",
+          "answer": "Le modèle décrit est un panneau chevalet rembordé au format 660 x 980 x 185 mm, imprimé en quadri offset avec vernis."
+        },
+        {
+          "question": "Comment la PLV est-elle livrée ?",
+          "answer": "Elle est remise sous étui carton unitaire."
+        },
+        {
+          "question": "Quels autres supports pour l'affichage en officine ?",
+          "answer": "Pour varier les formats en pharmacie, Kontfeel propose aussi un support de vitrine pour pharmacie ou un balisage de linéaire dédié."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — PLV en vitrine de pharmacie",
+      "content": "<p>Pour le secteur Pharmacie &amp; Santé, Kontfeel a accompagné une <a href=\"/realisations-plv/plv-en-vitrine\">opération de merchandising en officine</a> : réussir l'implantation de PLV en vitrine de pharmacie avec des supports qui favorisent l'entrée en point de vente. Conception, fabrication et logistique sur mesure, en fabrication française.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ]
+    }
+  ]
+}

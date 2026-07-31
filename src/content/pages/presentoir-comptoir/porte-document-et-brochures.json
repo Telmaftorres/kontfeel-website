@@ -1,0 +1,151 @@
+{
+  "seoTitle": "Porte document en carton sur mesure pour dépliants publicitaires",
+  "seoDescription": "Kontfeel conçoit et fabrique sur mesure des présentoirs porte document en carton de qualité pour le marketing point de vente.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Porte-document et brochures",
+      "subheading": "Le présentoir de comptoir qui met vos flyers et brochures à portée de main",
+      "intro": "Posé sur une table ou un comptoir, le porte-document en carton distribue vos **flyers et brochures** au plus près du client. Son **fronton personnalisable** relaie votre message pendant que le réceptacle garde les documents accessibles et bien rangés. Contrecollé sur compact et imprimé en quadri, il se fabrique sur mesure au format de vos supports.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Porte%20document%20en%20carton%20pour%20flyers.jpg",
+      "imageAlt": "Porte-document et brochures",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/Porte%20document%20en%20carton%20compact.jpg",
+        "/assets/produits/PLV%20Porte%20document%20en%20carton.jpg",
+        "/assets/produits/Porte%20document%20en%20carton.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Porte-document et brochures",
+      "products": [
+        {
+          "title": "Porte affiche",
+          "image": "/assets/produits/Porte%20affiche%20sur%20mesure.jpg",
+          "imageAlt": "Porte affiche",
+          "description": "Ce porte affiche en plexiglass transparent protégera dans magasins et vitrines tous vos documents, posters ou affiches au format A4, A3 ou A2.",
+          "href": "/plv/porte-affiche"
+        },
+        {
+          "title": "Panneau de comptoir porte doc",
+          "image": "/assets/produits/panneau-de-comptoir-porte-doc.jpg",
+          "imageAlt": "Panneau de comptoir porte doc",
+          "description": "Découvrez notre panneau de comptoir porte-doc, une solution efficace pour présenter vos services avec des flyers. Informez vos clients avec style.",
+          "href": "/plv/panneau-de-comptoir-porte-doc"
+        },
+        {
+          "title": "Porte doc plexi",
+          "image": "/assets/produits/Porte-Documents-Plexi-1170x780-Kontfeel-1_1.jpg",
+          "imageAlt": "Porte doc plexi",
+          "description": "Le porte doc plexi ou présentoir visuel s'inscrit dans la durée pour la distribution de vos documents et imprimés commerciaux en différents A3, A4, A5 etc.",
+          "href": "/plv/porte-doc-plexi"
+        },
+        {
+          "title": "Porte flyers en carton",
+          "image": "/assets/produits/Porte%20flyers%20en%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Porte flyers en carton",
+          "description": "Laissez Kontfeel designer la meilleure PLV personnalisée et à votre mesure : bannières murales, portes flyers en carton, et plus encore.",
+          "href": "/plv/porte-flyers-en-carton"
+        },
+        {
+          "title": "Porte flyers en escalier",
+          "image": "/assets/produits/porte-flyer-en-escalier.jpg",
+          "imageAlt": "Porte flyers en escalier",
+          "description": "Découvrez notre porte flyers en escalier fabriqué en carton et réalisé sur-mesure pour la mise en avant de vos documents en magasin.",
+          "href": "/plv/porte-flyers-en-escalier"
+        },
+        {
+          "title": "Porte leaflets",
+          "image": "/assets/produits/Porte-Leaflet-Carton-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Porte leaflets",
+          "description": "Découvrez notre porte brochures en carton 100% recyclable, idéal pour présenter vos flyers et dépliants de manière élégante et écologique.",
+          "href": "/plv/porte-leaflets"
+        },
+        {
+          "title": "Porte leaflets twist and lock",
+          "image": "/assets/produits/Porte%20brochures%20twist%20and%20lock.jpg",
+          "imageAlt": "Porte leaflets twist and lock",
+          "description": "Kontfeel assure l'impression de PLV Porte leaflets twist and lock pour distribuer facilement vos imprimés en magasin. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/porte-leaflets-twist-and-lock"
+        },
+        {
+          "title": "Présentoir flyers A5 en carton",
+          "image": "/assets/produits/presentoir-flyers-a5-en-carton-ecologique.jpg",
+          "imageAlt": "Présentoir flyers A5 en carton",
+          "description": "Kontfeel fabrique PLV sur mesure vos présentoirs de flyers personnalisés en carton au format A5. Découvrez nos produits en ligne.",
+          "href": "/plv/presentoir-flyers-a5-en-carton"
+        },
+        {
+          "title": "Présentoir flyers et cartes de visite",
+          "image": "/assets/produits/presentoir-bac-a5-et-bac-cartes-de-visite.jpg",
+          "imageAlt": "Présentoir flyers et cartes de visite",
+          "description": "Kontfeel assure l'impression de Présentoir flyers et cartes de visite pour distribuer facilement vos imprimés en magasin. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/presentoir-flyers-et-cartes-de-visite"
+        },
+        {
+          "title": "PLV plexiglass",
+          "image": "/assets/produits/PLV%20plexiglass%20imprim%C3%A9.jpg",
+          "imageAlt": "PLV plexiglass",
+          "description": "Kontfeel - Conception et fabrication de PLV en plexiglass sur mesure pour correspondre aux besoins précis de votre entreprise. ",
+          "href": "/mobilier-commercial/plv-plexiglass"
+        },
+        {
+          "title": "Présentoir PLV plastique",
+          "image": "/assets/produits/Presentoir-Plexi-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir PLV plastique",
+          "description": "Découvrez nos présentoirs en plastique personnalisés et mobiles, offrant un design durable et des finitions variées pour sublimer vos points de vente.",
+          "href": "/mobilier-commercial/presentoir-plastique"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Porte%20document%20en%20carton%20pour%20flyers.jpg\"></a><a href=\"/assets/produits/Porte%20document%20en%20carton%20pour%20flyers.jpg\"></a><a href=\"/assets/produits/Porte%20document%20en%20carton%20compact.jpg\"></a><a href=\"/assets/produits/PLV%20Porte%20document%20en%20carton.jpg\"></a><a href=\"/assets/produits/Porte%20document%20en%20carton.jpg\"></a><p>Porte document en carton</p><p>Le porte document en carton pour dépliants est un outil couramment utilisé sur les tables ou les comptoirs des magasins. Facilement installé, ce support publicitaire imprimé est parfait pour la distribution de documents commerciaux tels que des flyers ou des brochures. </p><ul><li>Présentoir carton contrecollé sur compact 15/10</li><li>Fronton 16 X 24,5 Cm pour documents 10 X 21 Cm à la française</li><li>Impression quadri</li><li>Réceptacle 5 x 10.5 x 3 Cm (capacité max 250 flyers sur 135 gr)</li></ul>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet porte-document et brochures ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

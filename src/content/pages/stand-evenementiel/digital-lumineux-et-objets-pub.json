@@ -1,0 +1,284 @@
+{
+  "seoTitle": "Digital, lumineux et objets pub — bornes, écrans, cadres LED | KONTFEEL",
+  "seoDescription": "Engagez vos visiteurs : bornes digitales, PLV écrans, cadres lumineux LED, objets publicitaires recyclés. Du dispositif interactif au cadeau emporté.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Digital, lumineux et objets pub",
+      "subheading": "Engager le visiteur, pas juste lui montrer votre stand",
+      "intro": "Cinq familles de supports pour **interagir** (digital, borne), **attirer le regard** (lumineux) ou **laisser une trace** après le passage (objet publicitaire emporté). Autant de leviers pour créer le contact et prolonger votre présence bien au-delà de l'événement.",
+      "image": "/assets/produits/Borne-Tactile-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Borne tactile interactive pour stand",
+      "gallery": [
+        "/assets/produits/Borne-Tactile-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Cadre-Lumineux.jpg",
+        "/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg",
+        "/assets/produits/PLV-chaise-chilienne.png"
+      ],
+      "badges": [
+        {
+          "text": "Interactif",
+          "green": false
+        },
+        {
+          "text": "LED haute luminosité",
+          "green": false
+        },
+        {
+          "text": "Goodies recyclés",
+          "green": true
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 5 familles digital, lumineux et objets pub",
+      "subtitle": "Du dispositif interactif au cadeau emporté — chaque outil joue un rôle dans la mémorisation de votre marque.",
+      "products": [
+        {
+          "title": "Borne digitale",
+          "image": "/assets/produits/Borne-Tactile-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Borne tactile interactive",
+          "tag": "Consultation / configuration",
+          "description": "Tablette intégrée ou borne tactile sur pied. Pour catalogue interactif, configurateur produit, démo logicielle, collecte d'emails opt-in.",
+          "href": "/stand-evenementiel/bornes-digitales",
+          "specs": [
+            {
+              "text": "Tablette ou borne tactile"
+            },
+            {
+              "text": "Pied colonne ou comptoir"
+            },
+            {
+              "text": "Collecte de leads"
+            },
+            {
+              "text": "Habillage sur mesure"
+            }
+          ]
+        },
+        {
+          "title": "PLV écran",
+          "image": "/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg",
+          "imageAlt": "PLV écran digital pour stand",
+          "tag": "Diffusion dynamique",
+          "description": "Écran 32 à 55 pouces intégré dans un présentoir, un roll-up ou un totem. Loop vidéo, message dynamique, visible à plusieurs mètres.",
+          "href": "/plv-digitale/plv-ecran",
+          "specs": [
+            {
+              "text": "32 à 55 pouces"
+            },
+            {
+              "text": "Présentoir / roll-up / totem"
+            },
+            {
+              "text": "Loop USB ou réseau"
+            },
+            {
+              "text": "Visible à 3-5 m"
+            }
+          ]
+        },
+        {
+          "title": "PLV lumineuse",
+          "image": "/assets/produits/Cadre-Lumineux.jpg",
+          "imageAlt": "Cadre lumineux LED rétroéclairé",
+          "tag": "Lumière LED",
+          "description": "Cadre rétroéclairé LED, contraste élevé même en plein jour. Pour fond de stand, mur d'image, vitrine — l'œil s'oriente naturellement vers la lumière.",
+          "href": "/plv-digitale/cadre-lumineux",
+          "specs": [
+            {
+              "text": "LED basse conso"
+            },
+            {
+              "text": "Contraste plein jour"
+            },
+            {
+              "text": "Cadre fin alu"
+            },
+            {
+              "text": "Toutes dimensions"
+            }
+          ]
+        },
+        {
+          "title": "PLV digitale",
+          "image": "/assets/produits/Totem-Ecran-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "PLV digitale totem écran",
+          "tag": "Tout digital",
+          "description": "Le terme générique pour tous nos dispositifs digitaux de stand : bornes, écrans, totems digitaux, signalétique dynamique. Si vous hésitez entre les familles ci-dessus, partez d'ici.",
+          "href": "/plv-digitale",
+          "specs": [
+            {
+              "text": "Tous formats digitaux"
+            },
+            {
+              "text": "Borne / écran / totem"
+            },
+            {
+              "text": "Habillage sur mesure"
+            },
+            {
+              "text": "Conseil avant choix"
+            }
+          ]
+        },
+        {
+          "title": "Objets publicitaires",
+          "image": "/assets/produits/PLV-chaise-chilienne.png",
+          "imageAlt": "Objets publicitaires personnalisés",
+          "tag": "Cadeau emporté",
+          "description": "Sac, pouf, trousse, pochette, chaise chilienne, porte-document. Pour laisser une trace après le passage. Privilégiez les versions recyclées pour la cohérence éco.",
+          "href": "/stand-evenementiel/objets-publicitaires",
+          "specs": [
+            {
+              "text": "Sac, trousse, pochette"
+            },
+            {
+              "text": "Mobilier confort (pouf)"
+            },
+            {
+              "text": "Versions recyclées"
+            },
+            {
+              "text": "Personnalisation logo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Comment engager le visiteur sur votre stand ?",
+      "content": "<p>Un stand qui se contente de « montrer » n'engage personne. Pour transformer un visiteur en lead, en client ou en ambassadeur, il faut <strong>lui proposer une interaction</strong> — qu'elle soit digitale (il joue, il consulte), sensorielle (la lumière l'attire) ou tangible (il repart avec quelque chose dans la main).</p><p>Quatre intentions, cinq supports :</p><ul><li><strong>Lui faire consulter votre catalogue / configurer un produit</strong> sur place ? → une <strong>borne tablette</strong> ou <strong>tactile</strong> avec votre app embarquée.</li><li><strong>Le faire jouer pour collecter ses coordonnées</strong> (jeu concours, roue de la chance) ? → une <strong>borne de jeu / arcade</strong> personnalisée.</li><li><strong>Diffuser un loop vidéo / message dynamique</strong> sur le stand ? → une <strong>PLV écran</strong>, un <strong>roll-up écran</strong> ou un <strong>totem écran</strong>.</li><li><strong>Attirer l'œil depuis l'allée par la lumière</strong> ? → un <strong>cadre lumineux LED</strong> rétroéclairé, contraste élevé même en plein jour.</li><li><strong>Laisser une trace après son passage</strong> ? → un <strong>objet publicitaire emporté</strong> (sac, pouf personnalisé, trousse, pochette — privilégiez les <strong>objets recyclés</strong> pour cohérence éco).</li></ul><p>Le bon mix combine au moins <strong>une interaction sur place</strong> (digital ou jeu) et <strong>un objet emporté</strong> (mémoire du passage).</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel dispositif pour quel objectif ?",
+      "subtitle": "Croisez votre objectif d'engagement avec le bon outil.",
+      "columns": [
+        {
+          "label": "Borne"
+        },
+        {
+          "label": "Écran"
+        },
+        {
+          "label": "Lumineux"
+        },
+        {
+          "label": "Objet pub"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Interaction avec le visiteur",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Visibilité de loin",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Collecte de leads",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Mémoire après l'événement",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Coût investissement",
+          "cells": [
+            {
+              "value": "Élevé"
+            },
+            {
+              "value": "Moyen"
+            },
+            {
+              "value": "Moyen"
+            },
+            {
+              "value": "Faible"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Objectif",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un dispositif d'engagement à concevoir ?",
+      "body": "Donnez-nous l'objectif (leads, mémorisation, visibilité) et votre budget — on combine digital, lumineux et goodies pour un parcours visiteur cohérent.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

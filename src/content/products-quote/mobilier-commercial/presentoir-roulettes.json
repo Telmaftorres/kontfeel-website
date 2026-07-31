@@ -1,0 +1,182 @@
+{
+  "title": "Présentoir roulettes",
+  "seoTitle": "Présentoir roulette en métal pour magasin sur mesure",
+  "seoDescription": "Kontfeel vous propose un présentoir roulettes, une conception de PLV sur mesure mobile facile à déplacer.Idéal pour positionner vos produits en magasin.",
+  "parentHref": "/mobilier-commercial/presentoir-metal",
+  "parentLabel": "Présentoirs métal et permanents",
+  "siloSlug": "presentoir-sol",
+  "body": "<h2>La conception de mobilier commercial métallique sur mesure </h2><p>Le présentoir à roulettes est pratique pour y disposer toutes sortes de produits en libre service. Sous la forme de présentoir à étagères, de chariot métallique ou de tourniquet, il vous assurera une certaine solidité et une excellente visibilité. Vous pourrez ainsi facilement le remplir et le déplacer selon vos besoins et envies, sans risquer de l'abîmer. Rien de mieux qu'une PLV en métal équipée de roulettes pour pouvoir profiter d'une PLV fiable, robuste et durable. N'hésitez donc pas à nous confier la réalisation de ce type de présentoir sur mesure. En fonction de vos souhaits et contraintes, nous pouvons vous proposer ce type de mobilier commercial sous plusieurs formes et en différentes tailles. Un présentoir mobile qui pourra ensuite être utilisé de multiples façons, tout en facilitant la vie à vos distributeurs, mais aussi à celle de vos clients.</p>",
+  "image": "/assets/produits/Presentoir-a-roulettes%20sur%20mesure.jpg",
+  "imageAlt": "Présentoir roulettes",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir à roulettes : quelle configuration pour votre point de vente ?",
+      "subtitle": "Comparatif des formes et matériaux de mobilier commercial Kontfeel pour situer le présentoir à roulettes parmi nos solutions de présentation.",
+      "columns": [
+        {
+          "label": "Présentoir roulettes"
+        },
+        {
+          "label": "Présentoir gondole métal"
+        },
+        {
+          "label": "Présentoir plastique"
+        },
+        {
+          "label": "Présentoir bouteilles bois"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Métal (chariot, tourniquet, étagères)"
+            },
+            {
+              "value": "Métal"
+            },
+            {
+              "value": "Plastique (PVC, PMMA)"
+            },
+            {
+              "value": "Bois"
+            }
+          ]
+        },
+        {
+          "criterion": "Mobilité",
+          "cells": [
+            {
+              "value": "Mobile sur roulettes, déplaçable"
+            },
+            {
+              "value": "Mobilier fixe en linéaire"
+            },
+            {
+              "value": "Posé, selon le modèle"
+            },
+            {
+              "value": "Posé, présence longue durée"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Libre-service, réagencement fréquent"
+            },
+            {
+              "value": "Rayonnage et façing de l'offre"
+            },
+            {
+              "value": "Mise en avant produit durable"
+            },
+            {
+              "value": "Valorisation de bouteilles"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Show-room, tête de gondole, proximité caisses"
+            },
+            {
+              "value": "Linéaire, tête de gondole"
+            },
+            {
+              "value": "Comptoir, sol selon modèle"
+            },
+            {
+              "value": "Cave à vins, restaurant, bar"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Déplacement facile sans détérioration"
+            },
+            {
+              "value": "Découverte de l'offre globale"
+            },
+            {
+              "value": "Liberté de forme et de personnalisation"
+            },
+            {
+              "value": "Sécurise les bouteilles en verre"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Tailles et formes sur mesure"
+            },
+            {
+              "value": "ILV et signalétique, accessoires"
+            },
+            {
+              "value": "Découpe à la forme, impression"
+            },
+            {
+              "value": "Dimensions et impressions sur mesure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Présentoir à roulettes",
+      "items": [
+        {
+          "question": "Sous quelles formes le présentoir à roulettes est-il proposé ?",
+          "answer": "Il se décline en présentoir à étagères, chariot métallique ou tourniquet, en mobilier commercial métallique sur mesure. Chaque présentoir est fabriqué en différentes tailles et formes pour s'adapter à vos produits et à votre point de vente."
+        },
+        {
+          "question": "Le métal est-il un matériau écologique ?",
+          "answer": "Oui. Le métal est un matériau recyclable qui s'inscrit dans une démarche écologique au même titre que le carton recyclable ou le bois certifié. Notre fabrication française s'appuie sur une production maîtrisée et éco-responsable."
+        },
+        {
+          "question": "À quels usages le présentoir à roulettes convient-il ?",
+          "answer": "Sa mobilité le rend adapté au libre-service et au réagencement régulier du magasin : show-room, tête de gondole, proximité des caisses. Il se remplit et se déplace facilement selon vos besoins, sans risquer de l'abîmer, et peut accueillir des produits dans des bacs ou emplacements spécifiques (tourniquet de sol pour carterie, par exemple)."
+        },
+        {
+          "question": "Comment se déroule la fabrication de mon présentoir sur mesure ?",
+          "answer": "Tout commence par un devis sur mesure établi sous 24 à 48h, suivi d'une étude technique par notre bureau d'études et du design en PAO. La fabrication démarre après validation du bon à tirer (BAT). Vous bénéficiez d'un interlocuteur unique tout au long du projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Présentoir métal à étagères en magasin",
+      "content": "<p>Une marque nous a confié la conception de son présentoir métallique destiné à assurer sa visibilité et à identifier ses produits en magasin. Nos équipes sont intervenues sur la conception du mobilier, modélisé en 3D puis réalisé en prototype, pour proposer un modèle s'adaptant à tous les types de produits.</p><p>Le présentoir intègre divers décors imprimés (fronton, porte-étiquettes, stop-rayon) afin de mettre en avant une large gamme de produits dans la durée. Comme pour nos présentoirs à roulettes, l'enjeu était d'allier solidité du métal et flexibilité d'aménagement, au service d'une présentation permanente en point de vente.</p><p>Découvrez le détail de ce <a href=\"/realisations-plv/presentoir-metal-a-etageres-pour-commerce\">projet de display métallique pour le commerce</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

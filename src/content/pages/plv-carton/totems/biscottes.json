@@ -1,0 +1,123 @@
+{
+  "seoTitle": "Totem biscotte en carton personnalisable",
+  "seoDescription": "Connaissez-vous le Totem biscotte carton ? Contactez votre fabricant de PLV sur mesure pour en savoir plus sur cette PLV percutante",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totems biscottes",
+      "subheading": "La face plane rectangulaire qui maximise votre zone de communication",
+      "intro": "Le totem biscotte mise sur une forme **rectangulaire à surface plane** : une **large zone de communication** idéale pour un visuel plein impact. Stabilisé par son socle et fabriqué en **carton 100% recyclable**, il peut recevoir un porte-flyers et sa pochette pour distribuer vos supports sur place. Un totem sobre et efficace pour installer durablement votre message en point de vente.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/totembonduelle3quartd.jpg",
+      "imageAlt": "Totems biscottes",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/totembonduelle3quartg2.jpg",
+        "/assets/produits/totembonduellerecto.jpg",
+        "/assets/produits/totembonduellerectomain.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Totems biscottes",
+      "products": [
+        {
+          "title": "Totem carton alvéolaire",
+          "image": "/assets/produits/totem-en-carton-alveolaire.jpg",
+          "imageAlt": "Totem carton alvéolaire",
+          "description": "Notre Totem carton alvéolaire est fabriqué en carton lighboard, avec une structure alvéolaire qui lui confère une grande résistance et une légèreté optimale.",
+          "href": "/plv/totem-carton-alveolaire"
+        },
+        {
+          "title": "Totem carton économique",
+          "image": "/assets/produits/totem-carton-grand-format-sur-mesure.jpg",
+          "imageAlt": "Totem carton économique",
+          "description": "Totem carton économique et personnalisable, idéal pour dynamiser vos points de vente à petit budget. PLV recyclable, légère et rapide à monter.",
+          "href": "/plv/totem-carton-economique"
+        },
+        {
+          "title": "Totem urne",
+          "image": "/assets/produits/totem-carton-avec-urne.jpg",
+          "imageAlt": "Totem urne",
+          "description": "Optez pour le totem urne personnalisé pour vos jeux concours. Porte-flyers, fente pour bulletins et récupération facile, il s'adapte parfaitement à vos besoins d'implantation.",
+          "href": "/plv/totem-urne"
+        },
+        {
+          "title": "Totem biscotte rectangulaire",
+          "image": "/assets/produits/totem-biscotte-carton-brico.jpg",
+          "imageAlt": "Totem biscotte rectangulaire",
+          "description": "Découvrez le totem biscotte rectangulaire, une PLV en carton idéale pour attirer l'attention en point de vente. Facile à monter, il assure une stabilité optimale.",
+          "href": "/plv/totem-biscotte-rectangulaire"
+        },
+        {
+          "title": "Totem carton rectangulaire",
+          "image": "/assets/produits/totem-carton-rectangulaire-magasin.jpg",
+          "imageAlt": "Totem carton rectangulaire",
+          "description": "Créez un totem en carton personnalisé à votre image ! Support PLV léger, recyclable et fabriqué sur mesure pour vos opérations en point de vente ou salons. Impact visuel garanti.",
+          "href": "/plv/totem-carton-rectangulaire"
+        },
+        {
+          "title": "Totem rectangulaire personnalisé",
+          "image": "/assets/produits/totem-rectangulaire-carton-plv.jpg",
+          "imageAlt": "Totem rectangulaire personnalisé",
+          "description": "Totem rectangulaire grand format personnalisé. Impression recto-verso HD, montage simple, écologique et pratique pour salons, magasins et événements.",
+          "href": "/plv/totem-rectangulaire-personnalise"
+        },
+        {
+          "title": "PLV rayon poissonnerie",
+          "image": "/assets/produits/plv-carton-sur-mesure-poissonnerie.jpg",
+          "imageAlt": "PLV rayon poissonnerie",
+          "description": "Attirez l’œil en rayon frais avec une PLV carton sur mesure pour poissonnerie. Totem original, impression personnalisée et montage rapide pour dynamiser vos ventes.",
+          "href": "/plv/plv-rayon-poissonnerie-sur-mesure"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/totembonduelle3quartd.jpg\"></a><a href=\"/assets/produits/totembonduelle3quartd.jpg\"></a><a href=\"/assets/produits/totembonduelle3quartg2.jpg\"></a><a href=\"/assets/produits/totembonduellerecto.jpg\"></a><a href=\"/assets/produits/totembonduellerectomain.jpg\"></a><p>Totem biscotte carton</p><p>Le totem biscotte carton est une PLV facile à installer et compact qui mettra en lumière vos produits de manière captivante. Fabriqué en carton de qualité, ce totem<strong> 100% recyclable</strong> allie simplicité et efficacité pour une mise en place rapide et sans effort. Grâce à son design épuré et son système de <strong>montage simplifié</strong>, il saura attirer instantanément l'attention de vos clients et les séduira dès leur entrée en magasin. Cette conception vient compléter ou remplacer le totem elliptique que l'on croise régulièrement en PDV. Celui-ci est constitué d'un socle afin d'en renforcer la stabilité et sa protection lors de l'entretien des sols et d'un porte flyer pour une expérience client réussie.</p><ul><li>Format : 600 x 80 x 1600 mm / devis sur mesure</li><li>Impression quadri numérique HD + vernis en option</li><li>Découpe à la forme</li><li>Porte flyers + pochette pour insertion documentation</li></ul><p><strong>Astuce</strong> : Grâce au montage aisé du totem biscotte, vous économisez du temps et de l'énergie tout en bénéficiant d'une<strong> présentation percutante</strong> pour vos produits. Personnalisez cette PLV pour présenter des promotions spéciales, des événements, des témoignages clients ou des informations clés sur vos produits.</p><p>Retrouvez l’ensemble de nos solutions de <a href=\"/plv-carton\">PLV carton</a> pour mettre en valeur votre offre en magasin.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet totems biscottes ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

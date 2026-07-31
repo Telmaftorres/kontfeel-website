@@ -1,0 +1,88 @@
+{
+  "seoTitle": "Habillage tête de gondole diffusant",
+  "seoDescription": "Découvrez notre Habillage tête de gondole diffusant pour obtenir un concept de vente unique en linéaire de magasin. Confiez-nous la PLV TG à des professionnels de l'impression grand format.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Habillage tête de gondole",
+      "subheading": "Le kit fronton + joues qui signe votre tête de gondole en GMS",
+      "intro": "L'habillage tête de gondole (ou **habillage TG**) réunit un **fronton et des joues** pour personnaliser l'extrémité du rayon et segmenter le début de linéaire en GMS. Un kit à fort impact lors d'une mise en avant ou d'une animation commerciale. Réalisé notamment en plexi diffusant, il affiche votre marque sur l'un des emplacements les plus vus du magasin.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/habillage-tete-de-gondole-diffusant.jpg",
+      "imageAlt": "Habillage tête de gondole",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/habillage-tete-de-gondole-avec-joue-pvc.jpg",
+        "/assets/produits/habillage-tete-de-gondole-avec-fronton-pvc.jpg",
+        "/assets/produits/habillage-tete-de-gondole.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Habillage tête de gondole",
+      "products": [
+        {
+          "title": "Habillage TG",
+          "image": "/assets/produits/Habillage-TG-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Habillage TG",
+          "description": "L’habillage TG pour tête de gondole permet de mettre en avant des produits en tête de linéaire et de se démarquer grâce à une personnalisation du linéaire.",
+          "href": "/mobilier-commercial/habillage-TG"
+        },
+        {
+          "title": "Kit tête de gondole",
+          "image": "/assets/produits/kit-tg.jpg",
+          "imageAlt": "Kit tête de gondole",
+          "description": "Découvrez notre kit tête de gondole sur mesure, composé de deux joues de linaires et d'un fronton en carton. Parfait pour optimiser votre point de vente avec une PLV adaptée à vos contraintes. ",
+          "href": "/mobilier-commercial/kit-tete-de-gondole"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/habillage-tete-de-gondole-diffusant.jpg\"></a><a href=\"/assets/produits/habillage-tete-de-gondole-diffusant.jpg\"></a><a href=\"/assets/produits/habillage-tete-de-gondole-avec-joue-pvc.jpg\"></a><a href=\"/assets/produits/habillage-tete-de-gondole-avec-fronton-pvc.jpg\"></a><a href=\"/assets/produits/habillage-tete-de-gondole.jpg\"></a><p>Habillage tête de gondole</p><p>L'habillage tête de gondole appelé aussi habillage TG comprend un fronton et des joues pour personnaliser le linéaire. Ce<strong> kit PLV</strong> permet de segmenter l'offre du début de rayon en GMS. Ces supports de communication sont personnalisables et sont un atout puissant lors d'une mise en avant ou pour une <strong>animation commerciale</strong> en magasin.</p><ul><li>Matière Plexi diffusant blanc 3 mm</li><li>Dimensions : sur demande</li><li>Impression numérique HD</li><li>Découpe à la forme avec 2 perforations </li></ul><p><strong>Astuce :</strong> La PLV en tête de gondole reflète votre univers de marque grâce à l'<strong>impression personnalisée</strong>. Nos conceptions sur mesure permettent d'envisager des éléments de communication interchangeables ou encore l'ajout d'éclairage sous tablette pour créer un <strong>univers unique</strong>.</p><p>Améliorez la visibilité de vos produits grâce à nos solutions de <a href=\"/plv-lineaire\">PLV linéaire</a>, conçus pour faciliter la sélection des articles en rayon.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet habillage tête de gondole ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

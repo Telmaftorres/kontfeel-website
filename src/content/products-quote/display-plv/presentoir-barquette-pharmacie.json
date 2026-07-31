@@ -1,0 +1,63 @@
+{
+  "title": "Présentoir barquette pharmacie",
+  "seoTitle": "Présentoir barquette pharmacie – PLV carton sur mesure officine",
+  "seoDescription": "Présentoir barquette pharmacie en carton sur mesure. PLV personnalisée idéale pour produits de santé, compléments alimentaires et dispositifs médicaux en officine.",
+  "parentHref": "/plv/stop-pile",
+  "parentLabel": "Sabots et stop-piles",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir barquette pharmacie est une solution de <strong>PLV carton </strong>efficace pour mettre en avant vos produits de santé, compléments alimentaires ou dispositifs médicaux directement <strong>en point de vente</strong>. Conçu sur mesure, il se compose d’une barquette de présentation facilitant l’accès aux produits et favorisant l’achat d’impulsion en officine. Pour d'autres secteurs, retrouvez aussi notre <a href=\"/display-plv/presentoir-barquette\">barquette de présentation à fronton découpé</a>.</p><ul><li>Matière carton micro cannelure</li><li>Impression quadri haute définition personnalisée</li><li>Format adapté aux comptoirs de pharmacie</li><li>Solution 100 % recyclable et écoresponsable</li></ul><p>Astuce : Fabriqué en carton robuste et recyclable, ce présentoir s’intègre parfaitement sur un comptoir de pharmacie ou en linéaire. Son <strong>impression quadri personnalisée</strong> valorise votre identité visuelle tout en renforçant la visibilité de vos gammes auprès des consommateurs.</p><p>Vous souhaitez dynamiser vos ventes en officine ? Découvrez l’ensemble de nos solutions de <a href=\"/plv-carton\">PLV magasin</a> personnalisée. Notre bureau d’étude vous accompagne dans la conception sur mesure de présentoirs adaptés aux contraintes spécifiques du secteur pharmaceutique.</p>",
+  "image": "/assets/produits/barquette-presentation-produits-sante.jpg",
+  "imageAlt": "Présentoir barquette pharmacie",
+  "gallery": [
+    "/assets/produits/plv-pharmacie-barquette-sur-mesure.jpg",
+    "/assets/produits/presentoir-carton-comptoir-pharmacie.jpg",
+    "/assets/produits/presentoir-barquette-pharmacie-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir barquette pharmacie",
+      "items": [
+        {
+          "question": "À quels produits ce présentoir est-il destiné ?",
+          "answer": "Il met en avant vos produits de santé, compléments alimentaires ou dispositifs médicaux directement en point de vente. Sa barquette de présentation facilite l'accès aux produits et favorise l'achat d'impulsion en officine."
+        },
+        {
+          "question": "En quelle matière est-il fabriqué ?",
+          "answer": "Il est réalisé en carton micro-cannelure, une matière robuste et 100 % recyclable. Le format est adapté aux comptoirs de pharmacie et l'ensemble reste écoresponsable."
+        },
+        {
+          "question": "Peut-on le personnaliser à notre identité visuelle ?",
+          "answer": "Oui. Le présentoir bénéficie d'une impression quadri haute définition personnalisée qui valorise votre identité visuelle tout en renforçant la visibilité de vos gammes auprès des consommateurs."
+        },
+        {
+          "question": "Est-il conçu sur mesure ?",
+          "answer": "Oui, il est conçu sur mesure. Notre bureau d'études vous accompagne dans la conception de présentoirs adaptés aux contraintes spécifiques du secteur pharmaceutique. Le devis est établi sous 24 à 48h et la fabrication démarre après validation du BAT."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une PLV carton au service de la pharmacie",
+      "content": "<p>Le secteur de la santé impose des présentoirs à la fois pratiques et solides pour mettre en valeur les produits en officine. Pour la marque Revitive, spécialiste des dispositifs médicaux de stimulation circulatoire distribués en pharmacie, nous avons conçu et fabriqué sur mesure un dispositif carton dédié à la mise en avant de son appareil le plus vendu. Découvrez <a href=\"/realisations-plv/le-box-presentoir-de-sol-carton-une-plv-dediee-a-la-sante\">notre PLV carton pensée pour l'univers de la santé</a>, de la conception à la logistique.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Anais Roulland",
+          "quote": "Très bonne expérience avec cette société, nos produits finaux correspondent à nos attentes. De plus, il est possible de créer des produits en fonction de nos besoins, entreprise à l'écoute et réactive, je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

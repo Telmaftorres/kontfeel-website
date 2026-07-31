@@ -1,0 +1,142 @@
+{
+  "seoTitle": "Présentoir de comptoir avec empreintes en carton",
+  "seoDescription": "Découvrez notre présentoir de comptoir avec empreintes, une solution élégante et personnalisable pour mettre en valeur vos produits en magasin. Fabriqué en carton, ce support offre une visibilité maximale et une présentation soignée.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoirs à empreinte",
+      "subheading": "Le calage sur mesure qui maintient et sublime chaque produit à sa forme",
+      "intro": "Le présentoir à empreintes accueille chaque produit dans une **découpe à sa forme** : un calage sur mesure qui assure une **tenue parfaite** et une présentation soignée sur le lieu de vente. Idéal pour valoriser des articles fragiles ou premium en leur donnant une place dédiée. Fabriqué en carton et entièrement personnalisable, il conjugue maintien et mise en valeur.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/presentoir-de-comptoir-avec-empreintes.jpg",
+      "imageAlt": "Présentoirs à empreinte",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/presentoir-comptoir-avec-empreintes.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Présentoirs à empreinte",
+      "products": [
+        {
+          "title": "Boîte présentoir de produits",
+          "image": "/assets/produits/Bo%C3%AEte%20pr%C3%A9sentoir%20de%20produits.jpg",
+          "imageAlt": "Boîte présentoir de produits",
+          "description": "Créez des présentoirs de produits de qualité et uniques pour vos marques de produits avec Kontfeel.Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/boite-presentoir-de-produits"
+        },
+        {
+          "title": "Présentoir bijoux carton",
+          "image": "/assets/produits/presentoir%20bijoux%20personnalise.jpg",
+          "imageAlt": "Présentoir bijoux carton",
+          "description": "Présentez de manière original et sur mesure vos produits. Kontfeel concçoit et fabrique des présentoirs bijoux personnalisés en carton recyclable.",
+          "href": "/display-plv/presentoir-bijoux-carton"
+        },
+        {
+          "title": "Présentoir carton crèmes solaires",
+          "image": "/assets/produits/presentoir-carton-creme-solaire-pharmacie.jpg",
+          "imageAlt": "Présentoir carton crèmes solaires",
+          "description": "Confiez la fabrication de votre présentoir carton pour crèmes solaires pour la mise avant de votre marque en pharmacie. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-carton-cremes-solaires"
+        },
+        {
+          "title": "Présentoir carton kraft",
+          "image": "/assets/produits/presentoir-carton-kraft.jpg",
+          "imageAlt": "Présentoir carton kraft",
+          "description": "Découvrez notre présentoir en carton recyclé kraft pour une communication naturelle. Tous nos présentoirs sont développés sur mesure pour correspondre au mieux à vos besoins. ",
+          "href": "/display-plv/presentoir-carton-kraft"
+        },
+        {
+          "title": "Présentoir cosmétique",
+          "image": "/assets/produits/Presentoir-Cosmetique-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir cosmétique",
+          "description": "Nos modèles de présentoir cosmétique sont imaginés pour recevoir les produits de beauté comme du maquillage, des crèmes ou des parfums.",
+          "href": "/display-plv/presentoir-cosmetique"
+        },
+        {
+          "title": "PLV cosmétique avec empreintes",
+          "image": "/assets/produits/presentoir-cosmetique-carton%20avec%20empreinte%20sp%C3%A9cifique.jpg",
+          "imageAlt": "PLV cosmétique avec empreintes",
+          "description": "Kontfeel fabrique sur mesure des présentoirs PLV cosmétique en carton idéals pour présenter vos produits een comptoir.  Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-cosmetique-avec-empreintes"
+        },
+        {
+          "title": "Présentoir cosmétique personnalisé",
+          "image": "/assets/produits/presentoir-cosmetique-personnalise.jpg",
+          "imageAlt": "Présentoir cosmétique personnalisé",
+          "description": "Kontfeel fabrique sur mesure des présentoirs en carton personnalisés pour la mise en avant de produit de beauté en pharmacie",
+          "href": "/display-plv/presentoir-cosmetique-personnalise"
+        },
+        {
+          "title": "Présentoir testeur en carton",
+          "image": "/assets/produits/presentoir-testeur-en-carton-produits-cosmetiques.jpg",
+          "imageAlt": "Présentoir testeur en carton",
+          "description": "Découvrez le présentoir testeur en carton recyclable, un produit écologique et personnalisable qui vous permet de mettre en valeur vos gammes cosmétiques ou de soin.",
+          "href": "/display-plv/presentoir-testeur-en-carton"
+        },
+        {
+          "title": "Présentoir carton avec découpes produits",
+          "image": "/assets/produits/plv-carton-empreintes-produits.jpg",
+          "imageAlt": "Présentoir carton avec découpes produits",
+          "description": "Présentoir carton avec découpes produits pour maintenir et valoriser vos références en point de vente. PLV personnalisée idéale pour produits techniques",
+          "href": "/display-plv/presentoir-carton-avec-decoupes-produits"
+        },
+        {
+          "title": "Présentoir carton avec trous de calage",
+          "image": "/assets/produits/plv-carton-calage-produits.jpg",
+          "imageAlt": "Présentoir carton avec trous de calage",
+          "description": "Présentoir carton avec trous de calage pour maintenir et valoriser vos produits en point de vente. PLV personnalisée idéale pour flacons, tubes ou objets cylindriques.",
+          "href": "/display-plv/presentoir-carton-avec-trous-de-calage"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/presentoir-de-comptoir-avec-empreintes.jpg\"></a><a href=\"/assets/produits/presentoir-de-comptoir-avec-empreintes.jpg\"></a><a href=\"/assets/produits/presentoir-comptoir-avec-empreintes.jpg\"></a><p>Présentoir de comptoir avec empreintes</p><p>Le présentoir de comptoir avec empreintes est une solution élégante et pratique pour mettre en valeur vos produits directement sur le lieu de vente. Conçu pour offrir une visibilité maximale et une <strong>bonne tenue de vos produits,</strong> ce support est entièrement personnalisable selon vos besoins spécifiques. Fabriqué à partir de carton, le présentoir est disponible avec des empreintes adaptées à la forme de vos produits, garantissant un maintien sécurisé et une présentation soignée. </p><ul><li>Dimensions 35 x 40 x 30 cm </li><li>Carton simple micro</li><li>Impression numérique</li><li>Empreinte avec découpe à la forme</li></ul><p><strong>Astuce</strong> : Avec le présentoir de comptoir doté d'empreintes, vous pouvez <strong>exposer un échantillon</strong> de votre produit hors de son emballage, tout en assurant une bonne stabilité grâce à une découpe ajustée.</p><p>Retrouvez nos solutions de <a href=\"/plv-lineaire\">PLV linéaire</a> pour sublimer votre marque en point de vente. </p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet présentoirs à empreinte ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

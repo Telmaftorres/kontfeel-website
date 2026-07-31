@@ -1,0 +1,128 @@
+{
+  "title": "Fronton sur mât avec découpe",
+  "seoTitle": "Fronton sur mât avec découpe personnalisée en carton",
+  "seoDescription": "Découvrez le fronton sur mât avec découpe, un support de communication visuel pour attirer l'attention en point de vente. Personnalisez-le pour mettre en valeur votre produit ou service.",
+  "parentHref": "/plv/fronton-sur-mat-en-carton",
+  "parentLabel": "Frontons sur mât",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le fronton sur mât avec découpe est un support de communication visuel qui se positionne en hauteur pour capter au loin l’attention des clients. Grâce à sa découpe sur-mesure, le fronton peut être personnalisé pour créer une <strong>forme originale</strong> qui mettra en valeur votre produit ou votre service. Pour une version standard à fronton carré, découvrez aussi notre <a href=\"/plv/plv-sur-mat\">panneau imprimé recto-verso sur pied carton</a>. </p><ul><li>Dimensions 890 x 600 x 2850 mm</li><li>Impression numérique recto / verso</li><li>Découpe à la forme</li><li>Livraison dans un colis unitaire optimisé pour le transport</li></ul><p><strong>Astuce</strong> : Le fronton sur mât avec découpe est fabriqué à 100% en carton, ce qui signifie qu’il est <strong>entièrement recyclable</strong> lorsqu’il est trié en fin de vie. </p><p>Retrouvez l’ensemble de nos solutions de <a href=\"/plv-carton\">PLV carton </a>pour optimiser votre implantation en GMS. </p>",
+  "image": "/assets/produits/fronton-sur-mat-avec-decoupe-en-magasin.jpg",
+  "imageAlt": "Fronton sur mât avec découpe",
+  "gallery": [
+    "/assets/produits/pied-carton-sur-mat.jpg",
+    "/assets/produits/fronton-sur-mat-avec-decoupe.jpg",
+    "/assets/produits/fronton-sur-mat-en-ilot.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Fronton sur mât avec découpe : repères de choix",
+      "subtitle": "Le fronton sur mât avec découpe comparé à deux autres frontons du catalogue Kontfeel. Les caractéristiques sont reprises des descriptions de chaque support ; « Non précisé » lorsqu'une donnée n'est pas documentée pour le modèle.",
+      "columns": [
+        {
+          "label": "Fronton sur mât avec découpe"
+        },
+        {
+          "label": "Fronton carton"
+        },
+        {
+          "label": "Fronton de linéaire PVC"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Positionnement",
+          "cells": [
+            {
+              "value": "En hauteur, pour être vu de loin"
+            },
+            {
+              "value": "Sur îlot de palette en allée centrale ou en linéaire"
+            },
+            {
+              "value": "Sur la largeur du mobilier ou de la tête de gondole"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "100% carton recyclable"
+            },
+            {
+              "value": "Carton (version PVC plastique ou TG existante)"
+            },
+            {
+              "value": "PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique recto / verso selon le lieu de vente"
+            },
+            {
+              "value": "Sur 1 ou 2 faces"
+            },
+            {
+              "value": "Numérique HD"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe / mise en forme",
+          "cells": [
+            {
+              "value": "Découpe à la forme"
+            },
+            {
+              "value": "Système d'emboîtement"
+            },
+            {
+              "value": "Dimensions et découpes personnalisées, pli à chaud"
+            }
+          ]
+        },
+        {
+          "criterion": "Installation / livraison",
+          "cells": [
+            {
+              "value": "Livré dans un colis unitaire optimisé pour le transport"
+            },
+            {
+              "value": "Léger et facile à monter"
+            },
+            {
+              "value": "Bande adhésive pour l'installation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Fronton sur mât avec découpe",
+      "items": [
+        {
+          "question": "Quelles sont les dimensions du fronton sur mât avec découpe ?",
+          "answer": "Le fronton sur mât avec découpe présente des dimensions de 890 x 600 x 2850 mm. Sa hauteur lui permet de se positionner en point de vente pour capter l'attention des clients au loin."
+        },
+        {
+          "question": "Le fronton est-il imprimé sur une ou deux faces ?",
+          "answer": "Il est imprimé en impression numérique recto / verso. La découpe à la forme permet par ailleurs de personnaliser le support pour créer une forme originale mettant en valeur votre produit ou votre service."
+        },
+        {
+          "question": "Le fronton sur mât avec découpe est-il recyclable ?",
+          "answer": "Oui : il est fabriqué à 100% en carton, ce qui le rend entièrement recyclable lorsqu'il est trié en fin de vie. Plus largement, Kontfeel privilégie le carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression à l'encre végétale en atelier Imprim'Vert."
+        },
+        {
+          "question": "Comment le fronton est-il livré ?",
+          "answer": "Le fronton est livré dans un colis unitaire optimisé pour le transport. Si vous recherchez une version standard à fronton carré, Kontfeel propose également un panneau imprimé recto-verso sur pied carton."
+        }
+      ]
+    }
+  ]
+}

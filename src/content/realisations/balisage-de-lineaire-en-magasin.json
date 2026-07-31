@@ -1,0 +1,85 @@
+{
+  "title": "Balisage de linéaire en magasin",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "PLV 3D",
+  "order": 47,
+  "description": "Il existe de multiples techniques de merchandising pour faire un balisage de linéaire efficace en magasin : PLV, stop rayon, fronton, etc.",
+  "challenge": "Il existe de multiples techniques de merchandising pour faire un balisage de linéaire efficace en magasin : PLV, stop rayon, fronton, etc.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/habillage-TG.jpg",
+  "imageAlt": "Balisage de linéaire en magasin",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Balisage de linéaire et habillage tête de gondole\n\nIl existe de multiples techniques de merchandising pour faire un balisage de linéaire efficace en magasin : [stop rayon](https://www.kontfeel.fr/plv/stop-rayon), fronton, kakémono suspendu, habillage de tablettes, ou encore rouleaux pour équiper les bandes de rives des gondoles. Nos équipes interviennent pour la mise en avant de l’offre et ainsi permettre aux consommateurs d’identifier plus rapidement et en un coup d’œil la promotion en tête de gondole ou la nouveauté en linéaire. D’ailleurs pour réorganiser une gamme de produits disponibles en rayonnages, nos experts en merchandising interviennent sur des planogrammes pour clarifier l’offre en rayon et ainsi encourager l’acte d’achat. Vous avez un projet de balisage de linéaire ou de mise en avant en gondole de magasin ? [Contactez l’un de nos experts ](https://www.kontfeel.fr/contact)en merchandising.\n\n## Impression de PLV en PVC : display, stop rayon, plateau, séparateurs\n\nNos fabrications de PLV et [présentoir plastique](https://www.kontfeel.fr/mobilier-commercial/presentoir-plastique), pour segmenter l’offre en linéaire ou habiller une gondole, ont un réel impact sur la visibilité des produits. La clarification de l’offre rend les produits plus accessibles et permet souvent un référencement plus grand de l’offre ou de la gamme avec notamment la mise en avant des produits par la multiplication du façing produit. Nos réalisations de PLV en PVC souple ou sur PVC recyclé prennent la forme de barquettes, de stop rayon, de plateau, de kakémono suspendu et permettent ainsi d’appliquer nos techniques de balisages pour tout type de commerce. Vous souhaitez un balisage de linéaire en point de vente efficace et durable ? [Sollicitez nos équipes de merchandiseur](https://www.kontfeel.fr/contact) expert en marketing point de vente."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Notre méthode pour ce balisage de linéaire",
+      "subtitle": "De l'analyse du rayon à la pose des supports en magasin, le dispositif a été mené en interne, étape par étape.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief merchandising & étude du linéaire",
+          "description": "Après le devis (sous 24 à 48h), notre bureau d'études analyse l'offre à mettre en avant et l'organisation du rayon. C'est à ce stade que sont arbitrés les supports à combiner — stop rayon, fronton, kakémono suspendu, habillage de tablettes ou bandes de rive — pour clarifier l'offre et faciliter le repérage de la promotion en tête de gondole comme de la nouveauté en linéaire."
+        },
+        {
+          "number": "02",
+          "heading": "Conception graphique & planogramme",
+          "description": "Notre studio PAO décline la charte sur chaque support et travaille, quand le projet le demande, sur le planogramme pour réorganiser la gamme et multiplier le facing produit. L'objectif : un balisage cohérent d'un support à l'autre, qui guide le regard et encourage l'acte d'achat."
+        },
+        {
+          "number": "03",
+          "heading": "Validation du BAT",
+          "description": "Aucune fabrication ne démarre avant la validation du bon à tirer. Le client valide visuels, formats et calage des supports, ce qui sécurise un rendu conforme dès la première impression."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "L'ensemble est imprimé et façonné dans nos ateliers en France, en PVC souple ou PVC recyclé selon l'usage (barquettes, stop rayon, plateau, séparateurs). La logistique est organisée pour une implantation simple en point de vente, avec un interlocuteur unique du brief à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — balisage de linéaire en magasin",
+      "items": [
+        {
+          "question": "Pourquoi avoir choisi le PVC plutôt que le carton pour ce balisage ?",
+          "answer": "Pour le balisage de linéaire et l'habillage de gondole, le PVC souple ou recyclé offre une résistance dans le temps adaptée à un rayon fréquenté, là où le support reste manipulé et exposé. Il se décline facilement en stop rayon, plateau, séparateurs ou barquettes, ce qui permet d'unifier tout le dispositif sur un même matériau durable. Le carton reste pertinent pour d'autres usages : le choix se fait au cas par cas selon la durée d'exploitation et l'environnement du rayon."
+        },
+        {
+          "question": "Le balisage doit-il s'accompagner d'un travail sur l'organisation du rayon ?",
+          "answer": "Souvent, oui. Au-delà des supports eux-mêmes, nos équipes merchandising peuvent intervenir sur les planogrammes pour réorganiser une gamme et multiplier le facing produit. La clarification de l'offre rend les produits plus accessibles et favorise un meilleur référencement de la gamme : le balisage est alors un levier, pas seulement un habillage."
+        },
+        {
+          "question": "Ce type de dispositif est-il transposable à un autre commerce ou secteur ?",
+          "answer": "Oui. Stop rayon, fronton, kakémono suspendu, habillage de tablettes ou bandes de rive en rouleau s'appliquent à tout type de commerce. Chaque dispositif est conçu sur mesure à partir de votre rayon, de votre gamme et de votre charte, ce qui le rend adaptable à d'autres enseignes ou secteurs sans repartir de zéro sur la méthode."
+        },
+        {
+          "question": "Combien de temps faut-il pour un projet de balisage similaire ?",
+          "answer": "Le devis est établi sous 24 à 48h, puis le planning dépend du périmètre : nombre de supports, complexité graphique et volumes à produire. La fabrication ne démarre qu'après validation du BAT. Le mieux reste de nous transmettre le détail du rayon à équiper pour un planning précis."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Deux marqueurs résument ce projet : une réalisation <strong>sur mesure</strong>, de la conception à la fabrication, et une <strong>production intégrée en France</strong>. Concrètement, le balisage a été pensé non pas comme une série de supports isolés, mais comme un dispositif cohérent — stop rayon, fronton, kakémono suspendu, habillage de tablettes et bandes de rive — destiné à faire identifier l'offre « en un coup d'œil », qu'il s'agisse d'une promotion en tête de gondole ou d'une nouveauté en linéaire.</p><p>L'enseignement clé tient à l'articulation entre fabrication et merchandising : maîtriser à la fois l'impression PVC et le travail sur le facing et les planogrammes permet de clarifier l'offre en rayon, de la rendre plus accessible et d'encourager l'acte d'achat. C'est cette double compétence — bureau d'études, studio PAO et atelier intégré — qui sécurise un balisage à la fois lisible, durable et reproductible d'un point de vente à l'autre.</p>"
+    }
+  ]
+}

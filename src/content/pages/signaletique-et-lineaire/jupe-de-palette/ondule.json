@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Jupe de palette en carton ondulé — Habillage palette personnalisé | KONTFEEL",
+  "seoDescription": "Jupe de palette en carton ondulé imprimé sur mesure : habille la palette d'origine en GMS, format rouleau prêt à poser. Robuste, recyclable, fabrication française.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Jupe de palette en carton ondulé",
+      "subheading": "Le rouleau imprimé qui transforme le pied de palette en surface de marque — habille les 4 côtés en une seule pose, livré au format rouleau prêt à dérouler. Le standard GMS pour les opérations promo longue durée.",
+      "image": "/assets/produits/Rouleaux-Jupe-de-palette-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Rouleau de jupe de palette en carton ondulé",
+      "badges": [
+        { "text": "Format rouleau prêt-à-poser", "green": false },
+        { "text": "Carton 100 % recyclable", "green": true },
+        { "text": "Fabrication française", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pourquoi le carton ondulé pour habiller une palette ?",
+      "content": "<p>La <strong>jupe de palette en carton ondulé</strong> est l'option la plus robuste — elle résiste aux chocs de chariots, aux frottements et tient sur des opérations de plusieurs mois. Le carton ondulé apporte la rigidité qui empêche le froissement et garantit une finition impeccable même après plusieurs réassorts.</p><p>Trois cas où le carton ondulé s'impose :</p><ul><li><strong>Opération promo longue (1 à 3 mois)</strong> : la jupe reste en place malgré les passages, les chocs et les manipulations.</li><li><strong>Habillage de palette Europe en GMS</strong> : standard 80 × 120 cm, format rouleau prêt à dérouler, pose en 2 minutes.</li><li><strong>Produits lourds (boissons, aliments en boîte)</strong> : besoin d'un habillage qui ne se déforme pas sous le poids et les manipulations.</li></ul><p>Notre carton ondulé est <strong>100 % recyclable</strong>, imprimé en haute définition sur toute la longueur du rouleau (jusqu'à 5 mètres sans raccord), et livré pré-prêt à poser.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une palette à habiller en carton ?",
+      "body": "Donnez-nous le format de palette (Europe 80×120, demi, quart), la hauteur d'habillage souhaitée et votre visuel — on cale le rouleau et le grammage adaptés.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

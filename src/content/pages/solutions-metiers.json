@@ -1,0 +1,364 @@
+{
+  "seoTitle": "Solutions métiers — PLV par secteur : pharmacie, beauté, CHR | KONTFEEL",
+  "seoDescription": "PLV et packaging par secteur : pharmacie, beauté/cosmétique/luxe, agroalimentaire, édition/culture, CHR/institutionnel. Expertise sectorielle, contraintes réglementaires maîtrisées, fabrication française.",
+  "siloSlug": "solutions-metiers",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Solutions métiers",
+      "subheading": "Des PLV pensées pour les règles du jeu de votre secteur",
+      "intro": "Chaque métier a ses contraintes : **pictogrammes pharma**, finitions luxe, normes du contact alimentaire, codes couleur de l'édition, étiquetage CHR. Nous concevons des PLV adaptées à votre secteur, parce qu'on en connaît déjà les règles. Un interlocuteur qui parle votre langage, du premier brief jusqu'à la mise en rayon.",
+      "image": "/assets/produits/Presentoir-Pharmacie-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Présentoir carton pour pharmacie et parapharmacie",
+      "gallery": [
+        "/assets/produits/Presentoir-Pharmacie-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Presentoir-Cosmetique-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Stand-Degustation-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Presentoir-Edition-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Comptoir d'accueil en carton.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Expertise sectorielle",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Cinq univers métiers, cinq grammaires PLV",
+      "subtitle": "Identifiez votre secteur : chaque page rassemble les présentoirs, packagings et signalétiques pensés pour ses contraintes propres.",
+      "products": [
+        {
+          "title": "Pharmacie, Santé & Bien-être",
+          "image": "/assets/produits/Presentoir-Pharmacie-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir carton pharmacie et parapharmacie",
+          "tag": "Officine, parapharmacie, compléments",
+          "description": "Présentoirs comptoir et de sol pour officine, parapharmacie et compléments alimentaires. Codes du secteur, ergonomie de zone de vente conseil, conformité Imprim'Vert.",
+          "href": "/plv-pharmacie",
+          "specs": [
+            {
+              "text": "Codes secteur santé"
+            },
+            {
+              "text": "Ergonomie comptoir conseil"
+            },
+            {
+              "text": "Carton recyclable"
+            },
+            {
+              "text": "Pictos et traçabilité"
+            }
+          ]
+        },
+        {
+          "title": "Beauté, Cosmétique & Luxe",
+          "image": "/assets/produits/Presentoir-Cosmetique-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir cosmétique et parfumerie premium",
+          "tag": "Cosmé, parfum, joaillerie",
+          "description": "Présentoirs et packagings haut de gamme pour cosmétique, parfumerie et joaillerie. Finitions premium (dorure, vernis sélectif), calage produits précis, codes luxe.",
+          "href": "/solutions-metiers/beaute-cosmetique-luxe",
+          "specs": [
+            {
+              "text": "Finitions luxe"
+            },
+            {
+              "text": "Calage produits sur mesure"
+            },
+            {
+              "text": "Dorure et vernis sélectif"
+            },
+            {
+              "text": "Codes haut de gamme"
+            }
+          ]
+        },
+        {
+          "title": "Agroalimentaire, Épicerie & Terroir",
+          "image": "/assets/produits/Stand-Degustation-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Stand de dégustation carton pour terroir et épicerie",
+          "tag": "GMS, épicerie fine, caviste",
+          "description": "PLV alimentaire pour GMS, épicerie fine, caviste et terroir. Box palette habillé, stand de dégustation, coffret bouteille, contact alimentaire respecté.",
+          "href": "/plv-magasin",
+          "specs": [
+            {
+              "text": "Contact alimentaire"
+            },
+            {
+              "text": "Box palette et dégustation"
+            },
+            {
+              "text": "Coffrets vins et terroir"
+            },
+            {
+              "text": "Forte capacité GMS"
+            }
+          ]
+        },
+        {
+          "title": "Édition, Culture & Loisirs",
+          "image": "/assets/produits/Presentoir-Edition-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir carton édition et librairie",
+          "tag": "Librairie, presse, jeu, jouet",
+          "description": "Présentoirs édition pour librairies, points presse, jouet et jeu. Multi-niveaux, prise en main facile, codes culturels et codes couleur vifs.",
+          "href": "/solutions-metiers/edition-culture-loisirs",
+          "specs": [
+            {
+              "text": "Présentoirs multi-niveaux"
+            },
+            {
+              "text": "Prise en main facile"
+            },
+            {
+              "text": "Stop-piles, box canadiens"
+            },
+            {
+              "text": "Codes culture et loisirs"
+            }
+          ]
+        },
+        {
+          "title": "Services, CHR & Institutionnel",
+          "image": "/assets/produits/Comptoir d'accueil en carton.jpg",
+          "imageAlt": "Comptoir d'accueil carton pour CHR et institutionnel",
+          "tag": "CHR, banque, administration",
+          "description": "Comptoirs d'accueil, signalétique et présentoirs pour café-hôtel-restaurant, banques, administration et service public. Ton institutionnel et information claire.",
+          "href": "/solutions-metiers/services-chr-institutionnel",
+          "specs": [
+            {
+              "text": "Comptoir d'accueil"
+            },
+            {
+              "text": "Signalétique d'information"
+            },
+            {
+              "text": "Codes institutionnels"
+            },
+            {
+              "text": "Carton ou matériaux durables"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pourquoi une expertise sectorielle ?",
+      "content": "<p>Une PLV de cosmétique n'a rien à voir avec un présentoir de pharmacie, qui n'a rien à voir avec une tête de gondole agroalimentaire. <strong>Chaque secteur a ses propres règles</strong> — code couleur, ergonomie d'usage, normes réglementaires, attentes du consommateur, format du linéaire. Ignorer ces règles produit des PLV génériques qui ne convertissent pas.</p><p>Identifiez votre univers :</p><ul><li><strong>Pharmacie, parapharmacie, compléments alimentaires</strong> ? → ergonomie comptoir, codes verts/bleus, traçabilité, neutralité visuelle, conformité Imprim'Vert.</li><li><strong>Cosmétique, parfumerie, joaillerie, luxe</strong> ? → finitions premium, calage précis, vernis sélectif, dorure à chaud, codes haut de gamme.</li><li><strong>GMS, épicerie fine, terroir, caviste</strong> ? → capacité produit, normes contact alimentaire, stand de dégustation, box palette habillé.</li><li><strong>Librairie, presse, jouet, jeu, éducation</strong> ? → présentoir multi-niveaux, ergonomie de prise en main, code couleur vif.</li><li><strong>CHR (café-hôtel-restaurant), administration, banque, service public</strong> ? → comptoir d'accueil, signalétique informative, ton institutionnel.</li></ul><p>Chaque rubrique sectorielle ci-dessus regroupe les PLV adaptées à ses propres contraintes, avec des références clients dans le secteur.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quelles contraintes par secteur ?",
+      "subtitle": "Chaque univers métier a ses propres priorités. Voici les arbitrages spécifiques que nous prenons en compte dès la conception.",
+      "columns": [
+        {
+          "label": "Pharma"
+        },
+        {
+          "label": "Beauté / Luxe"
+        },
+        {
+          "label": "Agro / Terroir"
+        },
+        {
+          "label": "Édition"
+        },
+        {
+          "label": "CHR / Services"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Finitions premium",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Contact alimentaire",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Multi-références",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Comptoir conseil",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Volume produit (GMS)",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Réglementation forte",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "faq",
+      "heading": "Vos questions sur les solutions métiers",
+      "items": [
+        {
+          "question": "Pourquoi choisir un fabricant spécialisé dans votre secteur ?",
+          "answer": "Parce que la PLV générique ne convertit pas. Un présentoir comptoir pharma doit respecter des codes visuels précis (blanc / vert / bleu), une ergonomie de conseil (le pharmacien doit pouvoir prendre le produit pour l'expliquer), une neutralité d'image (pas de discount), et la conformité Imprim'Vert. Un présentoir luxe inverse toutes ces priorités. Nous avons internalisé ces réflexes sectoriels — vous n'avez pas à les briefer."
+        },
+        {
+          "question": "Avez-vous des références dans mon secteur ?",
+          "answer": "Oui — nous travaillons depuis 20 ans avec des marques de cosmétique premium, des laboratoires pharmaceutiques, des maisons de vin et spiritueux, des éditeurs nationaux, des chaînes CHR et des marques agroalimentaires en GMS. Sur demande, nous partageons des cas clients représentatifs de votre univers (sous NDA si nécessaire) et des photos d'implantations magasin."
+        },
+        {
+          "question": "Quelles certifications sont nécessaires selon les secteurs ?",
+          "answer": "Pour l'agroalimentaire : la certification contact alimentaire des matériaux d'emballage et des encres. Pour la pharmacie et la cosmétique : la certification Imprim'Vert (gestion des déchets dangereux), souvent demandée dans les appels d'offres laboratoires. Pour les marchés publics et grandes chaînes : notre score EcoVadis et notre engagement CEC sont des atouts différenciants. Toutes ces certifications sont disponibles chez Kontfeel."
+        },
+        {
+          "question": "Y a-t-il un MOQ différent selon les secteurs ?",
+          "answer": "Pas de MOQ rigide chez Kontfeel. En pharmacie / officine, on travaille souvent en petites séries (50 à 200 présentoirs par réseau) — l'impression numérique le permet. En GMS, le minimum monte avec le nombre de points de vente touchés (souvent 500 à 5 000 unités). En luxe, on descend très bas (50 à 200 coffrets pour une édition limitée). Nous adaptons le procédé d'impression à votre volume — numérique pour les petites séries, offset au-delà de 1 000 unités."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Notre engagement éco-responsable",
+      "content": "<p>Tous nos secteurs partagent un point commun : <strong>la pression éco-responsable monte vite</strong>, qu'il s'agisse de la réglementation européenne sur les emballages (PPWR), des chartes RSE des distributeurs ou des attentes du consommateur final. Nos PLV et packagings sont fabriqués en <strong>carton FSC ou PEFC</strong>, imprimés à l'<strong>encre végétale</strong> dans nos ateliers certifiés <strong>Imprim'Vert</strong>.</p><p>Notre démarche est auditée par <strong>EcoVadis</strong> et encadrée par notre engagement dans la <strong>Convention des Entreprises pour le Climat (CEC)</strong>. Sur demande sectorielle (pharma, agroalimentaire, luxe), nous adaptons les matériaux et procédés aux contraintes réglementaires spécifiques de votre métier.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV dans votre secteur ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z, avec l'expertise sectorielle d'un fabricant français spécialisé. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

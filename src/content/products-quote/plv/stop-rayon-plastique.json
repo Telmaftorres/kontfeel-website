@@ -1,0 +1,147 @@
+{
+  "title": "Stop rayon plastique",
+  "seoTitle": "Stop rayon plastique personnalisé sur mesure",
+  "seoDescription": "Attirez l’attention sur vos produits avec notre stop rayon plastique. Facile à installer avec sa patte de fixation intégrée, il assure une visibilité en magasins",
+  "parentHref": "/plv/stop-rayon",
+  "parentLabel": "Stop-rayon",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le stop rayon plastique est conçu pour attirer l’attention sur vos produits en linéaire de magasin. Il est imprimé sur du <strong>PVC souple</strong>, ce qui le rend durable et résistant. La fixation se fait par une patte équipée d’un scotch double face. Ce <strong>balisage de linéaire</strong> assure une visibilité optimale de votre produit sur les étagères des GMS et s'installe en quelques secondes seulement !</p><ul><li>Stop rayon PVC 300 microns</li><li>Impression offset recto seul</li><li>Découpe à la forme</li><li>Pose d'une pastille double face</li></ul><p>Donnez la forme de votre choix à votre stop rayon plastique grâce à la <strong>découpe spécifique</strong> qui permet d’obtenir une forme originale de votre PLV en linéaire. Le stop rayon existe sous différentes matières et formats : en<a href=\"/plv/stop-rayon-papier\"> papier</a>, avec une <a href=\"/plv/stop-rayon-aimante\">fixation aimantée</a> ou même équipé d'un <a href=\"/plv/stop-rayon-plateau\">plateau</a>. Pour signaler un bout de rayon, découvrez aussi la <a href=\"/plv/joue-de-lineaire-pvc\">signalétique d'extrémité de gondole</a>. </p>",
+  "image": "/assets/produits/stop-rayon-plastique-personnalise.jpg",
+  "imageAlt": "Stop rayon plastique",
+  "gallery": [
+    "/assets/produits/stop-rayon-plastique-sur-mesure.jpg",
+    "/assets/produits/stop-rayon-plastique-magasin.jpg",
+    "/assets/produits/stop-rayon-plastique.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Stop rayon plastique : comment le situer parmi les déclinaisons de stop rayon",
+      "subtitle": "Repères factuels pour choisir le bon balisage de linéaire selon votre fixation et votre support.",
+      "columns": [
+        {
+          "label": "Stop rayon plastique"
+        },
+        {
+          "label": "Stop rayon aimanté"
+        },
+        {
+          "label": "Stop rayon rond"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple, 300 microns"
+            },
+            {
+              "value": "PVC"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Patte avec scotch double face (pastille double face)"
+            },
+            {
+              "value": "Aimant pour gondoles métalliques"
+            },
+            {
+              "value": "Languette, installation facile en linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Offset, recto seul"
+            },
+            {
+              "value": "Impression sur les deux faces"
+            },
+            {
+              "value": "Haute définition"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe / forme",
+          "cells": [
+            {
+              "value": "Découpe à la forme (forme originale)"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Format rond"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Balisage de linéaire en GMS"
+            },
+            {
+              "value": "Délimiter visuellement une offre en rayon"
+            },
+            {
+              "value": "Combinable avec d'autres outils de balisage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stop rayon plastique",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le stop rayon plastique ?",
+          "answer": "Il est imprimé sur du PVC souple en 300 microns, ce qui le rend durable et résistant pour un usage en linéaire de magasin."
+        },
+        {
+          "question": "Comment se fixe-t-il en rayon ?",
+          "answer": "La fixation se fait par une patte équipée d'un scotch double face, avec pose d'une pastille double face. L'installation se fait en quelques secondes seulement sur les étagères des GMS."
+        },
+        {
+          "question": "Peut-on personnaliser sa forme ?",
+          "answer": "Oui. Le stop rayon plastique est imprimé en offset recto seul et bénéficie d'une découpe à la forme, qui permet d'obtenir une forme originale adaptée à votre PLV en linéaire."
+        },
+        {
+          "question": "Le stop rayon existe-t-il dans d'autres versions ?",
+          "answer": "Oui, le stop rayon se décline en plusieurs matières et formats : en papier, avec une fixation aimantée ou encore équipé d'un plateau, selon vos besoins de balisage."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Balisage de linéaire en magasin (Retail & GMS)",
+      "content": "<p>Pour ce projet en grande distribution, l'enjeu était de combiner plusieurs techniques de merchandising afin de réussir un balisage de linéaire efficace : PLV, stop rayon, fronton et habillage de tête de gondole. L'objectif : permettre aux consommateurs d'identifier plus rapidement, en un coup d'œil, la promotion en tête de gondole ou la nouveauté en linéaire.</p><p>Kontfeel a assuré la conception, la fabrication française et la logistique sur mesure de l'ensemble du dispositif. Découvrez le détail de cette opération de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">merchandising en grande surface</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        },
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ]
+    }
+  ]
+}

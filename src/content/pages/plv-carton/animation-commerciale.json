@@ -1,0 +1,322 @@
+{
+  "seoTitle": "Animation commerciale en carton — Kits & PLV événementielle | KONTFEEL",
+  "seoDescription": "Stands de dégustation, urnes de jeux-concours, poubelles de tri, panneaux de sol et frontons sur mât — toutes les PLV carton pour animer vos opérations en point de vente. Fabrication française, devis sous 24h.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Animation commerciale",
+      "subheading": "Toute la PLV carton pour vos animations et opérations événementielles en magasin · Fabrication française · Devis sous 24h",
+      "image": "/assets/produits/Stand-Degustation-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Stand de dégustation en carton personnalisé en point de vente",
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Nos solutions pour animer vos points de vente",
+      "subtitle": "Cinq familles de PLV événementielles, déclinables à votre image et en petites ou grandes séries.",
+      "products": [
+        {
+          "title": "Stand de dégustation",
+          "image": "/assets/produits/Stand-Degustation-600x600px-Kontfeel.jpg",
+          "imageAlt": "Stand de dégustation en carton personnalisé",
+          "tag": "Best-seller",
+          "description": "Comptoir de dégustation ou de démonstration en carton, monté en quelques minutes. Idéal pour les animations produits en GMS, en pharmacie ou sur les salons professionnels.",
+          "href": "/stand-expo/stand-de-degustation",
+          "specs": [
+            {
+              "text": "Montage sans outil"
+            },
+            {
+              "text": "Surface d'accueil large"
+            },
+            {
+              "text": "Personnalisable à votre image"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Urne de jeux-concours",
+          "image": "/assets/produits/Urne carton personnalisé.jpg",
+          "imageAlt": "Urne carton personnalisée pour jeu-concours en magasin",
+          "description": "Urne carton pour collecter bulletins de participation, retours clients ou tirages au sort. Format de comptoir ou autoportant.",
+          "href": "/plv/urne-en-carton",
+          "specs": [
+            {
+              "text": "Comptoir ou autoportant"
+            },
+            {
+              "text": "Fente sécurisée"
+            },
+            {
+              "text": "100 % personnalisable"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Poubelle de tri",
+          "image": "/assets/produits/Box poubelle carton recyclable.jpg",
+          "imageAlt": "Box poubelle de tri en carton recyclable personnalisée",
+          "description": "Corbeilles et box de tri en carton — accompagnent vos opérations RSE et événements. Plusieurs flux et formats disponibles.",
+          "href": "/plv/poubelle-personnalisable",
+          "specs": [
+            {
+              "text": "Plusieurs flux possibles"
+            },
+            {
+              "text": "Format compact ou XL"
+            },
+            {
+              "text": "Visuel personnalisé"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Panneau de sol",
+          "image": "/assets/produits/Panneau-Chevalet-600x600-Kontfeel.jpg",
+          "imageAlt": "Panneau de sol et chevalet carton en magasin",
+          "description": "Panneaux chevalet, stop-trottoirs et panneaux remborder — la signalétique de proximité pour orienter, informer et fluidifier le parcours client.",
+          "href": "/plv/panneau-de-sol-carton",
+          "specs": [
+            {
+              "text": "Chevalet ou stop-trottoir"
+            },
+            {
+              "text": "Recto verso"
+            },
+            {
+              "text": "Format compact"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Fronton sur mât",
+          "image": "/assets/produits/fronton-carton-haut-tete-de-gondole.png",
+          "imageAlt": "Fronton sur mât carton en tête de gondole",
+          "description": "Fronton publicitaire monté sur mât — donne de la hauteur à votre opération sur tête de gondole, îlot ou stand. Très visible depuis l'allée centrale.",
+          "href": "/plv/fronton-sur-mat-en-carton",
+          "specs": [
+            {
+              "text": "Haute visibilité"
+            },
+            {
+              "text": "Découpe sur mesure"
+            },
+            {
+              "text": "Montage sur mât"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>L'animation commerciale rassemble la <strong>PLV carton</strong> conçue pour donner du relief à vos opérations événementielles en point de vente : dégustations, jeux-concours ou démarches RSE. Pensée pour être déployée vite et montée sans outil, cette famille de supports se personnalise à votre image et s'adapte aussi bien aux petites séries qu'aux grandes quantités, en GMS, en pharmacie comme sur les salons professionnels.</p><p>Cinq familles couvrent les principaux besoins d'une animation en magasin :</p><ul><li><strong>Stand de dégustation</strong> — comptoir de démonstration à large surface d'accueil, idéal pour les animations produits.</li><li><strong>Urne de jeux-concours</strong> — pour collecter bulletins, retours clients ou tirages au sort, en version comptoir ou autoportante.</li><li><strong>Poubelle de tri</strong> — corbeilles et box de tri à plusieurs flux, format compact ou XL, qui accompagnent vos événements.</li><li><strong>Panneau de sol</strong> — chevalets et stop-trottoirs recto verso pour orienter et informer le visiteur.</li><li><strong>Fronton sur mât</strong> — pour donner de la hauteur et de la visibilité à une tête de gondole, un îlot ou un stand.</li></ul><p>Toutes ces solutions sont réalisées en <strong>carton recyclable</strong> et personnalisables, pour servir un message clair et soigner l'expérience client tout au long de l'opération.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Les supports d'animation commerciale en carton",
+      "subtitle": "Comparatif des cinq familles de PLV carton pour vos opérations en point de vente.",
+      "columns": [
+        {
+          "label": "Stand de dégustation"
+        },
+        {
+          "label": "Urne de jeux-concours"
+        },
+        {
+          "label": "Poubelle de tri"
+        },
+        {
+          "label": "Panneau de sol"
+        },
+        {
+          "label": "Fronton sur mât"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Fonction principale",
+          "cells": [
+            {
+              "value": "Comptoir de démonstration à large surface d'accueil pour les animations produits"
+            },
+            {
+              "value": "Collecter bulletins, retours clients ou tirages au sort"
+            },
+            {
+              "value": "Corbeilles et box de tri à plusieurs flux pour accompagner l'événement"
+            },
+            {
+              "value": "Orienter et informer le visiteur"
+            },
+            {
+              "value": "Donner de la hauteur et de la visibilité à une tête de gondole, un îlot ou un stand"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / déclinaison",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Version comptoir ou autoportante"
+            },
+            {
+              "value": "Format compact ou XL"
+            },
+            {
+              "value": "Chevalets et stop-trottoirs recto verso"
+            },
+            {
+              "value": "Sur mât, en hauteur"
+            }
+          ]
+        },
+        {
+          "criterion": "Matériau",
+          "cells": [
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation à votre image",
+          "cells": [
+            {
+              "value": "Oui"
+            },
+            {
+              "value": "Oui"
+            },
+            {
+              "value": "Oui"
+            },
+            {
+              "value": "Oui"
+            },
+            {
+              "value": "Oui"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Animation commerciale",
+      "items": [
+        {
+          "question": "Vous recherchez une PLV en carton recyclé pour votre animation ?",
+          "answer": "Le carton présente l'avantage d'être un matériau à la fois économique et écologique. Recyclable, il offre une fabrication peu coûteuse, ce qui en fait un support de promotion intéressant face aux solutions à base de plastique, de plexiglass, de tissu ou d'aluminium. Se tourner vers une PLV en carton recyclé constitue une alternative responsable aux supports traditionnels : fabriquée à partir de matières recyclées, son impact environnemental est fortement réduit. Chez Kontfeel, l'éco-conception ne s'arrête pas au support : selon vos objectifs de vente et vos cibles, nos experts vous recommandent et développent le type de PLV responsable le plus adapté à votre opération."
+        },
+        {
+          "question": "Les supports d'animation sont-ils rapides à installer en magasin ?",
+          "answer": "Oui. Cette famille de supports est pensée pour être déployée vite et montée sans outil par vos équipes terrain. Les solutions s'adaptent aussi bien aux petites séries qu'aux grandes quantités, en GMS, en pharmacie comme sur les salons professionnels."
+        },
+        {
+          "question": "Le carton utilisé est-il vraiment éco-conçu ?",
+          "answer": "Kontfeel privilégie un carton recyclable issu de forêts gérées durablement, certifié FSC et PEFC, imprimé à l'encre végétale sans solvants nocifs dans un atelier certifié Imprim'Vert. La fabrication est française et le transport optimisé, les supports se pliant à plat pour réduire le volume."
+        },
+        {
+          "question": "Comment obtenir un devis et quels sont les délais ?",
+          "answer": "Vous recevez un devis sur mesure sous 24 à 48 h. La fabrication démarre après validation du bon à tirer (BAT) et vous bénéficiez d'un interlocuteur unique tout au long du projet, du conseil à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "PATRICIA REMY LEGRAND",
+          "quote": "Laetitia a été à l'écoute de mon projet et m'a fait une offre commerciale intéressante. Mon magasin a pu profiter de caisses en carton à l'effigie de notre logo pour réaliser un podium commerçant et attractif. Objectif atteint ! Merci KONTFEEL, vous êtes au top !"
+        },
+        {
+          "name": "Audrey VETILLARD",
+          "quote": "Projet de silhouettes pour un évènement. Rien à redire. Service commerciale irréprochable et à votre disposition quand vous n'y connaissez rien sur le sujet."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet d'animation commerciale ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

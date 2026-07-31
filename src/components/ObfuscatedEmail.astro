@@ -1,0 +1,63 @@
+---
+/**
+ * ObfuscatedEmail — Adresse email cliquable (mailto) sans jamais exposer
+ * l'adresse en clair dans le HTML statique : ni dans un `href`, ni dans le
+ * texte visible. L'adresse est encodée à la compilation (obfuscate XOR+hex,
+ * cf. src/lib/obfuscate.ts) puis reconstituée côté client par un script bundlé
+ * (invisible dans « Voir la source »). Objectif : empêcher le moissonnage par
+ * les bots/harvesters qui parsent le HTML sans exécuter le JS.
+ *
+ * Sans JS : forme lisible non-standard (« contact [at] kontfeel.fr ») —
+ * utilisable par un humain, non captée par un regex `\S+@\S+`.
+ *
+ * Deux usages :
+ *   1) Simple (le texte affiché EST l'adresse) :
+ *        <ObfuscatedEmail email="contact@kontfeel.fr" />
+ *   2) Libellé personnalisé (slot) — le texte n'est pas l'adresse :
+ *        <ObfuscatedEmail email="x@kontfeel.fr">nous écrire</ObfuscatedEmail>
+ *      Pour afficher l'adresse à un endroit précis du slot, marquer l'élément
+ *      cible avec `data-mailhere` (le JS y injecte l'adresse déchiffrée) :
+ *        <ObfuscatedEmail email="x@kontfeel.fr" class="card">
+ *          …<span data-mailhere>x [at] kontfeel.fr</span>…
+ *        </ObfuscatedEmail>
+ */
+import { obfuscate } from '../lib/obfuscate'
+
+interface Props {
+  email: string
+  subject?: string
+  class?: string
+}
+
+const { email, subject, class: className } = Astro.props
+
+const mailto = 'mailto:' + email + (subject ? '?subject=' + encodeURIComponent(subject) : '')
+const hrefPayload = obfuscate(mailto)
+const mailPayload = obfuscate(email)
+
+const hasSlot = Astro.slots.has('default')
+// Fallback lisible non-standard : « user [at] domaine [point] tld ».
+const [user, domain = ''] = email.split('@')
+const readable = user + ' [at] ' + domain.replace(/\./g, ' [point] ')
+---
+
+<a class={className} tabindex="0" data-mail={hrefPayload} data-mailtext={mailPayload}>{hasSlot ? <slot /> : <span data-mailhere>{readable}</span>}</a>
+
+<script>
+  import { deobfuscate } from '../lib/obfuscate'
+
+  document.querySelectorAll<HTMLAnchorElement>('a[data-mail]').forEach((el) => {
+    // href mailto reconstitué au runtime (jamais présent dans le HTML statique).
+    el.setAttribute('href', deobfuscate(el.dataset.mail || ''))
+    el.removeAttribute('tabindex') // <a href> est nativement focusable
+
+    // Si un emplacement d'affichage est marqué, y injecter l'adresse en clair.
+    const enc = el.dataset.mailtext
+    const slot = el.querySelector<HTMLElement>('[data-mailhere]')
+    if (enc && slot) slot.textContent = deobfuscate(enc)
+  })
+</script>
+
+<style>
+  a[data-mail] { cursor: pointer; }
+</style>

@@ -1,0 +1,213 @@
+{
+  "seoTitle": "Explorez nos options de présentoirs bouteilles personnalisables",
+  "seoDescription": "Découvrez notre gamme de présentoirs bouteilles personnalisés, conçus sur mesure pour mettre en valeur vos produits en point de vente.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoirs bouteilles",
+      "subheading": "Le présentoir qui cale et sécurise vos bouteilles tout en les sublimant",
+      "intro": "Le présentoir bouteilles s'adapte au **format de vos produits** et **sécurise les bouteilles en verre** pour limiter la casse en point de vente. Son design s'intègre naturellement à l'espace de vente pour mettre en avant une promotion, une nouveauté ou une cuvée spéciale. Conçu sur mesure, il valorise vos vins et spiritueux avec soin.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Presentoir-Bouteille-sur%20mesure.jpg",
+      "imageAlt": "Présentoirs bouteilles",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Présentoirs bouteilles",
+      "products": [
+        {
+          "title": "Box palettes pour bouteilles",
+          "image": "/assets/produits/Box%20palettes%20pour%20bouteilles%20sur%20mesure.jpg",
+          "imageAlt": "Box palettes pour bouteilles",
+          "description": "Kontfeel, fabricant de Plv de qualité, vous propose la fabrication et l'impression de Box palettes pour bouteilles en carton 100% recyclable",
+          "href": "/display-plv/box-palettes-pour-bouteilles"
+        },
+        {
+          "title": "Display 1/4 de palette en carton",
+          "image": "/assets/produits/plv-display-1-4-palette-gms.jpg",
+          "imageAlt": "Display 1/4 de palette en carton",
+          "description": "Optez pour un display 1/4 de palette en carton robuste et recyclable. Compatible CHEP, personnalisable en quadri, idéal pour vos promotions et nouveautés en grande distribution.",
+          "href": "/display-plv/display-14-de-palette-en-carton"
+        },
+        {
+          "title": "PLV carton bouteilles",
+          "image": "/assets/produits/plv-carton-bouteille.jpg",
+          "imageAlt": "PLV carton bouteilles",
+          "description": "Mettez en valeur vos bouteilles avec notre PLV en carton bouteilles personnalisable à 100%. Facile à monter et légère, elle est parfaite pour une communication élégante et professionnelle.",
+          "href": "/display-plv/plv-carton-bouteilles"
+        },
+        {
+          "title": "Box bouteilles",
+          "image": "/assets/produits/Box%20bouteilles%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Box bouteilles",
+          "description": "Découvrez notre PLV box bouteilles, un présentoir élégant et robuste, idéal pour valoriser vos produits et attirer l'attention de vos clients en magasin.",
+          "href": "/display-plv/box-bouteilles"
+        },
+        {
+          "title": "Display pour bouteilles de vins",
+          "image": "/assets/produits/Display%20plv%20pour%20bouteilles%20de%20vins.jpg",
+          "imageAlt": "Display pour bouteilles de vins",
+          "description": "Imprimez votre prochaine PLV Display pour exposer les bouteilles de vins en dehors des linéaires (standard de la grande distribution).",
+          "href": "/display-plv/display-pour-bouteilles-de-vins"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Presentoir-Bouteille-sur%20mesure.jpg\"></a><h2>Le design de votre futur présentoir bouteilles de vin</h2><p>En plus d'être facile à intégrer dans un espace de vente grâce au design, le présentoir bouteilles s'adapte au format de vos produits. En adaptant nos conceptions de PLV, nous sécurisons vos bouteilles en verre et limitons ainsi les risques de casse en point de vente. Matériel publicitaire idéal pour mettre en avant une promotion, une nouveauté, une cuvée spéciale, nos solutions de PLV et display se déclinent en présentoir mural, présentoir à étagères, casier ou même sous forme de PLV ardoise de table pour captiver l'attention de vos clients dans un restaurant ou dans un bar. </p><p>Grâce à notre service de conception de présentoir sur-mesure, vous pourrez facilement valoriser vos produits, avec des dimensions adaptées et des impressions personnalisées. Expert en marketing point de vente, nos équipes de décorateurs sont là pour vous accompagner dans la conception de PLV pour un temps fort en magasin ou pour aménager une cave à vins en GMS.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Optimiser votre visibilité avec un présentoir bouteilles",
+      "content": "<p>Pour sublimer des bouteilles de vin, mais aussi différentes boissons comme des bouteilles de champagne, de rhum, de whisky ou encore de la bière, rien de mieux qu'un présentoir bouteilles adapté. L'objectif de la PLV est de rendre un produit plus visible et plus accessible, et ainsi d'encourager l'achat en magasin. Avec une PLV sur mesure personnalisée à votre image, vous mettez toutes les chances de votre côté pour augmenter vos ventes.</p><p>Optez pour un display de sol ou un présentoir de comptoir, selon l'usage souhaité. Dans tous les cas, nous réalisons des PLV et du mobilier commercial sur-mesure en tenant compte de vos formats de bouteilles, et déclinons les présentoirs en différents matériaux pour valoriser au mieux vos produits. Un présentoir bois pour bouteilles d'alcool vous assure une présence sur plusieurs mois ou années en point de vente ; un mobilier démontable s'avère très efficace auprès des réseaux de cavistes, qui peuvent l'installer et le démonter à leur guise. Posséder un présentoir professionnel pour bouteilles reste idéal pour véhiculer une image qualitative de ses produits et de sa marque.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Le présentoir bouteilles en un coup d'œil",
+      "subtitle": "Les caractéristiques de cette catégorie de PLV pour bouteilles.",
+      "columns": [
+        {
+          "label": "Présentoirs bouteilles"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matières",
+          "cells": [
+            {
+              "value": "Carton recyclable, ou bois pour une présence durable ; multi-matériaux selon le projet."
+            }
+          ]
+        },
+        {
+          "criterion": "Formats",
+          "cells": [
+            {
+              "value": "Display de sol ou présentoir de comptoir, dimensions adaptées à vos formats de bouteilles."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Mise en avant de bouteilles de vin, champagne, rhum, whisky ou bière en magasin, restaurant, bar ou cave à vins en GMS."
+            }
+          ]
+        },
+        {
+          "criterion": "Sécurité produit",
+          "cells": [
+            {
+              "value": "Conception adaptée au format pour sécuriser les bouteilles en verre et limiter les risques de casse en point de vente."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "PLV sur-mesure à votre image, dimensions sur-mesure et impressions personnalisées."
+            }
+          ]
+        },
+        {
+          "criterion": "Logistique",
+          "cells": [
+            {
+              "value": "Mobilier démontable possible, installable et démontable à la demande, adapté aux réseaux de cavistes."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Présentoirs bouteilles",
+      "items": [
+        {
+          "question": "Pour quelles boissons un présentoir bouteilles est-il adapté ?",
+          "answer": "Le présentoir bouteilles convient aux bouteilles de vin, mais aussi au champagne, au rhum, au whisky ou à la bière. La conception est adaptée à vos formats de bouteilles pour les mettre en valeur tout en sécurisant le verre."
+        },
+        {
+          "question": "Sol ou comptoir : quel type de présentoir choisir ?",
+          "answer": "Le display de sol s'adresse aux opérations à fort impact visuel en magasin ou en cave à vins en GMS, tandis que le présentoir de comptoir convient aux espaces réduits comme un bar ou un restaurant. Le choix dépend de l'usage que vous souhaitez en faire ; nos équipes vous orientent selon votre point de vente."
+        },
+        {
+          "question": "Le présentoir bouteilles est-il personnalisable ?",
+          "answer": "Oui. Chez Kontfeel, le présentoir est conçu sur-mesure à votre image : dimensions adaptées à vos formats et impressions personnalisées. Le bureau d'études prend en charge l'ensemble de la chaîne, du conseil et du design à la fabrication et à la logistique."
+        },
+        {
+          "question": "Les présentoirs bouteilles sont-ils éco-responsables ?",
+          "answer": "Kontfeel privilégie une fabrication éco-conçue : carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), impression à l'encre végétale et atelier certifié Imprim'Vert. Pour une présence durable en point de vente, un présentoir bois certifié PEFC est également possible."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Charlotte Vicedo",
+          "quote": "Nous avons commandé des présentoirs à bouteilles le mois dernier : produits de très bonne qualité que ce soit au niveau de la solidité des matériaux cartons que de la qualité d'impression."
+        },
+        {
+          "name": "Nicolas",
+          "quote": "L' entreprise Kontfeel m'a proposé un service de création professionnel (PLV-Présentoirs personnalisés) quant à mes visuels transmis. Les présentoirs reçus sont donc qualitatifs et faciles à utiliser. Le suivi a été régulier et adéquat. J'en suis donc très satisfait."
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet présentoirs bouteilles ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

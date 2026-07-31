@@ -1,0 +1,218 @@
+{
+  "seoTitle": "Bloc coupons personnalisé sur mesure — PLV fabricant français | KONTFEEL",
+  "seoDescription": "Bloc coupons sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Bloc coupons",
+      "subheading": "Les feuillets détachables qui distribuent vos réductions en rayon",
+      "intro": "Le bloc coupons regroupe les supports de promotion à **feuillets détachables** : le client prélève lui-même son coupon en rayon, en caisse ou sur un comptoir. Réduction immédiate, offre de remboursement (ODR), bon de réduction ou participation à un jeu-concours, il porte votre mécanique promotionnelle. Imprimé à votre image et conçu selon le besoin de l'opération.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/bloc-a-coupons-detachables.jpg",
+      "imageAlt": "Bloc de coupons de réduction détachables en magasin imprimé par Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Bloc coupons",
+      "products": [
+        {
+          "title": "PLV jeux concours",
+          "image": "/assets/produits/plv%20jeux%20concours%20en%20magasin.jpg",
+          "imageAlt": "PLV jeux concours",
+          "description": "Kontfeel : créations innovantes et sur mesure de PLV jeux concours  pour une présentation puissante et visuellement percutante de votre marque.",
+          "href": "/impression/plv-jeux-concours"
+        },
+        {
+          "title": "Bloc coupon balisage",
+          "image": "/assets/produits/bloc-de-coupon-balisage.jpg",
+          "imageAlt": "Bloc coupon balisage",
+          "description": "Attirez l'attention des clients et augmentez vos ventes grâce au bloc coupon balisage, un outil marketing innovant qui met en valeur vos produits ou services.",
+          "href": "/impression/bloc-coupon-balisage"
+        },
+        {
+          "title": "Bloc coupons avec chevalet",
+          "image": "/assets/produits/bloc%20coupons%20d%C3%A9tachables%20avec%20chevalet.jpg",
+          "imageAlt": "Bloc coupons avec chevalet",
+          "description": "Confiez-nous l'impression de votre bloc coupons avec chevalet intégré pour une PLV promo à disposer sur comptoir de magasin. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/bloc-coupons-avec-chevalet"
+        },
+        {
+          "title": "Blocs à coupons détachables",
+          "image": "/assets/produits/blocs-avec-coupons-en-papier.jpg",
+          "imageAlt": "Blocs à coupons détachables",
+          "description": "Découvrez le blocs avec coupons détachables A5 pour un jeu concours en magasin et ainsi faire bénéficier d'un bon de réduction client à l'achat",
+          "href": "/impression/blocs-a-coupons-detachables"
+        },
+        {
+          "title": "Blocs coupons de réduction",
+          "image": "/assets/produits/blocs%20coupons%20de%20r%C3%A9duction%20d%C3%A9tachables.jpg",
+          "imageAlt": "Blocs coupons de réduction",
+          "description": "Captez l'attention des clients en caisses, rayons ou présentoirs de magasins. Conçus sur mesure en qualité HD.",
+          "href": "/impression/blocs-coupons-de-reduction"
+        },
+        {
+          "title": "BRI Bon de Réduction immédiate",
+          "image": "/assets/produits/bri-coupons.png",
+          "imageAlt": "BRI Bon de Réduction immédiate",
+          "description": "Imprimez votre BRI Bon de Réduction immédiate auprès d'un fabricant spécialiste du marketing point de vente sur mesure. Contactez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/bri-bon-de-reduction-immediate"
+        },
+        {
+          "title": "Carnet bon de réduction détachable",
+          "image": "/assets/produits/impression%20de%20carnet%20bon%20de%20r%C3%A9duction%20d%C3%A9tachable.jpg",
+          "imageAlt": "Carnet bon de réduction détachable",
+          "description": "Imprimez en qualité et personnalisez  vos carnets bon de réductionchez Kontfeel, offrant des réductions spéciales, offres promotionnelles, jeux concours",
+          "href": "/impression/carnet-bon-de-reduction-detachable"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>Le <strong>bloc coupons</strong> rassemble les supports de promotion à feuillets détachables conçus pour animer un point de vente. Imprimés à votre image, ces blocs distribuent des coupons que le client prélève en rayon, en caisse ou sur un comptoir : ils diffusent une réduction, une offre de remboursement (ODR), un bon de réduction immédiate (BRI) ou recueillent une participation à un jeu concours. Selon le besoin, le bloc se présente seul, monté sur un chevalet carton qui le maintient incliné pour une lecture facile, ou équipé d'un balisage et d'attaches pour s'accrocher au linéaire.</p><p>La gamme couvre ainsi plusieurs usages complémentaires :</p><ul><li><strong>PLV jeux concours</strong> et carnets de bons détachables pour collecter des participations et fidéliser ;</li><li><strong>blocs coupons de réduction</strong> et blocs à coupons détachables pour l'achat d'impulsion en rayon ;</li><li><strong>bloc coupon balisage</strong> et bloc coupons avec chevalet pour signaler l'offre au plus près du produit ;</li><li><strong>BRI</strong> pour valoriser une remise immédiate dès le passage du client.</li></ul><p>Chaque support se personnalise avec vos visuels et s'adapte au format de votre opération, afin de renforcer la visibilité de l'offre et d'inciter le client à passer à l'achat.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel bloc coupons choisir selon votre opération",
+      "subtitle": "Repères pour orienter votre choix parmi les déclinaisons de la gamme. Chaque support est imprimé à votre image et adapté au format de votre opération.",
+      "columns": [
+        {
+          "label": "Usage principal"
+        },
+        {
+          "label": "Installation"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Blocs à coupons détachables / blocs coupons de réduction",
+          "cells": [
+            {
+              "value": "Achat d'impulsion en rayon : le client prélève un coupon de réduction en libre-service"
+            },
+            {
+              "value": "En rayon, en libre-service"
+            }
+          ]
+        },
+        {
+          "criterion": "PLV jeux concours / carnet de bons détachables",
+          "cells": [
+            {
+              "value": "Collecter des participations et fidéliser via un jeu concours ou un carnet de bons"
+            },
+            {
+              "value": "En rayon ou sur comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Bloc coupons avec chevalet",
+          "cells": [
+            {
+              "value": "Signaler l'offre au plus près du produit, support maintenu incliné pour une lecture facile"
+            },
+            {
+              "value": "Monté sur un chevalet carton, en rayon ou sur comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Bloc coupon balisage",
+          "cells": [
+            {
+              "value": "Signaler l'offre au plus près du produit grâce à un balisage et des attaches"
+            },
+            {
+              "value": "Accroché au linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "BRI (Bon de Réduction Immédiate)",
+          "cells": [
+            {
+              "value": "Valoriser une remise immédiate dès le passage du client"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Bloc coupons",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un bloc coupons ?",
+          "answer": "C'est un support de promotion à feuillets détachables installé en point de vente. Le client prélève un coupon en rayon, en caisse ou sur un comptoir : selon l'opération, il diffuse une réduction, une offre de remboursement (ODR), un bon de réduction immédiate (BRI) ou recueille une participation à un jeu concours."
+        },
+        {
+          "question": "Sous quelle forme le bloc coupons se présente-t-il ?",
+          "answer": "Selon le besoin, il se présente seul, monté sur un chevalet carton qui le maintient incliné pour une lecture facile, ou équipé d'un balisage et d'attaches pour s'accrocher au linéaire."
+        },
+        {
+          "question": "Le bloc coupons est-il personnalisable ?",
+          "answer": "Oui. Chaque support se personnalise avec vos visuels et s'adapte au format de votre opération, afin de renforcer la visibilité de l'offre et d'inciter le client à passer à l'achat. L'impression est réalisée à votre image."
+        },
+        {
+          "question": "Comment obtenir un devis et lancer la fabrication ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h. Après validation du bon à tirer (BAT) par le studio PAO, la fabrication démarre. La production est française et l'éco-conception privilégiée (carton recyclable, encre végétale, atelier certifié Imprim'Vert)."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — relayer une promotion en magasin",
+      "content": "<p>Pour relayer un jeu concours en magasin ou offrir un bon de réduction valable au passage en caisse, nous concevons des blocs coupons dans de multiples formats, généralement composés de 30 ou 50 feuillets détachables agrafés et soutenus par une cartonnette au dos. Installé en rayon et en libre-service, le coupon in-store fait émerger le produit en linéaire. Découvrez notre projet d'<a href=\"/realisations-plv/limpression-de-bloc-coupons-detachables\">impression de coupons détachables sur mesure</a>, de la conception à la logistique.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet bloc coupons ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

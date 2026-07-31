@@ -1,0 +1,217 @@
+{
+  "seoTitle": "Joue de linéaire et descente | KONTFEEL",
+  "seoDescription": "Joue de linéaire et descente sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Joue de linéaire et descente",
+      "subheading": "Le panneau vertical magnétique qui borne l'espace de votre marque en rayon",
+      "intro": "La joue de linéaire et la descente sont des supports **verticaux d'information** (ILV) qui balisent et segmentent le rayon. Fixés sur la gondole via une **potence magnétique repositionnable**, ils délimitent l'espace d'une marque ou d'une gamme et attirent le regard tout au long du parcours. Imprimés à votre image, ils s'installent et se déplacent sans outil.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/joue-de-lineaire-pvc-en-magasin.jpg",
+      "imageAlt": "Joue de linéaire en PVC personnalisée installée sur un flanc de gondole en magasin - habillage de linéaire Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Joue de linéaire et descente",
+      "products": [
+        {
+          "title": "Séparateur de rayon vertical",
+          "image": "/assets/produits/PLV%20Separateur%20de%20rayon%20vertical.jpg",
+          "imageAlt": "Séparateur de rayon vertical",
+          "description": "Pour diffuser un message original, Kontfeel fabrique sur mesure des PLV séparateur de rayon vertical. ➤ Pour nous contacter  ✆ 02 78 77 53 93",
+          "href": "/plv/separateur-de-rayon-vertical"
+        },
+        {
+          "title": "Descente de linéaire",
+          "image": "/assets/produits/descente-de-lineaire.jpg",
+          "imageAlt": "Descente de linéaire",
+          "description": "Vous cherchez à mettre en avant votre marque dans les magasins ? Nos descentes de linéaire sur-mesure sont des ILV parfaites pour répondre à vos besoins de visibilité. ",
+          "href": "/plv/descente-de-lineaire"
+        },
+        {
+          "title": "Joue de linéaire PVC",
+          "image": "/assets/produits/joue-de-lineaire-pvc-en-magasin.jpg",
+          "imageAlt": "Joue de linéaire PVC",
+          "description": "Découvrez la joue de linéaire PVC personnalisable pour segmenter votre espace en magasin. Informez vos clients avec ce support suspendu grâce à une potence magnétique.",
+          "href": "/plv/joue-de-lineaire-pvc"
+        },
+        {
+          "title": "Joue de linéaire",
+          "image": "/assets/produits/Kakemono-Suspendu-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Joue de linéaire",
+          "description": "Les joues de linéaires, appelées aussi descentes de linéaires sont des kakémonos verticaux fixés directement sur linéaire pour baliser une offre de produits.",
+          "href": "/plv/joue-lineaire"
+        },
+        {
+          "title": "Kakémono de linéaire",
+          "image": "/assets/produits/Kakemono-de-lineaire-en-PVC-souple.jpg",
+          "imageAlt": "Kakémono de linéaire",
+          "description": "Kontfeel conçoit des kakémonos  de linéaire sur mesure et personnalisés, parfaitement adapté à vos besoins, pour des résultats garantis!",
+          "href": "/plv/kakemono-de-lineaire"
+        },
+        {
+          "title": "Kakémono de rayon personnalisé",
+          "image": "/assets/produits/kakemono-de-rayon-pvc-souple.jpg",
+          "imageAlt": "Kakémono de rayon personnalisé",
+          "description": "Attirez l’attention en linéaire avec un kakémono de rayon en PVC souple ou carte 350 g. Découpe à la forme, impression quadri personnalisée et fixation magnétique.",
+          "href": "/display-plv/kakemono-de-rayon-personnalise"
+        },
+        {
+          "title": "Kakémono suspendu",
+          "image": "/assets/produits/kakemono-suspendu-pour-lineaire.jpg",
+          "imageAlt": "Kakémono suspendu",
+          "description": "Découvrez le kakémono suspendu, un support publicitaire original pour habiller vos linéaires et informer sur vos produits. Segmentez votre rayon avec cette ILV à lecture verticale personnalisable.",
+          "href": "/impression/kakemono-suspendu"
+        },
+        {
+          "title": "Kakémono sur broche magnétique",
+          "image": "/assets/produits/Kakemono-de-magasin-sur-broche-aimantee.jpg",
+          "imageAlt": "Kakémono sur broche magnétique",
+          "description": "Créez des PLV sur mesure et personnalisées : kakemono sur broche magnétique. Nos créations reprennent vos inspirations.",
+          "href": "/plv/kakemono-sur-broche-magnetique"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La <strong>joue de linéaire et la descente</strong> regroupent les supports verticaux d'information sur le lieu de vente (ILV) destinés à baliser et segmenter le rayon. Fixés directement sur la gondole, le plus souvent grâce à une potence magnétique repositionnable, ils délimitent l'espace d'une marque ou d'une gamme et attirent le regard du client tout au long de son parcours. Imprimés sur des supports personnalisables, ils s'adaptent à vos visuels et à votre implantation pour diffuser un message clair en magasin.</p><p>Selon le besoin de visibilité et la configuration du linéaire, cette gamme se décline en plusieurs supports complémentaires :</p><ul><li><strong>Séparateur de rayon vertical</strong> et <strong>joue de linéaire PVC</strong> pour cloisonner les univers produits ;</li><li><strong>Descente de linéaire</strong> et <strong>kakémono de linéaire</strong> pour mettre en avant une offre ou une promotion ;</li><li><strong>Kakémono suspendu</strong>, <strong>kakémono de rayon</strong> et <strong>kakémono sur broche magnétique</strong> pour habiller les gondoles à lecture verticale.</li></ul><p>La plupart de ces supports bénéficient d'une impression recto verso, assurant une visibilité dans les deux sens de circulation, et d'une découpe à la forme. Conçus sur mesure, ils se combinent entre eux pour structurer l'ensemble du linéaire et renforcer l'identité de votre marque en point de vente.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques techniques de la joue de linéaire et descente",
+      "subtitle": "Les spécifications de cette gamme de supports verticaux d'information sur le lieu de vente.",
+      "columns": [
+        {
+          "label": "Joue de linéaire et descente"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple, support imprimé personnalisable"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Potence magnétique repositionnable (multi-positions) ou fixation adhésive"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Recto verso, pour une visibilité dans les deux sens de circulation"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Kakémono vertical, conçu sur mesure (dimensions et formes)"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions",
+          "cells": [
+            {
+              "value": "Découpe à la forme ; options porte-leaflets, vernis UV"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Baliser, segmenter et délimiter les univers produits en linéaire (GMS)"
+            }
+          ]
+        },
+        {
+          "criterion": "Combinaison",
+          "cells": [
+            {
+              "value": "Se combine avec stop-rayon, fronton personnalisé, tablette PVC"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Joue de linéaire et descente",
+      "items": [
+        {
+          "question": "Comment se fixe une joue de linéaire ou une descente sur la gondole ?",
+          "answer": "Les joues de linéaire en PVC acceptent deux types de fixation : la fixation du kakémono sur potence magnétique, repositionnable et multi-positions, ou la fixation adhésive. La potence magnétique permet de repositionner le support sur les gondoles métalliques au gré de l'implantation."
+        },
+        {
+          "question": "Pourquoi l'impression recto verso est-elle importante ?",
+          "answer": "La descente de linéaire a pour fonction de baliser le rayon et d'offrir une visibilité dans les deux sens du parcours client grâce à une impression recto verso. Le message reste lisible quel que soit le sens de circulation du client devant le linéaire."
+        },
+        {
+          "question": "Ces supports peuvent-ils se combiner avec d'autres outils de balisage ?",
+          "answer": "Oui. Le kakémono vertical peut embarquer plusieurs finitions (découpe à la forme, porte-leaflets) et se lier à d'autres outils de balisage de linéaire : un stop-rayon, une tablette PVC ou un fronton personnalisé. Conçus sur mesure, ces supports se combinent entre eux pour structurer l'ensemble du linéaire."
+        },
+        {
+          "question": "Comment ces supports optimisent-ils le merchandising de rayon ?",
+          "answer": "Un balisage de linéaire bien pensé capte l'attention et agit sur la sphère émotionnelle du client. La signalétique, claire et impactante, segmente l'offre et délimite l'espace d'une marque ou d'une gamme tout au long du parcours d'achat."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet joue de linéaire et descente ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

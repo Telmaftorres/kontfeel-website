@@ -1,0 +1,127 @@
+{
+  "title": "Stickers de sol antidérapant",
+  "seoTitle": "Stickers de sol antidérapant",
+  "seoDescription": "Découvrez nos stickers de sol antidérapant pour promouvoir votre opération spéciale et guider vos clients vers les zones clés de votre magasin. Résistants et sécurisés, ils sont parfaits pour les points de vente.",
+  "parentHref": "/impression/sticker-de-sol",
+  "parentLabel": "Sticker de sol personnalisé",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le stickers de sol antidérapant est un outil de communication idéale pour promouvoir une opération spéciale en magasin. La plv imprimée permet de <strong>guider </strong>le client vers des zones clé comme une <strong>allée centrale</strong> ou une TG. Les stickers sont conçus pour résister à un <strong>passage intensif</strong> et aux conditions parfois difficiles des points de vente. Leur adhésif puissant et leur surface antidérapante assurent une tenue et la sécurité des visiteurs.</p><ul><li>Format 500 x 500 mm</li><li>Support adhésif monomère</li><li>Lamination antidérapant</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : Les stickers de sol antidérapant peuvent vous permettre de créer des <strong>mises en avant</strong> attrayantes en point de vente. Ils sont <strong>découpés à la forme</strong> pour s'adapter à l'univers de votre marque ou au design produit. Pour prolonger le balisage jusqu'au produit, combinez-les avec un <a href=\"/plv/stop-rayon-personnalise\">marquage de rayon attractif</a>.</p><p>Retrouvez nos différentes solutions de <a href=\"/plv-carton\">PLV magasin</a> pour mettre en valeur votre marque. </p>",
+  "image": "/assets/produits/stickers-de-sol-antiderapant-en-magasin.jpg",
+  "imageAlt": "Stickers de sol antidérapant",
+  "gallery": [
+    "/assets/produits/plv-sticker-de-sol-antiderapant.jpg",
+    "/assets/produits/stickers-de-sol-antiderapant.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Stickers de sol antidérapant face aux autres supports de balisage",
+      "subtitle": "Repères pour situer le sticker de sol parmi les supports de balisage en point de vente décrits dans notre catalogue impression.",
+      "columns": [
+        {
+          "label": "Stickers de sol antidérapant"
+        },
+        {
+          "label": "Bande de rive"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Emplacement",
+          "cells": [
+            {
+              "value": "Au sol, sur les zones de passage (allée centrale, tête de gondole)"
+            },
+            {
+              "value": "Sur le rebord des étagères, en rayon, face aux clients"
+            },
+            {
+              "value": "Sur les tables ou au comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Support / matière",
+          "cells": [
+            {
+              "value": "Support adhésif monomère avec lamination antidérapant"
+            },
+            {
+              "value": "Papier (usage éphémère) ou PVC souple (durée de vie plus longue)"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / découpe",
+          "cells": [
+            {
+              "value": "Format 500 x 500 mm, découpe à la forme"
+            },
+            {
+              "value": "Livrée en bobines et rouleaux ou découpée à la longueur du linéaire"
+            },
+            {
+              "value": "Découpe sur mesure, livré à plat"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Guider le client vers les zones clé et promouvoir une opération spéciale"
+            },
+            {
+              "value": "Baliser le rayon et souligner la marque en linéaire"
+            },
+            {
+              "value": "Présenter le menu ou les nouveautés (restaurants, cafés, magasins)"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout spécifique",
+          "cells": [
+            {
+              "value": "Adhésif puissant et surface antidérapante : tenue et sécurité des visiteurs"
+            },
+            {
+              "value": "Se renouvelle facilement selon les planogrammes et contraintes de merchandising"
+            },
+            {
+              "value": "Support recto/verso, économique et peu encombrant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stickers de sol antidérapant",
+      "items": [
+        {
+          "question": "Quel est le format et le support des stickers de sol antidérapant ?",
+          "answer": "Les stickers sont proposés au format 500 x 500 mm, sur support adhésif monomère avec une lamination antidérapant et une découpe à la forme. Conçus pour résister à un passage intensif et aux conditions parfois difficiles des points de vente, leur adhésif puissant et leur surface antidérapante assurent la tenue du support et la sécurité des visiteurs."
+        },
+        {
+          "question": "À quoi servent les stickers de sol en magasin ?",
+          "answer": "C'est un outil de communication adapté pour promouvoir une opération spéciale en magasin. La PLV imprimée permet de guider le client vers des zones clé comme une allée centrale ou une tête de gondole, et de créer des mises en avant attrayantes en point de vente."
+        },
+        {
+          "question": "Les stickers de sol peuvent-ils s'adapter à notre marque ?",
+          "answer": "Oui : ils sont découpés à la forme pour s'adapter à l'univers de votre marque ou au design produit. La fabrication démarre après validation du bon à tirer (BAT), et notre studio de création et notre bureau d'études accompagnent le projet de la conception à la mise en production."
+        },
+        {
+          "question": "Comment prolonger le balisage jusqu'au produit ?",
+          "answer": "Pour prolonger le balisage jusqu'au produit, les stickers de sol se combinent avec un marquage de rayon, par exemple une bande de rive qui souligne la marque sur le rebord des étagères. L'ensemble compose un balisage cohérent du sol jusqu'au linéaire."
+        }
+      ]
+    }
+  ]
+}

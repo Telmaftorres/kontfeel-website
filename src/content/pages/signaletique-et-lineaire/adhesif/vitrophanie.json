@@ -1,0 +1,183 @@
+{
+  "seoTitle": "Vitrophanie adhésive sur mesure pour vitrine de magasin — PLV | KONTFEEL",
+  "seoDescription": "Vitrophanie sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Vitrophanie",
+      "subheading": "L'adhésif vitré qui fait parler votre devanture des deux côtés",
+      "intro": "La vitrophanie habille vos **surfaces vitrées** (porte, devanture, vitre de bac réfrigéré) d'un adhésif imprimé qui diffuse votre message **visible de l'intérieur comme de l'extérieur**. Un support idéal pour annoncer une promotion ou installer votre identité en vitrine. Plusieurs finitions sont possibles selon l'effet recherché, du visuel opaque au dépoli translucide.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/vitrophanie-avec-decoupe-rayon-snack.jpg",
+      "imageAlt": "Vitrophanie adhésive avec découpe personnalisée habillant la vitrine d'un magasin Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Vitrophanie",
+      "products": [
+        {
+          "title": "Vitrophanie avec découpe",
+          "image": "/assets/produits/vitrophanie-avec-decoupe-rayon-snack.jpg",
+          "imageAlt": "Vitrophanie avec découpe",
+          "description": "Découvrez la vitrophanie avec découpe : un support de communication électrostatique pour votre vitre de magasin. Imprimez-la en recto verso pour une communication sur les deux faces sans laisser de trace.",
+          "href": "/impression/vitrophanie-avec-decoupe"
+        },
+        {
+          "title": "Vitrophanie personnalisée",
+          "image": "/assets/produits/vitrophanie-personnalisee-magasin.jpg",
+          "imageAlt": "Vitrophanie personnalisée",
+          "description": "Kontfeel imprime des vitrophanies personnalisées sur mesure. Des conceptions uniquesavec Impression quadri recto, Résistante aux UV et autocollant transparent.",
+          "href": "/impression/vitrophanie-personnalisee"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La <strong>vitrophanie</strong> regroupe les supports adhésifs imprimés qui viennent habiller les surfaces vitrées d'un point de vente : porte, fenêtre, devanture ou vitre de bac réfrigéré. Personnalisable à votre image, elle sert à diffuser un message publicitaire ou promotionnel directement sur la vitrine, là où il reste visible de l'intérieur comme de l'extérieur du magasin.</p><p>Selon l'effet recherché, deux solutions composent cette gamme :</p><ul><li><strong>Vitrophanie avec découpe</strong> : support vinyle électrostatique qui se pose et se repositionne sans laisser de trace, imprimable recto verso et découpé à la forme de votre visuel.</li><li><strong>Vitrophanie personnalisée</strong> : autocollant transparent en vinyle, imprimé en quadri et résistant aux UV, visible de l'intérieur comme de l'extérieur.</li></ul><p>Imprimée à vos couleurs et réalisée sur mesure, la vitrophanie s'adapte au format et à la forme de votre choix. Elle convient aussi bien à la mise en avant d'une offre qu'à l'affichage d'informations pratiques, comme les horaires d'ouverture. Conception, fabrication et logistique sont prises en charge de bout en bout.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "La vitrophanie en un coup d'œil",
+      "subtitle": "Les caractéristiques des supports adhésifs imprimés pour surfaces vitrées.",
+      "columns": [
+        {
+          "label": "Vitrophanie"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Vinyle adhésif imprimé (vinyle électrostatique repositionnable ou autocollant transparent en vinyle)."
+            }
+          ]
+        },
+        {
+          "criterion": "Surfaces visées",
+          "cells": [
+            {
+              "value": "Surfaces vitrées du point de vente : porte, fenêtre, devanture ou vitre de bac réfrigéré."
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression quadri personnalisée à vos couleurs, imprimable recto verso, résistante aux UV."
+            }
+          ]
+        },
+        {
+          "criterion": "Visibilité",
+          "cells": [
+            {
+              "value": "Message visible de l'intérieur comme de l'extérieur du magasin."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Réalisée sur mesure, au format et à la forme de votre choix, avec découpe à la forme du visuel."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Mise en avant d'une offre ou affichage d'informations pratiques, comme les horaires d'ouverture."
+            }
+          ]
+        },
+        {
+          "criterion": "Pose",
+          "cells": [
+            {
+              "value": "Le vinyle électrostatique se pose et se repositionne sans laisser de trace."
+            }
+          ]
+        },
+        {
+          "criterion": "Prise en charge",
+          "cells": [
+            {
+              "value": "Conception, fabrication et logistique assurées de bout en bout."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Vitrophanie",
+      "items": [
+        {
+          "question": "Sur quelles surfaces peut-on poser de la vitrophanie ?",
+          "answer": "La vitrophanie habille toutes les surfaces vitrées d'un point de vente : porte, fenêtre, devanture ou vitre de bac réfrigéré. Le message reste visible aussi bien de l'intérieur que de l'extérieur du magasin."
+        },
+        {
+          "question": "Quelles solutions composent la gamme vitrophanie ?",
+          "answer": "Deux solutions selon l'effet recherché. La vitrophanie avec découpe est un support vinyle électrostatique qui se pose et se repositionne sans laisser de trace, imprimable recto verso et découpé à la forme de votre visuel. La vitrophanie personnalisée est un autocollant transparent en vinyle, imprimé en quadri et résistant aux UV."
+        },
+        {
+          "question": "La vitrophanie est-elle personnalisable à notre image ?",
+          "answer": "Oui. Elle est imprimée à vos couleurs et réalisée sur mesure : elle s'adapte au format et à la forme de votre choix, pour mettre en avant une offre comme pour afficher des informations pratiques telles que les horaires d'ouverture."
+        },
+        {
+          "question": "Comment se déroule un projet de vitrophanie avec Kontfeel ?",
+          "answer": "Kontfeel prend en charge la conception, la fabrication et la logistique de bout en bout, avec un interlocuteur unique. Le devis est établi sous 24 à 48h et la fabrication démarre après validation du bon à tirer. Les supports sont imprimés en France."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet vitrophanie ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

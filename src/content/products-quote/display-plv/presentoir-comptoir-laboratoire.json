@@ -1,0 +1,63 @@
+{
+  "title": "Présentoir comptoir laboratoire",
+  "seoTitle": "Plv Présentoir comptoir laboratoire pour exposer les produits pharmaceutiques",
+  "seoDescription": "Création sur mesure de Présentoir de comptoir laboratoire pour mettre en valeur les produits phamaceutiques en pharmacie ou magasin.",
+  "parentHref": "/plv/stop-pile",
+  "parentLabel": "Sabots et stop-piles",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir comptoir laboratoire est un support de présentation spécialement conçu pour les comptoirs ou les devants de caisse de <strong>pharmacie</strong>. Il est conçu pour mettre en valeur des produits spécifiques liés au domaine de la santé, des produits pharmaceutiques, ou d'autres articles liés au bien-être. Imprimé à la demande, cette <strong>PLV sur mesure</strong> occupe un espace restreint sur le comptoir tout en offrant une exposition efficace des produits en <strong>point de vente.</strong></p><ul><li>PLV carton micro blanc</li><li>Format 170 x 200 + fronton 220mm</li><li>Impression offset quadri + vernis</li><li>Conditionnement unitaire sous gaine plastique</li></ul><p>L'emplacement sur le comptoir est stratégique car il permet aux clients d'interagir directement avec les produits et d'obtenir des informations instantanées auprès du <strong>pharmacien</strong>. Le présentoir de laboratoire stimule également les ventes et encourage les clients à découvrir de nouveaux produits ou à acheter des compléments aux produits qu'ils sont déjà venus chercher en officine. Selon votre gamme, complétez avec un <a href=\"/display-plv/presentoir-comptoir-pharmacie\">display cosmétique d'officine</a> ou un <a href=\"/display-plv/presentoir-escalier-pharmacie\">support à gradins pour pharmacie</a>.</p>",
+  "image": "/assets/produits/presentoir-comptoir-laboratoire.jpg",
+  "imageAlt": "Présentoir comptoir laboratoire",
+  "gallery": [
+    "/assets/produits/presentoir-comptoir-laboratoire-pour-pharmacie.jpg",
+    "/assets/produits/presentoir-de-comptoir-laboratoire-en-pharmacie.jpg",
+    "/assets/produits/presentoir-comptoir-laboratoire-en-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir comptoir laboratoire",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un présentoir comptoir laboratoire ?",
+          "answer": "C'est un support de présentation spécialement conçu pour les comptoirs ou les devants de caisse de pharmacie. Il met en valeur des produits liés à la santé, au bien-être ou des produits pharmaceutiques, sur un espace restreint du comptoir tout en offrant une exposition efficace en point de vente. Le modèle standard est une PLV carton micro blanc au format 170 x 200 mm avec un fronton de 220 mm."
+        },
+        {
+          "question": "Le présentoir est-il adapté aux petits espaces de comptoir ?",
+          "answer": "Oui. Cette PLV sur mesure occupe un espace restreint sur le comptoir, ce qui la rend idéale pour les devants de caisse en officine où la place est limitée. Imprimée à la demande, elle place le produit à portée de main du client, qui peut interagir directement avec l'article et obtenir des informations auprès du pharmacien."
+        },
+        {
+          "question": "Comment le présentoir est-il fabriqué et livré ?",
+          "answer": "Il est fabriqué en carton micro blanc avec une impression offset quadri vernie, et conditionné unitairement sous gaine plastique. La fabrication est française et éco-conçue : carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), impression à l'encre végétale, atelier certifié Imprim'Vert. La production démarre après validation du BAT (bon à tirer)."
+        },
+        {
+          "question": "Comment obtenir un présentoir comptoir laboratoire personnalisé ?",
+          "answer": "Notre bureau d'études et notre studio PAO conçoivent le présentoir selon votre charte et vos produits, avec un interlocuteur unique dédié à votre projet. Un devis sur mesure vous est adressé sous 24 à 48 h."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une PLV de comptoir pour l'officine",
+      "content": "<p>Pour présenter des produits cosmétiques de manière très spécifique, avec des empreintes adaptées aux articles, Kontfeel met son expertise de fabricant au service du point de vente, comme le détaille notre <a href=\"/realisations-plv/plv-presentoir-comptoir\">retour d'expérience sur une PLV de comptoir cosmétique</a>. Conception de prototype en carton, design et fabrication sur mesure : la même approche s'applique au présentoir comptoir laboratoire destiné aux comptoirs et devants de caisse en pharmacie.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Alexandra Balouka",
+          "quote": "J’ai commandé des présentoirs de sol et de comptoir pour présenter ma marque de produits cosmétiques en magasin et je suis très satisfaite non seulement du résultat très professionnel mais également du service que l’on m’a proposé. Merci"
+        }
+      ]
+    }
+  ]
+}

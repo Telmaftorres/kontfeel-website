@@ -1,0 +1,192 @@
+{
+  "seoTitle": "Distribution et merchandising au comptoir — Distributeurs, PAV | KONTFEEL",
+  "seoDescription": "Facilitez la prise en main et la vente directe au comptoir : distributeurs carton, présentoirs vrac, prêts-à-vendre. Logistique simplifiée, fabrication française sur mesure.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Distribution et merchandising",
+      "subheading": "Quand le présentoir devient un canal de vente. Deux familles de supports pensées pour le libre-service au comptoir : le distributeur (le client se sert) et le prêt-à-vendre (livré rempli, posé, oublié).",
+      "image": "/assets/produits/Pret-A-Vendre-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Prêt-à-vendre carton rempli posé au comptoir",
+      "gallery": [
+        "/assets/produits/Pret-A-Vendre-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/distributeur-carton-produits-cosmetiques.jpg",
+        "/assets/produits/box-distributeur-a-broche.jpg",
+        "/assets/produits/PAV-carton.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Logistique simplifiée",
+          "green": false
+        },
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Réapprovisionnement facile",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "2 façons de distribuer au comptoir",
+      "subtitle": "L'une demande de réapprovisionner, l'autre arrive prête à vendre. Le bon choix dépend de votre durée d'opération et de votre logistique.",
+      "products": [
+        {
+          "title": "Distributeur et vrac",
+          "image": "/assets/produits/distributeur-carton-produits-cosmetiques.jpg",
+          "imageAlt": "Distributeur carton de comptoir avec produits cosmétiques",
+          "tag": "Réapprovisionnable",
+          "description": "Broches, cases, casiers ou pilulier : le client se sert lui-même, vous (ou votre distributeur) réapprovisionnez. Idéal pour vrac, échantillons, flyers, gélules ou accessoires.",
+          "href": "/plv/distributeur-carton",
+          "specs": [
+            {
+              "text": "Broches / cases / casiers"
+            },
+            {
+              "text": "Vrac ou échantillons"
+            },
+            {
+              "text": "Réapprovisionnement facile"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Prêt à vendre (PAV)",
+          "image": "/assets/produits/Pret-A-Vendre-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Prêt-à-vendre carton rempli en magasin",
+          "tag": "Livré rempli",
+          "description": "Le présentoir arrive en magasin déjà rempli de vos produits. Pose immédiate, zéro manipulation, parfait pour les lancements et les opérations promotionnelles courtes.",
+          "href": "/display-plv/pret-a-vendre",
+          "specs": [
+            {
+              "text": "Livré rempli"
+            },
+            {
+              "text": "Pose immédiate"
+            },
+            {
+              "text": "Pour opérations courtes"
+            },
+            {
+              "text": "Logistique simplifiée"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Distribuer au comptoir : deux logiques, deux supports",
+      "content": "<p>Sur un comptoir, le présentoir devient un véritable <strong>canal de distribution</strong> dès qu'il est conçu pour que le client se serve seul (ou que la force de vente n'ait plus rien à faire). Deux approches très différentes coexistent :</p><ul><li><strong>Le distributeur</strong> — le client (ou le commerçant) prélève les unités au fil de l'eau. Vrac, broches, cases, casiers ou pilulier : on choisit la mécanique en fonction du produit (sachet, échantillon, flyer, gélule, accessoire…) et du réapprovisionnement souhaité.</li><li><strong>Le prêt-à-vendre (PAV)</strong> — le présentoir est <strong>livré rempli</strong> chez le distributeur. Aucune manipulation, aucun réapprovisionnement à prévoir : on le pose, il vend, on le retire en fin d'opération. La solution gagnante pour les opérations courtes, les lancements et les mises en place massives.</li></ul><p>Comment trancher entre les deux ? Posez-vous ces trois questions :</p><ul><li><strong>Durée de l'opération.</strong> Quelques semaines → PAV. Plusieurs mois → distributeur réapprovisionnable.</li><li><strong>Logistique disponible.</strong> Pas de force de vente sur place ? PAV. Réseau capable de réassortir ? Distributeur.</li><li><strong>Type de produit.</strong> Unitaire et rapidement écoulé → PAV. Vrac, échantillons, accessoires → distributeur à broches ou cases.</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Distributeur ou prêt-à-vendre — comment choisir ?",
+      "subtitle": "Les critères clés pour trancher selon votre contexte.",
+      "columns": [
+        {
+          "label": "Distributeur"
+        },
+        {
+          "label": "Prêt à vendre (PAV)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Durée d'opération",
+          "cells": [
+            {
+              "value": "Long terme"
+            },
+            {
+              "value": "Court (quelques semaines)"
+            }
+          ]
+        },
+        {
+          "criterion": "Réapprovisionnement",
+          "cells": [
+            {
+              "value": "Régulier"
+            },
+            {
+              "value": "Aucun"
+            }
+          ]
+        },
+        {
+          "criterion": "Logistique requise",
+          "cells": [
+            {
+              "value": "Réseau / force vente"
+            },
+            {
+              "value": "Une seule livraison"
+            }
+          ]
+        },
+        {
+          "criterion": "Type de produit",
+          "cells": [
+            {
+              "value": "Vrac, accessoires, échantillons"
+            },
+            {
+              "value": "Unitaire packagé"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en place",
+          "cells": [
+            {
+              "value": "À assembler + remplir"
+            },
+            {
+              "value": "Pose immédiate"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "Officines, pharmacies, vrac"
+            },
+            {
+              "value": "Lancements, promo, caisses GMS"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Distributeur sur mesure ou PAV ? Parlons logistique.",
+      "body": "Décrivez-nous votre opération (produit, durée, points de vente, force de vente disponible) — on conçoit la solution la plus simple à déployer.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

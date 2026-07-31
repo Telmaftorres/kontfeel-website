@@ -1,0 +1,164 @@
+{
+  "title": "Totem carton automatique",
+  "seoTitle": "Totem carton automatique à montage rapide, PLV sur mesure | Fabricant KONTFEEL",
+  "seoDescription": "Découvrez notre totem carton automatique et bien d'autres PLV automatique sur le site de votre fabricant de PLV sur mesure : kontfeel.fr",
+  "parentHref": "/plv/totem-elliptique-en-carton",
+  "parentLabel": "Totems elliptiques",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le totem carton automatique est une <strong>PLV facile à installer</strong> qui mettra en lumière vos produits de manière captivante. Fabriqué en carton de qualité, ce totem allie simplicité et efficacité pour une <strong>mise en place rapide</strong> et sans effort. Grâce à son design créatif et son système automatique, il saura attirer instantanément l'attention de vos clients et les séduire dès leur entrée en <strong>magasin</strong>.</p><ul><li>Format : 1900 x 500 mm</li><li>Impression quadri offset + pelliculage</li><li>Découpe à la forme</li><li>Option : porte flyer intégré en carton</li></ul><p>Grâce à son montage aisé, vous économiserez du temps et de l'énergie tout en bénéficiant d'une <strong>présentation</strong> percutante pour vos produits. Personnalisez-le pour présenter des <strong>promotions</strong> spéciales, des témoignages clients ou des informations clés sur vos produits. Sa simplicité d'utilisation ne sacrifie en rien son impact visuel, offrant ainsi une <strong>PLV professionnelle</strong> et harmonieuse qui vous démarquera aisément de la concurrence. Vous pouvez aussi privilégier une <a href=\"/plv/totem-elliptique-pliable\">colonne elliptique à déploiement instantané</a> pour gagner encore en rapidité de montage.</p><p>Facilitez-vous la vie de votre force de vente ou de vos distributeurs avec une <a href=\"/display-plv/box-automatique\">PLV automatique</a>.</p>",
+  "image": "/assets/produits/Totem-automatique-1900-x-500-cm.jpg",
+  "imageAlt": "Totem carton automatique",
+  "gallery": [
+    "/assets/produits/totem-carton-automatique-1900-x-500-cm.jpg",
+    "/assets/produits/Rendu-3d-totem-carton-automatique-1900-x-500-cm.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Totem carton automatique : comparatif avec les autres totems carton",
+      "subtitle": "Positionnez le totem carton automatique face aux autres formats de totem proposés par Kontfeel, selon le mode de montage, la forme et l'usage type.",
+      "columns": [
+        {
+          "label": "Totem carton automatique"
+        },
+        {
+          "label": "Totem 3 faces (triptyque)"
+        },
+        {
+          "label": "Totem biscotte carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Auto-déployant (montage en quelques secondes, sans outil)"
+            },
+            {
+              "value": "Manuel simple"
+            },
+            {
+              "value": "Manuel simple"
+            }
+          ]
+        },
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Elliptique (amande)"
+            },
+            {
+              "value": "Triangulaire (120°)"
+            },
+            {
+              "value": "Rectangulaire (face plane)"
+            }
+          ]
+        },
+        {
+          "criterion": "Faces d'affichage",
+          "cells": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "1 (face avant)"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Promo récurrente, pharmacie, GMS"
+            },
+            {
+              "value": "Allée centrale, salon pro"
+            },
+            {
+              "value": "Entrée magasin, comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Porte-flyers",
+          "cells": [
+            {
+              "value": "En option"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "En option"
+            }
+          ]
+        },
+        {
+          "criterion": "Carton",
+          "cells": [
+            {
+              "value": "Micro-cannelure recyclable"
+            },
+            {
+              "value": "Micro-cannelure recyclable"
+            },
+            {
+              "value": "100% recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totem carton automatique",
+      "items": [
+        {
+          "question": "Comment se monte un totem carton automatique ?",
+          "answer": "Le totem carton automatique est auto-déployant : il se déplie en quelques secondes, sans outil. Sa mise en place peut être réalisée en autonomie par les équipes terrain ou les distributeurs, ce qui en fait une PLV adaptée aux déploiements en réseau."
+        },
+        {
+          "question": "En quel matériau le totem carton automatique est-il fabriqué ?",
+          "answer": "Il est fabriqué en carton micro-cannelure recyclable. Kontfeel privilégie des cartons certifiés FSC / PEFC et une impression à l'encre végétale dans un atelier certifié Imprim'Vert, pour une fabrication française et un transport optimisé par pliage à plat."
+        },
+        {
+          "question": "Quelles personnalisations sont possibles ?",
+          "answer": "Le totem se personnalise par ses visuels (impression quadri offset + pelliculage, découpe à la forme), sa hauteur et ses finitions. Il comporte deux faces elliptiques d'affichage et peut recevoir, en option, un porte-flyers intégré en carton pour relayer promotions et informations clés."
+        },
+        {
+          "question": "Quels sont les délais de fabrication ?",
+          "answer": "Le devis est établi sous 24 à 48 h. La fabrication démarre après validation du BAT (bon à tirer), pour un délai moyen de 10 à 15 jours ouvrés (production et livraison en France métropolitaine). Un interlocuteur unique suit le projet du début à la fin."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Kit PLV avec totem automatique pour la force de vente",
+      "content": "<p>Pour des professionnels de la communication sur le point de vente, Kontfeel a imprimé des totems en carton recyclable destinés à constituer un kit PLV à l'usage de la force de vente. Composé selon les besoins de podiums, de présentoirs de comptoir et de totems à montage automatique, le kit s'installe rapidement et offre une visibilité maximale sur le lieu de vente. Pour ce type de déploiement en réseau, le totem PLV automatique constitue souvent la solution de référence grâce à son installation sans outillage. Découvrez le détail de cette <a href=\"/realisations-plv/totem-en-carton\">réalisation de totems carton imprimés</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "SHOEI France",
+          "quote": "Rapide, efficace et de très bonne qualité. Une commande de PLV en urgence, livrée dans les temps avec un vrai suivi du projet du début à la fin."
+        }
+      ]
+    }
+  ]
+}

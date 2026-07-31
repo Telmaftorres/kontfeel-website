@@ -1,0 +1,181 @@
+{
+  "seoTitle": "Coffrets et écrins personnalisés — Coffret carton, étui, fourreau | KONTFEEL",
+  "seoDescription": "Coffrets et écrins premium pour produits cadeau, édition limitée, lancement : coffret carton, coffret écrin, étui personnalisé, fourreau sur mesure.",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Coffrets et écrins personnalisés",
+      "subheading": "Le packaging premium qui transforme votre produit en objet désirable",
+      "intro": "Cette gamme réunit les **packagings cadeau et premium** qui donnent envie : coffret carton, écrin, étui ou fourreau, selon le degré de mise en scène recherché et la place du produit dans votre stratégie. Chaque format se choisit en fonction de l'effet voulu et du positionnement de votre marque. Conçu sur mesure, il fait du contenant un **argument de vente** à part entière.",
+      "image": "/assets/produits/Boite-Coffret-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Coffret carton personnalisé premium",
+      "gallery": [
+        "/assets/produits/Boite-Coffret-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Coffret-Bouteille-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Etui-1170x780-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Premium / cadeau",
+          "green": false
+        },
+        {
+          "text": "Finitions premium possibles",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Coffret et étui — 2 familles complémentaires",
+      "subtitle": "Selon que vous voulez un moment d'ouverture (coffret) ou un habillage produit (étui / fourreau).",
+      "products": [
+        {
+          "title": "Coffret carton",
+          "image": "/assets/produits/Boite-Coffret-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret carton personnalisé",
+          "tag": "Écrin premium",
+          "description": "Coffret cadeau, coffret écrin, coffret bouteille, coffret presse. Avec fermeture aimantée, cloche ou ruban — pour créer un vrai moment d'ouverture autour du produit.",
+          "href": "/impression/coffret-carton",
+          "specs": [
+            {
+              "text": "Coffret écrin / cloche / aimanté"
+            },
+            {
+              "text": "Finitions premium possibles"
+            },
+            {
+              "text": "Sur mesure"
+            },
+            {
+              "text": "Série dès 50 unités"
+            }
+          ]
+        },
+        {
+          "title": "Étui et fourreau personnalisé",
+          "image": "/assets/produits/Etui-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Étui et fourreau personnalisé",
+          "tag": "Habillage produit",
+          "description": "Étui carton, fourreau (sleeve), packaging fourreau cosmétique. Habille un produit déjà packagé sans recréer un emballage complet — économique et impactant.",
+          "href": "/packaging-et-coffrets/etuis-et-fourreaux-personnalises",
+          "specs": [
+            {
+              "text": "Sleeve ou fourreau"
+            },
+            {
+              "text": "Cosmétique, parfumerie, agroalim"
+            },
+            {
+              "text": "Carton compact"
+            },
+            {
+              "text": "Personnalisable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Coffret ou étui — selon le geste qu'on veut provoquer",
+      "content": "<p>Un <strong>coffret</strong> et un <strong>étui</strong> ne font pas la même chose. Le premier <strong>met en scène</strong> le produit (le client ouvre, regarde, découvre) — c'est l'écrin du cadeau, du lancement, de l'édition limitée. Le second <strong>protège et identifie</strong> sans nécessairement créer un moment d'ouverture — c'est le fourreau qui habille un produit déjà packagé.</p><p>Deux questions pour choisir :</p><ul><li><strong>Vous voulez créer un moment d'ouverture cérémoniel</strong> (cadeau, édition limitée, lancement) ? → un <strong>coffret carton</strong> avec fermeture aimantée, ruban, ou cloche.</li><li><strong>Vous voulez juste habiller un produit déjà packagé</strong> (sleeve sur bouteille, fourreau sur boîte) ? → un <strong>étui ou fourreau personnalisé</strong>.</li></ul><p>Tous nos coffrets et écrins sont fabriqués sur mesure : dimensions au format de votre produit, finitions au choix (mat, brillant, dorure à chaud, gaufrage, vernis sélectif), série à partir de 50 exemplaires.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Coffret ou étui — comment trancher ?",
+      "subtitle": "Le bon choix dépend de l'expérience que vous voulez créer pour le client.",
+      "columns": [
+        {
+          "label": "Coffret"
+        },
+        {
+          "label": "Étui / Fourreau"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Moment d'ouverture cérémoniel",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Habille un produit déjà emballé",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Édition limitée / luxe",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Coût unitaire",
+          "cells": [
+            {
+              "value": "Élevé"
+            },
+            {
+              "value": "Moyen"
+            }
+          ]
+        },
+        {
+          "criterion": "Cas d'usage typique",
+          "cells": [
+            {
+              "value": "Cadeau, lancement"
+            },
+            {
+              "value": "Cosmé, parfum, sleeve bouteille"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un coffret premium à concevoir ?",
+      "body": "Donnez-nous votre produit, votre série prévue et l'effet recherché (cadeau, lancement, édition limitée) — on fait un prototype 3D avant production.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

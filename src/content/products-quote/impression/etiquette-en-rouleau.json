@@ -1,0 +1,148 @@
+{
+  "title": "Etiquette en rouleau",
+  "seoTitle": "Étiquettes en rouleau personnalisées pour votre packaging et votre marque",
+  "seoDescription": "Découvrez nos étiquettes en rouleaux personnalisées pour valoriser vos produits. Disponibles en divers matériaux et finitions, elles assurent une application rapide, manuelle ou automatisée, et renforcent l'impact visuel de vos packagings. Contactez-nous ",
+  "parentHref": "/signaletique-et-lineaire/stickers-et-etiquettes",
+  "parentLabel": "Stickers et étiquettes",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<h2>L'impression d'étiquettes en rouleaux personnalisées pour sublimer votre packaging</h2><p>Les étiquettes en rouleaux personnalisées sont la solution idéale pour <strong>valoriser vos produits</strong> et renforcer <strong>votre image de marque</strong>. Elles offrent une <strong>personnalisation sur mesure</strong>, s'adaptant parfaitement à tout type de <strong>packaging</strong>, qu'il s'agisse de produits artisanaux ou de productions industrielles en grande série.</p><p>Disponibles dans divers formats, matériaux et finitions (mat, brillant, métallisé), nos étiquettes sont parfaites pour une application manuelle ou automatisée. Grâce à des <strong>technologies d’impression avancées</strong>, nous garantissons des étiquettes résistantes et esthétiques, conçues pour attirer l'attention de vos clients tout en respectant les <strong>normes environnementales</strong>. Sublimez vos produits avec une impression de <strong>haute qualité</strong> qui mettra en valeur votre marque dans les rayons.</p>",
+  "image": "/assets/produits/etiquettes-en-rouleau.jpg",
+  "imageAlt": "Etiquette en rouleau",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Étiquette en rouleau et autres supports imprimés",
+      "subtitle": "Comparatif pour situer l'étiquette en rouleau parmi les supports de packaging et de balisage imprimés par notre atelier.",
+      "columns": [
+        {
+          "label": "Étiquette en rouleau"
+        },
+        {
+          "label": "Cartonnette"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Fonction principale",
+          "cells": [
+            {
+              "value": "Valoriser le produit et renforcer l'image de marque directement sur le packaging"
+            },
+            {
+              "value": "Packaging économique de mise en valeur du produit (back card)"
+            },
+            {
+              "value": "Surface de communication recto/verso sur comptoir ou table"
+            }
+          ]
+        },
+        {
+          "criterion": "Matériaux",
+          "cells": [
+            {
+              "value": "Papier FSC, synthétique, biodégradable, vinyle, matériaux écologiques"
+            },
+            {
+              "value": "Carton compact, carton kraft (pâte de bois certifiée PEFC et FSC)"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions disponibles",
+          "cells": [
+            {
+              "value": "Mat, brillant, métallisé, vernis sélectif, dorures, découpes spéciales"
+            },
+            {
+              "value": "Pelliculage, vernis, pantone, découpe à la forme, fenêtre plastique, partie détachable"
+            },
+            {
+              "value": "Découpe sur mesure, pelliculage, vernis, pantone"
+            }
+          ]
+        },
+        {
+          "criterion": "Mode d'application / pose",
+          "cells": [
+            {
+              "value": "Application manuelle ou automatisée"
+            },
+            {
+              "value": "Positionnée à l'arrière du produit ou en cavalier à agrafer ou adhésiver"
+            },
+            {
+              "value": "Livré à plat, installation très facile sur table ou comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Usages cités",
+          "cells": [
+            {
+              "value": "Bouteilles, bocaux, flacons cosmétiques et contenants exposés à des conditions exigeantes"
+            },
+            {
+              "value": "Produits textiles ou articles à suspendre sur broche dans le linéaire"
+            },
+            {
+              "value": "Restaurants, cafés, magasins, stands, salons professionnels"
+            }
+          ]
+        },
+        {
+          "criterion": "Séries possibles",
+          "cells": [
+            {
+              "value": "Des petites séries artisanales aux grandes séries industrielles"
+            },
+            {
+              "value": "Petite série en impression numérique ou série en impression quadri offset"
+            },
+            {
+              "value": "Petites, moyennes et grandes séries"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Étiquette en rouleau",
+      "items": [
+        {
+          "question": "Quelles sont les options de personnalisation disponibles ?",
+          "answer": "Nous proposons différents formats, matériaux (papier, vinyle, matériaux écologiques) et finitions (mat, brillant, métallisé). Des découpes spéciales, vernis sélectifs et dorures sont également possibles. Une simulation 3D peut être réalisée avant la mise en production."
+        },
+        {
+          "question": "Quels matériaux choisir pour mes étiquettes autocollantes ?",
+          "answer": "Des centaines de matériaux et finitions sont disponibles : papier FSC, support synthétique ou biodégradable selon votre besoin. Pour des produits exposés à l'eau, à l'huile ou aux UV (bouteilles, bocaux, flacons cosmétiques), nous utilisons des matériaux résistants adaptés à ces conditions exigeantes."
+        },
+        {
+          "question": "Pose manuelle ou automatique : quelle différence ?",
+          "answer": "La pose manuelle est idéale pour les petites séries. La pose automatique est recommandée pour les grandes quantités ; dans ce cas, certains paramètres sont à vérifier comme le diamètre du mandrin et le sens d'enroulement. Nos étiquettes s'adaptent aux deux modes d'application."
+        },
+        {
+          "question": "Comment se déroule la fabrication de mes étiquettes ?",
+          "answer": "La fabrication démarre après validation de votre bon à tirer (BAT). Notre studio assure le design et la PAO, et nos solutions s'adaptent à toutes les quantités, des petites séries artisanales aux grandes séries industrielles. Un devis sur mesure vous est transmis sous 24 à 48h."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Nicolas",
+          "quote": "L' entreprise Kontfeel m'a proposé un service de création professionnel (PLV-Présentoirs personnalisés) quant à mes visuels transmis. Les présentoirs reçus sont donc qualitatifs et faciles à utiliser. Le suivi a été régulier et adéquat. J'en suis donc très satisfait."
+        }
+      ]
+    }
+  ]
+}

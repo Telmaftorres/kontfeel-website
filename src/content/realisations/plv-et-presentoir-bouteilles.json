@@ -1,0 +1,29 @@
+{
+  "title": "PLV et présentoir pour bouteilles",
+  "client": "Client confidentiel",
+  "sector": "Spiritueux & Boissons",
+  "category": "PLV de sol",
+  "order": 58,
+  "description": "Vous souhaitez rendre visible vos bouteilles en magasin ? Découvrez nos solutions PLV et présentoir bouteilles imaginé par nos experts.",
+  "challenge": "Vous souhaitez rendre visible vos bouteilles en magasin ? Découvrez nos solutions PLV et présentoir bouteilles imaginé par nos experts.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/presentoir-bouteilles.jpg",
+  "imageAlt": "PLV et présentoir pour bouteilles",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Création de PLV pour le stockage de bouteilles de vin\n\nPour la fabrication d’une PLV originale, faisant office de distributeur de bouteille de vin, confiez votre projet à nos experts en merchandising et en marketing point de vente. Nous mettons notre savoir-faire de fabricant de mobilier commercial, à votre service, avec la conception de display en carton sur mesure, de [présentoir bois](https://www.kontfeel.fr/mobilier-commercial/presentoir-bois) pour bouteilles de vin ou encore de [stand de dégustation](https://www.kontfeel.fr/stand-expo/stand-de-degustation) pour sublimer votre maison de champagne. Assurer la visibilité de votre marque, en reprenant les codes du luxe, du haut de gamme ou du terroir, est une chose essentielle dans l’étude de votre future PLV distributeur de boissons.\n\nA destination de grandes et moyennes surfaces ou de votre réseau de cavistes, nos solutions de PLV éco conçues et présentoir bouteilles s’installent en point de vente, pour réaliser une animation éphémère durant une foire aux vins par exemple, ou de manière plus durable avec des dispositifs équipés de caisse en bois, de rangement en métal ou d’étagères à bouteilles. Vous souhaitez exposer des bouteilles dans un présentoir en magasin ? [Contactez-nous](https://www.kontfeel.fr/contact)\n\n## Des solutions de Marketing point de vente spécifique aux boissons et spiritueux\n\nNos créations de présentoirs pour bouteilles de champagne ou PLV pour bouteilles de vin s’adaptent aux formats des bouteilles et intègrent des surfaces de communication évolutives dans le temps. Solutions marketing préalablement montée ou livrée à plat sur le terrain, nos dispositif de [mobilier commercial](https://www.kontfeel.fr/mobilier-commercial) sont facilement démontable et réutilisable dans le temps.\n\nEn carton, en bois ou en métal, sous forme de sous forme de box palette ou display nos matériels se complètent avec d’autres supports merchandising pour créer l’événement en allé centrale de magasin comme par exemple lors des dégustations du Beaujolais Nouveau. Ainsi nous créons une théâtralisation de l’espace en magasin avec du marquages au sol, un comptoir publicitaire ou une arche carton assurant une large visibilité de l’opération marketing. Vous en souhaitez en savoir plus sur nos solutions PLV et présentoir bouteilles ? [Contactez-nous](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true
+}

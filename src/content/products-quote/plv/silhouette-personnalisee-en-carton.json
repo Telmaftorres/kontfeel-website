@@ -1,0 +1,158 @@
+{
+  "title": "Silhouette personnalisée en carton",
+  "seoTitle": "Silhouette personnalisée en carton reboard sur mesure",
+  "seoDescription": "La silhouette en carton reboard est l'outil de communication idéal pour mettre en valeur votre marque en point de vente. Personnalisée et durable, elle saura attirer l'attention de vos clients.",
+  "parentHref": "/plv/silhouette-decoupee",
+  "parentLabel": "Silhouettes découpées",
+  "siloSlug": "plv-carton",
+  "body": "<p>La silhouette personnalisée en carton est une PLV prévue pour communiquer de manière originale grâce à sa découpe à la forme qui suit votre design. La silhouette est fabriquée en <strong>carton reboard</strong>, aussi appelé <strong>lightboard</strong>, une matière solide qui permet à la PLV de rester implanté de manière durable en point de vente.</p><ul><li>Dimensions : 55 x 160 cm </li><li>Impression numérique HD</li><li>Pied en carton micro canneulure</li><li>Découpe à la forme</li></ul><p><strong>Astuce :</strong> La silhouette personnalisée peut être <strong>complétée de broches</strong> en métal ou en plastique pour vous permettre de suspendre vos produits directement sur le support imprimé. Pour une présentation plus compacte sur une table, optez plutôt pour une <a href=\"/plv/silhouette-carton-de-comtpoir\">découpe à poser en vitrine</a>.</p><p>Retrouvez d'autres solutions de <a href=\"/mobilier-commercial/presentoir-metal\">PLV métal</a> pour communiquer de manière plus durable.</p>",
+  "image": "/assets/produits/silhouette-personnalisee-carton.jpg",
+  "imageAlt": "Silhouette personnalisée en carton",
+  "gallery": [
+    "/assets/produits/silhouette-carton.jpg",
+    "/assets/produits/silhouette-en-carton.jpg",
+    "/assets/produits/silhouette-personnalisee-en-carton-imprime.jpg",
+    "/assets/produits/silhouette-personnalisee-en-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Silhouette personnalisée en carton : repères de choix",
+      "subtitle": "Comparatif avec d'autres déclinaisons de silhouette découpée pour situer le support selon votre besoin.",
+      "columns": [
+        {
+          "label": "Silhouette personnalisée en carton"
+        },
+        {
+          "label": "Silhouette carton de vitrine"
+        },
+        {
+          "label": "Silhouette pop-up"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton reboard (lightboard)"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Maintien / support",
+          "cells": [
+            {
+              "value": "Pied en carton micro cannelure"
+            },
+            {
+              "value": "Chevalet au dos"
+            },
+            {
+              "value": "Chevalet de soutien au dos"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe",
+          "cells": [
+            {
+              "value": "Découpe à la forme"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Découpée à la forme"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "55 x 160 cm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique HD"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Option / particularité",
+          "cells": [
+            {
+              "value": "Broches métal ou plastique pour suspendre des produits"
+            },
+            {
+              "value": "Représente un personnage ou une mascotte, sur-mesure pour toutes vitrines"
+            },
+            {
+              "value": "Éléments pop-up en relief"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la silhouette personnalisée en carton",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la silhouette personnalisée en carton ?",
+          "answer": "Elle est fabriquée en carton reboard, aussi appelé lightboard, une matière solide qui permet à la PLV de rester implantée de manière durable en point de vente."
+        },
+        {
+          "question": "Quelles sont les dimensions de la silhouette ?",
+          "answer": "La silhouette personnalisée en carton mesure 55 x 160 cm. Elle est imprimée en numérique HD et découpée à la forme, en suivant votre design."
+        },
+        {
+          "question": "Comment la silhouette tient-elle debout ?",
+          "answer": "Elle est maintenue par un pied en carton micro cannelure, qui permet de l'implanter directement en point de vente."
+        },
+        {
+          "question": "Peut-on suspendre des produits sur la silhouette ?",
+          "answer": "Oui. La silhouette personnalisée peut être complétée de broches en métal ou en plastique pour suspendre vos produits directement sur le support imprimé."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une silhouette carton à taille humaine pour la librairie",
+      "content": "<p>Pour accompagner le lancement du manga « l'Attaque des Titans » en magasin et en librairie, les éditions Pika ont développé une PLV sous forme de silhouette géante en carton imprimé, aussi appelée standee. Découvrez le détail de ce <a href=\"/realisations-plv/plv-silhouette-decoupee-en-carton\">standee carton grand format pour l'édition</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Présentoir carton pharmacie",
+  "seoTitle": "Display sol: Présentoir Carton Pharmacie pour produits cosmétiques",
+  "seoDescription": "Spécialiste PLV, Kontfeel conçoit sur mesure des Présentoirs en carton recyclable pour présenter les produits cosmétiques en pharmacie.",
+  "parentHref": "/display-plv/fsdu",
+  "parentLabel": "Présentoirs étagères et FSDU",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le présentoir carton pharmacie est une PLV idéale pour présenter une gamme de produits cosmétiques. Fabriqué à la demande, le display de sol est composé de plusieurs étages et d'un fronton imprimé pour assurer une excellente visibilité de la marque en point de vente.</p><ul><li>Matière carton micro cannelure</li><li>Impression quadri offset</li><li>Découpe à la forme</li><li>Montage du présentoir</li></ul><p>Selon le volume de produits à exposer, optez pour une version à <a href=\"/display-plv/presentoir-carton-3-etageres\">trois niveaux d'exposition</a> en officine, ou pour un format réduit avec notre <a href=\"/display-plv/presentoir-escalier-pharmacie\">gradin de comptoir pharmacie</a>.</p>",
+  "image": "/assets/produits/Pr%C3%A9sentoir%20carton%20pharmacie%20PLV%20sur%20mesure.jpg",
+  "imageAlt": "Présentoir carton pharmacie",
+  "gallery": [
+    "/assets/produits/Pr%C3%A9sentoir%20carton%20pharmacie%20produits%20cosm%C3%A9tiques.jpg",
+    "/assets/produits/Fronton%20pr%C3%A9sentoir%20carton%20pharmacie.jpg",
+    "/assets/produits/Pr%C3%A9sentoir%20carton%20pharmacie.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir carton pharmacie",
+      "items": [
+        {
+          "question": "À quoi sert un présentoir carton pharmacie ?",
+          "answer": "C'est une PLV idéale pour présenter une gamme de produits cosmétiques en point de vente. Fabriqué à la demande, le display de sol est composé de plusieurs étages et d'un fronton imprimé pour assurer une excellente visibilité de la marque en officine."
+        },
+        {
+          "question": "Quelle matière et quelles finitions pour ce présentoir ?",
+          "answer": "Il est réalisé en carton micro-cannelure, avec une impression quadri offset, une découpe à la forme et le montage du présentoir. Le carton utilisé est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression se fait à l'encre végétale dans notre atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Existe-t-il une version moins encombrante ?",
+          "answer": "Oui. Selon le volume de produits à exposer, vous pouvez opter pour une version de sol à trois niveaux d'exposition en officine, ou pour un format réduit avec notre gradin de comptoir pharmacie."
+        },
+        {
+          "question": "Comment se déroule la commande et la fabrication ?",
+          "answer": "Vous recevez un devis sur mesure sous 24 à 48 h. Notre bureau d'études et notre studio PAO conçoivent le présentoir selon votre charte ; la fabrication, française, démarre après validation du BAT (bon à tirer). Un interlocuteur unique suit votre projet du conseil à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir cosmétique sur mesure en officine",
+      "content": "<p>Pour Fleurance Nature, marque de cosmétiques bios et naturels, nous avons conçu et fabriqué un display de sol sur mesure destiné à mettre en valeur sa gamme de produits de beauté en pharmacie, avec des codes à la fois forts et simples fidèles à l'image de la marque. Découvrez <a href=\"/realisations-plv/sublimez-vos-produits-en-pharmacie-avec-une-plv-cosmetique\">ce projet de PLV beauté bio en officine</a> et son cahier des charges détaillé.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

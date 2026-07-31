@@ -1,0 +1,147 @@
+{
+  "title": "Dépliant 3 volets",
+  "seoTitle": "Créez des Dépliants 3 Volets Sur Mesure & Personnalisés",
+  "seoDescription": "Kontfeel propose des conceptions de PLV sur mesure et personnalisées, y compris des dépliants 3 volets. Contactez-nous aujourd'hui !",
+  "parentHref": "/signaletique-et-lineaire/print-management/depliants",
+  "parentLabel": "Dépliants",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>L'impression de dépliants 3 volets permet de communiquer sur un produit ou un service en détail. C'est un format idéal pour une documentation commerciale, <strong>les plis du dépliant offrent une lecture claire et ordonnée</strong> de la brochure ou du flyer.</p><ul><li>Papier couché satiné 170 g/m2</li><li>Format ouvert : 42.00 x 29.70 cm</li><li>Format fini: 14.00 x 29.70 cm</li><li>Façonnage : Rainage / 6 pages / 2 plis roulés</li></ul><p><strong>Astuce :</strong> Le dépliant 3 volets peut être imprimé sur différents types de papiers et avec une <strong>finition matte ou satinée</strong>. Pour un message plus synthétique, optez plutôt pour notre <a href=\"/impression/depliant-4-pages\">dépliant à pli central</a>, et présentez-les en magasin grâce à un <a href=\"/plv/porte-leaflets\">support de comptoir à leaflets</a>.</p>",
+  "image": "/assets/produits/depliant-3-volets-plv-salon.jpg",
+  "imageAlt": "Dépliant 3 volets",
+  "gallery": [
+    "/assets/produits/depliant-3-volets-imprime.jpg",
+    "/assets/produits/depliant-3-volets-plv.jpg",
+    "/assets/produits/depliant-3-volets-2-plis-roules.jpg",
+    "/assets/produits/depliant-3-volets.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Dépliant 3 volets : comment le situer parmi nos supports imprimés",
+      "subtitle": "Repères pour choisir le bon support de communication selon votre format et votre usage.",
+      "columns": [
+        {
+          "label": "Dépliant 3 volets"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        },
+        {
+          "label": "Cartonnette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Support / matière",
+          "cells": [
+            {
+              "value": "Papier couché satiné 170 g/m²"
+            },
+            {
+              "value": "Support carton"
+            },
+            {
+              "value": "Carton compact ou carton kraft"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Format ouvert 42,00 × 29,70 cm — format fini 14,00 × 29,70 cm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Façonnage",
+          "cells": [
+            {
+              "value": "Rainage / 6 pages / 2 plis roulés"
+            },
+            {
+              "value": "Livré à plat, installation facile"
+            },
+            {
+              "value": "Découpe à la forme, trou européen, partie détachable"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Mate ou satinée"
+            },
+            {
+              "value": "Pelliculage, vernis, pantone, découpe sur mesure"
+            },
+            {
+              "value": "Pelliculage, vernis, pantone, découpe à la forme, fenêtre plastique"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Documentation commerciale détaillée (brochure, flyer)"
+            },
+            {
+              "value": "Communication recto verso au comptoir ou en table (restaurants, cafés, magasins)"
+            },
+            {
+              "value": "Packaging produit prêt à vendre, accrochage en linéaire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Dépliant 3 volets",
+      "items": [
+        {
+          "question": "Sur quel papier le dépliant 3 volets est-il imprimé ?",
+          "answer": "Il est imprimé sur papier couché satiné 170 g/m². Le dépliant 3 volets peut aussi être imprimé sur différents types de papiers, avec une finition mate ou satinée selon le rendu souhaité."
+        },
+        {
+          "question": "Quel est le format du dépliant 3 volets ?",
+          "answer": "Le format ouvert est de 42,00 × 29,70 cm et le format fini de 14,00 × 29,70 cm. Le façonnage comprend un rainage, 6 pages et 2 plis roulés, pour une lecture claire et ordonnée du contenu."
+        },
+        {
+          "question": "Dans quel cas choisir un dépliant 3 volets ?",
+          "answer": "C'est un format idéal pour une documentation commerciale détaillée : il permet de communiquer sur un produit ou un service en profondeur, les plis offrant une lecture claire et ordonnée de la brochure ou du flyer. Pour un message plus synthétique, optez plutôt pour un dépliant à pli central."
+        },
+        {
+          "question": "Comment se passe la fabrication chez Kontfeel ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h, puis la fabrication démarre après validation du BAT (bon à tirer). L'impression est réalisée en France, à l'encre végétale, dans un atelier certifié Imprim'Vert."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "seoTitle": "Objets publicitaires recyclés et upcyclés — RSE | KONTFEEL",
+  "seoDescription": "Objets publicitaires en matériaux recyclés et upcyclés : sacs en bâche publicitaire upcyclée, accessoires en plastique recyclé, textile bio. Engagement RSE, pièces uniques disponibles.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Objets recyclés",
+      "subheading": "Le goodie qui raconte votre engagement RSE",
+      "intro": "Sacs cabas en **bâche publicitaire upcyclée** (une bâche événementielle donne 30 à 50 sacs uniques), accessoires en plastique recyclé océan, textile bio certifié **GOTS**. Des objets pensés pour les marques qui veulent transformer leur communication objet en véritable récit RSE.",
+      "image": "/assets/produits/sac-cabas-recycle-en-bache-imprirme.jpg",
+      "imageAlt": "Sac cabas upcyclé en bâche publicitaire recyclée",
+      "badges": [
+        {
+          "text": "Matériaux upcyclés",
+          "green": true
+        },
+        {
+          "text": "Pièces uniques",
+          "green": false
+        },
+        {
+          "text": "Engagement RSE",
+          "green": true
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Objets recyclés : le récit RSE par l'objet",
+      "content": "<p>Distribuer un objet recyclé, ce n'est pas seulement remplacer le plastique vierge par du plastique recyclé : c'est <strong>raconter quelque chose</strong>. Un sac en bâche upcyclée vient d'une bâche événementielle réelle de votre marque, transformée après usage en accessoire unique. C'est l'objet qui prouve votre démarche, pas un argumentaire marketing.</p><p>Trois cas d'usage où l'objet recyclé est plus puissant que le goodie classique :</p><ul><li><strong>Marque positionnée RSE / engagement environnemental</strong> — votre goodie doit incarner ce positionnement, sinon il le trahit.</li><li><strong>Cible jeune ou urbaine sensible à l'éco-responsabilité</strong> — le sac recyclé devient un accessoire de mode qu'on garde, pas un goodie qu'on jette.</li><li><strong>Évènement BtoB premium</strong> (cocktail RP, soirée client) — l'objet upcyclé pièce unique a plus de valeur perçue qu'un goodie de série.</li></ul><p>Notre catalogue d'objets recyclés inclut : <strong>sacs cabas en bâche publicitaire upcyclée</strong> (votre propre bâche événementielle peut être transformée — récit unique), <strong>accessoires en plastique recyclé océan</strong> (porte-cartes, étuis, accessoires de bureau), <strong>textile bio certifié GOTS</strong> (t-shirts, tote-bags, sacs à dos). Production en France ou Europe selon les filières.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Objets recyclés : caractéristiques de la gamme",
+      "subtitle": "Les faits clés de notre offre d'objets publicitaires issus du recyclage et de l'upcycling.",
+      "columns": [
+        {
+          "label": "Objets recyclés Kontfeel"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matières",
+          "cells": [
+            {
+              "value": "Bâche publicitaire PVC upcyclée, plastique recyclé océan, textile bio certifié GOTS."
+            }
+          ]
+        },
+        {
+          "criterion": "Exemple de produit",
+          "cells": [
+            {
+              "value": "Trousse en bâche recyclée 25 x 10 cm, fabriquée à partir d'anciennes bâches publicitaires."
+            }
+          ]
+        },
+        {
+          "criterion": "Catalogue d'objets",
+          "cells": [
+            {
+              "value": "Sacs cabas en bâche upcyclée, porte-cartes et étuis en plastique recyclé océan, t-shirts, tote-bags et sacs à dos en textile bio."
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Production en France ou en Europe selon les filières ; confection des objets en bâche dans un atelier de réinsertion professionnelle en Normandie (Gollect)."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "La bâche événementielle de votre propre marque peut être collectée après usage et transformée en accessoire — pièce au récit unique."
+            }
+          ]
+        },
+        {
+          "criterion": "Valorisation des bâches usagées",
+          "cells": [
+            {
+              "value": "Service en 4 étapes : collecte partout en France, évaluation de chaque bâche, rapport sur l'empreinte écologique, puis transformation en objets publicitaires (trousse, pouf, pochette, sac cabas…)."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — objets recyclés",
+      "items": [
+        {
+          "question": "Peut-on transformer nos propres bâches publicitaires en objets ?",
+          "answer": "Oui. Kontfeel propose un service de recyclage et de valorisation des bâches publicitaires imprimées en quatre étapes : collecte partout en France, évaluation de chaque bâche, rapport sur l'empreinte écologique, puis transformation en objets publicitaires comme une trousse, un pouf, une pochette ou un sac cabas. Une bâche événementielle réelle de votre marque devient ainsi un accessoire au récit unique."
+        },
+        {
+          "question": "Où sont fabriqués les objets recyclés ?",
+          "answer": "La production est réalisée en France ou en Europe selon les filières. Les objets confectionnés à partir d'anciennes bâches publicitaires, comme la trousse en bâche recyclée (25 x 10 cm), sont fabriqués en Normandie dans un atelier de réinsertion professionnelle (Gollect)."
+        },
+        {
+          "question": "Quelles matières sont disponibles pour ces objets ?",
+          "answer": "Le catalogue comprend des sacs cabas en bâche publicitaire upcyclée, des accessoires en plastique recyclé océan (porte-cartes, étuis, accessoires de bureau) et du textile bio certifié GOTS (t-shirts, tote-bags, sacs à dos)."
+        },
+        {
+          "question": "Dans quels contextes l'objet recyclé est-il le plus pertinent ?",
+          "answer": "Il prend tout son sens pour une marque positionnée sur la RSE et l'engagement environnemental, pour une cible jeune ou urbaine sensible à l'éco-responsabilité, et pour un événement BtoB premium (cocktail RP, soirée client) où l'objet upcyclé pièce unique a une valeur perçue supérieure à un goodie de série."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet d'objets publicitaires recyclés ? Parlons-en.",
+      "body": "Sélection, transformation et personnalisation. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "title": "Box poubelle carton",
+  "seoTitle": "Box Poubelle Carton pour sensibiliser au recyclage ou à la collecte de déchets",
+  "seoDescription": "Boxes poubelles en carton et sur mesure: une PLV recyclable. nous imprimons vos visuels et adaptons le format de nos modèles aux produits à collecter.",
+  "parentHref": "/plv/poubelle-personnalisable",
+  "parentLabel": "Poubelles de tri",
+  "siloSlug": "plv-carton",
+  "body": "<p>L'impression de poubelle en carton personnalisée permet de sensibiliser au recyclage ou à la collecte de déchets à valoriser. PLV recyclable, nous imprimons vos visuels à la demande et adaptons le format de nos modèles aux produits à collecter. Pour un point de collecte mobile, pensez aussi au <a href=\"/plv/sac-de-tri-recycle\">sac de collecte écoresponsable</a>, et pour un usage en milieu humide à la <a href=\"/plv/corbeille-de-tri\">corbeille en plastique alvéolaire</a>.</p><ul><li>Matière carton</li><li>Impression numérique HD</li><li>Découpe à la forme</li><li>Format 400 x 400 x 900 mm</li></ul>",
+  "image": "/assets/produits/poubelle%20en%20carton%20imprim%C3%A9.jpg",
+  "imageAlt": "Box poubelle carton",
+  "gallery": [
+    "/assets/produits/Box%20poubelle%20carton%20sur%20mesure.jpg",
+    "/assets/produits/Box%20poubelle%20carton%20recyclable.jpg",
+    "/assets/produits/bac%20en%20carton%20collecte%20personnalis%C3%A9.jpg",
+    "/assets/produits/Poubelle%20en%20carton%20personnalis%C3%A9.jpg",
+    "/assets/produits/Poubelle%20en%20carton%20personnalisable_1.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Box poubelle carton : quel support de collecte choisir ?",
+      "subtitle": "La box poubelle en carton face aux autres supports de collecte cités, selon votre point de collecte et l'environnement d'usage.",
+      "columns": [
+        {
+          "label": "Box poubelle carton"
+        },
+        {
+          "label": "Sac de collecte écoresponsable"
+        },
+        {
+          "label": "Corbeille en plastique alvéolaire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Support souple écoresponsable"
+            },
+            {
+              "value": "Plastique alvéolaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Sensibiliser au recyclage et collecter des déchets à valoriser"
+            },
+            {
+              "value": "Point de collecte mobile"
+            },
+            {
+              "value": "Collecte en milieu humide"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Visuels imprimés à la demande, format adapté aux produits à collecter"
+            },
+            {
+              "value": "Transport et déplacement facilités"
+            },
+            {
+              "value": "Résistance à l'humidité"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Point de collecte fixe au sol (400 x 400 x 900 mm)"
+            },
+            {
+              "value": "Collecte itinérante"
+            },
+            {
+              "value": "Zones exposées à l'humidité"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box poubelle carton",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la box poubelle ?",
+          "answer": "La box poubelle est réalisée en carton recyclable. Comme l'ensemble de nos PLV, elle s'inscrit dans une fabrication éco-conçue : carton micro-cannelure ou double-cannelure issu de forêts gérées durablement (certifications FSC et PEFC) et impression à l'encre végétale dans notre atelier certifié Imprim'Vert, en France."
+        },
+        {
+          "question": "Peut-on personnaliser la box poubelle à nos visuels ?",
+          "answer": "Oui. Nous imprimons vos visuels à la demande en impression numérique HD, avec découpe à la forme. La box peut ainsi sensibiliser au recyclage ou identifier clairement un point de collecte de déchets à valoriser, aux couleurs de votre marque ou de votre opération."
+        },
+        {
+          "question": "Quel format est disponible et peut-il être adapté ?",
+          "answer": "Le format standard de nos modèles est de 400 x 400 x 900 mm. Nous adaptons le format aux produits à collecter, selon votre besoin. Pour préciser le format et le visuel souhaités, demandez un devis sur mesure (réponse sous 24 à 48 h) ; la fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Existe-t-il d'autres supports pour un point de collecte ?",
+          "answer": "Oui. Pour un point de collecte mobile, le sac de collecte écoresponsable est une alternative. Pour un usage en milieu humide, la corbeille en plastique alvéolaire est mieux adaptée. Notre bureau d'études et un interlocuteur unique vous orientent vers le support le plus adapté à votre environnement."
+        }
+      ]
+    }
+  ]
+}

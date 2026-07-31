@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Jupe de palette en intissé — Habillage palette tissu personnalisé | KONTFEEL",
+  "seoDescription": "Jupe de palette en intissé imprimé : alternative tissu au carton, finition haut de gamme, drape souplement la palette. Idéal cosmétique, mode, animation événementielle.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Jupe de palette en intissé",
+      "subheading": "L'alternative tissu au carton ondulé — finition haut de gamme, drape souple qui suit les angles de la palette, et un rendu plus chic adapté aux marques premium. Idéal cosmétique, mode, lancement événementiel.",
+      "image": "/assets/produits/jupe-de-palette-intisse.jpg",
+      "imageAlt": "Jupe de palette en intissé imprimé",
+      "badges": [
+        { "text": "Finition haut de gamme", "green": false },
+        { "text": "Drape souple", "green": false },
+        { "text": "Fabrication française", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quand choisir l'intissé plutôt que le carton ?",
+      "content": "<p>L'<strong>intissé (non-tissé polyester)</strong> est le choix des marques qui veulent <strong>une finition tissu, moins industrielle que le carton</strong>. Il apporte de la souplesse, drape les angles et donne un rendu plus chic, plus textile, plus premium.</p><p>Trois cas où l'intissé prend le pas sur le carton :</p><ul><li><strong>Cosmétique et parfumerie en GMS</strong> : code marque haut de gamme — l'intissé renvoie à l'univers du tissu, du vêtement, du soin.</li><li><strong>Mode, accessoires, maroquinerie</strong> : le drapé de l'intissé épouse les angles et donne une finition presque textile.</li><li><strong>Animation événementielle en stand</strong> : repositionnable facilement, plus léger en transport, se range plié.</li></ul><p>Notre intissé est <strong>imprimé en sublimation</strong> (couleurs vives qui ne s'altèrent pas), résiste aux frottements et se nettoie au chiffon humide. Disponible avec ourlet et œillets pour pose sur structure souple.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une palette à habiller en intissé ?",
+      "body": "Donnez-nous le format palette, la hauteur souhaitée et votre charte graphique — on cale le drapé et le système de fixation adaptés.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

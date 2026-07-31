@@ -1,0 +1,62 @@
+{
+  "title": "Présentoir catalogue avec pupitre",
+  "seoTitle": "Présentoir avec Pupitre en Carton pour Magasins et Commerces",
+  "seoDescription": "Kontfeel propose des présentoirs et pupitres personnalisés en carton pour mettre en valeur tous types de catalogues et brochures.",
+  "parentHref": "/display-plv/presentoir-colonne",
+  "parentLabel": "Présentoirs colonne édition",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Prenant la forme de pupitre ou de colonne carton, le présentoir catalogue permet le stockage et la distribution de revues, de guides en magasin. Equipé de renfort dans le socle, la PLV supporte une charge de plus de 15 Kg par face.</p><ul><li>Matière : carton micro double</li><li>Dimension : 660 x 220 x 1030 mm</li><li>Impression quadri offset ou numérique HD</li><li>Livré à plat sous étui avec notice de montage</li></ul><p>Personnalisée ce type de PLV carton est 100 % recyclable. Equipé d'un dispositif lutrin pour présenter un exemplaire ouvert ou d'un fronton pour communiquer, cette conception de présentoir de sol s'adapte au format des supports à distribuer. Pour la diffusion de petits formats, pensez aussi à notre <a href=\"/plv/porte-flyers-en-escalier\">distributeur de dépliants à gradins</a> ou, en librairie, au <a href=\"/display-plv/presentoir-lutrin-en-carton\">meuble lutrin de mise en lecture</a>.</p>",
+  "image": "/assets/produits/Pr%C3%A9sentoir%20catalogue%20avec%20pupitre%20carton%20sur%20mesure.jpg",
+  "imageAlt": "Présentoir catalogue avec pupitre",
+  "gallery": [
+    "/assets/produits/Pr%C3%A9sentoir%20catalogue%20avec%20pupitre%20carton.jpg",
+    "/assets/produits/PLV-pupitre-en-carton-sur-mesure.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir catalogue avec pupitre",
+      "items": [
+        {
+          "question": "Quelle charge le présentoir catalogue avec pupitre supporte-t-il ?",
+          "answer": "Grâce à un renfort intégré dans le socle, ce présentoir supporte une charge de plus de 15 kg par face. Il est ainsi conçu pour le stockage et la distribution de revues et de guides directement en magasin."
+        },
+        {
+          "question": "Quelles sont les dimensions et la matière de ce présentoir ?",
+          "answer": "Le présentoir est fabriqué en carton micro double et mesure 660 x 220 x 1030 mm. Sa conception de présentoir de sol s'adapte au format des supports à distribuer."
+        },
+        {
+          "question": "Comment est-il livré et personnalisé ?",
+          "answer": "Il est livré à plat sous étui, accompagné d'une notice de montage. L'impression se fait en quadri offset ou en numérique HD, pour une personnalisation à l'image de votre marque. Le carton utilisé est 100 % recyclable."
+        },
+        {
+          "question": "Peut-on présenter un exemplaire ouvert sur ce présentoir ?",
+          "answer": "Oui. Le présentoir peut être équipé d'un dispositif lutrin pour présenter un exemplaire ouvert, ou d'un fronton pour communiquer. Kontfeel établit un devis sur mesure sous 24h à 48h, avec étude technique et validation du BAT avant fabrication française."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir de sol à l'encombrement maîtrisé",
+      "content": "<p>Lorsqu'une marque cherche une alternative au box palette ou au présentoir de sol de GMS, Kontfeel décline le format sur la forme et les dimensions. C'est l'esprit de notre <a href=\"/realisations-plv/presentoir-colonne\">colonne de présentation au sol fabriquée sur mesure</a> : conception, fabrication et logistique intégrées en France, avec une bonne visibilité des produits installés à l'intérieur. La même logique guide le présentoir catalogue avec pupitre, pensé pour distribuer revues et guides avec un encombrement au sol optimisé.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "seoTitle": "PLV Agroalimentaire, Épicerie & Terroir — GMS, caviste, épicerie fine | KONTFEEL",
+  "seoDescription": "PLV alimentaire pour GMS, épicerie fine, caviste, vin et terroir. Box palette habillé, stand de dégustation, coffret bouteille, contact alimentaire respecté. Fabrication française.",
+  "siloSlug": "solutions-metiers",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Agroalimentaire, Épicerie & Terroir",
+      "subheading": "L'espace de marque qui démarque vos produits en grande distribution",
+      "intro": "Box palette habillé, stand de dégustation, présentoir bouteille, coffret vin ou tête de gondole : les bons supports **aux bons emplacements** pour vous démarquer face à la concurrence. Pensés pour la grande distribution, l'épicerie fine, le caviste et les marques de terroir. Un véritable espace de marque remarqué de loin en GMS, avec **contact alimentaire respecté** et forte capacité produit.",
+      "image": "/assets/produits/Stand-Degustation-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Stand de dégustation carton pour épicerie fine et terroir",
+      "badges": [
+        {
+          "text": "Contact alimentaire",
+          "green": true
+        },
+        {
+          "text": "Forte capacité",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#degustation",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "degustation",
+      "nav_label": "Animation & dégustation",
+      "heading": "Animation magasin et stand de dégustation",
+      "subtitle": "L'agroalimentaire vit de l'animation : faire goûter, c'est faire vendre. Le stand de dégustation est une PLV incontournable en grande distribution. Pour davantage de théâtralisation, on imagine un stand 100 % personnalisé qui met le produit en scène dans un environnement chaleureux, pensé sur l'univers de marque et pour une cible précise. Foires aux vins, semaine du goût, journées portes ouvertes producteur, marchés de Noël… Stand dégustation autoportant, comptoir d'animation, bar à cocktails : la PLV événementielle qui transforme une simple référence en véritable expérience.",
+      "products": [
+        {
+          "title": "Stand dégustation sur mesure",
+          "image": "/assets/produits/stand-degustation-sur-mesure-en-carton.jpg",
+          "imageAlt": "Stand dégustation sur mesure en carton",
+          "tag": "Best-seller",
+          "description": "Stand dégustation 100 % sur mesure pour animer une opération magasin — empreinte calibrée, fronton porte-marque, plan de travail conforme contact alimentaire.",
+          "href": "/plv/stand-degustation-sur-mesure-en-carton",
+          "specs": [
+            {
+              "text": "Contact alimentaire"
+            },
+            {
+              "text": "Fronton porte-marque"
+            }
+          ]
+        },
+        {
+          "title": "Stand dégustation avec fronton",
+          "image": "/assets/produits/stand-avec-fronton.jpg",
+          "imageAlt": "Stand de dégustation avec fronton carton",
+          "description": "Stand dégustation avec fronton intégré — visibilité grande distance pour l'animation en hyper ou en salon, identité marque immédiatement lisible.",
+          "href": "/plv/stand-de-degustation-avec-fronton"
+        },
+        {
+          "title": "Comptoir de dégustation",
+          "image": "/assets/produits/comptoir-de-degustation-avec-fronton.jpg",
+          "imageAlt": "Comptoir de dégustation pour épicerie fine et salon",
+          "description": "Comptoir de dégustation premium pour épicerie fine, foire gastronomique ou salon professionnel — surface de présentation généreuse, finitions soignées.",
+          "href": "/stand-expo/comptoir-de-degustation"
+        },
+        {
+          "title": "Comptoir d'animation carton",
+          "image": "/assets/produits/Comptoir%20pour%20animation%20carton.jpg",
+          "imageAlt": "Comptoir d'animation magasin en carton",
+          "description": "Comptoir d'animation polyvalent pour campagnes magasin — lancement produit, anniversaire de marque, opération saisonnière. Montage rapide, recyclable.",
+          "href": "/stand-expo/comptoir-danimation-carton"
+        },
+        {
+          "title": "Comptoir à cocktail en carton",
+          "image": "/assets/produits/comptoir-a-cocktail-avec-fronton-sur-mats.jpg",
+          "imageAlt": "Comptoir à cocktail carton avec fronton sur mâts",
+          "tag": "Vin & spiritueux",
+          "description": "Bar à cocktails carton pour animation spiritueux, foire aux vins ou lancement champagne — comptoir XXL avec fronton sur mâts, structure stable pour service.",
+          "href": "/stand-expo/comptoir-a-cocktail-en-carton"
+        },
+        {
+          "title": "Stand dégustation réutilisable",
+          "image": "/assets/produits/stand%20degustation%20reutilisable.jpg",
+          "imageAlt": "Stand dégustation carton réutilisable",
+          "tag": "Multi-événements",
+          "description": "Stand dégustation conçu pour être démonté, transporté et remonté plusieurs fois — pour les marques qui tournent sur plusieurs salons ou animations magasin.",
+          "href": "/stand-expo/stand-degustation-reutilisable",
+          "specs": [
+            {
+              "text": "Réutilisable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "palette-gms",
+      "nav_label": "Palette & GMS",
+      "heading": "Box palette et tête de gondole GMS",
+      "subtitle": "La grande distribution alimentaire fonctionne au volume, et pour être remarqué de loin face à la concurrence, la PLV carton crée un véritable espace de marque dès l'allée : box palette pleine pour une opération promo nationale, quart ou huitième de palette pour les marques en lancement, habillage palette pour transformer une livraison brute en îlot de vente identifié. L'emplacement (tête de gondole, bout d'allée, allée principale) compte autant que le support pour se démarquer. Mise en place rapide, capacité produit maximale, objectif assumé : pousser les ventes.",
+      "products": [
+        {
+          "title": "Box palette 80 x 120 cm",
+          "image": "/assets/produits/box-palette-carton-80x120.jpg",
+          "imageAlt": "Box palette 80 x 120 cm en carton pour GMS",
+          "tag": "Format standard",
+          "description": "Box palette au format Europe (80 × 120 cm) — référence du linéaire hyper/super pour une opération promo nationale ou un lancement marque. Mise en place ultra rapide.",
+          "href": "/display-plv/box-palette-80-x-120-cm",
+          "specs": [
+            {
+              "text": "Format Europe"
+            }
+          ]
+        },
+        {
+          "title": "Box palette personnalisé",
+          "image": "/assets/produits/box-palette-avec-fronton.jpg",
+          "imageAlt": "Box palette personnalisé avec fronton GMS",
+          "description": "Box palette avec fronton porte-marque entièrement personnalisé — design 360° de l'identité visuelle pour une opération signature en grande distribution.",
+          "href": "/display-plv/box-palette-personnalise"
+        },
+        {
+          "title": "Display 1/4 de palette",
+          "image": "/assets/produits/plv-display-1-4-palette-gms.jpg",
+          "imageAlt": "Display 1/4 de palette en carton pour GMS",
+          "tag": "Quart palette",
+          "description": "Quart de palette pour les marques challenger : empreinte au sol réduite, accès négocié sur tête de gondole, idéal pour tester un produit avant déploiement national.",
+          "href": "/display-plv/display-14-de-palette-en-carton"
+        },
+        {
+          "title": "Display 1/8 de palette",
+          "image": "/assets/produits/display-18-de-palette-en-carton.jpg",
+          "imageAlt": "Display 1/8 de palette en carton",
+          "description": "Huitième de palette — format compact pour les opérations sur petits formats (épicerie fine, snacking premium), ou pour le partage tête de gondole entre marques.",
+          "href": "/display-plv/display-18-de-palette"
+        },
+        {
+          "title": "Habillage palette carton",
+          "image": "/assets/produits/PLV%20Habillage%20palette%20en%20carton.jpg",
+          "imageAlt": "Habillage palette en carton pour GMS",
+          "description": "Habillage carton pour transformer une palette de livraison brute en îlot de vente identifié — quatre faces imprimées, fronton optionnel, montage instantané.",
+          "href": "/display-plv/habillage-palette-carton"
+        },
+        {
+          "title": "Présentoir GMS",
+          "image": "/assets/produits/presentoir-en-gms.jpg",
+          "imageAlt": "Présentoir GMS en linéaire hypermarché",
+          "description": "Présentoir générique GMS — utilisé pour les opérations multi-références en linéaire, en bout de gondole ou en allée principale. Robuste sur la durée d'une opération promo.",
+          "href": "/display-plv/presentoir-gms"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "vins-spiritueux",
+      "nav_label": "Vins & spiritueux",
+      "heading": "Vins, spiritueux et présentoir bouteilles",
+      "subtitle": "Caviste, foire aux vins en GMS, lancement champagne, gamme spiritueux premium… La PLV bouteille demande un calage rigoureux (verre fragile, vertical impératif), une visibilité étiquette et un registre graphique adapté — sobriété pour le grand cru, audace pour la cuvée jeune ou le spiritueux de niche. Ces présentoirs sur mesure mettent le produit en scène sur l'univers de marque pour s'adresser à une cible précise (amateurs de bons vins, connaisseurs de spiritueux) et créer, au point de vente, une curiosité qui incite subtilement à l'acte d'achat.",
+      "products": [
+        {
+          "title": "PLV carton bouteilles",
+          "image": "/assets/produits/plv-carton-bouteille.jpg",
+          "imageAlt": "PLV carton pour bouteilles de vins",
+          "tag": "Foire aux vins",
+          "description": "Présentoir carton calibré pour les bouteilles de vin — calage rigoureux pour la stabilité, lecture optimale des étiquettes, capacité adaptée aux opérations foires aux vins.",
+          "href": "/display-plv/plv-carton-bouteilles",
+          "specs": [
+            {
+              "text": "Calage bouteille"
+            }
+          ]
+        },
+        {
+          "title": "PLV spiritueux",
+          "image": "/assets/produits/plv-spiritueux.jpg",
+          "imageAlt": "PLV carton pour spiritueux et alcools premium",
+          "tag": "Premium",
+          "description": "Présentoir dédié aux gammes spiritueux premium (whisky, gin, rhum agricole) — finitions noir mat ou kraft, mise en scène théâtralisée du flacon hero.",
+          "href": "/display-plv/plv-spiritueux"
+        },
+        {
+          "title": "Display pour bouteilles de vins",
+          "image": "/assets/produits/Display%20plv%20pour%20bouteilles%20de%20vins.jpg",
+          "imageAlt": "Display PLV pour bouteilles de vins en magasin",
+          "description": "Display de sol spécifique bouteilles de vin — pour les caves indépendantes, les corners cave en GMS et les opérations cuvée saisonnière.",
+          "href": "/display-plv/display-pour-bouteilles-de-vins"
+        },
+        {
+          "title": "Box bouteilles",
+          "image": "/assets/produits/Box%20bouteilles%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Box bouteilles carton sur mesure",
+          "description": "Box bouteilles carton sur mesure — solution polyvalente pour mettre en avant un assortiment bouteilles (vin, bière artisanale, soft drinks premium) en GMS ou magasin spécialisé.",
+          "href": "/display-plv/box-bouteilles"
+        },
+        {
+          "title": "Présentoir bois pour bouteilles",
+          "image": "/assets/produits/pr%C3%A9sentoir-bois%20pour%20bouteilles%20de%20vins.jpg",
+          "imageAlt": "Présentoir bois pour bouteilles de vins",
+          "tag": "Permanent",
+          "description": "Mobilier bois durable pour caviste indépendant ou cave gourmande de magasin spécialisé — codes traditionnels, ancrage marque sur 12 à 36 mois.",
+          "href": "/mobilier-commercial/presentoir-bois-pour-bouteilles",
+          "specs": [
+            {
+              "text": "Mobilier durable"
+            }
+          ]
+        },
+        {
+          "title": "Coffret bouteille personnalisé",
+          "image": "/assets/produits/Coffret-Bouteille-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret bouteille personnalisé pour vin et spiritueux",
+          "tag": "Cadeau",
+          "description": "Coffret 1 ou 2 bouteilles entièrement personnalisé — pour fêtes de fin d'année, cadeau d'entreprise, édition limitée vigneron ou box œnologique mensuelle.",
+          "href": "/impression/coffret-bouteille-personnalise",
+          "specs": [
+            {
+              "text": "1 ou 2 bouteilles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "epicerie-terroir",
+      "nav_label": "Épicerie & terroir",
+      "heading": "Épicerie fine, chocolat et marques de terroir",
+      "subtitle": "Pour les marques artisanales, les coopératives de terroir, la chocolaterie premium et les épiceries fines, la grammaire change : volumes plus restreints, identité marquée (kraft, codes naturalité, image rurale), mise en avant du producteur. Ces solutions sur mesure se déclinent sur l'univers de marque et s'adressent à une cible spécifique (amateurs de produits authentiques, clientèle cadeau gourmet) pour créer une expérience visuelle attrayante et impactante. La PLV doit raconter une histoire et susciter la curiosité avant de pousser un produit.",
+      "products": [
+        {
+          "title": "Présentoir carton kraft",
+          "image": "/assets/produits/presentoir-carton-kraft.jpg",
+          "imageAlt": "Présentoir carton kraft pour épicerie fine et terroir",
+          "tag": "Naturalité",
+          "description": "Présentoir kraft non blanchi — codes naturalité et artisanal pour marques bio, terroir et épicerie fine. Effet matière brut, identité authentique immédiate.",
+          "href": "/display-plv/presentoir-carton-kraft",
+          "specs": [
+            {
+              "text": "Codes terroir"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir bio",
+          "image": "/assets/produits/presentoir-bio-carton.png",
+          "imageAlt": "Présentoir bio carton personnalisable",
+          "description": "Présentoir aux codes bio (vert, kraft, mention AB) pour les gammes alimentaires biologiques en GMS spécialisée, magasin bio ou épicerie indépendante.",
+          "href": "/display-plv/presentoir-bio"
+        },
+        {
+          "title": "Présentoir chocolat",
+          "image": "/assets/produits/presentoir-chocolat-metallique.jpg",
+          "imageAlt": "Présentoir chocolat métallique premium",
+          "tag": "Chocolaterie",
+          "description": "Présentoir spécifique chocolat — vitrine pour chocolatier artisanal, mise en avant tablette ou ballotin en GMS sélective. Codes premium, conservation au frais.",
+          "href": "/mobilier-commercial/presentoir-chocolat"
+        },
+        {
+          "title": "Présentoir carton cabane",
+          "image": "/assets/produits/presentoir-carton-cabane-pour-bouteilles.jpg",
+          "imageAlt": "Présentoir carton en forme de cabane terroir",
+          "tag": "Image terroir",
+          "description": "Présentoir en forme de cabane / chalet — image rurale et terroir, particulièrement adapté aux maisons de vin, fromageries, miels artisanaux et marchés de Noël.",
+          "href": "/display-plv/presentoir-carton-cabane"
+        },
+        {
+          "title": "Bac à fouille carton",
+          "image": "/assets/produits/bac-a-fouille-en-carton.jpg",
+          "imageAlt": "Bac à fouille carton pour épicerie",
+          "description": "Bac à fouille carton — incite au geste de prise produit. Idéal pour confiseries, sachets gourmets en vrac, opérations déstockage saisonnier ou rayon snacking.",
+          "href": "/display-plv/bac-a-fouille-carton"
+        },
+        {
+          "title": "PLV canadien personnalisée",
+          "image": "/assets/produits/presentoir-canadien-personnalise.jpg",
+          "imageAlt": "PLV canadien personnalisée pour épicerie",
+          "description": "Présentoir canadien — format ouvert avec étagères inclinées, lecture frontale immédiate de toutes les références. Polyvalent épicerie / cave / chocolaterie.",
+          "href": "/display-plv/plv-canadien-personnalisee"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "rayon-frais",
+      "nav_label": "Rayon frais & ILV",
+      "heading": "Rayon frais et balisage GMS food",
+      "subtitle": "Poissonnerie, fromagerie, boucherie traditionnelle, rayon traiteur : face à l'offre pléthorique en grande surface, la PLV de linéaire est un moyen efficace de mettre un produit en avant. La segmentation par stop rayon, plateau, nez de tablette ou réglette personnalisée constitue déjà un bon balisage de rayon. Ces encadrements de linéaire s'alignent sur les codes graphiques de la marque, créent de la curiosité et une visibilité accrue ; discrets mais visuellement percutants, ils valorisent les produits en rayon et incitent subtilement à l'acte d'achat — technique de merchandising particulièrement efficace pour les offres spéciales et la tête de gondole. Fronton mât pour identifier l'allée, plateau de rayonnage pour valoriser un produit dans la vitrine réfrigérée, factice XXL pour théâtraliser un lancement : la signalétique food doit rester lisible et hygiéniquement compatible.",
+      "products": [
+        {
+          "title": "PLV rayon poissonnerie",
+          "image": "/assets/produits/plv-carton-sur-mesure-poissonnerie.jpg",
+          "imageAlt": "PLV carton sur mesure pour rayon poissonnerie",
+          "tag": "Rayon frais",
+          "description": "PLV carton sur mesure pour rayon poissonnerie — résistance à l'environnement humide, codes graphiques marins, mise en avant produits du jour ou origine pêche.",
+          "href": "/plv/plv-rayon-poissonnerie-sur-mesure"
+        },
+        {
+          "title": "Plateau PLV rayonnage",
+          "image": "/assets/produits/plateau-plv-rayonnage-personnalise.jpg",
+          "imageAlt": "Plateau PLV pour rayonnage frais",
+          "description": "Plateau PLV pour valoriser un produit dans une vitrine réfrigérée — fromagerie, charcuterie traditionnelle, traiteur. Surface plane stable, calage produit possible.",
+          "href": "/plv/plateau-plv-rayonnage"
+        },
+        {
+          "title": "Fronton sur mât GMS",
+          "image": "/assets/produits/fronton-sur-mat-personnalise-carton.jpg",
+          "imageAlt": "Fronton sur mât GMS pour signalétique de rayon",
+          "tag": "Allée GMS",
+          "description": "Fronton sur mât pour identifier une allée ou un univers en GMS — visibilité grande distance, repérage produit/marque depuis l'autre bout de l'hypermarché.",
+          "href": "/plv/fronton-sur-mat-gms"
+        },
+        {
+          "title": "Pancarte en carton personnalisée",
+          "image": "/assets/produits/pancarte-en-carton-personnalisee-artiste.jpg",
+          "imageAlt": "Pancarte en carton personnalisée pour rayon",
+          "description": "Pancarte carton signalétique — annonce origine produit (label rouge, AOP, fait maison), promo du jour ou nouveauté terroir. Format adaptable à chaque rayon.",
+          "href": "/plv/pancarte-en-carton-personnalisee"
+        },
+        {
+          "title": "Factice produit en carton",
+          "image": "/assets/produits/factice-produit-en-carton-totem.jpg",
+          "imageAlt": "Factice produit en carton totem GMS",
+          "tag": "XXL",
+          "description": "Reproduction XXL du packaging produit — bouteille géante, étui surdimensionné, paquet géant. Théâtralise un lancement ou une saison forte (Pâques, rentrée, foire aux vins).",
+          "href": "/plv/factice-produit-en-carton",
+          "specs": [
+            {
+              "text": "Effet wow"
+            }
+          ]
+        },
+        {
+          "title": "Colonne FSDU en carton",
+          "image": "/assets/produits/Colonne%20FSDU%20en%20carton.jpg",
+          "imageAlt": "Colonne FSDU carton pour lancement food",
+          "description": "FSDU colonne pour lancement food en linéaire ou allée principale — empreinte au sol réduite, visibilité verticale maximale, multi-références sur une même colonne.",
+          "href": "/display-plv/colonne-fsdu-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "saisonnier-foires",
+      "nav_label": "Arches & saisonnier",
+      "heading": "Arches et théâtralisation saisonnière GMS",
+      "subtitle": "Pâques, foire aux vins, semaine du goût, rentrée, Noël, fête des mères : l'agroalimentaire vit au rythme des temps forts. C'est sur ces opérations que la théâtralisation prend tout son sens — créer un véritable espace de marque, remarqué de loin, sur les emplacements les plus stratégiques. Arche carton à l'entrée d'allée, podium à l'entrée de magasin, comptoir promotionnel : la PLV grand format crée l'événement et signale la campagne avant même que le client ait pris son chariot, pour transformer une animation en pic de ventes.",
+      "products": [
+        {
+          "title": "Arche carton GMS",
+          "image": "/assets/produits/arche-carton-grande-distribution.jpg",
+          "imageAlt": "Arche carton pour grande distribution",
+          "tag": "Best-seller",
+          "description": "Arche carton dédiée GMS — théâtralise l'entrée d'une allée ou d'une opération saisonnière. Visible depuis l'entrée du magasin, transforme une promo en événement.",
+          "href": "/plv/arche-carton-gms",
+          "specs": [
+            {
+              "text": "Effet allée signature"
+            }
+          ]
+        },
+        {
+          "title": "Arche carton boissons et liquides",
+          "image": "/assets/produits/arche-carton-rayon-boissons-et-liquides.jpg",
+          "imageAlt": "Arche carton pour rayon boissons et liquides",
+          "tag": "Foire aux vins",
+          "description": "Arche calibrée pour le rayon boissons — temps fort foire aux vins, opération bière, soda saisonnier. Marque l'entrée d'univers sur les deux à quatre semaines clés.",
+          "href": "/plv/arche-carton-boissons-et-liquides"
+        },
+        {
+          "title": "Arche bouteille en carton",
+          "image": "/assets/produits/arche-bouteille-en-carton.jpg",
+          "imageAlt": "Arche bouteille en carton pour opération vin",
+          "description": "Arche en forme de bouteille géante — détournement visuel mémorable pour une opération vin, champagne ou spiritueux signature.",
+          "href": "/plv/arche-bouteille-en-carton"
+        },
+        {
+          "title": "PLV arche palette",
+          "image": "/assets/produits/plv-arche-tour-palette.jpg",
+          "imageAlt": "PLV arche tour palette pour GMS",
+          "description": "Arche montée sur palette pour combiner théâtralisation grand format et capacité produit massif — opération promo nationale avec stockage intégré.",
+          "href": "/plv/plv-arche-palette"
+        },
+        {
+          "title": "Comptoir promotionnel",
+          "image": "/assets/produits/comptoir-promotionnel-carton.jpg",
+          "imageAlt": "Comptoir promotionnel carton pour opération magasin",
+          "description": "Comptoir promotionnel pour relayer une opération en magasin — accueil, jeu-concours, distribution d'échantillon, dégustation rapide. Modulable selon le besoin.",
+          "href": "/plv/comptoir-promotionnel"
+        },
+        {
+          "title": "Panneau de table de masse",
+          "image": "/assets/produits/panneau-de-table-de-masse-sur-mesure.jpg",
+          "imageAlt": "Panneau de table de masse en carton",
+          "description": "Panneau de table de masse — signalétique posée sur la pile produit en allée centrale. Annonce le mécanisme promo, l'origine ou le label sans bouger les références.",
+          "href": "/plv/panneau-de-table-de-masse"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Agroalimentaire : la PLV qui écoule du volume",
+      "content": "<p>L'agroalimentaire et le terroir partagent une même logique PLV : <strong>du volume produit, des opérations saisonnières fortes, des normes réglementaires précises</strong> (contact alimentaire, étiquetage origine, traçabilité). Face à une offre pléthorique en grande surface, deux leviers décident de la performance : <strong>les bons supports de communication</strong> et <strong>les emplacements stratégiques</strong> qui permettent de se démarquer de la concurrence. Du box palette en GMS au stand de dégustation en épicerie fine, en passant par le coffret bouteille premium pour caviste : la grammaire change selon le canal de distribution, mais l'objectif ultime reste le même — <strong>augmenter les ventes</strong>.</p><p>Pour y parvenir, on identifie d'abord clairement l'objectif (renforcer la notoriété, promouvoir un nouveau produit, soutenir une opération saisonnière), on sélectionne les visuels les plus pertinents selon le public ciblé, puis on détermine l'emplacement qui crée une expérience visuelle attrayante et impactante au point de vente. Les enjeux merchandising du secteur :</p><ul><li><strong>GMS et hypermarchés</strong> — pour créer un véritable espace de marque et être remarqué de loin, on opte pour la PLV carton (box palette habillé, podium, cube, totem) : opérations promo, FSDU pour lancement produit, tête de gondole pour le saisonnier (Pâques, été, Noël, foires aux vins). Forte capacité produit, mise en place rapide.</li><li><strong>Caviste et magasin spécialisé vins</strong> — présentoir bouteilles dédié, coffret 1 ou 2 bouteilles, totem cave, décor saisonnier qui théâtralise la cuvée.</li><li><strong>Épicerie fine et marque terroir</strong> — stand de dégustation pour animation magasin (faire goûter, c'est faire vendre), présentoir comptoir compact, coffret cadeau gourmet.</li><li><strong>Marque B-to-B alimentaire</strong> — packaging primaire (cartonnette, étui) respectant les normes de contact alimentaire et les exigences distributeurs, et solutions de balisage de linéaire (stop rayon, plateau, réglette personnalisée) qui mettent subtilement en valeur les produits en rayon.</li></ul><p>Nous travaillons avec des marques alimentaires nationales, des maisons de vin et spiritueux, des coopératives de terroir et des chaînes d'épicerie fine.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV agroalimentaire ou terroir ?",
+      "body": "Type de produit (vin, gourmet, épicerie), canal de distribution (GMS, caviste, épicerie fine), volume et opération — on identifie l'objectif, on choisit les bons supports et on détermine les emplacements stratégiques pour vous démarquer de la concurrence. Une étude sur mesure calée sur votre rythme commercial, avec un seul cap : augmenter vos ventes.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

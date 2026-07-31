@@ -1,0 +1,112 @@
+{
+  "title": "Nappe publicitaire personnalisée",
+  "seoTitle": "Nappe Publicitaire Personnalisée pour salon, foires ou expo",
+  "seoDescription": "Kontfeel crée sur mesure des nappes publicitaires avec photo ou logo en qualité HD. Pour salons, foires ou expos. ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/impression/nappe-personnalisee",
+  "parentLabel": "Nappes personnalisées",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>La nappe publicitaire personnalisée est un support marketing efficace pour les entreprises et les organisations qui souhaitent<strong> promouvoir leur marque </strong>ou leur message lors d'événements tels que des salons professionnels, des foires ou des expositions. </p><ul><li>Matière ignifugée semi-brillante 200 g/m2</li><li>Dimensions 160 x 200 cm (Largeur x Longueur)</li><li>Impression numérique</li><li>Finition : double ourlet</li></ul><p>L'impression à la demande de ce type de PLV permet d'afficher le logo, le slogan ou les couleurs de l'entreprise de manière claire et professionnelle sur un <strong>support résistant</strong> au lavage en machine. Pour une signalétique cohérente sur votre stand, complétez ce textile par une <a href=\"/impression/nappe-personnalisee-avec-logo\">nappe sérigraphiée à votre image</a> et un <a href=\"/stand-expo/roll-up-publicitaire\">visuel vertical enroulable</a> placé à l'entrée.</p>",
+  "image": "/assets/produits/nappe-publicitaire-blanc-avec-impression-logo-personnalise.png",
+  "imageAlt": "Nappe publicitaire personnalisée",
+  "gallery": [
+    "/assets/produits/nappe-publicitaire-personnalisee-avec-impression-logo.png"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques de la nappe publicitaire personnalisée",
+      "subtitle": "Les spécifications de ce support pour stand et salon.",
+      "columns": [
+        {
+          "label": "Nappe publicitaire personnalisée"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Ignifugée semi-brillante 200 g/m²"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "160 x 200 cm (largeur x longueur)"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Double ourlet"
+            }
+          ]
+        },
+        {
+          "criterion": "Entretien",
+          "cells": [
+            {
+              "value": "Résistant au lavage en machine"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Salons professionnels, foires, expositions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la nappe publicitaire personnalisée",
+      "items": [
+        {
+          "question": "Quelles sont les dimensions de la nappe publicitaire ?",
+          "answer": "La nappe est proposée au format 160 x 200 cm (largeur x longueur), adapté à l'habillage des tables de stand sur salons, foires et expositions."
+        },
+        {
+          "question": "Quel est le tissu utilisé ?",
+          "answer": "La nappe est réalisée dans une matière ignifugée semi-brillante de 200 g/m², un support résistant sur lequel votre logo, votre slogan ou vos couleurs sont imprimés en numérique avec une finition double ourlet."
+        },
+        {
+          "question": "La nappe est-elle lavable ?",
+          "answer": "Oui. Le support résiste au lavage en machine, ce qui permet de conserver un rendu net et professionnel."
+        },
+        {
+          "question": "Peut-on personnaliser la nappe à l'image de l'entreprise ?",
+          "answer": "Oui. L'impression à la demande permet d'afficher le logo, le slogan ou les couleurs de l'entreprise de manière claire et professionnelle. Kontfeel conçoit chaque support sur mesure, avec un interlocuteur unique et un devis sous 24 à 48h."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Mila GROUPE EMILE",
+          "quote": "Impressions au top pour un stand de salon : impeccable ! Hyper réactifs, service rapide et efficace. Un grand merci à Julie pour ses précieux conseils et sa bonne humeur 😊 Je recommande vivement !"
+        }
+      ]
+    }
+  ]
+}

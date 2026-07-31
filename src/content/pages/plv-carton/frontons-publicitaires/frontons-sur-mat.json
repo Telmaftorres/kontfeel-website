@@ -1,0 +1,125 @@
+{
+  "seoTitle": "Fronton sur mat en carton pour GMS",
+  "seoDescription": "Découvrez le fronton sur mat en carton, un outil efficace pour attirer l'attention en point de vente. Léger et simple à monter, cette PLV est idéale pour vos besoins promotionnels.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Frontons sur mât",
+      "subheading": "Le panneau surélevé sur mât carton qui signale vos temps forts de loin",
+      "intro": "Le fronton sur mât hisse votre message **en hauteur** pour capter l'attention lors d'un temps fort en point de vente. Composé d'un mât et d'un **fronton découpé à la forme**, il reste léger et **facile à monter**. Fabriqué en carton micro-cannelure imprimé en HD, pied compris, il est **entièrement recyclable**.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/fronton-sur-mat-carton.jpg",
+      "imageAlt": "Frontons sur mât",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/fronton-sur-mat-en-carton-decoupe.jpg",
+        "/assets/produits/fronton-sur-mat-en-carton-pour-gms.jpg",
+        "/assets/produits/fronton-sur-mat-en-carton-avec-decoupe.jpg",
+        "/assets/produits/fronton-sur-mat-plv-carton.jpg",
+        "/assets/produits/fronton-sur-mat-en-carton.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Frontons sur mât",
+      "products": [
+        {
+          "title": "Fronton",
+          "image": "/assets/produits/plv-fronton-sur-mesure.jpg",
+          "imageAlt": "Fronton",
+          "description": "Découvrez nos PLV frontons de linéaire personnalisées. Positionnées en hauteur, elles segmentent l'offre et attirent l'attention avec des impressions de qualité.",
+          "href": "/plv/fronton"
+        },
+        {
+          "title": "Fronton carton",
+          "image": "/assets/produits/fronton-carton-plv-ilot.jpg",
+          "imageAlt": "Fronton carton",
+          "description": "Le fronton en carton est une PLV magasin qui assure visibilité optimale de vos opérations en GMS. Le fronton en carton est une PLV légère et stable ",
+          "href": "/plv/fronton-carton"
+        },
+        {
+          "title": "Fronton publicitaire en carton",
+          "image": "/assets/produits/fronton-publicitaire-carton.jpg",
+          "imageAlt": "Fronton publicitaire en carton",
+          "description": "Découvrez le fronton publicitaire en carton, un outil léger et efficace pour maximiser la visibilité de vos produits en magasin. Installation facile et durable.",
+          "href": "/plv/fronton-publicitaire-en-carton"
+        },
+        {
+          "title": "Carrousel sur mât carton",
+          "image": "/assets/produits/carrousel-sur-mat-en-carton.jpg",
+          "imageAlt": "Carrousel sur mât carton",
+          "description": "Attirez l’attention en point de vente avec un carrousel sur mât carton personnalisé. PLV recyclable idéale pour théâtraliser vos palettes en allée centrale.",
+          "href": "/plv/carrousel-sur-mat-carton"
+        },
+        {
+          "title": "Fronton sur mât avec découpe",
+          "image": "/assets/produits/fronton-sur-mat-avec-decoupe-en-magasin.jpg",
+          "imageAlt": "Fronton sur mât avec découpe",
+          "description": "Découvrez le fronton sur mât avec découpe, un support de communication visuel pour attirer l'attention en point de vente. Personnalisez-le pour mettre en valeur votre produit ou service.",
+          "href": "/plv/fronton-sur-mat-avec-decoupe"
+        },
+        {
+          "title": "Fronton sur mât GMS",
+          "image": "/assets/produits/fronton-sur-mat-personnalise-carton.jpg",
+          "imageAlt": "Fronton sur mât GMS",
+          "description": "Augmenter la visibilité de votre opération magasin en installant un fronton sur mât au cœur de votre box palette. Idéal pour Grande et moyenne surface.",
+          "href": "/plv/fronton-sur-mat-gms"
+        },
+        {
+          "title": "PLV sur mât",
+          "image": "/assets/produits/PLV%20sur%20mat%20en%20carton.jpg",
+          "imageAlt": "PLV sur mât",
+          "description": "Kontfeel assure la Fabrication sur mesure de PLV sur mât pour optimiser la visibilité de l'offre en magasin lors de temps fort promotionnel.",
+          "href": "/plv/plv-sur-mat"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/fronton-sur-mat-carton.jpg\"></a><a href=\"/assets/produits/fronton-sur-mat-carton.jpg\"></a><a href=\"/assets/produits/fronton-sur-mat-en-carton-decoupe.jpg\"></a><a href=\"/assets/produits/fronton-sur-mat-en-carton-pour-gms.jpg\"></a><a href=\"/assets/produits/fronton-sur-mat-en-carton-avec-decoupe.jpg\"></a><a href=\"/assets/produits/fronton-sur-mat-plv-carton.jpg\"></a><a href=\"/assets/produits/fronton-sur-mat-en-carton.jpg\"></a><p>Fronton sur mât en carton</p><p>Le fronton sur mât en carton est un outil conçu pour capter l’attention du consommateur lors de temps fort en point de vente. Cette PLV est composé d’un mât en carton et d’un <strong>fronton en carton découpé à la forme</strong>. Le fronton sur mat en carton est une PLV légère et facile à monter.</p><ul><li>Matière carton micro cannelure</li><li>Dimensions sur demande</li><li>Impression numérique HD</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : Le pied du fronton sur mât est réalisé en carton pour permettre à cette PLV d’être entièrement recyclable en fin de vie. Vous pouvez personnaliser la couleur de vos mats selon votre identité visuelle. </p><p>Retrouvez l’ensemble de nos solutions de <a href=\"/plv-carton\">PLV carton</a> pour mettre en valeur vos produits.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet frontons sur mât ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "seoTitle": "Box barquettes empilables | KONTFEEL",
+  "seoDescription": "Box barquettes empilables sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Box barquettes empilables",
+      "subheading": "Les barquettes amovibles qui multiplient vos facings hors linéaire",
+      "intro": "Le box barquettes empilables présente un **grand nombre de produits hors linéaire** grâce à ses niveaux et ses **barquettes amovibles**. Cette structure multiplie les facings et segmente l'offre tout en animant le rayon. Livré à plat, il s'assemble en quelques minutes et se décline en plusieurs configurations.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/box-barquette-1170x780-kontfeel_1.jpg",
+      "imageAlt": "Box présentoir de sol en carton avec barquettes empilables Kontfeel pour la mise en avant de produits en magasin"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Box barquettes empilables",
+      "products": [
+        {
+          "title": "PLV display de sol",
+          "image": "/assets/produits/plv-display-de-sol-magasin.jpg",
+          "imageAlt": "PLV display de sol",
+          "description": "Découvrez nos PLV de sol en carton pour des promotions en magasin. Robustes et faciles à assembler, ces displays sont parfaits pour mettre en avant vos produits et attirer l'attention des consommateurs.",
+          "href": "/display-plv/plv-display-de-sol"
+        },
+        {
+          "title": "Présentoir sur socle",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20sur%20socle%20en%20carton.jpg",
+          "imageAlt": "Présentoir sur socle",
+          "description": "Kontfeel fabrique sur mesure  des PLV et présentoirs sur socle en carton pour tout type d'espace magasin. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-sur-socle"
+        },
+        {
+          "title": "Box barquettes",
+          "image": "/assets/produits/box-barquette-1170x780-kontfeel_1.jpg",
+          "imageAlt": "Box barquettes",
+          "description": "Découvrez nos box barquettes, une PLV en carton avec plusieurs facings, idéale pour optimiser l'espace de votre magasin et attirer l'attention des clients.",
+          "href": "/display-plv/box-barquettes"
+        },
+        {
+          "title": "Box carton avec barquettes",
+          "image": "/assets/produits/box-avec-barquettes.jpg",
+          "imageAlt": "Box carton avec barquettes",
+          "description": "Découvrez notre box carton avec barquettes, l’outil de présentation idéal pour mettre en valeur vos produits. Avec son design élégant et ses compartiments pratiques, il attire l’œil des clients et stimule les achats. Organisez et segmentez votre offre de ",
+          "href": "/display-plv/box-carton-avec-barquettes"
+        },
+        {
+          "title": "Présentoir de sol bacs empilables",
+          "image": "/assets/produits/presentoir-de-sol-bacs-empilables.jpg",
+          "imageAlt": "Présentoir de sol bacs empilables",
+          "description": "Découvrez le présentoir de sol bacs empilables pour mettre en avant vos produits en magasin. Composé de 5 bacs gerbables, nous concevons sur demande vos caisses empilables selon vos besoins.",
+          "href": "/display-plv/presentoir-de-sol-bacs-empilables"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La gamme <strong>box barquettes empilables</strong> réunit des PLV de sol en carton conçues pour présenter un grand nombre de produits hors du linéaire. Composés d'une ceinture, de niveaux de présentation et de barquettes ou de bacs amovibles, ces displays multiplient les facings et segmentent l'offre tout en animant le point de vente. Livrés à plat, ils s'assemblent en quelques minutes.</p><p>La gamme couvre plusieurs configurations selon vos besoins d'implantation :</p><ul><li><strong>PLV display de sol</strong> robuste, adaptée aux produits lourds et aux temps forts promotionnels ;</li><li><strong>Présentoir sur socle</strong> modulable, du comptoir au sol avec podium en option ;</li><li><strong>Box barquettes</strong> et <strong>box carton avec barquettes</strong>, à compartiments individuels pour organiser l'assortiment ;</li><li><strong>Présentoir de sol à bacs empilables</strong>, modulable grâce à ses caisses gerbables et amovibles.</li></ul><p>Réalisés en carton recyclable et personnalisables à vos couleurs, ces présentoirs offrent une large surface de communication, notamment via un fronton imprimé. Chaque modèle se conçoit sur mesure selon vos produits et vos contraintes d'implantation en magasin.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparer les configurations de box barquettes",
+      "subtitle": "Repères pour choisir la configuration adaptée à vos produits et à votre implantation. Chaque modèle est conçu sur mesure ; les caractéristiques ci-dessous reprennent les options décrites dans la gamme.",
+      "columns": [
+        {
+          "label": "Box carton avec barquettes"
+        },
+        {
+          "label": "Display barquettes pour produits lourds"
+        },
+        {
+          "label": "Présentoir sur socle"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Ceinture carton + barquettes individuelles"
+            },
+            {
+              "value": "Niveaux de présentation + barquettes, chapeau modulable en toit de cabane"
+            },
+            {
+              "value": "Socle modulable, option podium au sol"
+            }
+          ]
+        },
+        {
+          "criterion": "Charge supportée",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Jusqu'à 30 kg par étagère, produits lourds et bouteilles en verre"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Carton micro-cannelure, éco-conçu recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Personnalisable à vos couleurs, fronton imprimé"
+            },
+            {
+              "value": "Personnalisable à vos couleurs, fronton imprimé"
+            },
+            {
+              "value": "Impression quadri offset"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Pharmacie, parapharmacie : organiser l'assortiment par compartiments"
+            },
+            {
+              "value": "Produits lourds, bouteilles, temps forts promotionnels"
+            },
+            {
+              "value": "Présentation du comptoir au sol, podium en option"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison / montage",
+          "cells": [
+            {
+              "value": "Livré à plat, assemblage en quelques minutes"
+            },
+            {
+              "value": "Livré à plat, assemblage en quelques minutes"
+            },
+            {
+              "value": "Livré à plat, assemblage en quelques minutes"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box barquettes empilables",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un box barquettes ?",
+          "answer": "Il s'agit d'une PLV de sol en carton à plusieurs niveaux, conçue pour présenter efficacement vos produits hors du linéaire. Une ceinture et des barquettes (ou bacs amovibles) s'assemblent pour multiplier les facings, tandis que sa conception ouverte invite le client à manipuler les produits."
+        },
+        {
+          "question": "Comment monter un box barquettes ?",
+          "answer": "Le présentoir est livré à plat et s'assemble en quelques minutes. La ceinture et les barquettes s'emboîtent sans outil ; une notice accompagne la livraison pour faciliter l'installation en magasin."
+        },
+        {
+          "question": "Peut-on personnaliser un box barquettes ?",
+          "answer": "Oui. Chaque modèle se conçoit sur mesure selon vos produits et vos contraintes d'implantation. Le carton se personnalise à vos couleurs et offre une large surface de communication, notamment via un fronton imprimé reprenant votre identité de marque."
+        },
+        {
+          "question": "Quels produits peut-on y présenter ?",
+          "answer": "La gamme couvre plusieurs configurations selon l'assortiment : barquettes à compartiments individuels pour segmenter l'offre (adaptées notamment à la pharmacie et la parapharmacie), ou displays renforcés acceptant jusqu'à 30 kg par étagère pour des produits lourds et des bouteilles en verre."
+        },
+        {
+          "question": "Pourquoi choisir le carton pour ce type de présentoir ?",
+          "answer": "Le carton est recyclable et se plie à plat, ce qui réduit le volume de transport et les émissions associées. Chez Kontfeel, il est issu de forêts gérées durablement (certifications FSC et PEFC) et imprimé à l'encre végétale dans un atelier certifié Imprim'Vert, dans une logique de PLV éco-conçue et de fabrication française."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet box barquettes empilables ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

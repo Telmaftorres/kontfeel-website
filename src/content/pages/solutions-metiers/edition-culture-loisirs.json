@@ -1,0 +1,350 @@
+{
+  "seoTitle": "PLV Édition, Culture & Loisirs — Librairie, presse, jouet, jeu | KONTFEEL",
+  "seoDescription": "Présentoirs édition pour librairies, points presse, jouet et jeu. Multi-niveaux, prise en main facile, stop-piles et box canadiens. Fabrication française.",
+  "siloSlug": "solutions-metiers",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Édition, Culture & Loisirs",
+      "subheading": "Les displays multi-références pensés pour la culture et les loisirs",
+      "intro": "Présentoirs multi-niveaux, stop-piles, box canadiens et displays pour la **librairie, le point presse, le jouet et le jeu**. Une ergonomie de prise en main, une forte capacité multi-références et les **codes couleur vifs** propres aux univers culture et loisirs. De quoi rendre chaque référence accessible et désirable.",
+      "image": "/assets/produits/Presentoir-Edition-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Présentoir édition pour librairie et culture",
+      "badges": [
+        {
+          "text": "Multi-références",
+          "green": false
+        },
+        {
+          "text": "Prise en main facile",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#librairie",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "librairie",
+      "nav_label": "Librairie",
+      "heading": "Librairie et libraire indépendant",
+      "subtitle": "En librairie, le geste central est la prise en main : feuilleter, lire la 4ᵉ de couverture, comparer. Les présentoirs doivent dépiler facilement sans déstabiliser la mise en place, faciliter la lecture des piles à plat et soutenir les tables de prescription du libraire. Codes graphiques cohérents avec l'univers de la collection.",
+      "products": [
+        {
+          "title": "Présentoir comptoir livres",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20comptoir%20livres.jpg",
+          "imageAlt": "Présentoir comptoir livres en librairie",
+          "tag": "Best-seller",
+          "description": "PLV comptoir dédiée librairie — pour la mise en avant d'une nouveauté ou d'un titre prescrit par le libraire à proximité de la caisse, geste impulsif maîtrisé.",
+          "href": "/display-plv/presentoir-comptoir-livres",
+          "specs": [
+            {
+              "text": "Zone caisse"
+            },
+            {
+              "text": "Prise en main facile"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir livre carton",
+          "image": "/assets/produits/presentoir-livre-carton-sur-mesurejpg.jpg",
+          "imageAlt": "Présentoir livre carton sur mesure pour librairie",
+          "description": "Présentoir carton sur mesure aux dimensions exactes du livre — calage parfait pour piles homogènes en librairie ou tête de gondole supermarché culturel.",
+          "href": "/display-plv/presentoir-livre-carton"
+        },
+        {
+          "title": "Stop-pile de comptoir",
+          "image": "/assets/produits/Stop%20pile%20de%20comptoir%20en%20librairie.jpg",
+          "imageAlt": "Stop pile de comptoir en librairie",
+          "tag": "Comptoir",
+          "description": "Stop-pile dédié comptoir librairie — maintient la pile en place, signale le titre et le bénéfice de lecture. Indispensable pour les opérations rentrée littéraire.",
+          "href": "/plv/stop-pile-de-comptoir"
+        },
+        {
+          "title": "PLV de table édition (manga)",
+          "image": "/assets/produits/PLV%20de%20table%20%C3%A9dition%20de%20mangas.jpg",
+          "imageAlt": "PLV de table édition pour mangas en librairie",
+          "tag": "Manga",
+          "description": "PLV de table dédiée manga — segment en très forte croissance qui demande sa propre signalétique (codes asiatiques, identité série, séries longues à présenter).",
+          "href": "/plv/plv-de-table-edition",
+          "specs": [
+            {
+              "text": "Segment manga"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir catalogue avec pupitre",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20catalogue%20avec%20pupitre%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir catalogue avec pupitre carton sur mesure",
+          "description": "Pupitre carton pour exposer un beau livre ou catalogue à consulter sur place — librairies d'art, boutiques de musée, salons du livre.",
+          "href": "/display-plv/presentoir-catalogue-avec-pupitre-carton"
+        },
+        {
+          "title": "Présentoir à escalier carton",
+          "image": "/assets/produits/PLV%20escalier%20carton.jpg",
+          "imageAlt": "Présentoir à escalier carton pour livres",
+          "description": "Présentoir escalier carton pour piles de livres multi-titres — visibilité graduée, lecture immédiate des 4ᵉ de couverture, rotation rapide des références.",
+          "href": "/display-plv/presentoir-a-escalier-carton"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "edition-fsdu",
+      "nav_label": "Box & FSDU édition",
+      "heading": "Box canadiens et FSDU édition mass-market",
+      "subtitle": "Pour la grande distribution culturelle (Fnac, Cultura, Espaces Culturels Leclerc), pour les relais presse, gares et aéroports : box canadien, FSDU colonne, escalier édition à grande capacité. Les volumes sont massifs, le réassort doit être simple, l'identité du titre ou de la collection doit primer à 5 m de distance.",
+      "products": [
+        {
+          "title": "Box de sol canadien",
+          "image": "/assets/produits/box-de-sol-canadien-en-carton-pour-livres.jpg",
+          "imageAlt": "Box de sol canadien en carton pour livres",
+          "tag": "Best-seller",
+          "description": "Box canadien : le format historique de l'édition mass-market. Capacité forte, accès frontal, identification titre immédiate. Utilisé pour rentrée littéraire et best-sellers.",
+          "href": "/display-plv/box-de-sol-canadien",
+          "specs": [
+            {
+              "text": "Capacité massive"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir canadien carton",
+          "image": "/assets/produits/presentoir-canadien-carton-sur-mesure.jpg",
+          "imageAlt": "Présentoir canadien carton sur mesure pour édition",
+          "description": "Présentoir canadien sur mesure aux dimensions du titre — calage du livre au cordeau, multi-piles, 4ᵉ de couverture lisible.",
+          "href": "/display-plv/presentoir-canadien-carton"
+        },
+        {
+          "title": "PLV canadien personnalisée",
+          "image": "/assets/produits/presentoir-canadien-personnalise.jpg",
+          "imageAlt": "PLV canadien personnalisée pour livres",
+          "description": "PLV canadien entièrement personnalisé à l'identité de la collection — fronton porte-marque, design 360° des flancs, expérience signature en magasin culturel.",
+          "href": "/display-plv/plv-canadien-personnalisee"
+        },
+        {
+          "title": "Box escalier édition",
+          "image": "/assets/produits/Box%20%C3%A0%20escalier%20%C3%A9dition.jpg",
+          "imageAlt": "Box escalier édition pour libraire",
+          "description": "Box escalier édition — graduation des niveaux pour exposer plusieurs titres d'une même collection ou série. Particulièrement adapté aux poches et formats compacts.",
+          "href": "/display-plv/box-escalier-edition"
+        },
+        {
+          "title": "PLV colonne édition",
+          "image": "/assets/produits/PLV%20colonne%20%C3%A9dition.jpg",
+          "imageAlt": "PLV colonne édition pour librairie",
+          "tag": "Colonne",
+          "description": "FSDU colonne édition — empreinte au sol réduite, visibilité verticale maximale en tête de gondole librairie ou en allée centrale culture.",
+          "href": "/display-plv/plv-colonne-edition"
+        },
+        {
+          "title": "Boîte présentoir édition",
+          "image": "/assets/produits/Boite%20pr%C3%A9sentoir%20%C3%A9dition-sur-mesure.jpg",
+          "imageAlt": "Boîte présentoir édition sur mesure",
+          "description": "Boîte présentoir tout-en-un livrée à plat — montage rapide en magasin, grande surface de communication, idéal pour les opérations sortie de poche ou retours auteur.",
+          "href": "/display-plv/boite-presentoir-edition"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "presse-flyer",
+      "nav_label": "Presse & flyer",
+      "heading": "Presse, flyer et dépliant",
+      "subtitle": "Magasines en relais presse, flyers en boutique culturelle, dépliants en office du tourisme, programmes en théâtre ou musée, cartes de visite en concept-store : la distribution de l'imprimé en libre-service demande des porte-documents adaptés au format, faciles à recharger, lisibles d'un coup d'œil.",
+      "products": [
+        {
+          "title": "Porte-leaflets",
+          "image": "/assets/produits/Porte-Leaflet-Carton-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Porte leaflets carton pour comptoir",
+          "tag": "Best-seller",
+          "description": "Porte-leaflets carton compact — distribution de dépliants au comptoir, en réception ou en hall d'accueil culturel. Format A5 et A6 standard.",
+          "href": "/plv/porte-leaflets",
+          "specs": [
+            {
+              "text": "A5 / A6"
+            }
+          ]
+        },
+        {
+          "title": "Porte-leaflets twist & lock",
+          "image": "/assets/produits/Porte%20brochures%20twist%20and%20lock.jpg",
+          "imageAlt": "Porte brochures twist and lock carton",
+          "tag": "Auto-déployant",
+          "description": "Système twist & lock pour porte-brochures auto-déployant — livré à plat, monté en quelques secondes, robuste sur la durée d'une campagne salon ou foire.",
+          "href": "/plv/porte-leaflets-twist-and-lock"
+        },
+        {
+          "title": "Porte flyers en carton",
+          "image": "/assets/produits/Porte%20flyers%20en%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Porte flyers en carton sur mesure",
+          "description": "Porte-flyers carton sur mesure — adaptable aux formats spécifiques d'une saison culturelle, d'un festival ou d'une programmation théâtrale.",
+          "href": "/plv/porte-flyers-en-carton"
+        },
+        {
+          "title": "Porte flyers en escalier",
+          "image": "/assets/produits/porte-flyer-en-escalier.jpg",
+          "imageAlt": "Porte flyers en escalier carton",
+          "description": "Porte-flyers à étages — propose plusieurs imprimés simultanément (saison, événement à venir, abonnement), idéal en hall de musée ou salle de spectacle.",
+          "href": "/plv/porte-flyers-en-escalier"
+        },
+        {
+          "title": "Présentoir flyers A5 en carton",
+          "image": "/assets/produits/presentoir-flyers-a5-en-carton-ecologique.jpg",
+          "imageAlt": "Présentoir flyers A5 carton écologique",
+          "description": "Présentoir A5 carton écologique — format de référence des flyers événementiels et programmes culturels, prise en main facile, recyclable en fin de campagne.",
+          "href": "/plv/presentoir-flyers-a5-en-carton"
+        },
+        {
+          "title": "Présentoir flyers et cartes de visite",
+          "image": "/assets/produits/presentoir-bac-a5-et-bac-cartes-de-visite.jpg",
+          "imageAlt": "Présentoir flyers et cartes de visite",
+          "description": "Présentoir bi-format : A5 + cartes de visite — utile en concept-store, librairie, boutique de musée pour combiner programmation et contact des artistes/auteurs.",
+          "href": "/plv/presentoir-flyers-et-cartes-de-visite"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "jouet-jeu",
+      "nav_label": "Jouet & jeu",
+      "heading": "Jouet, jeu de société et loisirs créatifs",
+      "subtitle": "Le jouet et le jeu vivent au rythme des temps forts (rentrée, Noël, anniversaire) avec une exigence merchandising spécifique : multi-cases pour exposer une gamme complète, broches pour les petits accessoires emballés, codes couleur vifs et ludiques. La PLV doit signaler la cible (âge, univers) sans détour.",
+      "products": [
+        {
+          "title": "PLV loisirs créatifs",
+          "image": "/assets/produits/plv-pour-loisirs-creatifs.jpg",
+          "imageAlt": "PLV pour loisirs créatifs et fournitures",
+          "tag": "Loisirs créatifs",
+          "description": "Présentoir dédié aux loisirs créatifs et fournitures DIY — multi-références kits enfant, accessoires créatifs, fournitures scolaires en magasin spécialisé.",
+          "href": "/plv/plv-loisirs-creatifs"
+        },
+        {
+          "title": "Box carton 4 étages",
+          "image": "/assets/produits/Box%20carton-4-etages-sur-mesure.jpg",
+          "imageAlt": "Box carton 4 étages pour gamme jouet",
+          "tag": "Multi-références",
+          "description": "Box de sol 4 étages — densifie une gamme jouet ou jeu de société sur une empreinte au sol unique. Multi-références accessibles simultanément à hauteur enfant.",
+          "href": "/display-plv/box-carton-4-etages"
+        },
+        {
+          "title": "Box distributeur à broches",
+          "image": "/assets/produits/box-distributeur-a-broche.jpg",
+          "imageAlt": "Box distributeur à broches pour petits jouets",
+          "tag": "Broches",
+          "description": "Distributeur à broches pour blisters et petits jouets emballés — format classique du jouet d'impulsion à proximité de la caisse ou en bout de rayon.",
+          "href": "/display-plv/box-distributeur-a-broches"
+        },
+        {
+          "title": "Présentoir comptoir anniversaire",
+          "image": "/assets/produits/presentoir-comptoir-anniversaire_1.jpg",
+          "imageAlt": "Présentoir comptoir anniversaire jouet",
+          "tag": "Cadeau enfant",
+          "description": "Présentoir comptoir dédié univers anniversaire / cadeau enfant — kits, accessoires de fête, jouets d'impulsion en caisse de magasin jouet ou GMS culturelle.",
+          "href": "/display-plv/presentoir-comptoir-anniversaire"
+        },
+        {
+          "title": "Présentoir édition",
+          "image": "/assets/produits/Presentoir-Edition-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir édition multi-niveaux pour jeu et jouet",
+          "description": "Présentoir multi-niveaux polyvalent — fonctionne aussi bien pour une gamme de jeux de société, livres d'activités ou collections d'objets culturels.",
+          "href": "/display-plv/presentoir-edition"
+        },
+        {
+          "title": "Box comptoir en carton",
+          "image": "/assets/produits/box%20plv%20comptoir%20en%20carton.jpg",
+          "imageAlt": "Box comptoir en carton pour édition et jouet",
+          "description": "Box comptoir carton — format compact pour les opérations d'impulsion en caisse (mini-jeux, cartes à collectionner, mini-éditions, accessoires).",
+          "href": "/display-plv/box-comptoir-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "evenement-culture",
+      "nav_label": "Théâtralisation",
+      "heading": "Lancement et théâtralisation culture",
+      "subtitle": "Sortie d'un blockbuster cinéma en boutique culturelle, lancement d'un best-seller, événement musée, opération jeu-concours marque, expérience pop-up culturelle : la PLV grand format crée l'événement. Silhouettes carton à l'image de l'égérie, urnes pour la collecte, arches pour théâtraliser l'allée, mobiles suspendus pour habiller l'espace.",
+      "products": [
+        {
+          "title": "Silhouette taille humaine",
+          "image": "/assets/produits/silhouette-taille-humaine_1.jpg",
+          "imageAlt": "Silhouette taille humaine carton pour cinéma et édition",
+          "tag": "Cinéma",
+          "description": "Silhouette grandeur nature en carton — incontournable des opérations cinéma, sortie de blockbuster, lancement d'égérie ou héros de saga édition.",
+          "href": "/plv/silhouette-taille-humaine",
+          "specs": [
+            {
+              "text": "Grandeur nature"
+            }
+          ]
+        },
+        {
+          "title": "Silhouette pop-up",
+          "image": "/assets/produits/silhouette-pop-up-en-carton.jpg",
+          "imageAlt": "Silhouette pop-up en carton",
+          "tag": "Pop-up",
+          "description": "Silhouette pop-up dépliante — système auto-déployant pour campagnes nomades et roll-out multi-points-de-vente avec une logistique simplifiée.",
+          "href": "/plv/silhouette-pop-up"
+        },
+        {
+          "title": "Silhouette personnalisée carton",
+          "image": "/assets/produits/silhouette-en-carton-personnaliee-vitrine.jpg",
+          "imageAlt": "Silhouette en carton personnalisée vitrine",
+          "description": "Silhouette découpée sur mesure — adaptée à n'importe quel personnage, mascotte ou icône d'univers culturel. Présence en vitrine, hall ou allée.",
+          "href": "/plv/silhouette-en-carton-personnalisee"
+        },
+        {
+          "title": "Urne jeu-concours",
+          "image": "/assets/produits/urne-pour-operation-marketing.jpg",
+          "imageAlt": "Urne jeu-concours personnalisée carton",
+          "tag": "Jeu-concours",
+          "description": "Urne carton personnalisée pour jeu-concours marque, tirage au sort événement ou collecte d'avis. Encart porte-bulletin, identité graphique intégrée.",
+          "href": "/plv/urne-jeu-concours-personnalisee"
+        },
+        {
+          "title": "Arche carton jeu-concours",
+          "image": "/assets/produits/arche-carton-jeux-concours.jpg",
+          "imageAlt": "Arche carton jeu-concours événement",
+          "description": "Arche carton calibrée pour les opérations jeu-concours en magasin ou salon — théâtralise le point de participation, visible depuis l'entrée.",
+          "href": "/plv/arche-carton-jeu-concours"
+        },
+        {
+          "title": "Mobile carton suspendu",
+          "image": "/assets/produits/mobile-carton-personnalise.jpg",
+          "imageAlt": "Mobile carton suspendu pour magasin culturel",
+          "description": "Mobile carton suspendu — habille le volume haut de la boutique culturelle (librairie, magasin jouet, boutique de musée). Indique campagne ou univers saisonnier.",
+          "href": "/plv/mobile-carton-suspendu"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Édition : la PLV au service de la prise en main",
+      "content": "<p>L'édition, la librairie et les loisirs créatifs partagent une logique PLV singulière : <strong>le produit doit être pris en main pour être vendu</strong> — un livre se feuillette, un jouet se manipule, un jeu se découvre. La PLV doit donc être <strong>multi-niveaux</strong> (pour présenter plusieurs références), <strong>facile à dépiler</strong> sans déstabiliser la pile, <strong>esthétique</strong> pour s'intégrer dans un univers culturel ou ludique.</p><p>Les enjeux merchandising du secteur :</p><ul><li><strong>Librairie et points presse</strong> — présentoir escalier pour nouveautés, stop-pile en bout de gondole, box canadien pour collection complète, totem de tête de rayon pour rentrée littéraire.</li><li><strong>Lancement d'édition ou opération promo</strong> — display de sol haut de gamme pour un titre best-seller, tête de gondole carton imprimée à l'image du livre ou de la collection.</li><li><strong>Jouet et jeu de société</strong> — présentoir multi-cases pour gamme complète, box palette à compartiments pour saisonnier (Noël, rentrée), totem ludique.</li><li><strong>Loisirs créatifs et fournitures scolaires</strong> — présentoir comptoir multi-références, distributeur à broches pour petits accessoires.</li></ul><p>Nous accompagnons des éditeurs nationaux, des chaînes de librairies, des marques de jouet et des points presse sur leurs opérations toute l'année.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV édition, culture ou loisirs ?",
+      "body": "Type de produit (livre, jeu, jouet), réseau ciblé (librairie indépendante, chaîne, GMS culturelle), opération saisonnière — on cale la solution sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

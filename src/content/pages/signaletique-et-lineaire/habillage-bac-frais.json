@@ -1,0 +1,155 @@
+{
+  "seoTitle": "Habillage de bacs frais sur mesure en carton ondulé personnalisé | KONTFEEL",
+  "seoDescription": "Découvrez nos rouleaux d'habillages bacs frais en carton ondulé pour mettre en valeur votre espace de marque et harmoniser votre identité visuelle. Disponibles en différentes hauteurs et finitions.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Habillage bacs frais",
+      "subheading": "Rouleau d'habillage en carton ondulé qui se place autour d'un bac réfrigéré, d'un frigo au rayon frais ou surgelés — pour théâtraliser l'offre, dissimuler le pourtour du bac et harmoniser votre espace de marque.",
+      "image": "/assets/produits/habillage-bacs-frais-en-rouleau.jpg",
+      "imageAlt": "Habillage bacs frais en rouleau",
+      "gallery": [
+        "/assets/produits/habillage-bacs-frais-en-rouleau.jpg",
+        "/assets/produits/habillage-bac-frais-avec-impression.jpg",
+        "/assets/produits/habillage-bacs-frais-pour-magasin.jpg",
+        "/assets/produits/habillage-bac-frais-en-gms.jpg",
+        "/assets/produits/habillage-bacs-frais.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Rouleau 25 m × 30 cm",
+          "green": false
+        },
+        {
+          "text": "Impression HD numérique",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Habillage bacs frais",
+      "content": "<p>Le rouleau d'habillage bacs frais en carton ondulé se place autour d'un bac réfrigéré, d'un frigo au rayon frais ou surgelés. La PLV complète la <strong>théâtralisation de l'offre</strong> et dissimule le pourtour du bac, cela permet d'harmoniser votre espace marque et de mettre en avant votre <strong>identité visuelle</strong>.</p><ul><li>Matière carte 200 Gr — 100 % recyclable</li><li>Rouleau de 25 m × 30 cm de hauteur</li><li>Impression HD numérique</li><li>Livré en rouleau avec double face en attente de collage au verso</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques de l'habillage bac frais",
+      "subtitle": "Les specs du rouleau d'habillage carton pour bacs réfrigérés et surgelés.",
+      "columns": [
+        {
+          "label": "Habillage bac frais (rouleau)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carte 200 g, 100 % recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement",
+          "cells": [
+            {
+              "value": "Rouleau de 25 m × 30 cm de hauteur"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression HD numérique"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Livré avec double face en attente de collage au verso"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Pourtour de bac réfrigéré, frigo au rayon frais ou surgelés"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Visuel à l'image de la marque, sur mesure"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — habillage bac frais",
+      "items": [
+        {
+          "question": "Où se place l'habillage bac frais ?",
+          "answer": "Le rouleau d'habillage se place autour d'un bac réfrigéré, d'un frigo au rayon frais ou d'un bac à surgelés. Il dissimule le pourtour du bac et complète la théâtralisation de l'offre, pour harmoniser l'espace marque et mettre en avant votre identité visuelle."
+        },
+        {
+          "question": "Comment l'habillage est-il fixé sur le bac ?",
+          "answer": "Le rouleau est livré avec un double face en attente de collage au verso : il suffit de retirer la protection et de l'appliquer sur le pourtour du bac. Chaque rouleau mesure 25 m de long sur 30 cm de hauteur."
+        },
+        {
+          "question": "Le support est-il recyclable ?",
+          "answer": "Oui. L'habillage est imprimé sur une carte 200 g 100 % recyclable. Kontfeel privilégie une fabrication éco-conçue : cartons issus de forêts gérées durablement (certifications FSC et PEFC), impression à l'encre végétale dans un atelier certifié Imprim'Vert, et fabrication française."
+        },
+        {
+          "question": "Comment obtenir un habillage à mes couleurs ?",
+          "answer": "L'habillage est entièrement personnalisable à l'image de votre marque. Notre bureau d'études et notre studio PAO préparent le visuel, vous validez un BAT (bon à tirer) avant lancement. Un devis sur mesure est établi sous 24 à 48 h, avec un interlocuteur unique tout au long du projet."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Chargé de com MAA",
+          "company": "Marché aux Affaires",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un rayon frais à habiller ?",
+      "body": "Donnez-nous les dimensions du bac, la durée prévue et votre visuel — on prépare le rouleau adapté avec votre impression.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

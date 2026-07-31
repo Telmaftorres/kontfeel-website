@@ -1,0 +1,150 @@
+{
+  "title": "Présentoir nuancier",
+  "seoTitle": "Présentoir nuancier pour magasin",
+  "seoDescription": "Découvrez notre présentoir nuancier en dibond alliant durabilité et esthétique. Personnalisable, il facilite la visualisation des teintes ou des finitions",
+  "parentHref": "/signaletique-et-lineaire/fronton-et-ilv",
+  "parentLabel": "Fronton et ILV",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le présentoir nuancier est un ILV qui se positionne directement sur un mur dans un showroom. Le panneau permet aux clients de mieux <strong>visualiser </strong>leur projet pour répondre au mieux à leurs attentes. Personnalisable selon les produits à mettre en avant, il peut être fabriqué <strong>sur-mesure.</strong> Cette ILV nuancier est pré-percée de 4 trous pour permettre une accroche simple et rapide en magasin.</p><ul><li>Matière : dibond blanc</li><li>Dimensions 50 x 120 cm</li><li>Impression numérique + vernis</li><li>Livré sous kit carton unitaire</li></ul><p><strong>Astuce</strong> : Le présentoir nuancier est fournie avec des plaques de différentes teintes mais nous pouvons imaginer la pose de tout type de support avec des finitions différente pour visualiser une gamme dans son ensemble. Pour une version compacte accrochée au produit, voyez aussi le <a href=\"/mobilier-commercial/plv-nuancier-de-couleurs\">présentoir d'échantillons de teintes</a>.</p><p>Retrouvez nos supports de <a href=\"/mobilier-commercial/presentoir-metal\">PLV métal</a> pour mettre en valeur vos produits en rayon !</p>",
+  "image": "/assets/produits/presentoir-nuancier-dibond.jpg",
+  "imageAlt": "Présentoir nuancier",
+  "gallery": [
+    "/assets/produits/presentoir-nuancier-en-dibond.jpg",
+    "/assets/produits/presentoir-nuancier-personnalise.jpg",
+    "/assets/produits/presentoir-nuancier-panneau-dibond.jpg",
+    "/assets/produits/presentoir-nuancier-mural.jpg",
+    "/assets/produits/presentoir-nuancier-au-mur.jpg",
+    "/assets/produits/presentoir-nuancier.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir nuancier face aux autres supports de mise en avant",
+      "subtitle": "Repères pour situer ce présentoir mural par rapport à d'autres supports du mobilier commercial Kontfeel.",
+      "columns": [
+        {
+          "label": "Présentoir nuancier"
+        },
+        {
+          "label": "Rappel de marque plexi"
+        },
+        {
+          "label": "Habillage tête de gondole"
+        },
+        {
+          "label": "Stèle"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Dibond blanc"
+            },
+            {
+              "value": "Plastique / plexiglass"
+            },
+            {
+              "value": "Carton et PVC"
+            },
+            {
+              "value": "Plastique, métal, PVC ou verre"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Au mur, dans un showroom"
+            },
+            {
+              "value": "Sur comptoir ou en vitrine"
+            },
+            {
+              "value": "En tête de linéaire (gondole)"
+            },
+            {
+              "value": "En magasin, sur salon ou en show-room"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression / finition",
+          "cells": [
+            {
+              "value": "Impression numérique + vernis"
+            },
+            {
+              "value": "Impression quadri en vitrophanie, gravure laser, polissage des chants"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Visualiser un projet et une gamme de teintes au mur"
+            },
+            {
+              "value": "Renforcer la présence de marque (logo, texte)"
+            },
+            {
+              "value": "Mettre en avant des produits en tête de linéaire"
+            },
+            {
+              "value": "Glorifier et introniser un produit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir nuancier",
+      "items": [
+        {
+          "question": "Où s'installe le présentoir nuancier ?",
+          "answer": "Il s'agit d'une ILV qui se positionne directement sur un mur, dans un showroom. Le panneau aide les clients à mieux visualiser leur projet. Il est pré-percé de 4 trous pour permettre une accroche simple et rapide en magasin."
+        },
+        {
+          "question": "Quelles sont les caractéristiques techniques ?",
+          "answer": "Le présentoir nuancier est réalisé en dibond blanc, au format 50 x 120 cm, avec une impression numérique suivie d'un vernis. Il est livré sous kit carton unitaire."
+        },
+        {
+          "question": "Peut-on le personnaliser selon nos produits ?",
+          "answer": "Oui. Il est personnalisable selon les produits à mettre en avant et peut être fabriqué sur-mesure. Il est fourni avec des plaques de différentes teintes, mais nous pouvons aussi imaginer la pose de tout type de support avec des finitions différentes pour visualiser une gamme dans son ensemble."
+        },
+        {
+          "question": "Comment se passe la commande et la fabrication ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h, puis l'équipe assure l'étude technique et le design (PAO). La fabrication, réalisée en France, démarre après validation du BAT (bon à tirer), avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

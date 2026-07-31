@@ -1,0 +1,211 @@
+{
+  "seoTitle": "Box Canadien : le Display de sol en carton et personnalisé",
+  "seoDescription": "Découvrez notre Box Canadien, la solution PLV de sol personnalisable pour capter l'attention. L'allié idéal pour la promotion de produits culturels en magasin.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Box canadiens",
+      "subheading": "Le casier à cases, un facing par produit, roi de la promo culturelle",
+      "intro": "Le box canadien range vos produits dans un **casier à cases** : un facing par produit pour une lecture claire de l'offre, format idéal pour les **produits culturels** (livres, CD, jeux vidéo). Posé sur son socle, il reçoit un fronton imprimé selon votre opération. Fabriqué en carton et **ultra personnalisable**, il se livre à plat ou prémonté.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Box-Canadien-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Box canadiens",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Box canadiens",
+      "products": [
+        {
+          "title": "Box à cases",
+          "image": "/assets/produits/PLV%20Box%20%C3%A0%20cases.jpg",
+          "imageAlt": "Box à cases",
+          "description": "Imprimez votre Box à cases sur mesure pour mettre en avant vos produits dans une jardinerie, pharmacie, salon professionnel. ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/box-a-cases"
+        },
+        {
+          "title": "Box de sol canadien",
+          "image": "/assets/produits/box-de-sol-canadien-en-carton-pour-livres.jpg",
+          "imageAlt": "Box de sol canadien",
+          "description": "Découvrez le box de sol canadien, une solution esthétique et pratique pour ranger vos livres. Fabriqué en carton recyclable, il offre 6 cases pour un rangement optimal.",
+          "href": "/display-plv/box-de-sol-canadien"
+        },
+        {
+          "title": "PLV canadien personnalisée",
+          "image": "/assets/produits/presentoir-canadien-personnalise.jpg",
+          "imageAlt": "PLV canadien personnalisée",
+          "description": "Découvrez la PLV canadienne personnalisée avec un casier surélevé sur un socle en carton, idéal pour mettre en valeur vos albums et vinyles en magasin.",
+          "href": "/display-plv/plv-canadien-personnalisee"
+        },
+        {
+          "title": "Présentoir canadien carton",
+          "image": "/assets/produits/presentoir-canadien-carton-sur-mesure.jpg",
+          "imageAlt": "Présentoir canadien carton",
+          "description": "Fabrication de présentoirs Canadien Carton de haute qualité sur mesure pour votre entrepris: créez un présentoir unique et qui saura mettre en valeur votre produit !",
+          "href": "/display-plv/presentoir-canadien-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Box-Canadien-1170x780-Kontfeel_1.jpg\"></a><h2>La PLV canadien : un facing produit par case</h2><p>Display en carton permettant le stockage de produits dans un casier, le box canadien est l'allié idéal pour la promotion de vos <strong>produits culturels</strong> : livres, CD, jeux vidéo... Le casier fourni à plat, ou préalablement monté se positionne sur un socle et peut accueillir un fronton imprimé selon vos offres à promouvoir en magasin.<br><br>Ultra <strong>personnalisable</strong>, le box canadien en carton s’adapte à tous vos besoins. Il suffit d'ajuster les dimensions des séparateurs horizontaux ou d’ajouter des séparateurs verticaux. Confiez-nous votre brief PLV pour obtenir une PLV originale made in France.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Trois configurations de box canadiens",
+      "content": "<p>Le <strong>présentoir canadien carton</strong> est un display de sol qui s'installe en un clin d'œil sur votre point de vente : il est livré semi-monté avec son casier de 9 cases déjà positionné sur le socle, il ne reste qu'à ajouter le fronton sur la partie haute. Personnalisable selon les produits à présenter, il offre de nombreuses possibilités de facings pour des livres, jeux, magazines ou DVD. Son impression numérique haute qualité assure un rendu fidèle des couleurs et sa fabrication en carton en fait un support à la fois robuste et 100 % recyclable.</p><p>La <strong>PLV canadien personnalisée</strong>, équipée d'un socle, met en avant vos offres promotionnelles et vos nouveautés en point de vente. La conception flexible de ses cases l'adapte à tous types de produits et de formats. L'ajout d'un fronton coloré et des finitions soignées, comme un vernis sérigraphie, apportent une dimension qualitative à vos supports.</p><p>Le <strong>box à cases</strong> théâtralise vos objets en surface de vente. Rapide à monter et réalisé sur mesure, il s'adapte à des environnements variés : pharmacies, magasins de bricolage, espaces culturels, grandes surfaces et salons professionnels. La robustesse de sa micro double cannelure permet d'accueillir des produits plus ou moins lourds et de toutes tailles.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparatif des box canadiens",
+      "subtitle": "Configurations, finitions et matière selon les déclinaisons décrites dans notre gamme.",
+      "columns": [
+        {
+          "label": "Présentoir canadien carton"
+        },
+        {
+          "label": "PLV canadien personnalisée"
+        },
+        {
+          "label": "Box à cases"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Configuration",
+          "cells": [
+            {
+              "value": "Livré semi-monté, casier de 9 cases positionné sur socle"
+            },
+            {
+              "value": "Cases flexibles sur socle, adaptées à tous formats"
+            },
+            {
+              "value": "Cases sur mesure, montage rapide"
+            }
+          ]
+        },
+        {
+          "criterion": "Fronton",
+          "cells": [
+            {
+              "value": "Fronton à ajouter sur la partie haute"
+            },
+            {
+              "value": "Fronton au design fort et coloré"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression / finitions",
+          "cells": [
+            {
+              "value": "Impression numérique haute qualité"
+            },
+            {
+              "value": "Finitions soignées, vernis sérigraphie"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton, 100 % recyclable"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Micro double cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Produits culturels : livres, jeux, magazines, DVD"
+            },
+            {
+              "value": "Offres promotionnelles et nouveaux produits"
+            },
+            {
+              "value": "Produits plus ou moins lourds, environnements variés (pharmacie, bricolage, culture, GMS, salons)"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box canadiens",
+      "items": [
+        {
+          "question": "Quels sont tous les avantages des box canadiens ?",
+          "answer": "Les box canadiens sont des outils de communication incontournables pour dynamiser votre présence en point de vente et augmenter votre chiffre d'affaires. Ces supports PLV carton sont modulables et faciles à installer. Que ce soit sur un stand d'exposition, en linéaires ou en vitrine, ils s'adaptent à vos espaces pour mettre en valeur vos produits."
+        },
+        {
+          "question": "Quelle personnalisation pour un box canadien ?",
+          "answer": "Les box canadiens sont entièrement personnalisables et s'adaptent à votre identité visuelle. En confiant leur design à une agence spécialisée, vous vous démarquez de vos concurrents. Différentes techniques permettent de créer des visuels uniques et qualitatifs : impression numérique, offset, sérigraphie, découpes, finitions. Grâce à leur conception sur mesure, vous disposez d'une large gamme de formats adaptés à toutes sortes de produits, en présentoir de comptoir comme en présentoir de sol."
+        },
+        {
+          "question": "Les box canadiens sont-ils éco-conçus ?",
+          "answer": "Oui. Kontfeel fabrique ses box canadiens en carton recyclable, issu de forêts gérées durablement (certifications FSC et PEFC), avec une impression à l'encre végétale dans un atelier certifié Imprim'Vert. La fabrication est française et chaque projet démarre après validation du bon à tirer (BAT)."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet box canadiens ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

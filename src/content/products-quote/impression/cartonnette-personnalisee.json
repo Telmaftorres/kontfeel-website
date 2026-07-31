@@ -1,0 +1,128 @@
+{
+  "title": "Cartonnette personnalisée",
+  "seoTitle": "Impression de cartonnette personnalisée pour les linéaires",
+  "seoDescription": "Imprimez vos emballages avec des cartonnettes personnalisées de qualité supérieure. Kontfeel, spécialiste de l’emballage et de la PLV sur mesure.",
+  "parentHref": "/impression/cartonnette",
+  "parentLabel": "Emballages personnalisés et cartonnettes",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<p>La<strong> </strong>cartonnette personnalisée est un emballage fabriqué en carton compact. Nos cartonnettes sont imprimés à la demande avec une <strong>découpe spécifique</strong> selon vos produits. L'utilisation d'une PLV cartonnette accroît la visibilité de votre marque : “Choisissez la taille et la forme de votre packaging, placez votre produit et attachez-le pour fixer le produit en rayon : rien de plus simple !”</p><ul><li>Carton compact contrecollé</li><li>Dimensions 75 x 185 mm</li><li>Impression quadri offset</li><li>Découpe à la forme avec trou européen</li></ul><p>Astuce : Utilisez des cartonnettes personnalisée avec des découpes créatives et des formes uniques pour rendre votre produit plus mémorable. Des contours originaux et des ouvertures spéciales peuvent susciter la curiosité des clients, les incitant à explorer davantage votre produit dans le<strong> linéaire de magasin</strong>. Pour de petites quantités, optez plutôt pour une <a href=\"/impression/cartonnette-imprime-en-petite-serie\">cartonnette en série courte</a>, et renforcez l'attractivité du rayon avec un <a href=\"/plv/stop-rayon-personnalise\">balisage de rayon sur mesure</a>.</p>",
+  "image": "/assets/produits/cartonnette-personnalisee-produit-magasin.jpg",
+  "imageAlt": "Cartonnette personnalisée",
+  "gallery": [
+    "/assets/produits/cartonnette-personnalisee.jpg",
+    "/assets/produits/cartonnette-personnalisee-en-carton-compact.jpg",
+    "/assets/produits/cartonnette-personnalisee-en-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Cartonnette personnalisée : positionnement face aux autres supports d'impression",
+      "subtitle": "Repères pour situer la cartonnette personnalisée parmi nos supports imprimés en carton.",
+      "columns": [
+        {
+          "label": "Cartonnette personnalisée"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        },
+        {
+          "label": "Coffret écrin"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton compact contrecollé"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset"
+            },
+            {
+              "value": "Recto verso, imprimé à la demande"
+            },
+            {
+              "value": "Logo en très haute définition, marquage à chaud ou dorure or/argent"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en place / accrochage",
+          "cells": [
+            {
+              "value": "Découpe à la forme avec trou européen, suspension sur broche dans le linéaire"
+            },
+            {
+              "value": "Livré à plat, installation facile sur table ou comptoir"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Mettre le produit en valeur en rayon et accroître la visibilité de la marque"
+            },
+            {
+              "value": "Présenter le menu ou les nouveautés en restaurant, café ou magasin"
+            },
+            {
+              "value": "Protéger et sublimer un produit dans un emballage haut de gamme"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions disponibles",
+          "cells": [
+            {
+              "value": "Découpe à la forme, formes originales et ouvertures créatives"
+            },
+            {
+              "value": "Découpe sur mesure, pelliculage, vernis, pantone"
+            },
+            {
+              "value": "Pelliculage, vernis sélectif, fermeture par aimant, calage en mousse, papier de soie personnalisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Cartonnette personnalisée",
+      "items": [
+        {
+          "question": "En quoi est fabriquée la cartonnette personnalisée ?",
+          "answer": "Elle est réalisée en carton compact contrecollé. Notre carton est issu de forêts gérées durablement certifiées FSC et PEFC, recyclable, et imprimé à l'encre végétale dans notre atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Comment personnaliser ma cartonnette ?",
+          "answer": "Vous choisissez la taille et la forme de votre packaging, puis placez et attachez votre produit pour le fixer en rayon. L'impression est en quadri offset et la découpe est réalisée à la forme, avec trou européen pour la suspension. Des contours originaux et des ouvertures spéciales sont possibles pour rendre le produit plus mémorable en linéaire."
+        },
+        {
+          "question": "À quoi sert la cartonnette en magasin ?",
+          "answer": "Imprimée à la demande avec une découpe spécifique selon vos produits, elle accroît la visibilité de votre marque et met le produit en valeur. Grâce au trou européen, elle se suspend sur une broche dans le linéaire du magasin."
+        },
+        {
+          "question": "Comment obtenir un devis et quel est le process de fabrication ?",
+          "answer": "Nous établissons un devis sur mesure sous 24 à 48h. La fabrication française démarre après validation du bon à tirer (BAT), avec un interlocuteur unique dédié à votre projet, du bureau d'études à la PAO."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "Comptoir carton personnalisé",
+  "seoTitle": "Comptoirs Carton sur Mesure pour PLV Originale pour Commerces et Magasins",
+  "seoDescription": "Kontfeel, le spécialiste en PLV sur mesure ! Conception de présentoirs en carton personnalisés, uniques et créatifs à l'image de votre marque ! ",
+  "parentHref": "/stand-expo/stand-de-degustation",
+  "parentLabel": "Stands de dégustation",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le comptoir en carton se personnalise pour obtenir une PLV en magasin inédite. Au premier coup d'œil on se met dans l'univers de la marque avec les couleurs et des décors sur mesure. Fabriqué en carton, le comptoir de dégustation est entièrement recyclable. Découvrez d'autres mises en avant sur mesure comme notre <a href=\"/plv/stand-degustation-sur-mesure-en-carton\">comptoir d'animation conçu à vos cotes</a>, ou habillez votre espace avec un <a href=\"/plv/totem-de-comptoir-personnalise\">totem de table à votre image</a> pour renforcer le message de votre marque.</p><ul><li>Stand de dégustation en micro</li><li>Impression quadri + vernis</li><li>Fronton sur mâts en carton</li><li>Décors personnalisés</li></ul>",
+  "image": "/assets/produits/Comptoir%20carton%20personnalise_1.jpg",
+  "imageAlt": "Comptoir carton personnalisé",
+  "gallery": [
+    "/assets/produits/stand-carton-personnalise-pour-animation-magasin.jpg",
+    "/assets/produits/Comptoir%20carton%20personnalise%20pour%20magasin.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comptoir carton, PVC ou textile : quelle matière pour votre comptoir d'animation ?",
+      "subtitle": "Trois familles de comptoirs d'accueil et de dégustation pour personnaliser un espace de marque en magasin ou sur un salon.",
+      "columns": [
+        {
+          "label": "Comptoir carton personnalisé"
+        },
+        {
+          "label": "Comptoir PVC"
+        },
+        {
+          "label": "Comptoir textile"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure, recyclable"
+            },
+            {
+              "value": "PVC rigide réutilisable"
+            },
+            {
+              "value": "Structure aluminium + visuel textile (velcro)"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression quadri + vernis, fronton sur mâts en carton, décors sur mesure"
+            },
+            {
+              "value": "Impression quadri du socle (3 faces) et enseigne haute sur 2 mâts"
+            },
+            {
+              "value": "Visuel imprimé interchangeable accroché par velcro"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Immersion dans l'univers de la marque, 100 % recyclable"
+            },
+            {
+              "value": "Robuste, rangements intérieurs, réutilisable sur plusieurs opérations"
+            },
+            {
+              "value": "Léger, déploiement rapide, livré sous sac de transport matelassé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Dégustation et animation ponctuelle en magasin"
+            },
+            {
+              "value": "Démonstration et promotion en grande surface ou salon"
+            },
+            {
+              "value": "Accueil commercial sur salon, montage et transport facilités"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Comptoir carton personnalisé",
+      "items": [
+        {
+          "question": "Le comptoir en carton est-il recyclable ?",
+          "answer": "Oui. Le comptoir est fabriqué en carton micro-cannelure entièrement recyclable. Kontfeel privilégie un carton issu de forêts gérées durablement (certifications FSC et PEFC) et une impression à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Comment personnaliser mon comptoir ?",
+          "answer": "Le comptoir se personnalise à l'image de votre marque : impression quadri + vernis, fronton sur mâts en carton et décors sur mesure aux couleurs de votre univers. Notre bureau d'études et notre studio PAO conçoivent le support en fonction de votre objectif et de votre charte graphique. La fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "À quels usages et secteurs ce comptoir est-il adapté ?",
+          "answer": "Il est conçu pour la dégustation et l'animation commerciale en point de vente : grande distribution, cosmétique, librairie, jardinerie ou salons professionnels. On crée ainsi un univers de marque cohérent dès le premier coup d'œil."
+        },
+        {
+          "question": "Quels sont les délais et l'accompagnement ?",
+          "answer": "Le devis est établi sous 24 à 48 h, puis la fabrication française démarre après validation du BAT. Vous bénéficiez d'un interlocuteur unique et d'une prise en charge complète : conseil, design/PAO, fabrication et logistique."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir comptoir conçu en 3D pour l'édition",
+      "content": "<p>Pour une maison d'édition, Kontfeel a conçu et fabriqué sur mesure un présentoir de comptoir destiné à mettre en avant les nouveautés directement sous les yeux des clients, sur table ou en devant de caisse. Le futur présentoir a été modélisé en 3D pour valider la découpe sur mesure et les décors avant fabrication, puis produit en carton éco-conçu et livré prêt à installer. Conception, fabrication et logistique ont été assurées en interne, en fabrication française. Découvrez le détail de ce <a href=\"/realisations-plv/presentoir-comptoir-personnalise\">projet de PLV de comptoir sur mesure</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        }
+      ]
+    }
+  ]
+}

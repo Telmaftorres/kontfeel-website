@@ -1,0 +1,221 @@
+{
+  "seoTitle": "Urne en carton personnalisée – PLV recyclable pour tirages et collectes",
+  "seoDescription": "Découvrez nos urnes en carton personnalisables : légères, recyclables et faciles à monter. Idéales pour jeux concours, collectes de dons et animations en magasin.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Urnes de jeux-concours",
+      "subheading": "L'urne carton légère pour vos jeux-concours, collectes et tirages",
+      "intro": "L'urne en carton est un support **léger et simple à monter** pour recueillir bulletins, dons ou participations à un **jeu-concours**. Idéale pour une opération promotionnelle, un événement en magasin ou une collecte caritative, elle se personnalise entièrement en quadri. Dimensions, système d'ouverture, **fermeture sécurisée** ou fronton : chaque urne se conçoit sur mesure, en carton recyclable.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/urne-recolte-avis-ou-enquetes-de-satisfaction.jpg",
+      "imageAlt": "Urnes de jeux-concours",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/urne-tirages-au-sort-en-magasin.jpg",
+        "/assets/produits/urne-carton-collectes-de-dons-associatifs.jpg",
+        "/assets/produits/urnes-pour-elections-internes-ou-jeux-concours.jpg",
+        "/assets/produits/urne-en-carton-personnalise.jpg",
+        "/assets/produits/urne-carton.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Urnes de jeux-concours",
+      "products": [
+        {
+          "title": "Urne carton personnalisée",
+          "image": "/assets/produits/Urne%20carton.jpg",
+          "imageAlt": "Urne carton personnalisée",
+          "description": "Créez vos urnes carton personnalisées sur mesure grâce aux conceptions originales de Kontfeel pour des jeux concours ou collecte de documents.",
+          "href": "/plv/urne-carton-personnalise"
+        },
+        {
+          "title": "Urne jeu concours personnalisée",
+          "image": "/assets/produits/urne-pour-operation-marketing.jpg",
+          "imageAlt": "Urne jeu concours personnalisée",
+          "description": "Animez vos points de vente avec une urne jeu concours en carton personnalisée. Légère, recyclable et sur mesure, parfaite pour vos opérations marketing ou animations commerciales.",
+          "href": "/plv/urne-jeu-concours-personnalisee"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/urne-recolte-avis-ou-enquetes-de-satisfaction.jpg\"></a><a href=\"/assets/produits/urne-recolte-avis-ou-enquetes-de-satisfaction.jpg\"></a><a href=\"/assets/produits/urne-tirages-au-sort-en-magasin.jpg\"></a><a href=\"/assets/produits/urne-carton-collectes-de-dons-associatifs.jpg\"></a><a href=\"/assets/produits/urnes-pour-elections-internes-ou-jeux-concours.jpg\"></a><a href=\"/assets/produits/urne-en-carton-personnalise.jpg\"></a><a href=\"/assets/produits/urne-carton.jpg\"></a><p>Urne en carton</p><p>L’urne en carton personnalisée est un support simple, léger et efficace pour organiser des <strong>collectes de bulletins</strong>, dons, suggestions ou <strong>participations à des jeux concours</strong>. Fabriquée en carton, cette PLV est idéale pour vos opérations promotionnelles, événements en point de vente ou campagnes caritatives. Entièrement personnalisable en impression quadri, elle peut être conçue sur mesure selon vos besoins : dimensions, visuel, système d’ouverture, fermeture sécurisée, avec ou sans fronton. </p><ul><li>Matière carton micron cannelure</li><li>Impression quadri numérique HD</li><li>Dimensions personnalisable</li><li>Livré à plat avec instruction de montage</li></ul><p>Astuce : Positionnez l’urne près des zones de passage stratégiques comme les caisses, <strong>entrées de magasin</strong> ou stands événementiels. Ajoutez un fronton pour attirer le regard et inciter à l’interaction. Cette solution est facile à transporter et rapide à monter, l’urne carton allie impact visuel, praticité et engagement écologique.</p><p>Besoin d’un urne sur mesure ? Confiez votre brief à notre bureau d'étude pour une <a href=\"/plv-carton\">PLV carton </a>économique</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparatif des urnes en carton personnalisées",
+      "subtitle": "Deux configurations de la même base carton, selon l'usage de votre opération.",
+      "columns": [
+        {
+          "label": "Urne carton personnalisée"
+        },
+        {
+          "label": "Urne jeu concours personnalisée"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Collecte de bulletins, dons, suggestions"
+            },
+            {
+              "value": "Participations à un jeu-concours en point de vente ou événement"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton cannelure"
+            },
+            {
+              "value": "Carton cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique, personnalisation complète du visuel"
+            },
+            {
+              "value": "Quadri numérique, personnalisation complète du visuel"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dimensions, visuel et système d'ouverture sur mesure"
+            },
+            {
+              "value": "Dimensions, visuel et système d'ouverture sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Fermeture sécurisée",
+          "cells": [
+            {
+              "value": "En option"
+            },
+            {
+              "value": "En option"
+            }
+          ]
+        },
+        {
+          "criterion": "Fronton",
+          "cells": [
+            {
+              "value": "Avec ou sans fronton"
+            },
+            {
+              "value": "Avec ou sans fronton"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison",
+          "cells": [
+            {
+              "value": "Livrée à plat avec instructions de montage"
+            },
+            {
+              "value": "Livrée à plat avec instructions de montage"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — urnes en carton",
+      "items": [
+        {
+          "question": "Pour quelles opérations utiliser une urne en carton ?",
+          "answer": "Elle convient aux collectes de bulletins, de dons ou de suggestions, ainsi qu'aux participations à des jeux-concours. C'est un support adapté aux opérations promotionnelles, aux événements en point de vente et aux campagnes caritatives."
+        },
+        {
+          "question": "L'urne est-elle entièrement personnalisable ?",
+          "answer": "Oui. Elle est imprimée en quadri et conçue sur mesure : dimensions, visuel, système d'ouverture, fermeture sécurisée, avec ou sans fronton, selon vos besoins."
+        },
+        {
+          "question": "Comment l'urne est-elle livrée et montée ?",
+          "answer": "Elle est livrée à plat, accompagnée d'instructions de montage. Elle se transporte facilement et se monte rapidement, sans outillage particulier."
+        },
+        {
+          "question": "Le carton utilisé est-il éco-responsable ?",
+          "answer": "Kontfeel privilégie un carton recyclable issu de filières gérées durablement (certifications FSC et PEFC) et une impression à l'encre végétale dans un atelier certifié Imprim'Vert. La fabrication est française et le pliage à plat limite le volume de transport."
+        },
+        {
+          "question": "Comment obtenir une urne sur mesure ?",
+          "answer": "Confiez votre brief à notre bureau d'études : nous établissons un devis sous 24 à 48 h, puis la fabrication démarre après validation du bon à tirer (BAT), avec un interlocuteur unique tout au long du projet."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet urnes de jeux-concours ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

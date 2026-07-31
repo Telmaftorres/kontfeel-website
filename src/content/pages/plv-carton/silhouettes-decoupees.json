@@ -1,0 +1,216 @@
+{
+  "seoTitle": "Plv Silhouette découpée en carton et personnalisée à votre image",
+  "seoDescription": "La silhouette découpée en taille humaine consiste à appliquer au dos d'un panneau en carton un chevalet permettant à l'ensemble de se maintenir seul.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Silhouettes découpées",
+      "subheading": "Votre logo, mascotte ou produit en grandeur nature, debout sans support",
+      "intro": "La silhouette découpée (ou standee) donne vie à votre **logo, votre mascotte ou vos produits** en grandeur nature. Panneau carton **découpé à la forme** avec chevalet au dos, elle tient seule au sol ou sur un comptoir et peut intégrer un porte-documents, des broches ou des barquettes. Placée à l'entrée d'un point de vente ou sur un salon, elle interpelle et incarne votre marque.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Silhouette-Decoupee-Kontfeel-1170x780px.jpg",
+      "imageAlt": "Silhouettes découpées",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Silhouettes découpées",
+      "products": [
+        {
+          "title": "Pancarte en carton personnalisée",
+          "image": "/assets/produits/pancarte-en-carton-personnalisee-artiste.jpg",
+          "imageAlt": "Pancarte en carton personnalisée",
+          "description": "Découvrez notre pancarte en carton personnalisée pour magasin. Eco conçue cette PLV associe élégance et efficacité grâce à l'impression en haut de qualité de vos visuels",
+          "href": "/plv/pancarte-en-carton-personnalisee"
+        },
+        {
+          "title": "Panneau passe tête",
+          "image": "/assets/produits/panneau-passe-tete-carton.jpg",
+          "imageAlt": "Panneau passe tête",
+          "description": "Le Panneau passe tête est fabriqué en carton, cette PLV est personnalisable avec une découpe à la forme spécifique pour animer le magasin",
+          "href": "/plv/panneau-passe-tete"
+        },
+        {
+          "title": "Silhouette carton de comptoir",
+          "image": "/assets/produits/Silhouette%20carton%20de%20comptoir%20ou%20de%20%20vitrine.jpg",
+          "imageAlt": "Silhouette carton de comptoir",
+          "description": "Découvrez la PLV Silhouette carton de comptoir qui s'installe facilement en vitrine de magasin. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/silhouette-carton-de-comtpoir"
+        },
+        {
+          "title": "Silhouette personnalisée en carton",
+          "image": "/assets/produits/silhouette-personnalisee-carton.jpg",
+          "imageAlt": "Silhouette personnalisée en carton",
+          "description": "La silhouette en carton reboard est l'outil de communication idéal pour mettre en valeur votre marque en point de vente. Personnalisée et durable, elle saura attirer l'attention de vos clients.",
+          "href": "/plv/silhouette-personnalisee-en-carton"
+        },
+        {
+          "title": "Silhouette pop-up",
+          "image": "/assets/produits/silhouette-pop-up-en-carton.jpg",
+          "imageAlt": "Silhouette pop-up",
+          "description": "Découvrez la silhouette pop-up en carton personnalisable avec chevalet de soutien. Mettez en valeur vos produits de manière attrayante et en relief grâce à cette PLV de sol unique.",
+          "href": "/plv/silhouette-pop-up"
+        },
+        {
+          "title": "Silhouette taille humaine",
+          "image": "/assets/produits/silhouette-taille-humaine_1.jpg",
+          "imageAlt": "Silhouette taille humaine",
+          "description": "Kontfeel imprime une silhouette, un personnage en taille réel ou taille humaine maintenue par un chevalet carton au dos de la PLV en carton.",
+          "href": "/plv/silhouette-taille-humaine"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Silhouette-Decoupee-Kontfeel-1170x780px.jpg\"></a><h2>La découpe carton au service de votre communication</h2><p>La silhouette découpée ou <i>standee</i> en anglais consiste à appliquer au dos d'un<strong> panneau en carton découpé</strong>, un chevalet permettant à l'ensemble de se maintenir seul.</p><p>Ce support installé <strong>en vitrine ou sur un comptoir</strong>, est généralement découpé à la forme et intègre parfois un porte-documents, des broches ou des barquettes porte produits pour créer une PLV dynamique.</p><p>Nos conceptions de silhouettes découpées, à disposer au sol ou sur comptoir, <strong>sont imprimées à la demande</strong> en numérique, offset ou sérigraphie selon les quantités à réaliser.<br> </p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Donner un visage à votre marque en point de vente",
+      "content": "<p>Plus qu'un simple support publicitaire, la silhouette donne un visage à votre marque et interpelle de manière originale. Imaginez votre logo, votre mascotte ou même vos produits prendre vie en grandeur nature, attirant tous les regards. Grâce à leur format imposant et à leur découpe précise, nos silhouettes se démarquent dans n'importe quel environnement, que ce soit en magasin ou lors d'un salon professionnel.</p><p>Placez-les à l'entrée d'un point de vente pour accueillir vos clients, mettre en avant une promotion spéciale ou créer un décor original pour un événement. La gamme se décline selon vos besoins : silhouette personnalisée en carton reboard solide (avec option broches pour suspendre vos produits), silhouette de vitrine montée sur chevalet pour animer vos passages, silhouette pop-up combinant découpe et éléments en relief, ou mini silhouette de comptoir adaptée à des univers spécifiques comme la librairie. Votre communication prend ainsi une nouvelle dimension, humaine et proche de vos clients.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Les silhouettes découpées en un coup d'œil",
+      "subtitle": "Les caractéristiques clés de cette gamme de PLV.",
+      "columns": [
+        {
+          "label": "Silhouettes découpées"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton découpé (carton reboard solide pour les modèles durables, carton recyclable pour les versions économiques)."
+            }
+          ]
+        },
+        {
+          "criterion": "Principe",
+          "cells": [
+            {
+              "value": "Panneau en carton découpé à la forme, maintenu seul grâce à un chevalet appliqué au dos (standee)."
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Imprimée à la demande en numérique, offset ou sérigraphie selon les quantités à réaliser."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Entièrement personnalisable : design, visuels et message ; découpe à la forme ; options porte-documents, broches ou barquettes porte-produits."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Au sol ou sur comptoir, en vitrine, en magasin, sur salon professionnel ou en événementiel."
+            }
+          ]
+        },
+        {
+          "criterion": "Installation et transport",
+          "cells": [
+            {
+              "value": "Légère, livrée avec un système de montage simple (chevalet, pied de stabilisation) pour une installation rapide ; facile à transporter."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Silhouettes découpées",
+      "items": [
+        {
+          "question": "Pourquoi intégrer les silhouettes découpées dans votre marketing point de vente ?",
+          "answer": "Les silhouettes découpées se distinguent par leur originalité et leur impact visuel. Elles attirent l'attention car elles créent un lien émotionnel fort avec le public et donnent vie à votre marque de manière unique. Leur personnalisation complète permet de s'adapter à tous vos besoins de communication, que ce soit pour mettre en avant un produit, un événement ou renforcer votre image de marque."
+        },
+        {
+          "question": "Dans quels contextes puis-je utiliser une silhouette découpée ?",
+          "answer": "Les silhouettes découpées sont polyvalentes et s'adaptent à de nombreux contextes. Elles sont idéales en point de vente pour attirer les clients, mettre en avant une promotion ou animer un rayon. Elles sont également parfaites pour les salons professionnels, les événements ou même pour décorer vos bureaux. Enfin, elles peuvent être utilisées pour créer du contenu original à diffuser sur vos réseaux sociaux."
+        },
+        {
+          "question": "Les silhouettes découpées sont-elles faciles à installer et à transporter ?",
+          "answer": "Oui, nos silhouettes découpées sont conçues pour être pratiques et faciles à utiliser. Elles sont légères et livrées avec un système de montage simple (chevalet, pied de stabilisation...) pour une installation rapide. De plus, elles sont généralement fabriquées en carton, un matériau léger et facile à transporter."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "annick flahaut",
+          "quote": "Ravie d'avoir fait appel à Kontfeel pour l'impression des silhouettes. Rapidité d'exécution, excellente. Mon contact pendant tout le développement était au Top, merci Julie."
+        },
+        {
+          "name": "Juliette v (JV)",
+          "quote": "Nous avons fait appel à Kontfeel pour un évènement pour la réalisation de kakémonos, silhouettes et Lettres. Tout s'est très bien passé : Quentin notre interlocuteur était très réactif, disponible et arrangeant !"
+        },
+        {
+          "name": "Audrey VETILLARD",
+          "quote": "Projet de silhouettes pour un évènement. Rien à redire. Service commerciale irréprochable et à votre disposition quand vous n'y connaissez rien sur le sujet."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet silhouettes découpées ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

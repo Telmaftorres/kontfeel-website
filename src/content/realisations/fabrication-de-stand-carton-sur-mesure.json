@@ -1,0 +1,85 @@
+{
+  "title": "Fabrication de stand carton sur mesure",
+  "client": "Client confidentiel",
+  "sector": "Événementiel",
+  "category": "Événementielle",
+  "order": 29,
+  "description": "Le stand carton est une PLV fabriquée 100% à la demande et présente l'avantage d'être entièrement recyclable.",
+  "challenge": "Le stand carton est une PLV fabriquée 100% à la demande et présente l'avantage d'être entièrement recyclable.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Stand-carton-avec-fronton-sur-mat.jpg",
+  "imageAlt": "Fabrication de stand carton sur mesure",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## De la création à l’impression de stand carton personnalisé\n\nLe stand carton est un support promotionnel incontournable en point de vente. Imprimé à la demande, nos modèles de borne d’accueil assurent la visibilité durant les animations commerciales en magasin. Indispensable lors d’une démonstration de produits ou lors d’une dégustation en GMS, le stand promo s’installe en quelques secondes seulement.\n\nFourni avec un plateau et un mât surmonté d’un panneau en haut, le comptoir de promotion se personnalise avec l’impression d’un visuel HD ou d’une découpe spécifique sur le fronton. Livré à plat sous carton, il est possible de compléter cette PLV avec un [totem carton](https://www.kontfeel.fr/plv/totem-carton), ou un sticker de sol pour scénariser l’offre en point de vente. Vous avez un projet de présentoir carton ? [Contactez-nous](https://www.kontfeel.fr/contact) pour l’étude de votre brief PLV.\n\n## Fabrication de PLV et présentoirs en carton recyclé\n\nLe stand carton est une PLV fabriquée à 100% en carton, elle est entièrement recyclable après son utilisation. Déclinable en taille ou dans la forme, nous avons des solutions labellisées PEFC ou produite en carton FSC ou FSC recyclé. Avec l’emploi de matières adaptées et la production de PLV auprès d’usine certifiée, nous nous engageons dans des pratiques de fabrications durables et limitons l’impact de nos productions sur l’environnement.\n\nPersonnalisé à la demande à partir de 25 ou 50 exemplaires, le [podium carton](https://www.kontfeel.fr/plv/podium-carton) est une PLV écologique qui offre de la visibilité en magasin avec une large zone de communication mais aussi une excellente notoriété avec la présence d’un animateur ou encore d’une hôtesse de vente. Vous recherchez un fabricant de stand carton écologique ? [Contactez-nous](https://www.kontfeel.fr/contact)."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous fabriquons un stand carton sur mesure",
+      "subtitle": "La méthode appliquée sur ce projet, du brief à la livraison à plat.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Le projet démarre par l'analyse du besoin : usage en animation commerciale ou dégustation en GMS, contraintes du point de vente, zone de communication souhaitée. Notre bureau d'études dimensionne la borne d'accueil — plateau, mât et fronton — et revient avec une étude de faisabilité. Le devis est établi sous 24 à 48h, avec un interlocuteur unique sur l'ensemble du projet."
+        },
+        {
+          "number": "02",
+          "heading": "Conception graphique & PAO",
+          "description": "Le studio crée le visuel HD en quadri et prépare l'impression. C'est à cette étape que se décident les options retenues sur ce stand : découpe spécifique du fronton pour personnaliser le sommet du support, impression du plateau, vernis de finition. Chaque fichier est contrôlé en prépresse pour une mise en fabrication conforme."
+        },
+        {
+          "number": "03",
+          "heading": "Validation du BAT",
+          "description": "Aucune production n'est lancée avant la validation du bon à tirer (BAT). Cette étape sécurise le rendu final — visuel, découpe, finitions — et évite tout écart entre le projet validé et le stand livré. Le client garde la main sur le dispositif jusqu'au feu vert."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Le stand est produit à la demande en carton, dans une démarche de fabrication durable auprès d'usine certifiée (matières labellisées PEFC, carton FSC ou FSC recyclé). Conditionné sous étui et livré à plat pour réduire le volume de transport, il se déploie sur le point de vente en quelques secondes, sans outillage."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — stand carton sur mesure",
+      "items": [
+        {
+          "question": "Pourquoi un stand en carton plutôt qu'un support permanent ?",
+          "answer": "Le stand carton est fabriqué à 100% à la demande et entièrement recyclable après usage, ce qui en fait une PLV écologique adaptée aux opérations temporaires : animations commerciales, démonstrations produit, dégustations en GMS. Léger, livré à plat et monté en quelques secondes, il offre une large zone de communication sans la logistique d'un mobilier lourd. Pour une présence durable, nous orientons plutôt vers du mobilier permanent en bois ou métal."
+        },
+        {
+          "question": "Le stand est-il personnalisable au format et à la forme de notre marque ?",
+          "answer": "Oui. La borne d'accueil se compose d'un plateau et d'un mât surmonté d'un panneau, et se décline en taille comme en forme. Le fronton peut recevoir une impression HD quadri avec vernis, une découpe spécifique, et le plateau peut lui aussi être imprimé. Le dispositif se conçoit sur mesure à partir de votre brief plutôt que sur catalogue."
+        },
+        {
+          "question": "À partir de quelle quantité pouvons-nous commander ?",
+          "answer": "Ce type de stand est personnalisé à la demande à partir de 25 ou 50 exemplaires selon le projet. La quantité, le format et les finitions sont chiffrés au cas par cas : un devis est établi sous 24 à 48h après réception de votre brief, avec un interlocuteur unique pour le suivi."
+        },
+        {
+          "question": "Le dispositif s'inscrit-il dans une démarche éco-responsable ?",
+          "answer": "Le stand est fabriqué intégralement en carton recyclable, à partir de matières labellisées PEFC ou de carton FSC / FSC recyclé, et produit auprès d'usine certifiée. Cette logique de fabrication maîtrisée — matières adaptées, atelier Imprim'Vert, livraison à plat pour limiter le transport — vise à réduire l'impact environnemental tout en conservant une qualité d'impression HD."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre les deux marqueurs de notre approche sur ce type de dispositif : une conception et une fabrication entièrement <strong>sur mesure</strong>, et une <strong>production française intégrée</strong> maîtrisée de bout en bout. Le stand n'a pas été choisi sur catalogue : il a été dimensionné à partir du brief, décliné en format et en forme, puis enrichi des options retenues — découpe du fronton, impression du plateau, vernis de finition.</p><p>L'enseignement clé tient à la cohérence de la chaîne : un même savoir-faire couvre l'étude technique, la PAO, la validation du BAT, la fabrication en carton recyclable et la logistique. C'est cette intégration qui permet de livrer une borne d'accueil prête à déployer en quelques secondes, conditionnée à plat, sans compromis sur la qualité d'impression ni sur l'engagement éco-responsable (matières PEFC, FSC ou FSC recyclé, production en usine certifiée). Au-delà du stand lui-même, ce projet montre la capacité de Kontfeel à transformer un besoin d'animation en point de vente en un support fonctionnel, durable et fidèle à l'identité de la marque.</p>"
+    }
+  ]
+}

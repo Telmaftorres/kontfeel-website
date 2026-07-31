@@ -1,0 +1,26 @@
+---
+/**
+ * Page hub /display-plv — landing éditoriale "Présentoirs & displays".
+ *
+ * Page AUTONOME (hors `TREE`/silos.ts) → volontairement ABSENTE de la navbar et
+ * des mega-menus (les liens vers cette page seront placés manuellement).
+ * Le contenu vit dans src/content/hubs/display-plv.json (dossier non géré par
+ * gen-arbo-2026.mjs, donc jamais pruné). Rendu via PillarLayout pour un rendu
+ * cohérent avec les pages rubriques (breadcrumb + sub-nav + blocs).
+ */
+import PillarLayout from '../../layouts/PillarLayout.astro'
+import { readFileSync } from 'node:fs'
+import { resolve }      from 'node:path'
+
+const pageData = JSON.parse(
+  readFileSync(resolve(process.cwd(), 'src/content/hubs/display-plv.json'), 'utf-8')
+)
+---
+<PillarLayout
+  seoTitle={pageData.seoTitle}
+  seoDescription={pageData.seoDescription}
+  siloSlug=""
+  siloLabel={pageData.label ?? 'Présentoirs & displays'}
+  ogImage={pageData.ogImage}
+  blocks={pageData.blocks}
+/>

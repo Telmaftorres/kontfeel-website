@@ -1,0 +1,154 @@
+{
+  "title": "Display de sol laboratoire",
+  "seoTitle": "Display de sol laboratoire sur mesure – PLV carton pharmacie",
+  "seoDescription": "Display de sol laboratoire en carton sur mesure pour pharmacies et parapharmacies. Présentoir autoportant, impression quadri HD, montage rapide et visibilité maximale en magasin.",
+  "parentHref": "/display-plv/fsdu",
+  "parentLabel": "Présentoirs étagères et FSDU",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le display de sol laboratoire est une solution de <strong>PLV carton</strong> autoportante conçue pour valoriser efficacement vos <strong>produits de santé</strong>, compléments alimentaires ou dispositifs médicaux directement en point de vente. Idéal pour les pharmacies, parapharmacies et espaces spécialisés, ce présentoir optimisé offre une visibilité maximale tout en respectant l’image rigoureuse et professionnelle des laboratoires.</p><ul><li>Matière carton micro cannelure</li><li>5 étagères sur mesure</li><li>Impression quadri HD</li><li>Montage et remis sous caisse carton</li></ul><p>Astuce : Grâce à sa <strong>conception verticale</strong>, le display de sol permet une présentation claire, structurée et pédagogique des gammes. Il favorise la lisibilité des informations et facilite la prise en main produit par le consommateur. Selon vos besoins, il peut intégrer <strong>étagères</strong>, <strong>bacs produits</strong>, <strong>fronton informatif</strong> ou zones pédagogiques dédiées. Pour un format plus compact, voyez notre <a href=\"/display-plv/presentoir-carton-3-etageres\">gradin santé à trois niveaux</a> ou un modèle de <a href=\"/display-plv/presentoir-comptoir-laboratoire\">présentoir de comptoir laboratoire</a>.</p><p>Découvrez nos autres réalisations de <a href=\"/plv-pharmacie\">PLV pharmacie</a> adaptées aux laboratoires et produits de santé.</p>",
+  "image": "/assets/produits/display-de-sol-laboratoire-plv-carton.jpg",
+  "imageAlt": "Display de sol laboratoire",
+  "gallery": [
+    "/assets/produits/plv-carton-parapharmacie-display-sol.jpg",
+    "/assets/produits/presentoir-colonne-pharmacie-carton-sur-mesure.jpg",
+    "/assets/produits/display-sante-autoportant-carton.jpg",
+    "/assets/produits/plv-laboratoire-carton-format-reduit.jpg",
+    "/assets/produits/display-de-sol-laboratoire.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Display de sol laboratoire ou format comptoir : comment choisir ?",
+      "subtitle": "Le display de sol laboratoire face aux autres PLV carton dédiées aux produits de santé.",
+      "columns": [
+        {
+          "label": "Display de sol laboratoire"
+        },
+        {
+          "label": "Présentoir de comptoir laboratoire"
+        },
+        {
+          "label": "Box barquettes pharmacie"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure recyclable"
+            },
+            {
+              "value": "Carton micro-cannelure recyclable"
+            },
+            {
+              "value": "Carton recyclable (ceinture + barquettes)"
+            }
+          ],
+          "_grouped": true
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Autoportant, au sol"
+            },
+            {
+              "value": "Comptoir ou devant de caisse"
+            },
+            {
+              "value": "Au sol, hors linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Présentation",
+          "cells": [
+            {
+              "value": "Verticale sur plusieurs étagères, avec fronton informatif possible"
+            },
+            {
+              "value": "Compacte, espace réduit"
+            },
+            {
+              "value": "Multi-niveaux à barquettes individuelles"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage privilégié",
+          "cells": [
+            {
+              "value": "Gammes santé, compléments alimentaires, dispositifs médicaux"
+            },
+            {
+              "value": "Nouveautés et produits saisonniers en officine"
+            },
+            {
+              "value": "Mise en avant produit en pharmacie et parapharmacie"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout",
+          "cells": [
+            {
+              "value": "Visibilité maximale et présentation pédagogique des gammes"
+            },
+            {
+              "value": "Faible encombrement"
+            },
+            {
+              "value": "Multiplie le facing produit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Display de sol laboratoire",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le display de sol laboratoire ?",
+          "answer": "Il est réalisé en carton micro-cannelure, un matériau recyclable issu de forêts gérées durablement (certifications FSC et PEFC). L'impression se fait à l'encre végétale dans notre atelier certifié Imprim'Vert, pour une PLV éco-conçue adaptée à l'image rigoureuse des laboratoires."
+        },
+        {
+          "question": "Le présentoir est-il personnalisable ?",
+          "answer": "Oui. Conçu sur mesure par notre bureau d'études, il s'adapte à vos produits et à votre charte graphique : nombre d'étagères, bacs produits, fronton informatif ou zones pédagogiques dédiées. Notre studio PAO contrôle le visuel avant fabrication, qui démarre après validation de votre bon à tirer (BAT)."
+        },
+        {
+          "question": "À quels secteurs et produits ce display s'adresse-t-il ?",
+          "answer": "Il est destiné aux pharmacies, parapharmacies et espaces spécialisés pour valoriser des produits de santé, des compléments alimentaires ou des dispositifs médicaux. Sa conception verticale favorise une présentation claire, structurée et la prise en main produit par le consommateur."
+        },
+        {
+          "question": "Sous quel délai puis-je obtenir un devis ?",
+          "answer": "Nous établissons un devis sur mesure sous 24 à 48 heures. La fabrication, française et intégrée, est lancée après validation du BAT, avec un interlocuteur unique qui suit votre projet de la conception à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un box présentoir de sol carton pour la santé",
+      "content": "<p>Pour valoriser son produit le plus vendu, un stimulateur circulatoire, notre client avait besoin d'un dispositif pratique et suffisamment solide à implanter en pharmacie et en grande enseigne spécialisée : un box présentoir de sol en carton, conçu et fabriqué sur mesure par Kontfeel. Le projet illustre la même logique qu'un display de sol laboratoire : un support autoportant en carton qui assure une visibilité maximale aux produits de santé. <a href=\"/realisations-plv/le-box-presentoir-de-sol-carton-une-plv-dediee-a-la-sante\">Voir cette PLV de sol pour la pharmacie</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

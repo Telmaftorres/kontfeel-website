@@ -1,0 +1,276 @@
+{
+  "seoTitle": "Théâtralisation magasin & décors carton | KONTFEEL",
+  "seoDescription": "Arches, factices géants, silhouettes découpées, cubes, podiums et vitrines — toutes les PLV carton pour théâtraliser votre point de vente et marquer les temps forts. Fabrication française, devis sous 24h.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Théâtralisation magasin",
+      "subheading": "Toutes les PLV carton grand format pour donner du volume à votre point de vente · Fabrication française · Devis sous 24h",
+      "image": "/assets/produits/Totem-Arche-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Arche carton géante en point de vente — théâtralisation magasin",
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Nos solutions pour théâtraliser vos magasins",
+      "subtitle": "Six familles de PLV grand format pour habiller vos temps forts, opérations événementielles et vitrines.",
+      "products": [
+        {
+          "title": "Arches carton",
+          "image": "/assets/produits/Totem-Arche-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Arche carton géante au-dessus d'une allée de magasin",
+          "tag": "Best-seller",
+          "description": "Arche publicitaire en carton pour donner de la hauteur à une entrée de zone ou un temps fort. Très visible, montage rapide, déclinable sur mesure.",
+          "href": "/plv/totem-arche",
+          "specs": [
+            {
+              "text": "Grande hauteur"
+            },
+            {
+              "text": "Montage rapide"
+            },
+            {
+              "text": "Sur mesure"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Factices géants",
+          "image": "/assets/produits/factice-geant-de-packaging.jpg",
+          "imageAlt": "Factice géant de packaging carton en point de vente",
+          "description": "Reproduction XXL d'un produit ou d'un packaging — idéale en tête de gondole, vitrine ou animation pour un effet de surprise immédiat.",
+          "href": "/plv/factice-geant-de-packaging",
+          "specs": [
+            {
+              "text": "Effet XXL"
+            },
+            {
+              "text": "Sur mesure"
+            },
+            {
+              "text": "Visibilité maximale"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Silhouettes découpées",
+          "image": "/assets/produits/Silhouette-Decoupee-Kontfeel-1170x780px.jpg",
+          "imageAlt": "Silhouette carton découpée taille humaine en magasin",
+          "description": "Personnages, mascottes ou objets découpés à la forme — pour incarner une marque, accueillir le client ou animer une vitrine.",
+          "href": "/plv/silhouette-decoupee",
+          "specs": [
+            {
+              "text": "Découpe sur mesure"
+            },
+            {
+              "text": "Format jusqu'à taille humaine"
+            },
+            {
+              "text": "Recto verso"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Cubes carton",
+          "image": "/assets/produits/Cube-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Cubes carton géants empilés dans une vitrine de magasin",
+          "description": "Cubes et kits de cubes pour habiller vitrines, podiums ou animations — modulables, empilables et 100 % personnalisables sur 6 faces.",
+          "href": "/plv/cube-carton",
+          "specs": [
+            {
+              "text": "6 faces personnalisables"
+            },
+            {
+              "text": "Modulables / empilables"
+            },
+            {
+              "text": "Plusieurs tailles"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Podiums carton",
+          "image": "/assets/produits/Podium-Carton-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Podium carton avec produits exposés en magasin",
+          "description": "Podiums de présentation pour mettre les produits en valeur — démo cosmétique, loisirs créatifs, lancements ou opérations événementielles.",
+          "href": "/plv/podium-carton",
+          "specs": [
+            {
+              "text": "Surface d'exposition"
+            },
+            {
+              "text": "Volume valorisant"
+            },
+            {
+              "text": "Sur mesure"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "PLV vitrine",
+          "image": "/assets/produits/Kit-Vitrine-1170x780px-Kontfeel-1_1.jpg",
+          "imageAlt": "Kit PLV vitrine carton dans une devanture de magasin",
+          "description": "Kits de PLV vitrine — décor complet pour habiller une devanture sur un temps fort (Noël, soldes, lancement…) en quelques minutes.",
+          "href": "/mobilier-commercial/plv-vitrine",
+          "specs": [
+            {
+              "text": "Décor complet"
+            },
+            {
+              "text": "Installation rapide"
+            },
+            {
+              "text": "Sur mesure"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La théâtralisation magasin regroupe les <strong>PLV en carton grand format</strong> destinées à donner du volume à un point de vente et à marquer ses temps forts. Ces supports habillent une entrée de zone, une tête de gondole, un podium d'animation ou une vitrine, et créent un effet de surprise immédiat lors d'une opération événementielle, d'un lancement ou d'une période commerciale comme Noël ou les soldes.</p><p>La gamme réunit plusieurs familles complémentaires, toutes personnalisables et déclinables sur mesure :</p><ul><li><strong>Arches carton</strong> — pour donner de la hauteur à une entrée de zone ou à un temps fort, avec un montage rapide.</li><li><strong>Factices géants</strong> — reproduction XXL d'un produit ou d'un packaging, idéale en tête de gondole, vitrine ou animation.</li><li><strong>Silhouettes découpées</strong> — personnages, mascottes ou objets découpés à la forme, jusqu'à taille humaine.</li><li><strong>Cubes carton</strong> — modulables, empilables et personnalisables sur leurs six faces pour habiller vitrines et podiums.</li><li><strong>Podiums carton</strong> — surface d'exposition valorisante pour mettre les produits en avant.</li><li><strong>PLV vitrine</strong> — kits de décor complet pour habiller une devanture en quelques minutes.</li></ul><p>Conçus en <strong>carton recyclable</strong> et fabriqués en France, ces supports se montent rapidement et s'adaptent à chaque opération pour donner une présence visuelle forte au point de vente.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques des PLV de théâtralisation carton",
+      "subtitle": "Les repères communs à nos supports grand format pour le point de vente.",
+      "columns": [
+        {
+          "label": "Théâtralisation carton Kontfeel"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure ou double-cannelure recyclable, issu de forêts gérées durablement (certifications FSC et PEFC)."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Donner du volume au point de vente et marquer les temps forts : entrée de zone, tête de gondole, podium d'animation, vitrine, corner de marque éphémère."
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Supports livrés à plat, montage rapide en autonomie par les équipes terrain ; pliage à plat pour optimiser le transport."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression numérique quadri haute définition, sur-mesure (dimensions, formes, découpe à la forme), déclinable sur chaque support de la gamme."
+            }
+          ]
+        },
+        {
+          "criterion": "Impression & fabrication",
+          "cells": [
+            {
+              "value": "Impression à l'encre végétale sans solvants nocifs, atelier certifié Imprim'Vert ; fabrication française."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Théâtralisation magasin",
+      "items": [
+        {
+          "question": "Quels supports composent une théâtralisation magasin en carton ?",
+          "answer": "La gamme réunit plusieurs familles complémentaires : arches carton pour donner de la hauteur à une entrée de zone, factices géants reproduisant un produit ou un packaging en XXL, silhouettes découpées (personnages, mascottes, objets découpés à la forme), cubes et podiums carton modulables, et PLV de vitrine pour habiller une devanture. Toutes sont personnalisables et déclinables sur mesure."
+        },
+        {
+          "question": "Pourquoi privilégier le carton recyclé pour théâtraliser un point de vente ?",
+          "answer": "Le carton est un matériau économique et écologique. Recyclable et issu de matières recyclées, sa fabrication est peu coûteuse et son impact environnemental réduit par rapport au plastique, au plexiglass, au tissu ou à l'aluminium. Chez Kontfeel, l'éco-conception ne se limite pas au support : selon vos objectifs de vente et vos cibles, nos experts vous recommandent et développent le type de PLV responsable le plus adapté."
+        },
+        {
+          "question": "Ces supports sont-ils faciles à installer en magasin ?",
+          "answer": "Oui. Les PLV de théâtralisation sont livrées à plat et se montent rapidement, en autonomie par les équipes terrain et le plus souvent sans outil. Le pliage à plat réduit le volume de transport ; chaque support s'adapte à l'opération concernée, qu'il s'agisse d'un lancement, d'une animation ou d'une période commerciale comme Noël ou les soldes."
+        },
+        {
+          "question": "Peut-on personnaliser entièrement ces PLV grand format ?",
+          "answer": "Oui. Les supports sont imprimés à la demande en quadrichromie haute définition et conçus sur mesure : dimensions, formes, découpe à la forme et visuels sont adaptés à votre marque. Le bureau d'études ajuste le support à votre objectif et à vos cibles, en carton éco-conçu, avec impression à l'encre végétale et fabrication française."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de théâtralisation magasin ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

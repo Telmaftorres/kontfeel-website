@@ -1,0 +1,147 @@
+{
+  "title": "Comptoir textile",
+  "seoTitle": "Comptoir textile sur mesure : accueil léger et transportable pour votre stand",
+  "seoDescription": "Dispositif léger, le présentoir de comptoir textile est facilement transportable et offre un mobilier réutilisable. Contactez-nous pour du sur-mesure.",
+  "parentHref": "/stand-evenementiel/comptoirs-accueil",
+  "parentLabel": "Comptoirs d'accueil",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>Le comptoir en textile pour un accueil commercial réussi</h2><p>Le comptoir textile est un matériel d'expo professionnel, répondant à la norme anti-feu. Adapté pour vos manifestations commerciales, il se déploie en un instant sur un salon à la manière d'un parapluie.</p><p>Matériel composé d'une structure en aluminium, d'une étagère intérieure en bois et d'un visuel s'accrochant par velcro, le comptoir textile, tout comme le stand parapluie textile, est livré sous sac de transport matelassé. Dispositif léger, le présentoir de comptoir textile est facilement transportable et offre un mobilier réutilisable avec la possibilité d'imprimer un nouveau visuel en fonction de votre communication.</p>",
+  "image": "/assets/produits/Comptoir-Textile-1170x780-Kontfeel-1_1.jpg",
+  "imageAlt": "Comptoir textile",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comptoir textile face aux autres comptoirs d'accueil",
+      "subtitle": "Repères factuels pour choisir le comptoir adapté à vos salons et animations, selon la matière, le montage et l'usage.",
+      "columns": [
+        {
+          "label": "Comptoir textile"
+        },
+        {
+          "label": "Comptoir publicitaire PVC"
+        },
+        {
+          "label": "Comptoir d'accueil carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Structure / matière",
+          "cells": [
+            {
+              "value": "Structure aluminium, étagère intérieure en bois, visuel textile fixé par velcro"
+            },
+            {
+              "value": "PVC rigide, socle imprimé sur 3 faces, enseigne surélevée par deux mâts"
+            },
+            {
+              "value": "Carton micro-cannelure recyclable, éco-conçu"
+            }
+          ]
+        },
+        {
+          "criterion": "Déploiement / montage",
+          "cells": [
+            {
+              "value": "Déploiement instantané à la manière d'un parapluie"
+            },
+            {
+              "value": "Livré à plat avec notice, montage simple"
+            },
+            {
+              "value": "Livré à plat, assemblage en moins de deux minutes sans outil"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "Léger, livré sous sac de transport matelassé"
+            },
+            {
+              "value": "Livré sous sac de transport"
+            },
+            {
+              "value": "Léger, livré à plat pour réduire le volume"
+            }
+          ]
+        },
+        {
+          "criterion": "Visuel / renouvellement",
+          "cells": [
+            {
+              "value": "Visuel textile interchangeable : nouvelle impression au fil des campagnes"
+            },
+            {
+              "value": "Impression quadri HD sur socle et enseigne"
+            },
+            {
+              "value": "Impression numérique HD personnalisable à 100 %"
+            }
+          ]
+        },
+        {
+          "criterion": "Norme & réutilisation",
+          "cells": [
+            {
+              "value": "Norme anti-feu (M1), mobilier réutilisable"
+            },
+            {
+              "value": "Norme M1, robuste et réutilisable"
+            },
+            {
+              "value": "100 % recyclable, usage temps fort promotionnel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Comptoir textile",
+      "items": [
+        {
+          "question": "En quoi est fabriqué le comptoir textile ?",
+          "answer": "Le comptoir textile associe une structure en aluminium, une étagère intérieure en bois et un visuel imprimé qui se fixe par velcro. C'est un matériel d'exposition professionnel répondant à la norme anti-feu (M1), adapté aux salons et manifestations commerciales."
+        },
+        {
+          "question": "Peut-on changer le visuel d'une campagne à l'autre ?",
+          "answer": "Oui. Le visuel textile est interchangeable : vous pouvez imprimer un nouveau visuel en fonction de votre communication. Le comptoir reste ainsi un mobilier réutilisable au fil de vos opérations, sans remplacer la structure."
+        },
+        {
+          "question": "Comment est-il transporté et installé ?",
+          "answer": "Dispositif léger, le comptoir textile se déploie en un instant à la manière d'un parapluie et se range dans un sac de transport matelassé, comme le stand parapluie textile. Il est donc facilement transportable d'un événement à l'autre."
+        },
+        {
+          "question": "Le comptoir est-il personnalisable et fabriqué en France ?",
+          "answer": "Le visuel est entièrement personnalisable à votre charte graphique grâce à l'impression du textile. Kontfeel conçoit et fabrique en France, avec bureau d'études et PAO, contrôle du BAT avant production et un interlocuteur unique pour suivre votre projet ; le devis est établi sous 24 à 48 h."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Présentoir comptoir personnalisé",
+      "content": "<p>Pour accompagner une marque souhaitant installer ses produits sous les yeux des clients, sur une table ou le devant d'une caisse en librairie, notre équipe a conçu et fabriqué un présentoir comptoir sur mesure. Le défi : obtenir un rendu unique, adapté au format et aux décors souhaités. Notre bureau d'études a modélisé le futur présentoir en 3D, avec découpe sur mesure et décors ajoutés, pour une PLV de comptoir fabriquée à la demande en quelques jours ouvrés. Conception, fabrication et logistique ont été assurées en interne, en fabrication française. <a href=\"/realisations-plv/presentoir-comptoir-personnalise\">Voir le présentoir comptoir personnalisé</a></p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

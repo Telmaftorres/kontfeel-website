@@ -1,0 +1,61 @@
+{
+  "title": "Présentoir étagère en carton",
+  "seoTitle": "Présentoir étagère en carton – PLV 4 niveaux personnalisable",
+  "seoDescription": "Optez pour un présentoir en carton à 4 niveaux, 100 % recyclable et personnalisable. Montage rapide, sans outils. Idéal pour vos produits en point de vente ou salon.",
+  "parentHref": "/display-plv/fsdu",
+  "parentLabel": "Présentoirs étagères et FSDU",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le présentoir étagère en carton est une solution de PLV idéale pour valoriser vos produits directement en point de vente. Doté de <strong>quatre niveaux de présentation</strong>, ce meuble en carton permet une mise en avant claire et ordonnée de vos références, tout en maximisant la visibilité dans les linéaires. Fabriqué en carton micro-cannelure 100 % recyclable, ce support est léger, robuste et simple à monter. Conçu sur mesure selon vos besoins, il s’adapte parfaitement à votre univers graphique grâce à une<strong> impression numérique HD</strong> et une découpe personnalisée.</p><ul><li>Matière carton double micro cannelure</li><li>Nombre d’étagères : 4 niveaux</li><li>Impression : Quadri numérique haute définition</li><li>Conditionné à plat avec notice de montage</li></ul><p>Astuce : Idéal pour les opérations promotionnelles, les lancements de produits, ou les salons professionnels, le présentoir étagère en carton combine impact visuel et <strong>démarche éco responsable</strong>. Utilisez le fronton supérieur pour afficher un message promotionnel, un logo ou un visuel fort afin de renforcer la visibilité de votre marque. Pour un montage encore plus rapide en rayon, découvrez notre <a href=\"/display-plv/meuble-carton-automatique\">box à dépliage automatique</a>, ou un <a href=\"/display-plv/presentoir-de-sol-en-carton\">box de sol grand format sur mesure</a>.</p><p>Besoin d’un présentoir carton personnalisé ? Contactez notre équipe pour concevoir une<a href=\"/plv-carton\"> PLV magasin</a>, adaptée à votre cahier des charges !</p>",
+  "image": "/assets/produits/presentoir-etagere-en-carton-pour-magasin.jpg",
+  "imageAlt": "Présentoir étagère en carton",
+  "gallery": [
+    "/assets/produits/presentoir-etagere-publicitaire.jpg",
+    "/assets/produits/presentoir-etagere-en-carton-sans-collage.jpg",
+    "/assets/produits/presentoir-etagere-en-carton-sur-mesure.jpg",
+    "/assets/produits/presentoir-etagere-en-carton-personnalise.jpg",
+    "/assets/produits/presentoir-etagere-en-carton-decathlon.jpg",
+    "/assets/produits/presentoir-etagere-en-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir étagère en carton",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le présentoir étagère ?",
+          "answer": "Il est réalisé en carton double micro-cannelure, 100 % recyclable. Ce matériau le rend léger, robuste et simple à monter, tout en s'inscrivant dans une démarche éco-responsable. Notre carton est issu de forêts gérées durablement (certifications FSC et PEFC) et imprimé à l'encre végétale dans notre atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Combien de niveaux comporte le présentoir et comment est-il livré ?",
+          "answer": "Le présentoir dispose de quatre niveaux de présentation pour une mise en avant claire et ordonnée de vos références. Il est conditionné à plat et accompagné d'une notice de montage, ce qui facilite le transport et l'installation en point de vente."
+        },
+        {
+          "question": "Peut-on le personnaliser à l'image de notre marque ?",
+          "answer": "Oui. Le présentoir est conçu sur mesure et s'adapte à votre univers graphique grâce à une impression numérique haute définition et une découpe personnalisée. Le fronton supérieur peut accueillir un message promotionnel, un logo ou un visuel fort pour renforcer la visibilité de votre marque. Notre studio PAO valide chaque visuel avant fabrication, qui démarre après votre validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Pour quels usages ce présentoir est-il le plus adapté ?",
+          "answer": "Il est idéal pour les opérations promotionnelles, les lancements de produits ou les salons professionnels, en combinant impact visuel et démarche éco-responsable. Pour étudier votre projet, notre bureau d'études vous accompagne avec un interlocuteur unique et un devis sur mesure sous 24 à 48 h."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

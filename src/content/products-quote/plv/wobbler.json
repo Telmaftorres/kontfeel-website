@@ -1,0 +1,131 @@
+{
+  "title": "Wobbler",
+  "seoTitle": "Wobblers de linéaire : la PLV stop rayon originale",
+  "seoDescription": "Découvrez le wobbler personnalisé en papier ou plastique souple. Idéal pour promouvoir vos offres temporaires et dynamiser votre point de vente.",
+  "parentHref": "/plv/stop-rayon",
+  "parentLabel": "Stop-rayon",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<h2>Le pouvoir d'attirer le regard sur vos produits en linéaire</h2><p>Installée en rayon, en caisse ou sur un comptoir, la PLV wobbler dodeline et capte <strong>l'attention des visiteurs</strong> en magasin. <br><br>Imprimés à la demande, nos wobblers sont réalisés en papier ou en plastique souple et sont équipés d'attaches adhésives pour <strong>faciliter leur installation</strong>.<br>Flexible et original, ce support PLV est idéal lors de lancements de produits et offres commerciales en magasin. Comparable au stop rayon, il bénéficie d'un <strong>haut niveau de personnalisation</strong> : LED lumineuse, impression en lenticulaire et mise en volume 3D.</p>",
+  "image": "/assets/produits/Wobbler-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Wobbler",
+  "gallery": [
+    "/assets/produits/Wobbler-PVC.jpg",
+    "/assets/produits/wobbler-personnalise.jpg",
+    "/assets/produits/wobbler-rond.jpg",
+    "/assets/produits/wobbler_20papier.jpg",
+    "/assets/produits/wobbler-pharmacie.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Wobbler ou stop rayon : quel balisage de linéaire ?",
+      "subtitle": "Deux supports PLV pensés pour la mise en avant en magasin. Comparez leurs caractéristiques pour choisir celui qui sert le mieux votre opération.",
+      "columns": [
+        {
+          "label": "Wobbler"
+        },
+        {
+          "label": "Stop rayon"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matériaux",
+          "cells": [
+            {
+              "value": "Papier ou plastique souple"
+            },
+            {
+              "value": "Papier ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation / installation",
+          "cells": [
+            {
+              "value": "Attaches adhésives pour faciliter l'installation"
+            },
+            {
+              "value": "Twister, adhésif ou magnet pour les gondoles métalliques"
+            }
+          ]
+        },
+        {
+          "criterion": "Emplacement",
+          "cells": [
+            {
+              "value": "En rayon, en caisse ou sur un comptoir"
+            },
+            {
+              "value": "En linéaire (balisage de rayon)"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation avancée",
+          "cells": [
+            {
+              "value": "LED lumineuse, impression en lenticulaire, mise en volume 3D"
+            },
+            {
+              "value": "Forme souhaitée, à l'image de la marque"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage privilégié",
+          "cells": [
+            {
+              "value": "Lancements de produits et offres commerciales"
+            },
+            {
+              "value": "Nouveauté, promotion ou opération spéciale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le wobbler",
+      "items": [
+        {
+          "question": "Où installer un wobbler en magasin ?",
+          "answer": "Le wobbler s'installe en rayon, en caisse ou sur un comptoir. Il se fixe à hauteur des yeux, à proximité immédiate du produit sur la réglette de linéaire, et s'oriente depuis l'axe de circulation principal."
+        },
+        {
+          "question": "En quels matériaux le wobbler est-il fabriqué ?",
+          "answer": "Nos wobblers sont réalisés en papier ou en plastique souple, imprimés à la demande. Ils sont équipés d'attaches adhésives pour faciliter leur installation."
+        },
+        {
+          "question": "Quelles personnalisations sont possibles ?",
+          "answer": "Le wobbler bénéficie d'un haut niveau de personnalisation : tailles et formes sur-mesure, choix du matériau (papier cartonné ou plastique), techniques d'impression avancées (lenticulaire, mise en volume 3D), LED lumineuse et éléments interactifs comme des codes QR."
+        },
+        {
+          "question": "Pour quelles opérations le wobbler est-il adapté ?",
+          "answer": "Flexible et original, le wobbler est idéal lors de lancements de produits et d'offres commerciales en magasin. Il dodeline et capte l'attention des visiteurs en linéaire."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — baliser un linéaire en magasin",
+      "content": "<p>Pour annoncer une nouveauté ou une promotion en rayon, le wobbler s'inscrit dans une logique de balisage de linéaire aux côtés du stop rayon et des autres signalétiques de magasin. Découvrez comment nos équipes accompagnent cette mise en avant dans notre projet <a href=\"/realisations-plv/le-stop-rayon-pour-baliser-votre-lineaire\">signaler une offre en un coup d'œil au consommateur</a>, conçu et fabriqué sur mesure par Kontfeel.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        },
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ]
+    }
+  ]
+}

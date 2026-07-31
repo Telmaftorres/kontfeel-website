@@ -1,0 +1,144 @@
+{
+  "seoTitle": "Fronton de tête de gondole en carton — Signalétique TG sur mesure | KONTFEEL",
+  "seoDescription": "Fronton de tête de gondole en carton personnalisé : couronne le mobilier, signale la marque ou l'opération depuis le bout de l'allée. Fabrication française, découpe à la forme possible.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Fronton de tête de gondole",
+      "subheading": "Le panneau qui couronne la TG — fixé en haut du mobilier, il signale la marque ou l'opération depuis le bout de l'allée. Le bras armé des opérations promo qui veulent gagner 50 cm de visibilité utile.",
+      "image": "/assets/produits/fronton-haut-tete-de-gondole.png",
+      "imageAlt": "Fronton haut de tête de gondole en carton",
+      "badges": [
+        {
+          "text": "Visible depuis l'allée",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pourquoi un fronton de TG ?",
+      "content": "<p>Une tête de gondole nue, sans fronton, plafonne visuellement à <strong>1,80 m de hauteur</strong> — soit la hauteur du dernier rayon. Le <strong>fronton publicitaire de TG</strong> ajoute 30 à 60 cm de visibilité au-dessus du mobilier, et c'est <strong>cette hauteur qui est perçue depuis le bout de l'allée</strong>, là où le client choisit où aller.</p><p>Trois cas où le fronton fait la différence :</p><ul><li><strong>Opération promo nationale</strong> : impose la marque sur 200 TG en simultané — gain de visibilité immédiat sur tout le réseau.</li><li><strong>Lancement produit</strong> : signale la nouveauté avant même que le client ne lise le linéaire.</li><li><strong>Marque qui prend une TG entière</strong> : complète l'habillage joues + façade pour une prise de territoire 360°.</li></ul><p>Nos frontons sont en <strong>carton compact 800 g</strong> imprimé recto/verso, avec système d'accroche par clips ou bandes de fixation magnétiques selon votre mobilier. <strong>Découpe à la forme</strong> (logo, silhouette, accroche) sur demande.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Le fronton de tête de gondole en synthèse",
+      "subtitle": "Les caractéristiques de la catégorie, des matériaux à la pose en magasin.",
+      "columns": [
+        {
+          "label": "Têtes de gondoles"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton compact 800 g, recyclable et éco-conçu. Le fronton existe aussi en version PVC selon le mobilier à habiller."
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Casquette posée au sommet de la TG. Le fronton sur tête de gondole est imprimé sur trois faces (face avant + deux rabats latéraux) pour une visibilité à 180°."
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression recto/verso (1 ou 2 faces selon le modèle), personnalisable à vos couleurs et à votre message."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Découpe à la forme sur demande (logo, silhouette, accroche) pour différencier l'habillage."
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Pose par clips ou bandes de fixation magnétiques avec adhésif : s'adapte aux gondoles et linéaires métalliques, sans outillage."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Balisage et mise en avant en tête de gondole : opérations promo, lancements produits, prise de territoire d'une marque sur la TG."
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-conception",
+          "cells": [
+            {
+              "value": "Kontfeel privilégie un carton recyclable, issu de forêts gérées durablement, et une impression à l'encre végétale en atelier certifié Imprim'Vert."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Têtes de gondoles",
+      "items": [
+        {
+          "question": "Vous recherchez une PLV en carton recyclé ?",
+          "answer": "Le carton présente l'avantage d'être un matériau économique et écologique. Étant une matière recyclable, sa fabrication est peu coûteuse, ce qui en fait un support de promotion intéressant par rapport aux produits à base de plastique, de plexiglass, de tissu ou encore d'aluminium. La question de l'environnement est de plus en plus présente dans les esprits, surtout lorsqu'il s'agit de marketing. Se tourner vers des PLV en carton recyclé constitue une alternative écologique particulièrement intéressante par rapport aux supports traditionnels. Fabriquées à partir de matières recyclées, l'impact environnemental lié à leur production est fortement réduit. Chez Kontfeel, l'éco-conception ne se limite pas au support lui-même : selon vos objectifs de vente et cibles visées, nos experts vous recommandent et développent tout type de PLV responsable."
+        },
+        {
+          "question": "Comment se fixe un fronton sur une tête de gondole ?",
+          "answer": "Le fronton se pose au sommet de la TG par clips ou par bandes de fixation magnétiques avec adhésif. Ce système s'adapte sur toutes les gondoles et les linéaires métalliques, et permet une installation rapide sans outillage."
+        },
+        {
+          "question": "Le fronton est-il visible de loin dans l'allée ?",
+          "answer": "Oui. Le fronton sur tête de gondole est imprimé sur trois faces — la face avant et deux rabats latéraux — ce qui assure une visibilité à 180° depuis le bout de l'allée, là où le client choisit sa direction."
+        },
+        {
+          "question": "Peut-on personnaliser la forme du fronton ?",
+          "answer": "Oui. L'impression est réalisée en haute définition à vos couleurs, et une découpe à la forme (logo, silhouette, accroche) est possible sur demande pour différencier votre habillage de TG."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un fronton TG à concevoir ?",
+      "body": "Donnez-nous les dimensions de votre TG (largeur, hauteur souhaitée), le type d'accroche et votre visuel — on calibre le format pour qu'il porte dès le bout de l'allée.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Fabrication de box palette en carton",
+  "client": "Client confidentiel",
+  "sector": "Spiritueux & Boissons",
+  "category": "PLV de sol",
+  "order": 37,
+  "description": "Conception et fabrication de box palette en carton sur mesure pour la mise en avant de vos bouteilles de vins en magasin",
+  "challenge": "Conception et fabrication de box palette en carton sur mesure pour la mise en avant de vos bouteilles de vins en magasin",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Presentoir-Raphael-Midoir-1170x780-Kontfeel.jpg",
+  "imageAlt": "Fabrication de box palette en carton",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Fabricant de box palette pour bouteilles\n\nNos créations de présentoir carton bouteilles s’adaptent à la taille des palettes standard du marché. Appelés également « box palette », nos présentoirs en carton sont éco-conçus. Notre format quart de palette, appelé box 600 x 400 peut recevoir entre 60 et 150 bouteilles. PLV carton fabriquée à la demande, nos modèles de box comme le modèle ¼ palette sont destinés à la grande distribution ou à des réseaux plus spécifiques comme les cavistes.\n\nPratiques et économiques, nos présentoirs sont plébiscités pour assurer la mise en avant de bouteilles de vins, de spiritueux ou de champagnes sur plusieurs étages.. Vous avez un projet de fabrication de [box palette](https://www.kontfeel.fr/display-plv/box-palette/) carton pour la mise en avant de vos bouteilles ? [Contactez-nous](https://www.kontfeel.fr/contact).\n\n## Impression personnalisée de box palette en carton\n\nKontfeel imagine et fabrique votre quart de palette en carton à partir de votre brief PLV. Nous déterminons l’encombrement au sol, le format et la hauteur ainsi que le nombre de barquettes nécessaires au stockage de vos bouteilles. Avec trois faces visibles imprimées à vos couleurs, nos displays permettent d’augmenter votre visibilité et vos ventes en magasin.\n\nSurmontés d’un fronton ou d’une casquette, nos modèles assurent également la protection de vos bouteilles en magasin ou durant le transport avec une excellente résistance à la charge. Fabriqués en quelques jours ouvrés, nous imprimons votre future [PLV made in France](https://www.kontfeel.fr). Nous vous conseillons sur le nombre de niveaux, l’usage d’une coiffe de transport ou l’installation de palette bois ou plastique. Vous recherchez un fabricant de box palette pour bouteilles de vin ? [Contactez-nous](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous avons conçu cette box palette pour bouteilles",
+      "subtitle": "La méthode appliquée à ce projet, du brief PLV à la livraison sur palette.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief PLV & étude technique",
+          "description": "Tout part du brief de la marque. À partir des bouteilles à présenter, notre bureau d'études détermine l'encombrement au sol, le format (ici le quart de palette 600 x 400), la hauteur et le nombre de barquettes nécessaires au stockage. Le devis sur mesure est établi sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & PAO",
+          "description": "Le studio dessine la structure et habille les trois faces visibles aux couleurs de la marque, en impression quadri numérique. Nous conseillons sur le nombre de niveaux, l'ajout d'un fronton ou d'une casquette et le choix d'une palette bois ou plastique, avant un bon à tirer (BAT) qui fige le visuel et les cotes."
+        },
+        {
+          "number": "03",
+          "heading": "Fabrication française & tests de charge",
+          "description": "Après validation du BAT, la box est imprimée et fabriquée en France, dans notre atelier certifié Imprim'Vert, en carton éco-conçu. Une PLV destinée à recevoir des bouteilles devant être robuste, nous contrôlons la résistance à la charge et la tenue au transport avant expédition."
+        },
+        {
+          "number": "04",
+          "heading": "Conditionnement & logistique",
+          "description": "La box est conditionnée en quantité sur palette, avec fourniture des étagères ou calages carton et, en option, un étui carton unitaire. Le pliage à plat et la coiffe de transport facilitent l'acheminement vers la grande distribution comme vers les réseaux de cavistes. Un interlocuteur unique suit l'ensemble du projet."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — box palette carton pour bouteilles",
+      "items": [
+        {
+          "question": "Pourquoi un format box palette en carton pour des bouteilles de vin ?",
+          "answer": "Le format quart de palette (box 600 x 400) s'aligne sur les palettes standard du marché et se positionne directement au sol, près des caisses ou en tête de gondole. Présentés sur plusieurs étages, vins, spiritueux ou champagnes gagnent en visibilité, tandis que le carton éco-conçu reste pratique et économique pour une mise en avant temporaire en magasin."
+        },
+        {
+          "question": "Combien de bouteilles une box palette peut-elle accueillir ?",
+          "answer": "Sur notre format quart de palette, la box peut recevoir entre 60 et 150 bouteilles selon leur taille et le nombre de niveaux retenus. C'est précisément cet équilibre entre encombrement au sol, hauteur et nombre de barquettes que le bureau d'études définit lors de l'étude technique, à partir de votre brief."
+        },
+        {
+          "question": "La box protège-t-elle les bouteilles pendant le transport ?",
+          "answer": "Oui. Le fronton ou la casquette en partie haute assure à la fois la communication et la protection des bouteilles, en magasin comme durant l'acheminement. La structure carton offre une bonne résistance à la charge et nous validons sa tenue par des contrôles de transport et de résistance avant livraison ; une coiffe de transport peut compléter le dispositif."
+        },
+        {
+          "question": "Ce dispositif convient-il aussi bien à la grande distribution qu'aux cavistes ?",
+          "answer": "Oui. Le box palette est fabriqué à la demande et se destine aussi bien à la grande distribution qu'à des réseaux plus spécifiques comme les cavistes. Format, hauteur, nombre de niveaux et palette (bois ou plastique) sont ajustés à votre réseau de distribution et à vos produits. Pour un projet similaire, comptez un devis sous 24 à 48h, le planning de fabrication étant arrêté selon votre cahier des charges."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre les deux apports mis en avant sur cette réalisation : une <strong>conception et une fabrication sur mesure</strong>, et une <strong>production française intégrée</strong>. La box n'a pas été choisie sur catalogue : son encombrement, son format quart de palette, sa hauteur et son nombre de niveaux ont été calculés à partir des bouteilles à présenter, puis habillés en quadri numérique aux codes de la marque.</p><p>L'enseignement clé tient à la maîtrise de bout en bout. Parce qu'une PLV destinée à recevoir des bouteilles doit conjuguer mise en avant et solidité, l'intégration de l'étude, de la PAO, de l'impression et de la fabrication en atelier permet de valider la résistance à la charge et la tenue au transport avant expédition — et de livrer une box éco-conçue, conditionnée sur palette, prête à l'emploi en magasin comme en réseau de cavistes. C'est cette continuité, du brief au conditionnement, qui fait la différence sur un dispositif où chaque bouteille présentée a un poids réel.</p>"
+    }
+  ]
+}

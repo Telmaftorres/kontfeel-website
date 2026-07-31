@@ -1,0 +1,85 @@
+{
+  "title": "PLV silhouette découpée en carton",
+  "client": "Client confidentiel",
+  "sector": "Édition & Culture",
+  "category": "Événementielle",
+  "order": 73,
+  "description": "Les éditions Pika ont développé une PLV sous forme de silhouette découpée en carton, aussi appelée standee, à installer en librairie",
+  "challenge": "Les éditions Pika ont développé une PLV sous forme de silhouette découpée en carton, aussi appelée standee, à installer en librairie",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/PIKA-SILHOUETTES.jpg",
+  "imageAlt": "PLV silhouette découpée en carton",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Imprimer une silhouette en carton à taille humaine\n\nPour accompagner le lancement du manga « l’Attaque des Titans » en magasin et en librairie, les éditions Pika ont développé une PLV sous forme de silhouette géante en carton imprimé, aussi appelé standee ou [panneau chevalet](https://www.kontfeel.fr/plv/panneau-chevalet) à disposer au sol. Le manga, aussi adapté en animé raconte l’histoire d’une civilisation cherchant à reconquérir son territoire face à de terribles créatures : Les Titans.\n\nAgence de marketing point de vente, nous fabriquons des PLV à installer en magasin. Prenant la forme de présentoir, de stop pile ou de mobilier commercial sur mesure, nos conceptions s’adaptent aux formats et aux spécificités des ouvrages à mettre en avant. Vous souhaitez développer une [plv manga](https://www.kontfeel.fr/realisations-plv/presentoir-et-plv-manga) ? [Contactez-nous](https://www.kontfeel.fr/contact).\n\n## Découpe à la forme de silhouette en carton et de totem PLV\n\nVisible sur la couverture et la PLV carton, l’illustration est idéale pour annoncer la couleur du nouveau tome. Le projet s’est dessiné sous la forme d’une [silhouette découpée](https://www.kontfeel.fr/plv/silhouette-decoupee) en carton rigide, à destination des librairies pour présenter et mettre en avant le dernier tome du manga. La silhouette découpée à la forme des titans a bénéficié d’une impression numérique très haute définition, permettant de reproduire ce visuel en valorisant les titans en mouvement. Cette PLV grand format est supportée par un chevalet double en carton, lui assurant une stabilité optimale en magasin.\n\nAvec ce nouveau tome, les Editions Pika montrent une nouvelle fois le succès de leur manga, et continuent de régaler les passionnés du genre. Vous voulez en savoir plus sur la fabrication de [silhouette découpée](https://www.kontfeel.fr/plv/silhouette-decoupee) en carton ? [Contactez-nous](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous avons fabriqué ce standee pour Pika Édition",
+      "subtitle": "La méthodologie appliquée à cette silhouette découpée, du brief éditorial à la livraison en librairie.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "À partir de l'illustration de couverture du nouveau tome, notre bureau d'études a cadré le projet : découpe à la forme des Titans, dimensions à taille humaine (190 x 150 cm) et stabilité au sol en librairie. Cette phase de conseil personnalisé fixe le format, le support et les contraintes d'implantation. Le devis est établi sous 24 à 48 h."
+        },
+        {
+          "number": "02",
+          "heading": "Design, PAO & maquette",
+          "description": "Le studio interne (PAO, modélisation) a exécuté le visuel pour une découpe à la forme propre et calé l'impression numérique très haute définition restituant les Titans en mouvement. Le tracé de découpe et le système de maintien sont dessinés à ce stade, avant de figer le fichier de fabrication."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "La fabrication ne démarre qu'après votre validation du bon à tirer (BAT). Le client contrôle le rendu quadri, le tracé de la silhouette et les dimensions, avec un interlocuteur unique comme responsable de projet sur toute la durée."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Production de la silhouette en carton microbis avec chevalet double monté au dos pour une stabilité optimale en magasin, en atelier français certifié Imprim'Vert. Le dispositif est conditionné sous kit carton unitaire, prêt à expédier et à installer en librairie."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — silhouette découpée en carton",
+      "items": [
+        {
+          "question": "Pourquoi une silhouette en carton plutôt qu'un autre support pour ce lancement ?",
+          "answer": "Le carton microbis permet une découpe à la forme nette à taille humaine (ici 190 x 150 cm) et une impression numérique HD qui restitue fidèlement l'illustration de couverture. Léger et autoportant grâce au chevalet double au dos, il s'installe directement au sol en librairie pour annoncer le nouveau tome, sans contrainte de fixation."
+        },
+        {
+          "question": "Comment la silhouette tient-elle debout en magasin ?",
+          "answer": "La stabilité est assurée par un chevalet double en carton monté au dos du panneau. Sur ce grand format, c'est ce maintien qui garantit une tenue durable en linéaire ou en tête de gondole, sans lestage ni accroche murale."
+        },
+        {
+          "question": "Ce type de standee est-il transposable à un autre secteur ou un autre visuel ?",
+          "answer": "Oui. La même démarche s'applique à toute marque souhaitant une PLV grand format découpée à la forme : personnage, mascotte ou produit. Notre bureau d'études adapte le format, la découpe et les accessoires (porte-leaflets, passe-tête pour photocall) à votre univers et à votre lieu d'implantation."
+        },
+        {
+          "question": "Combien de temps pour un projet de silhouette similaire ?",
+          "answer": "Le devis est remis sous 24 à 48 h après réception de votre brief. Le planning de conception puis de fabrication dépend ensuite de la complexité de la découpe et du visuel ; la production française ne démarre qu'après validation de votre BAT."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux engagements concrets de Kontfeel : une conception et une fabrication entièrement sur mesure, et une production intégrée en France. La silhouette a été dessinée et découpée à la forme des Titans, imprimée en quadri très haute définition et stabilisée par un chevalet double — un dispositif pensé de bout en bout pour le lancement du nouveau tome en librairie.</p><p>L'enseignement clé tient à la maîtrise de toute la chaîne, du tracé de découpe au conditionnement en kit carton unitaire prêt à installer. Cette intégration garantit la fidélité du visuel et la tenue de la PLV sur le point de vente, sans intermédiaire. Pour une marque de l'édition comme pour tout secteur cherchant à théâtraliser un lancement, c'est la capacité à transformer une illustration en une présence physique grand format, fiable en magasin, qui fait la différence.</p>"
+    }
+  ]
+}

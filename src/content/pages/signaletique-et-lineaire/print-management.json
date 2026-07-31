@@ -1,0 +1,262 @@
+{
+  "seoTitle": "Print management — Bloc coupons, dépliants, posters, brochures | KONTFEEL",
+  "seoDescription": "Service print management : gestion d'impression centralisée pour bloc coupons promo, dépliants 3 volets, posters grand format, brochures multipages. Un seul interlocuteur pour toute votre signalétique imprimée.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Print management",
+      "subheading": "Le service de gestion d'impression à 360° — un seul interlocuteur pour vos blocs coupons promo, dépliants, posters et brochures. Vous nous transmettez le brief, on s'occupe de la conception, de l'impression et de la livraison sur tous vos points de vente.",
+      "image": "/assets/produits/Print_20management.jpg",
+      "imageAlt": "Service print management Kontfeel",
+      "gallery": [
+        "/assets/produits/Print_20management.jpg",
+        "/assets/produits/bloc_20coupons_20avec_20chevalet.jpg",
+        "/assets/produits/depliant-3-volets-plv.jpg",
+        "/assets/produits/poster_2070_20x_20100_20cm.jpg",
+        "/assets/produits/brochure-4-pages.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Logistique multisite",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 formats imprimés",
+      "subtitle": "Du bloc coupon promo au catalogue multipage — chaque format répond à une intention de communication précise.",
+      "products": [
+        {
+          "title": "Bloc coupons",
+          "image": "/assets/produits/bloc_20coupons_20avec_20chevalet.jpg",
+          "imageAlt": "Bloc coupons arrachables avec chevalet",
+          "tag": "Génération de trafic",
+          "description": "Coupons détachables sur bloc collé. À poser sur un présentoir, un chevalet ou en pied de rayon. Idéal pour les opérations de réduction ou de fidélisation.",
+          "href": "/signaletique-et-lineaire/print-management/bloc-coupons",
+          "specs": [
+            {
+              "text": "Coupons arrachables"
+            },
+            {
+              "text": "Bloc collé en tête"
+            },
+            {
+              "text": "Format A6 à A4"
+            },
+            {
+              "text": "Multi-quantités"
+            }
+          ]
+        },
+        {
+          "title": "Dépliants",
+          "image": "/assets/produits/depliant-3-volets-plv.jpg",
+          "imageAlt": "Dépliant 3 volets imprimé personnalisé",
+          "tag": "Format poche",
+          "description": "Dépliants 2, 3 ou 4 volets — format poche pour emporter. Présente une offre, une gamme ou un mode d'emploi de manière compacte et structurée.",
+          "href": "/signaletique-et-lineaire/print-management/depliants",
+          "specs": [
+            {
+              "text": "2 à 4 volets"
+            },
+            {
+              "text": "Format A5 plié"
+            },
+            {
+              "text": "Pelliculage option"
+            },
+            {
+              "text": "Tirage à partir de 500 ex."
+            }
+          ]
+        },
+        {
+          "title": "Posters",
+          "image": "/assets/produits/poster_2070_20x_20100_20cm.jpg",
+          "imageAlt": "Poster grand format 70 x 100 cm",
+          "tag": "Visuel d'impact",
+          "description": "Posters A1, A0 et plus — pour vitrine, mur de fond, événement ou kakémono. Impression haute définition, papier 170 à 250 g pour une tenue irréprochable.",
+          "href": "/signaletique-et-lineaire/print-management/posters",
+          "specs": [
+            {
+              "text": "A1, A0 ou sur mesure"
+            },
+            {
+              "text": "Papier 170 à 250 g"
+            },
+            {
+              "text": "Impression HD"
+            },
+            {
+              "text": "Couché brillant ou mat"
+            }
+          ]
+        },
+        {
+          "title": "Brochures",
+          "image": "/assets/produits/brochure-4-pages.jpg",
+          "imageAlt": "Brochure 4 pages multipage",
+          "tag": "Document multipage",
+          "description": "Brochures 4 à 24 pages, agrafées ou piquées. Catalogues produits, guides d'achat, manuels d'utilisation — la communication détaillée qui se garde.",
+          "href": "/signaletique-et-lineaire/print-management/brochures",
+          "specs": [
+            {
+              "text": "4 à 24 pages"
+            },
+            {
+              "text": "Agrafage ou piqûre"
+            },
+            {
+              "text": "Format A5 ou A4"
+            },
+            {
+              "text": "Couverture pelliculée option"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quel imprimé pour quelle communication ?",
+      "content": "<p>Le <strong>print management</strong> regroupe tous les supports imprimés que vous distribuez en magasin ou à vos clients — par opposition aux supports PLV qui restent en rayon. C'est le service qui <strong>centralise vos commandes d'impression</strong> et les déploie en simultané sur l'ensemble de votre réseau.</p><p>Quatre questions pour cibler le bon imprimé :</p><ul><li><strong>Vous voulez générer du trafic avec une promo détachable</strong> (bon de réduction, ticket cadeau) ? → le <strong>bloc coupons</strong> — coupons arrachables sur chevalet ou en rayon.</li><li><strong>Vous présentez une offre, un produit ou une gamme</strong> sur un format poche à emporter ? → le <strong>dépliant 3 volets</strong> ou format flyer.</li><li><strong>Vous voulez un visuel d'impact en magasin ou en vitrine</strong> (lancement, événement) ? → le <strong>poster grand format</strong> A1, A0 ou plus.</li><li><strong>Vous avez un catalogue, un manuel ou une présentation produit détaillée</strong> ? → la <strong>brochure 4 à 24 pages</strong> agrafée ou piquée.</li></ul><p>Nous centralisons les fichiers, contrôlons les BAT, lançons les tirages et expédions sur chaque point de vente — un seul devis, un seul bon de livraison, des délais maîtrisés.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel format pour quel usage ?",
+      "subtitle": "Croisez votre intention de communication avec le format adapté.",
+      "columns": [
+        {
+          "label": "Bloc coupons"
+        },
+        {
+          "label": "Dépliants"
+        },
+        {
+          "label": "Posters"
+        },
+        {
+          "label": "Brochures"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Génère du trafic en magasin",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Le client l'emporte",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Visuel d'impact en vitrine",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Information détaillée",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Tirage économique",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un plan d'impression à déployer ?",
+      "body": "Donnez-nous votre cible (réseau, volume, calendrier) — on centralise les fichiers, contrôle les BAT et expédie sur chaque point de vente.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

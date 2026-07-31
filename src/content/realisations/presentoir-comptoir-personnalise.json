@@ -1,0 +1,85 @@
+{
+  "title": "Présentoir comptoir personnalisé",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "PLV de comptoir",
+  "order": 34,
+  "description": "Confiez-nous la fabrication de votre présentoir comptoir personnalise, nous concevons votre futur présentoir en 3D pour un rendu unique.",
+  "challenge": "Confiez-nous la fabrication de votre présentoir comptoir personnalise, nous concevons votre futur présentoir en 3D pour un rendu unique.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Presentoir-Bayard-Edtions-1170x780-Kontfeel.jpg",
+  "imageAlt": "Présentoir comptoir personnalisé",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Fabricant de présentoir comptoir personnalisé\n\nLe présentoir comptoir personnalisé est redoutable d’efficacité pour installer des produits sous les yeux des clients. Installées sur une table ou sur le devant d’une caisse en librairie, nos PLV pour l’édition sont fabriquées sur mesure et à la demande en quelques jours ouvrés. Nous adaptons nos conceptions selon le format et les décors souhaités. Vous pouvez confier le design et la fabrication de votre PLV de comptoir à notre équipe de designer PLV.\n\nPour un rendu spécifique, nous modélisons votre futur présentoir en 3D avec une découpe sur mesure et des décors ajoutés comme un stop rayon sur twister. Vous avez un projet de présentoir de comptoir personnalisé ? Faite votre [demande de devis](https://www.kontfeel.fr/devis) pour l’étude technique de votre future PLV.\n\n## Conception de PLV de comptoir sur mesure pour l’édition\n\n Fabriqués en carton recyclé ou en carton compact parfois, nos modèles de présentoir comptoir personnalisé** **sont éco conçus. Ils sont livrés à plat avec une notice de montage ou préalablement montés** **pour une installation rapide par le libraire.\n\nNous avons une large gamme de supports pour assurer la mise en avant des nouveautés des maisons d’édition : romans, livres pour enfants, mangas ou encore de bandes dessinées. Vous cherchez un fabricant de [présentoir comptoir](https://www.kontfeel.fr/display-plv/presentoir-comptoir) personnalisé ? [Contactez-nous](https://www.kontfeel.fr/contact) pour échanger sur votre prochain stop pile, [sabot de comptoir](https://www.kontfeel.fr/display-plv/sabot-de-comptoir), ou encore box escalier."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment se déroule un projet de présentoir comptoir personnalisé",
+      "subtitle": "La méthode Kontfeel appliquée à ce projet : du brief éditorial à la livraison du présentoir prêt à poser.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Tout part du cahier des charges : format souhaité, produits à présenter (livres, cahiers, pochettes), décors et univers de la marque. Notre bureau d'études analyse les contraintes d'encombrement sur comptoir ou en bout de caisse, puis nous établissons un devis sous 24 à 48h avec des conseils personnalisés."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & modélisation 3D",
+          "description": "Notre studio design et PAO conçoit le présentoir et le modélise en 3D pour valider le rendu avant fabrication. C'est à cette étape que se décident la découpe à la forme et les décors additionnels — fronton, habillage, ou éléments d'accroche type stop-rayon — pour un rendu unique et fidèle à l'identité de l'éditeur."
+        },
+        {
+          "number": "03",
+          "heading": "Validation du BAT",
+          "description": "La fabrication ne démarre qu'après votre validation du bon à tirer (BAT). Cette étape verrouille le visuel, les dimensions et les finitions, et garantit la conformité du présentoir avant la mise en production."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Le présentoir est produit en quelques jours ouvrés dans notre atelier Imprim'Vert, en carton recyclé ou carton compact éco-conçu. Il est livré soit à plat avec sa notice de montage, soit préalablement monté pour une installation immédiate par le libraire, avec un interlocuteur unique tout au long du projet."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir comptoir sur mesure",
+      "items": [
+        {
+          "question": "Pourquoi avoir conçu ce présentoir en carton plutôt qu'en un autre matériau ?",
+          "answer": "Le carton est ici le matériau le plus pertinent : recyclé ou compact, il est éco-conçu, léger et facile à manipuler par le libraire. Il permet une découpe à la forme et une impression quadri fidèle à la charte de l'éditeur, tout en restant économique pour une mise en avant sur table ou en bout de caisse. Pour des usages plus durables, d'autres matériaux (bois, métal, plexiglas) restent possibles selon le cahier des charges."
+        },
+        {
+          "question": "Combien de temps faut-il pour un présentoir comptoir similaire ?",
+          "answer": "Nos présentoirs de comptoir sont fabriqués sur mesure et à la demande en quelques jours ouvrés une fois le BAT validé. Le délai exact dépend du format, des décors et des quantités : le devis, remis sous 24 à 48h, précise le planning adapté à votre projet."
+        },
+        {
+          "question": "Le présentoir est-il facile à installer en magasin ?",
+          "answer": "Oui. Il est livré au choix à plat avec une notice de montage, ou déjà monté par nos soins. Le libraire n'a alors plus qu'à le réceptionner et le positionner sur un comptoir, une table ou près de la caisse, pour une installation rapide sans manipulation technique."
+        },
+        {
+          "question": "Cette solution est-elle transposable à d'autres produits que l'édition ?",
+          "answer": "Le présentoir comptoir personnalisé s'adapte à de nombreux univers : romans, livres pour enfants, mangas ou BD, mais aussi tout produit de petit format à mettre sous les yeux des clients en point de vente. Chaque projet étant conçu sur mesure d'après votre brief, format, découpe et décors sont ajustés au produit à valoriser."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux apports concrets de notre approche : une <strong>conception sur mesure</strong>, du dessin à la modélisation 3D, qui aboutit à un présentoir au format, à la découpe et aux décors propres à la marque ; et une <strong>fabrication française intégrée</strong>, en carton éco-conçu, livrée à plat ou montée pour une mise en place immédiate par le libraire.</p><p>L'enseignement clé tient à la maîtrise de toute la chaîne par un seul interlocuteur : parce que l'étude, le design, la validation du BAT et la production sont pilotés en interne, un support de comptoir réellement personnalisé peut être obtenu en quelques jours ouvrés, sans compromis sur le rendu ni sur l'éco-conception. C'est cette continuité qui transforme un brief éditorial en une PLV efficace, posée sous les yeux du client au bon endroit du parcours d'achat.</p>"
+    }
+  ]
+}

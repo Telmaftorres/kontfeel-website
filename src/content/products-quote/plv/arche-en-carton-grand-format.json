@@ -1,0 +1,141 @@
+{
+  "title": "Arche en carton grand format",
+  "seoTitle": "Arche en carton grand format personnalisée",
+  "seoDescription": "Découvrez l'arche en carton grand format, un support de communication percutant qui attire l'attention de vos clients dès leur entrée en magasin. Personnalisable et facile à monter, elle met en valeur vos produits et votre marque de manière efficace. Asso",
+  "parentHref": "/plv/totem-arche",
+  "parentLabel": "Arches carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>L'arche en carton grand format est un support de communication efficace qui capte l'attention de vos clients dès leur entrée en magasin. Grâce à sa taille imposante et à son <strong>design personnalisable</strong>, la PLV arche met en valeur votre marque de manière percutante. Sa légèreté et sa facilité de montage en font un support pratique à installer en GMS</p><ul><li>Matière carton micro cannelure</li><li>Format 2300 x 550 x 2750 mm</li><li>Impression numérique</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : Pensez à associer l'arche en carton grand format à d'autres supports de communication pour créer une véritable <strong>expérience immersive</strong> en magasin. Par exemple, vous pouvez utiliser des <a href=\"/plv/kakemono-de-lineaire\">visuels suspendus de rayon</a>, des présentoirs ou encore des <a href=\"/impression/stickers-de-sol-antiderapant\">marquages au sol antidérapants</a> pour renforcer votre visibilité et créer une ambiance mémorable pour les clients.</p><p>Retrouvez nos solutions de <a href=\"/plv-carton\">PLV magasin</a> pour un marketing point de vente optimisé. </p>",
+  "image": "/assets/produits/arche-en-carton-grand-format-sur-mesure-pour-magasin.jpg",
+  "imageAlt": "Arche en carton grand format",
+  "gallery": [
+    "/assets/produits/arche-en-carton-grand-format.jpg",
+    "/assets/produits/arche-en-carton-grand-format-pour-magasin.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Arche en carton grand format : caractéristiques et alternative",
+      "subtitle": "Repères pour situer l'arche grand format face à une arche carton sur mesure. Valeurs issues des descriptifs Kontfeel ; « Non précisé » lorsque la donnée n'est pas documentée pour le modèle.",
+      "columns": [
+        {
+          "label": "Critère"
+        },
+        {
+          "label": "Arche en carton grand format"
+        },
+        {
+          "label": "Arche en carton sur mesure"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Matériaux robustes et durables"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "2300 x 550 x 2750 mm"
+            },
+            {
+              "value": "Dimensions entièrement sur-mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en forme",
+          "cells": [
+            {
+              "value": "Découpe à la forme"
+            },
+            {
+              "value": "Découpes et visuels entièrement sur-mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Logistique",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Livrée à plat (réduit les coûts de transport)"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Mise en avant à l'entrée du magasin, GMS"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Arche en carton grand format",
+      "items": [
+        {
+          "question": "Quelles sont les dimensions de l'arche en carton grand format ?",
+          "answer": "L'arche en carton grand format est proposée au format 2300 x 550 x 2750 mm, une taille imposante qui capte l'attention des clients dès leur entrée en magasin."
+        },
+        {
+          "question": "En quelle matière l'arche est-elle fabriquée ?",
+          "answer": "Elle est réalisée en carton micro-cannelure. Sa légèreté et sa facilité de montage en font un support pratique à installer en GMS."
+        },
+        {
+          "question": "Comment l'arche grand format est-elle imprimée et mise en forme ?",
+          "answer": "L'arche est produite en impression numérique et découpée à la forme, pour un design personnalisable qui met en valeur votre marque de manière percutante."
+        },
+        {
+          "question": "Avec quels supports peut-on associer l'arche en magasin ?",
+          "answer": "Pour créer une expérience immersive, vous pouvez l'associer à d'autres supports de communication comme des visuels suspendus de rayon, des présentoirs ou des marquages au sol antidérapants afin de renforcer votre visibilité en point de vente."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Mila Andre",
+          "quote": "Nous avons fait appel à Kontfeel pour une impression sur du carton plume grand format. • Très belle impression"
+        },
+        {
+          "name": "Elise Z",
+          "quote": "Nous avons eu une excellente expérience avec Kontfeel. La qualité de service est remarquable — un grand merci à Julie qui est au top : réactive, toujours à l’écoute et disponible."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        }
+      ]
+    }
+  ]
+}

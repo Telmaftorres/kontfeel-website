@@ -1,0 +1,151 @@
+{
+  "title": "Blocs coupons de réduction",
+  "seoTitle": "Blocs coupons de réduction placés en caisses, rayons ou présentoirs magasins",
+  "seoDescription": "Captez l'attention des clients en caisses, rayons ou présentoirs de magasins. Conçus sur mesure en qualité HD.",
+  "parentHref": "/signaletique-et-lineaire/print-management/bloc-coupons",
+  "parentLabel": "Bloc coupons",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Les blocs coupons de réduction sont des outils promotionnels utilisés dans les points de vente pour attirer les clients. Ces blocs, colorés et visuellement attrayants, contiennent des coupons détachables offrant des réductions ou des offres spéciales sur les produits ou services proposés. Ils offrent une double fonctionnalité en captivant l'attention des clients tout en leur fournissant une incitation tangible à l'achat. Ces PLV sont facilement distribuées et peuvent être placées stratégiquement aux caisses, dans les rayons ou sur des présentoirs. Pour les fidéliser dans la durée, optez aussi pour un <a href=\"/impression/carnet-bon-de-reduction-detachable\">carnet de bons à feuillets</a>, idéal à remettre en main propre. En complément, un <a href=\"/plv/stop-rayon-personnalise\">drapeau de linéaire sur mesure</a> guide le client vers votre offre.</p><ul><li>Papier couché satiné 130 gr</li><li>Format fini 11 x 16 cm</li><li>Impression quadri offset recto / verso</li><li>Finition avec Micro perfo détachable</li></ul>",
+  "image": "/assets/produits/blocs%20coupons%20de%20r%C3%A9duction%20d%C3%A9tachables.jpg",
+  "imageAlt": "Blocs coupons de réduction",
+  "gallery": [
+    "/assets/produits/blocs%20coupons%20de%20r%C3%A9duction%20en%20magasin.jpg",
+    "/assets/produits/impression%20de%20blocs%20coupons%20de%20r%C3%A9duction.jpg",
+    "/assets/produits/blocs%20coupons%20de%20r%C3%A9duction.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Blocs coupons de réduction face aux autres supports imprimés en magasin",
+      "subtitle": "Repères pour situer le bloc coupons détachable parmi les supports imprimés Kontfeel, selon le format, le matériau et l'usage en point de vente.",
+      "columns": [
+        {
+          "label": "Blocs coupons de réduction"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        },
+        {
+          "label": "Bande de rive"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matériau",
+          "cells": [
+            {
+              "value": "Papier couché satiné 130 gr"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Papier (usage éphémère) ou PVC souple"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Format fini 11 x 16 cm, carnet de 30 ou 50 feuillets détachables"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Plusieurs hauteurs disponibles, longueur du linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset recto / verso"
+            },
+            {
+              "value": "Recto verso"
+            },
+            {
+              "value": "Impression sur mesure recto (option recto/verso)"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Micro perfo détachable, feuillets agrafés sur cartonnette au dos"
+            },
+            {
+              "value": "Découpe sur mesure, pelliculage, vernis, pantone"
+            },
+            {
+              "value": "Pelliculage mat ou brillant (selon version)"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage en point de vente",
+          "cells": [
+            {
+              "value": "Coupon détachable en libre service aux caisses, en rayon ou sur présentoir, pour relayer un bon de réduction ou un jeu concours"
+            },
+            {
+              "value": "Communication sur table ou comptoir : menu, nouveautés en restaurants, cafés et magasins"
+            },
+            {
+              "value": "Balisage en rayon sur le rebord des étagères, face aux clients"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Blocs coupons de réduction",
+      "items": [
+        {
+          "question": "En quoi consiste un bloc coupons de réduction ?",
+          "answer": "Le bloc coupons est composé de plusieurs flyers formant un carnet. Il regroupe 30 ou 50 feuillets détachables, généralement agrafés et soutenus par une cartonnette au dos. Chaque feuillet porte un coupon détachable offrant une réduction ou une offre spéciale, à présenter au passage en caisse."
+        },
+        {
+          "question": "Quelles sont les caractéristiques d'impression du bloc coupons ?",
+          "answer": "Le bloc est imprimé sur papier couché satiné 130 gr, au format fini 11 x 16 cm. L'impression est en quadri offset recto / verso, avec une finition micro perfo qui rend chaque coupon facilement détachable."
+        },
+        {
+          "question": "Où installer les blocs coupons en magasin ?",
+          "answer": "Ils se placent stratégiquement aux caisses, dans les rayons ou sur des présentoirs. Installé en rayon et en libre service, le coupon in-store permet de faire émerger un produit en linéaire et d'inciter le client à l'achat."
+        },
+        {
+          "question": "Le bloc coupons peut-il relayer une opération promotionnelle ?",
+          "answer": "Oui. Kontfeel imprime des blocs coupons dans de multiples formats pour relayer un jeu concours en magasin ou offrir un bon de réduction valable au passage en caisse, en cohérence avec votre temps fort commercial."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Impression de blocs coupons pour le retail et la GMS",
+      "content": "<p>Pour le secteur Retail &amp; GMS, Kontfeel a réalisé l'impression de blocs coupons détachables dans de multiples formats afin de relayer un jeu concours en magasin et d'offrir un bon de réduction valable au passage en caisse. Composé de plusieurs flyers formant un carnet de 30 ou 50 feuillets, agrafés et soutenus par une cartonnette au dos, le bloc est conçu pour être installé en rayon et en libre service, idéal pour faire émerger un produit en linéaire.</p><p>La conception, la fabrication et la logistique ont été menées sur mesure par Kontfeel, en production intégrée et fabrication française. Découvrez le détail de <a href=\"/realisations-plv/limpression-de-bloc-coupons-detachables\">ce carnet de coupons in-store</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Nicolas",
+          "quote": "L' entreprise Kontfeel m'a proposé un service de création professionnel (PLV-Présentoirs personnalisés) quant à mes visuels transmis. Les présentoirs reçus sont donc qualitatifs et faciles à utiliser. Le suivi a été régulier et adéquat. J'en suis donc très satisfait."
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        },
+        {
+          "name": "Charlotte Vicedo",
+          "quote": "Nous avons commandé des présentoirs à bouteilles le mois dernier : produits de très bonne qualité que ce soit au niveau de la solidité des matériaux cartons que de la qualité d'impression."
+        }
+      ]
+    }
+  ]
+}

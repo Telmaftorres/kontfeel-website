@@ -1,0 +1,175 @@
+{
+  "seoTitle": "Cadre Lumineux | Mettez en lumière vos messages et votre marque",
+  "seoDescription": "Découvrez nos cadres lumineux pour une mise en valeur exceptionnelle de de votre marque en magasin. Ajoutez une touche d'éclat à votre communication!",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "PLV lumineuses",
+      "subheading": "Quand le visuel doit briller, littéralement",
+      "intro": "Cadres lumineux LED, caissons rétro-éclairés, signalétique éclairée : un **éclairage diffus et homogène** qui démultiplie l'impact visuel, en vitrine de jour comme de nuit, à l'accueil d'un salon ou en zone à fort passage. Faible consommation et durée de vie LED de **50 000 heures**.",
+      "image": "/assets/produits/Cadre-Lumineux.jpg",
+      "imageAlt": "Cadre lumineux LED rétro-éclairé pour PLV",
+      "gallery": [
+        "/assets/produits/Cadre-Lumineux.jpg",
+        "/assets/produits/PLV_20Cadre_20lumineux.jpg"
+      ],
+      "badges": [
+        {
+          "text": "LED basse consommation",
+          "green": true
+        },
+        {
+          "text": "Rétro-éclairage homogène",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme de PLV lumineuses",
+      "subtitle": "Choisissez le format selon votre emplacement et la surface à éclairer.",
+      "products": [
+        {
+          "title": "CADRE LUMINEUX PERSONNALISE",
+          "image": "/assets/produits/cadre-lumineux-led-personnalise-.jpg",
+          "imageAlt": "CADRE LUMINEUX PERSONNALISE",
+          "description": "L'installation de cadre lumineux personnalisé en vitrine ou en magasin augmente l'attractivité du décor de jour comme de nuit",
+          "href": "/plv-digitale/cadre-lumineux-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pourquoi choisir une PLV lumineuse ?",
+      "content": "<a href=\"/assets/produits/PLV%20Cadre%20lumineux.jpg\"></a><h2>Optez pour une PLV sous forme de cadre lumineux</h2><p>Mettez en avant votre enseigne, des affiches ou des messages à l’aide d’un cadre lumineux. Rien de mieux pour attirer l’œil et captiver l’attention de vos clients et prospects. Pour une visibilité maximale, n’hésitez pas à opter pour un porte affiches lumineux à led suspendu sur câbles. Utilisé dans un point de vente ou lors d’un événement comme un salon professionnel, ce type de publicité sur le lieu de vente permet d'attirer l'attention pour ensuite présenter son offre de produits ou de services. </p><p>De plus, vous pouvez utiliser en extérieur ce type d'affichage suspendu par câbles avec cadres rétro éclairés. Les possibilités sont infinies avec ce type de PLV extérieure. Quelle que soit votre activité, vous ne tirerez que des avantages à utiliser ce support de communication. Par ailleurs, il s’agit d’une PLV réutilisable à volonté.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Cadre simple ou caisson double face — quel choix ?",
+      "subtitle": "Le bon format dépend de l'emplacement et du sens de visualisation.",
+      "columns": [
+        {
+          "label": "Cadre lumineux"
+        },
+        {
+          "label": "Caisson double face"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Faces visibles",
+          "cells": [
+            {
+              "value": "1 face"
+            },
+            {
+              "value": "2 faces"
+            }
+          ]
+        },
+        {
+          "criterion": "Pose",
+          "cells": [
+            {
+              "value": "Mural / libre"
+            },
+            {
+              "value": "Suspension / libre"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "Vitrine, mur"
+            },
+            {
+              "value": "Allée, accueil"
+            }
+          ]
+        },
+        {
+          "criterion": "Format max",
+          "cells": [
+            {
+              "value": "A0+"
+            },
+            {
+              "value": "1×1 m"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Le cadre lumineux, une PLV pour valoriser votre point de vente",
+      "content": "<p>Le cadre lumineux est une PLV idéale pour décorer le magasin et accueillir davantage de clients en boutique. Installé à l'entrée, en comptoir ou en vitrine, il vous démarque de vos concurrents et permet de communiquer par de l'affichage digital : promotions en cours, nouvelles collections ou informations du moment. Selon vos besoins ou contraintes, nous imaginons tout type de PLV lumineuse pour un comptoir, un mur ou une vitrine.</p><p>Sous forme de PLV à suspendre, à accrocher au mur ou à poser, le cadre lumineux offre un affichage dynamique et valorise votre communication sur le lieu de vente comme sur votre stand lors d'un salon. La technologie LED utilisée garantit un rendu qualitatif et entièrement sécurisé. Nos matériels sont garantis et offrent une excellente durée de vie, tout en assurant une consommation électrique maîtrisée grâce au rétro-éclairage du cadre par ruban lumineux ou bandeau LED. Nous pouvons également nous charger de l'installation de votre cadre lumineux en boutique.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV lumineuses",
+      "items": [
+        {
+          "question": "Où peut-on installer un cadre lumineux ?",
+          "answer": "Le cadre lumineux s'utilise en point de vente comme sur un événement : à l'entrée du magasin, sur un comptoir, en vitrine ou sur un stand lors d'un salon professionnel. Sous forme de PLV à suspendre, à accrocher au mur ou à poser, il s'adapte à la configuration de votre espace."
+        },
+        {
+          "question": "Le cadre lumineux est-il personnalisable ?",
+          "answer": "Oui. Nous imaginons, selon vos besoins ou contraintes, tout type de PLV lumineuse pour un comptoir, un mur ou une vitrine. Le studio de création Kontfeel assure la PAO et le contrôle des visuels avant production, pour valoriser votre enseigne, vos affiches ou vos messages."
+        },
+        {
+          "question": "Quelle est la durée de vie et la consommation de ces PLV LED ?",
+          "answer": "La technologie LED offre une excellente durée de vie et un rendu qualitatif, entièrement sécurisé. La consommation électrique reste maîtrisée grâce au rétro-éclairage du cadre par ruban lumineux ou bandeau LED. Nos matériels sont garantis et la PLV est réutilisable à volonté."
+        },
+        {
+          "question": "Kontfeel peut-il prendre en charge l'installation en boutique ?",
+          "answer": "Oui, nous pouvons nous charger de l'installation de votre cadre lumineux en boutique. En tant qu'agence de marketing point de vente, Kontfeel accompagne le projet du conseil à la logistique, avec un interlocuteur unique dédié et un devis sur mesure sous 24 à 48 heures."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de PLV lumineuse ? Parlons-en.",
+      "body": "Étude d'éclairage, fabrication et livraison sur site. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "seoTitle": "Étuis et fourreaux personnalisés — Sleeve carton sur mesure | KONTFEEL",
+  "seoDescription": "Étui carton ou fourreau (sleeve) personnalisé pour produit cosmétique, gourmet ou opération promo. Petite ou grande série, impression quadri, finitions premium. Fabrication française.",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Étuis et fourreaux personnalisés",
+      "subheading": "Le sleeve carton qui habille votre produit le temps d'une opération",
+      "intro": "L'étui ou fourreau est un **sleeve carton** glissé autour de votre produit ou de son emballage primaire. Idéal pour un **habillage marketing ponctuel** : opération promo, sur-étui cosmétique ou packaging d'édition limitée. Rapide à décliner et personnalisé à votre image, il transforme un produit existant sans en changer le conditionnement.",
+      "image": "/assets/produits/Etui-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Étui et fourreau carton personnalisé",
+      "badges": [
+        {
+          "text": "Format compact",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Étuis et fourreaux personnalisés",
+      "products": [
+        {
+          "title": "Etui carton packaging",
+          "image": "/assets/produits/etui-plv-carton-packaging.jpg",
+          "imageAlt": "Etui carton packaging",
+          "description": "Découvrez notre étui carton packaging personnalisable, fabriqué à partir de matériaux recyclables en carte. Créez un emballage unique qui mettra en valeur vos produits!",
+          "href": "/impression/etui-carton-packaging"
+        },
+        {
+          "title": "Fourreau emballage",
+          "image": "/assets/produits/fourreau-emballage-creme-de-soins.jpg",
+          "imageAlt": "Fourreau emballage",
+          "description": "Optimisez votre packaging avec un fourreau emballage personnalisable en carte graphique, résistant et écologique. Choisissez parmi différentes finitions pour attirer l'attention de vos clients.",
+          "href": "/plv/fourreau-emballage"
+        },
+        {
+          "title": "Fourreau packaging produits cosmétiques",
+          "image": "/assets/produits/fourreau-carton-produits-cosmetiques.jpg",
+          "imageAlt": "Fourreau packaging produits cosmétiques",
+          "description": "Fourreau packaging cosmétique sur mesure en carton ou carte premium. Solution élégante pour lancements, éditions limitées et promotions",
+          "href": "/impression/fourreau-packaging-produits-cosmetiques"
+        },
+        {
+          "title": "Packaging fourreau sur mesure",
+          "image": "/assets/produits/packaging-fourreau-sur-mesure-en-carton.jpg",
+          "imageAlt": "Packaging fourreau sur mesure",
+          "description": "Optez pour notre packaging fourreau sur mesure en carton pour compléter votre marketing produit lors d'opérations spéciales. Personnalisez-le entièrement selon vos préférences en dimensions, impression et finition.",
+          "href": "/impression/packaging-fourreau-sur-mesure"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Étui ou fourreau : à quoi sert un sleeve carton ?",
+      "content": "<p>L'<strong>étui</strong> (ou <strong>fourreau</strong>, <strong>sleeve</strong>) est un <strong>manchon carton ouvert aux deux extrémités</strong> qui se glisse autour de votre produit, de son emballage primaire ou d'un coffret existant. Léger, économique, très efficace pour ajouter une couche de communication sans refaire tout le packaging.</p><p>Quand l'utiliser :</p><ul><li><strong>Opération promo temporaire</strong> — ajouter un sleeve « -20 % » ou « édition été » autour d'un produit existant sans modifier le packaging d'origine.</li><li><strong>Habillage cosmétique haut de gamme</strong> — sur-étui imprimé soft-touch glissé autour d'un flacon ou d'une boîte primaire, pour créer une finition luxe à coût maîtrisé.</li><li><strong>Mise en gamme</strong> — quand plusieurs références partagent un même flacon ou tube neutre, le sleeve porte la différenciation visuelle (variété, parfum, dosage).</li><li><strong>Édition limitée ou collaboration</strong> — sleeve collector glissé autour du packaging standard, sans surcoût de moule ou de plaque offset complet.</li></ul><p>L'étui se commande aussi bien en petite série (impression numérique) qu'en grande série (offset, avec finitions). Livré à plat, monté d'un geste.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Étuis et fourreaux personnalisés en bref",
+      "subtitle": "Les caractéristiques de l'étui (fourreau, sleeve) carton, manchon ouvert aux deux extrémités qui se glisse autour d'un produit ou d'un packaging existant.",
+      "columns": [
+        {
+          "label": "Étuis et fourreaux personnalisés"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Principe",
+          "cells": [
+            {
+              "value": "Manchon carton ouvert aux deux extrémités, glissé autour du produit, de son emballage primaire ou d'un coffret existant. Ajoute une couche de communication sans refaire tout le packaging."
+            }
+          ]
+        },
+        {
+          "criterion": "Usages",
+          "cells": [
+            {
+              "value": "Opération promo temporaire (« -20 % », « édition été »), habillage cosmétique haut de gamme autour d'un flacon, mise en gamme de références partageant un même tube neutre, édition limitée ou collaboration."
+            }
+          ]
+        },
+        {
+          "criterion": "Format de production",
+          "cells": [
+            {
+              "value": "Petite série en impression numérique, grande série en offset avec finitions. Livré à plat, monté d'un geste."
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions",
+          "cells": [
+            {
+              "value": "Personnalisation imprimée, finition soft-touch pour un rendu luxe à coût maîtrisé. Selon la version étui coulissant : vernis, pelliculage, gaufrage et découpe d'une fenêtre PVC pour visualiser le produit."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression à votre image ; le sleeve porte la différenciation visuelle (variété, parfum, dosage) entre références partageant un même contenant neutre."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Étuis et fourreaux personnalisés",
+      "items": [
+        {
+          "question": "À quoi sert un étui (fourreau) glissé autour d'un produit existant ?",
+          "answer": "L'étui est un manchon carton ouvert aux deux extrémités qui se glisse autour de votre produit, de son emballage primaire ou d'un coffret existant. Il ajoute une couche de communication sans refaire tout le packaging : idéal pour une opération promo temporaire, un habillage cosmétique haut de gamme, une mise en gamme entre références neutres ou une édition limitée."
+        },
+        {
+          "question": "Peut-on commander en petite comme en grande série ?",
+          "answer": "Oui. L'étui se commande aussi bien en petite série, en impression numérique, qu'en grande série, en offset avec finitions. Il est livré à plat et se monte d'un geste."
+        },
+        {
+          "question": "Quelles finitions sont possibles sur un étui coulissant ?",
+          "answer": "Selon la version, le système d'ouverture peut se faire par glissement d'un fourreau sur le fond (étui coulissant). Les finitions possibles incluent le vernis, le pelliculage, le gaufrage et la découpe d'une fenêtre en PVC pour visualiser le produit."
+        },
+        {
+          "question": "Les étuis carton sont-ils éco-conçus ?",
+          "answer": "Kontfeel privilégie une fabrication française et éco-responsable : carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), impression à l'encre végétale dans un atelier certifié Imprim'Vert. Les supports qui se plient à plat réduisent le volume de transport et les émissions."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Nicolas",
+          "quote": "L' entreprise Kontfeel m'a proposé un service de création professionnel (PLV-Présentoirs personnalisés) quant à mes visuels transmis. Les présentoirs reçus sont donc qualitatifs et faciles à utiliser. Le suivi a été régulier et adéquat. J'en suis donc très satisfait."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un sleeve à imprimer ?",
+      "body": "Dimensions du produit à habiller, volume souhaité, finitions cibles — on revient avec un BAT et un prix sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

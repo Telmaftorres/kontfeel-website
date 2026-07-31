@@ -1,0 +1,160 @@
+{
+  "title": "Coffret écrin",
+  "seoTitle": "Coffret écrin ou boite en carton sur mesure pour un packaging personnalisé",
+  "seoDescription": "Fabriqué à la demande et sur mesure, nos réalisations de coffret écrin en carton sont personnalisées, et étudiées pour protéger votre produit.",
+  "parentHref": "/impression/coffret-carton",
+  "parentLabel": "Coffrets cartons",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<h2>Le coffret écrin reflète l'image de votre marque</h2><p>Fabriquées à la demande, nos réalisations de coffret écrin en carton sont étudiées pour protéger votre produit et le sublimer dans un emballage de très haute qualité.</p><p>Pour renforcer la sensation d’exception et de mise en valeur de vos produits, nous imprimons votre logo en très haute définition et nous proposons le marquage à chaud ou la dorure or ou argent sur nos supports coffret écrin. Ultra personnalisable, nous proposons de nombreuses options de finition pour un obtenir un packaging exclusif telles que pelliculage, vernis sélectif, fermeture par aimant, calage en mousse, papier de soie personnalisé, etc. Pour la démonstration sur le terrain, pensez aussi à notre <a href=\"/impression/coffret-presentation\">boîte de démonstration produit</a>, ou habillez vos références d'un <a href=\"/impression/packaging-fourreau-sur-mesure\">fourreau imprimé à votre image</a>.</p>",
+  "image": "/assets/produits/Ecrin-1170x780px-Kontfeel-2_1.jpg",
+  "imageAlt": "Coffret écrin",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Coffret écrin et autres packagings carton : quel support choisir ?",
+      "subtitle": "Repères pour situer le coffret écrin parmi les coffrets et étuis carton fabriqués sur mesure par Kontfeel.",
+      "columns": [
+        {
+          "label": "Coffret écrin"
+        },
+        {
+          "label": "Coffret carton"
+        },
+        {
+          "label": "Étui coffret"
+        },
+        {
+          "label": "Coffret bouteille"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton micro cannelure ou carte graphique"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions disponibles",
+          "cells": [
+            {
+              "value": "Pelliculage, vernis sélectif, marquage à chaud, dorure or ou argent, calage en mousse, papier de soie personnalisé"
+            },
+            {
+              "value": "Pelliculage mat ou brillant, vernis sélectif, finition anti-rayures, calage carton ou mousse"
+            },
+            {
+              "value": "Vernis, pelliculage, gaufrage, découpe d'une fenêtre en PVC"
+            },
+            {
+              "value": "Découpe de fenêtre, pelliculage, vernis sélectif, impression or et argent, dorure à chaud"
+            }
+          ]
+        },
+        {
+          "criterion": "Système de fermeture",
+          "cells": [
+            {
+              "value": "Fermeture par aimant"
+            },
+            {
+              "value": "Rabat aimanté ou velcro, montage par encliquetage"
+            },
+            {
+              "value": "Couvercle indépendant, couvercle rattaché ou étui coulissant (fourreau)"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usages / secteurs",
+          "cells": [
+            {
+              "value": "Cadeaux clients, partenaires, employés ; produits haut de gamme en point de vente ; packaging exclusif de marque"
+            },
+            {
+              "value": "Coffret cadeau, packaging produit, emballage e-commerce, point de vente"
+            },
+            {
+              "value": "Produits pharmaceutiques, High Tech, accessoires, échantillons"
+            },
+            {
+              "value": "Présentation et protection de bouteilles d'excellence ; cuvées d'exception, cadeaux clients et partenaires"
+            }
+          ]
+        },
+        {
+          "criterion": "Traçabilité (RFID / code barre)",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Étiquettes RFID et code barre disponibles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Coffret écrin",
+      "items": [
+        {
+          "question": "En quelle matière le coffret écrin est-il fabriqué ?",
+          "answer": "Le coffret écrin est réalisé en carton et fabriqué à la demande, étudié pour protéger votre produit et le sublimer dans un emballage de très haute qualité."
+        },
+        {
+          "question": "Quelles options de personnalisation et de finition sont disponibles ?",
+          "answer": "Votre logo est imprimé en très haute définition, avec marquage à chaud ou dorure or ou argent. De nombreuses options de finition sont proposées : pelliculage, vernis sélectif, fermeture par aimant, calage en mousse et papier de soie personnalisé, pour un packaging exclusif."
+        },
+        {
+          "question": "Pour quels usages le coffret écrin est-il adapté ?",
+          "answer": "Il convient aux cadeaux clients, partenaires ou employés, à la mise en valeur de produits haut de gamme en point de vente et à la création d'un packaging exclusif reflétant l'image de votre marque."
+        },
+        {
+          "question": "Comment se déroulent le devis et la fabrication chez Kontfeel ?",
+          "answer": "Le devis sur mesure est établi sous 24 à 48 h. La fabrication, française, démarre après validation du bon à tirer (BAT) et vous bénéficiez d'un interlocuteur unique ainsi que d'un bureau d'études et d'un studio PAO pour accompagner votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

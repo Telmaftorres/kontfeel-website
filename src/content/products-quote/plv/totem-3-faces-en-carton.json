@@ -1,0 +1,154 @@
+{
+  "title": "Totem 3 faces en carton",
+  "seoTitle": "Créez votre Totem 3 Faces en Carton sur Mesure et Personnalisé",
+  "seoDescription": "Gagnez en visibilité grâce avec nos experts en designs de PLV pour concevoir votre totem 3 faces en carton.Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/triptyque",
+  "parentLabel": "Totems triptyques",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le totem 3 faces en carton offre une <strong>PLV 360 degrés</strong>. Imprimé à la demande sur ses 3 côtés, la PLV triptyque se monte en quelques instants et offre une excellente visibilité en point de vente ou sur un salon professionnel. Personnalisable en hauteur, il existe des modèles à disposer au sol ou sur comptoir.</p><ul><li>Carton micro cannelure</li><li>Impression quadri numérique</li><li>Découpe à la forme</li><li>Fourni avec un pied de stabilisation</li></ul><p>La fabrication de totem en carton sur mesure permet de laisser libre à cours à votre imagination, <strong>la forme et les dimensions sont personnalisables</strong>. Retrouvez d'autres modèles comme le <a href=\"/plv/totem-de-comptoir-personnalise\">totem de comptoir</a>, le <a href=\"/plv/totem-carre-en-carton\">totem carré</a>, ou l'<a href=\"/plv/arche-publicitaire-personnalisee\">arche publicitaire</a> que nous imprimons à la demande.</p>",
+  "image": "/assets/produits/totem-3-faces%20imprim%C3%A9%20sur%20mesure.jpg",
+  "imageAlt": "Totem 3 faces en carton",
+  "gallery": [
+    "/assets/produits/totem-3-faces%20en%20carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comparatif des totems carton",
+      "subtitle": "Repères pour situer le totem 3 faces parmi les autres formats de totem carton Kontfeel.",
+      "columns": [
+        {
+          "label": "Totem 3 faces en carton"
+        },
+        {
+          "label": "Totem automatique"
+        },
+        {
+          "label": "Totem biscotte"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Faces d'affichage",
+          "cells": [
+            {
+              "value": "3"
+            },
+            {
+              "value": "2"
+            },
+            {
+              "value": "1 (face avant)"
+            }
+          ]
+        },
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Triangulaire (120°)"
+            },
+            {
+              "value": "Elliptique (amande)"
+            },
+            {
+              "value": "Rectangulaire (face plane)"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Manuel simple"
+            },
+            {
+              "value": "Auto-déployant"
+            },
+            {
+              "value": "Manuel simple"
+            }
+          ]
+        },
+        {
+          "criterion": "Carton",
+          "cells": [
+            {
+              "value": "Micro-cannelure recyclable"
+            },
+            {
+              "value": "Micro-cannelure recyclable"
+            },
+            {
+              "value": "100% recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Porte-flyers",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "En option"
+            },
+            {
+              "value": "En option"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Allée centrale, salon pro"
+            },
+            {
+              "value": "Promo récurrente, pharmacie, GMS"
+            },
+            {
+              "value": "Entrée magasin, comptoir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totem 3 faces en carton",
+      "items": [
+        {
+          "question": "Pourquoi choisir un totem 3 faces plutôt qu'un totem classique ?",
+          "answer": "Imprimé à la demande sur ses 3 côtés, le totem 3 faces offre une PLV 360 degrés et une excellente visibilité en point de vente comme sur un salon professionnel."
+        },
+        {
+          "question": "Le totem 3 faces se pose-t-il au sol ou sur comptoir ?",
+          "answer": "Personnalisable en hauteur, il existe des modèles à disposer au sol ou sur comptoir, selon l'emplacement souhaité en magasin."
+        },
+        {
+          "question": "Le totem est-il livré avec un système de stabilisation ?",
+          "answer": "Oui : il est fourni avec un pied de stabilisation. Il est fabriqué en carton micro cannelure, imprimé en quadri numérique et découpé à la forme."
+        },
+        {
+          "question": "Peut-on personnaliser la forme et les dimensions ?",
+          "answer": "La fabrication de totem en carton sur mesure laisse libre cours à votre imagination : la forme et les dimensions sont personnalisables. Kontfeel privilégie par ailleurs des cartons recyclables certifiés FSC/PEFC et l'impression à l'encre végétale dans son atelier Imprim'Vert."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        }
+      ]
+    }
+  ]
+}

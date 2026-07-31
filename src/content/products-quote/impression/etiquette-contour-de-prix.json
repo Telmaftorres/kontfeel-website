@@ -1,0 +1,136 @@
+{
+  "title": "Etiquette contour de prix",
+  "seoTitle": "Etiquettes Contour de Prix: encadrer une étiquette électronique",
+  "seoDescription": "Créez votre etiquette contour de prix unique et sur mesure chez Kontfeel ! PLV économique et durable pour être visible en magasin.",
+  "parentHref": "/plv/tour-de-prix",
+  "parentLabel": "Tour de prix et contour étiquette",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>L'étiquette contour de prix permet d'encadrer une étiquette électronique ou une bande de rive équipée de porte prix. Cette signalétique en PVC souple est résistante et offre une <strong>PLV économique et durable </strong>pour être visible en magasin. Dans la même famille, le <a href=\"/impression/stop-etiquette-prix\">habillage de prix souple</a> apporte un contraste visuel face aux produits concurrents.</p><ul><li>PVC souple 300 microns</li><li>Impression sérigraphie 1 couleur</li><li>Dimensions sur mesure</li><li>Découpe à la forme<br> </li></ul><p><strong>Astuce : </strong>les étiquettes contour de prix sont un excellent moyen de communiquer sur votre marque, en incluant un logo et des informations. Ainsi, vous pouvez renforcer la <strong>notoriété de votre marque</strong> et aider les clients à mieux comprendre ce qu'ils achètent. Pour décliner ce marquage sur toute la longueur du rayon, pensez à notre <a href=\"/impression/kit-de-reglettes-publicitaires\">jeu de réglettes imprimées</a>.</p><p>Découvrez l'ensemble de nos solutions de <a href=\"/plv-lineaire\">PLV linéaire</a> pour un marketing point de vente optimisé.</p>",
+  "image": "/assets/produits/etiquette-contour-de-prix-pvc.jpg",
+  "imageAlt": "Etiquette contour de prix",
+  "gallery": [
+    "/assets/produits/etiquette-contour-de-prix.jpg",
+    "/assets/produits/etiquette-contour-de-prix-personnalise_1.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Étiquette contour de prix face aux autres solutions de balisage linéaire",
+      "subtitle": "Repères pour situer l'étiquette contour de prix par rapport à d'autres supports de PLV linéaire fabriqués par Kontfeel.",
+      "columns": [
+        {
+          "label": "Étiquette contour de prix"
+        },
+        {
+          "label": "Bande de rive"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple 300 microns"
+            },
+            {
+              "value": "Papier (usage éphémère) ou PVC souple (durée de vie plus longue)"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Sérigraphie 1 couleur"
+            },
+            {
+              "value": "Impression sur mesure recto, option recto/verso"
+            },
+            {
+              "value": "Impression recto verso"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Encadrer une étiquette électronique ou une bande de rive équipée de porte-prix"
+            },
+            {
+              "value": "Balisage en rayon, sur le rebord des étagères où sont affichées les étiquettes de prix"
+            },
+            {
+              "value": "Surface de communication recto verso sur table ou au comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation des dimensions",
+          "cells": [
+            {
+              "value": "Dimensions sur mesure, découpe à la forme"
+            },
+            {
+              "value": "Plusieurs hauteurs disponibles"
+            },
+            {
+              "value": "Découpe sur mesure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Étiquette contour de prix",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée l'étiquette contour de prix ?",
+          "answer": "Elle est réalisée en PVC souple 300 microns. Cette signalétique résistante offre une PLV économique et durable pour rester visible en magasin."
+        },
+        {
+          "question": "Comment personnaliser l'étiquette contour de prix ?",
+          "answer": "L'impression se fait en sérigraphie 1 couleur, avec des dimensions sur mesure et une découpe à la forme. Vous pouvez y intégrer un logo et des informations pour communiquer sur votre marque et aider les clients à mieux comprendre ce qu'ils achètent."
+        },
+        {
+          "question": "À quoi sert l'étiquette contour de prix en rayon ?",
+          "answer": "Elle permet d'encadrer une étiquette électronique ou une bande de rive équipée de porte-prix. C'est une solution de PLV linéaire pour un marketing point de vente optimisé."
+        },
+        {
+          "question": "Peut-on décliner ce marquage sur toute la longueur du linéaire ?",
+          "answer": "Oui. Pour décliner ce marquage sur toute la longueur du rayon, il est possible de l'associer à un jeu de réglettes imprimées, dans la continuité des solutions de PLV linéaire."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Balisage de linéaire en magasin",
+      "content": "<p>Pour le secteur Retail &amp; GMS, le défi consistait à combiner plusieurs techniques de merchandising afin d'obtenir un balisage de linéaire efficace en magasin : PLV, stop rayon, fronton, kakémono suspendu, habillage de tablettes ou encore rouleaux pour équiper les bandes de rives des gondoles. Kontfeel a assuré la conception, la fabrication et la logistique sur mesure, avec une production intégrée en fabrication française, pour permettre aux consommateurs d'identifier en un coup d'œil la promotion en tête de gondole ou la nouveauté en linéaire. Découvrez le détail de cette <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">mise en avant de l'offre en rayon</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        }
+      ]
+    }
+  ]
+}

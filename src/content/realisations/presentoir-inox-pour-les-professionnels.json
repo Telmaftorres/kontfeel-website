@@ -1,0 +1,85 @@
+{
+  "title": "Présentoir inox pour les professionnels",
+  "client": "Client confidentiel",
+  "sector": "Spiritueux & Boissons",
+  "category": "PLV de comptoir",
+  "order": 41,
+  "description": "Professionnels de la PLV et du marketing point de vente, nous imaginons votre prochain présentoir inox à votre mesure fabriqué en France.",
+  "challenge": "Professionnels de la PLV et du marketing point de vente, nous imaginons votre prochain présentoir inox à votre mesure fabriqué en France.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Presentoir-Inox.jpg",
+  "imageAlt": "Présentoir inox pour les professionnels",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Présentoir inox et PLV sur mesure\n\nProfessionnels de la publicité sur le lieu de vente, nous imaginons votre prochain présentoir inox à votre mesure. Nos conceptions de présentoirs en acier inoxydable sont adaptées à l’univers de la cuisine, de la médecine ou du bâtiment notamment pour son excellente résistance à la corrosion. Alliage composé de fer et de carbone, celui-ci ne rouille pas et est entièrement recyclable ce qui en fait un matériau intéressant pour la fabrication de [PLV écologique](https://www.kontfeel.fr/plv-ecologique).\n\nNos fabrications de présentoirs inox sont transformées, usinées et assemblées pour obtenir une PLV originale. Avec une grande variété de finitions en surfaces, le traitement de l’acier inoxydable offre de grandes possibilités pour fabriquer des présentoirs esthétiques et hygiéniques. Vous souhaitez un présentoir inox ? [Contactez-nous](https://www.kontfeel.fr/contact)\n\n## Mobilier commercial métallique de présentation\n\nNous assurons la fabrication de présentoirs en inox pour les professionnels de la restauration ou de l’hôtellerie. Nous imaginons des solutions avec des étagères spécifiques pour répondre à des problématiques d’hygiène, d’entretien et de durée de vie.\n\nVous pouvez nous confier la présentation de vos produits dans nos supports adaptés et totalement sur mesure. Vous souhaitez assurer la présence de vos produits alimentaires en point de vente, dans les cantines scolaires ou dans des restaurants d’entreprises ? [Contactez-nous](https://www.kontfeel.fr/contact) pour imaginer votre prochain [mobilier commercial](https://www.kontfeel.fr/mobilier-commercial) métallique ?"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous avons conçu ce présentoir inox",
+      "subtitle": "La méthode Kontfeel appliquée à ce projet de PLV métallique sur mesure, du brief à la livraison.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Tout démarre par votre cahier des charges. Notre bureau d'études cadre l'usage (point de vente, restauration, univers alimentaire), les contraintes d'hygiène et d'entretien, puis le format à retenir — ici un présentoir compact d'environ 200 x 170 mm. Un devis personnalisé vous est adressé sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & maquette",
+          "description": "Le studio design et PAO met en forme le support : choix de la finition de surface de l'acier inoxydable, intégration de la gravure du logo client et définition des étagères adaptées à vos produits. La modélisation valide l'esthétique et la fonctionnalité avant toute mise en fabrication."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "La production ne démarre qu'après votre accord sur le bon à tirer. Cette étape verrouille les côtes, le visuel de la gravure et les finitions, pour une PLV inox conforme à vos attentes dès la première fabrication."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "L'inox est transformé, usiné et assemblé dans notre atelier en France. Chaque présentoir est ensuite protégé et conditionné sous carton unitaire avant expédition, avec un interlocuteur unique qui pilote votre projet jusqu'à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir inox sur mesure",
+      "items": [
+        {
+          "question": "Pourquoi avoir choisi l'inox plutôt qu'un autre matériau ?",
+          "answer": "L'acier inoxydable a été retenu pour sa résistance à la corrosion et son hygiène : il ne rouille pas et se nettoie facilement, ce qui le rend adapté aux univers de la cuisine, de la médecine, du bâtiment ou de la restauration. Sa variété de finitions de surface permet par ailleurs d'obtenir un présentoir à la fois esthétique et durable."
+        },
+        {
+          "question": "Ce présentoir est-il personnalisable à notre marque ?",
+          "answer": "Oui. Sur ce projet, le logo du client a été intégré par gravure directe dans l'inox, pour un rendu pérenne et qualitatif. La forme, les dimensions et les étagères sont conçues sur mesure selon vos produits et vos contraintes — il n'existe pas de modèle standard imposé."
+        },
+        {
+          "question": "Le dispositif est-il transposable à un autre secteur ?",
+          "answer": "Tout à fait. Au-delà des spiritueux et boissons, nous fabriquons des présentoirs inox pour la restauration, l'hôtellerie, les cantines scolaires ou les restaurants d'entreprise, avec des étagères spécifiques répondant aux exigences d'hygiène, d'entretien et de durée de vie de chaque univers."
+        },
+        {
+          "question": "Combien de temps pour un projet similaire ?",
+          "answer": "Le planning dépend du format, des finitions et de la complexité d'usinage de l'inox. La marche à suivre est toujours la même : un devis sous 24 à 48h, puis un calendrier de conception et de fabrication établi avec vous, jalonné par la validation du bon à tirer avant lancement."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux apports concrets. Le premier, <strong>sur mesure</strong> : de la conception à la fabrication, le présentoir a été dimensionné (environ 200 x 170 mm) et personnalisé par gravure du logo pour épouser exactement le besoin du client, sans recourir à un modèle catalogue. Le second, <strong>fabrication française</strong> : la transformation, l'usinage et l'assemblage de l'inox sont réalisés en interne, garantie de maîtrise sur la qualité, les finitions et le conditionnement de protection unitaire.</p><p>L'enseignement clé tient au choix du matériau. En misant sur l'acier inoxydable — résistant à la corrosion, hygiénique et entièrement recyclable —, ce présentoir répond à des problématiques d'entretien et de durée de vie que le carton ne couvre pas, tout en restant un support de PLV original et esthétique. Une preuve du savoir-faire multi-matériaux de Kontfeel : savoir orienter chaque marque vers la solution la plus adaptée à son univers et à la longévité attendue de son dispositif.</p>"
+    }
+  ]
+}

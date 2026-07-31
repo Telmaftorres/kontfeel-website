@@ -1,0 +1,131 @@
+---
+/**
+ * Route récursive unique — sert DEUX types de pages :
+ *
+ *  1. **Silos** (1 à 3 niveaux : rubrique / catégorie / sous-catégorie)
+ *     - Source des chemins : src/data/silos.ts (walkSilos)
+ *     - Contenu : src/content/pages/<chemin>.json (miroir des URLs)
+ *     - Layout : PillarLayout (depth 0) ou ChildLayout (depth ≥ 1)
+ *
+ *  2. **Fiches produits aux URLs d'origine** (préservation SEO)
+ *     - Source : collection `products-quote` (src/content/products-quote/**.json)
+ *     - L'URL = l'entry.id (le chemin du fichier mirroite l'URL d'origine,
+ *       ex. `plv/arche-carton.json` → `/plv/arche-carton/`)
+ *     - Layout : ProductLayout (BaseLayout + breadcrumb sur la nouvelle arbo)
+ *
+ * Aucun conflit : les top-level des URLs produits d'origine (`mobilier-commercial`,
+ * `plv`, `design-plv`, etc.) ne chevauchent pas les 7 rubriques silos.
+ *
+ * Priorité de routage Astro : cette route « rest » a la priorité la plus basse
+ * — elle ne génère QUE les chemins listés par getStaticPaths(), donc aucun
+ * conflit avec les pages statiques (/contact/, /devis/…).
+ */
+import PillarLayout  from '../layouts/PillarLayout.astro'
+import ChildLayout   from '../layouts/ChildLayout.astro'
+import ProductLayout from '../layouts/ProductLayout.astro'
+import { walkSilos } from '../data/silos'
+import { getCollection } from 'astro:content'
+import { readFileSync } from 'node:fs'
+import { resolve }      from 'node:path'
+
+export async function getStaticPaths() {
+  const out: any[] = []
+
+  // 1. Silos (rubrique / catégorie / sous-catégorie)
+  for (const { node, ancestors } of walkSilos()) {
+    // Le chemin du content JSON reste basé sur le slug hiérarchique
+    // (indépendant de l'URL publique du node).
+    const segs        = [...ancestors.map(a => a.slug), node.slug]
+    const contentPath = segs.join('/')
+    // L'URL publique vient de `node.href` (custom ou défaut). Astro attend
+    // params.path sans slash initial ni final.
+    const urlPath     = node.href.replace(/^\/|\/$/g, '')
+
+    let pageData: any = null
+    try {
+      const abs = resolve(process.cwd(), `src/content/pages/${contentPath}.json`)
+      pageData = JSON.parse(readFileSync(abs, 'utf-8'))
+    } catch {
+      // Squelette manquant — page rendue vide (ne casse pas le build)
+    }
+
+    out.push({
+      params: { path: urlPath },
+      props:  { kind: 'silo', node, ancestors, pageData },
+    })
+  }
+
+  // 2. Fiches produits aux URLs d'origine
+  for (const p of await getCollection('products-quote')) {
+    out.push({
+      params: { path: p.id },
+      props:  { kind: 'product', product: p.data },
+    })
+  }
+
+  return out
+}
+
+const props = Astro.props as any
+const kind: 'silo' | 'product' = props.kind
+
+// ── Branche SILO : on précalcule toutes les variables nécessaires ─────────
+let silo: any = null
+if (kind === 'silo') {
+  const { node, ancestors, pageData } = props
+  const isPillar    = ancestors.length === 0
+  const rubrique    = isPillar ? node : ancestors[0]
+  // currentPath = URL publique du node (peut être custom, cf. silos.ts).
+  const currentPath = node.href
+  const blocks      = (pageData?.blocks ?? []) as any[]
+  const seoTitle       = pageData?.seoTitle       ?? `${node.label} | KONTFEEL`
+  const seoDescription = pageData?.seoDescription ?? `Découvrez ${node.label} sur mesure par KONTFEEL. Fabrication française, devis gratuit sous 24h.`
+  const ogImage        = pageData?.ogImage ?? undefined
+  const crumbs = [
+    { label: 'Accueil', href: '/' },
+    ...ancestors.map((a: any) => ({ label: a.label, href: a.href })),
+    { label: node.label },
+  ]
+  silo = { isPillar, rubrique, node, currentPath, blocks, seoTitle, seoDescription, ogImage, crumbs }
+}
+
+// ── Branche PRODUIT (URL d'origine) ───────────────────────────────────────
+const product = kind === 'product' ? props.product : null
+---
+
+{kind === 'product' && product ? (
+  <ProductLayout
+    seoTitle={product.seoTitle ?? `${product.title} | KONTFEEL`}
+    seoDescription={product.seoDescription ?? `${product.title} sur mesure par KONTFEEL, fabricant français de PLV.`}
+    title={product.title}
+    parentHref={product.parentHref}
+    parentLabel={product.parentLabel}
+    siloSlug={product.siloSlug}
+    image={product.image}
+    imageAlt={product.imageAlt}
+    gallery={product.gallery}
+    body={product.body}
+    stripeProductSlug={product.stripeProductSlug}
+    extraBlocks={product.extraBlocks}
+  />
+) : silo && silo.isPillar ? (
+  <PillarLayout
+    seoTitle={silo.seoTitle}
+    seoDescription={silo.seoDescription}
+    siloSlug={silo.rubrique.slug}
+    siloLabel={silo.node.label}
+    ogImage={silo.ogImage}
+    blocks={silo.blocks}
+  />
+) : silo ? (
+  <ChildLayout
+    seoTitle={silo.seoTitle}
+    seoDescription={silo.seoDescription}
+    siloSlug={silo.rubrique.slug}
+    pageLabel={silo.node.label}
+    crumbs={silo.crumbs}
+    currentPath={silo.currentPath}
+    ogImage={silo.ogImage}
+    blocks={silo.blocks}
+  />
+) : null}

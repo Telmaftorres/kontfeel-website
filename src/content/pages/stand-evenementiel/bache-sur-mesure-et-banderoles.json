@@ -1,0 +1,175 @@
+{
+  "seoTitle": "Bâche PVC sur mesure et banderole publicitaire | KONTFEEL",
+  "seoDescription": "Bâche PVC grand format et banderole publicitaire personnalisée pour façade, chantier, événement sportif, foire. Bâche M1 ignifuge, œillets toutes les 50 cm, impression solvant haute résistance.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Bâches sur mesure et banderoles",
+      "subheading": "Le grand format extérieur, résistant et économique",
+      "intro": "Bâche PVC 440 ou 510 g/m², **impression solvant haute résistance**, œillets posés tous les 50 cm pour la fixation. Un support conçu pour l'extérieur, capable d'habiller une façade ou un chantier, de signaler un événement sportif ou de tendre une banderole en travers d'une rue. Robuste et économique, il tient dans le temps face aux intempéries.",
+      "image": "/assets/produits/PLV Banderole de palette.jpg",
+      "imageAlt": "Bâche PVC publicitaire grand format pour communication extérieure",
+      "badges": [
+        {
+          "text": "PVC 440 ou 510 g/m²",
+          "green": false
+        },
+        {
+          "text": "Œillets tous les 50 cm",
+          "green": false
+        },
+        {
+          "text": "Résistant UV & intempéries",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Bâche sur mesure et banderoles",
+      "products": [
+        {
+          "title": "Bâche publicitaire",
+          "image": "/assets/produits/bache-publicitaire.jpg",
+          "imageAlt": "Bâche publicitaire",
+          "description": "Vous recherchez une solution de banderole sur-mesure pour être visible en magasin ? Découvrez nos bâches de haute qualité pour l’intérieur ou l’extérieur.",
+          "href": "/stand-expo/bache-publicitaire"
+        },
+        {
+          "title": "Bâche publicitaire personnalisée",
+          "image": "/assets/produits/B%C3%A2che%20publicitaire%20pour%20communication%20d%27entreprise.jpg",
+          "imageAlt": "Bâche publicitaire personnalisée",
+          "description": "Impression de bâche publicitaire personnalisée et de matériel de stand expo pour communiquer lors de manifestations professionnelles.",
+          "href": "/impression/bache-publicitaire-personnalisee"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Bâche ou banderole : un même matériau, plusieurs usages",
+      "content": "<p>La <strong>bâche PVC</strong> est le support extérieur le plus polyvalent : résistant aux UV, à la pluie, au vent, ignifuge sur demande (norme M1), avec un coût au mètre carré imbattable. Selon la forme et l'usage, elle prend le nom de bâche, de banderole ou de kakémono PVC.</p><p>Quatre cas d'usage :</p><ul><li><strong>Bâche façade pour bâtiment, échafaudage ou local commercial</strong> — grand format imprimé HD, fixation par œillets et tendeurs, masque les travaux ou installe une vitrine éphémère.</li><li><strong>Banderole publicitaire</strong> tendue entre deux poteaux ou en travers d'une rue (autorisation mairie) pour signaler un événement sportif, une braderie, une journée portes ouvertes.</li><li><strong>Bâche événementielle au sol</strong> pour habiller un podium, une zone d'accueil ou une scène.</li><li><strong>Bâche micro-perforée</strong> pour grillage de chantier ou clôture événement — l'air passe, le vent ne déchire pas la bâche.</li></ul><p>PVC 440 g/m² pour usage standard (1 saison), PVC 510 g/m² pour usage long durée (3-5 ans extérieur). Impression solvant ou écosolvant, ourlets soudés sur les 4 côtés, œillets nickelés posés tous les 50 cm. Format sur mesure jusqu'à 30 m de long (par lé de 5 m soudés).</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques de la bâche et de la banderole sur mesure",
+      "subtitle": "Les spécifications techniques du support, fabriqué à la demande chez Kontfeel.",
+      "columns": [
+        {
+          "label": "Bâche et banderole sur mesure"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC résistant aux intempéries, pour un affichage extérieur durable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri haute définition grand format, lisible même de loin"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions",
+          "cells": [
+            {
+              "value": "Œillets renforcés et élastiques proposés sur demande pour simplifier l'installation"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Sur mesure, adaptable en fonction des besoins et des contraintes d'exposition"
+            }
+          ]
+        },
+        {
+          "criterion": "Recto / verso",
+          "cells": [
+            {
+              "value": "Impression recto verso possible (matériau plus épais pour éviter la transparence)"
+            }
+          ]
+        },
+        {
+          "criterion": "Fin de vie",
+          "cells": [
+            {
+              "value": "Service de collecte et de valorisation des bâches usagées en objets publicitaires"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Bâche sur mesure et banderoles",
+      "items": [
+        {
+          "question": "Quelle impression est utilisée pour les bâches ?",
+          "answer": "Une impression quadri haute définition grand format, qui conserve une résolution optimale même observée de loin."
+        },
+        {
+          "question": "Combien de temps une bâche PVC tient-elle en extérieur ?",
+          "answer": "Les bâches en PVC résistent durablement aux conditions extérieures, sans décoloration ni déchirure."
+        },
+        {
+          "question": "L'impression recto verso est-elle possible ?",
+          "answer": "Oui. Elle peut nécessiter un matériau plus épais afin d'éviter la transparence entre les deux faces."
+        },
+        {
+          "question": "Les bâches sont-elles conformes pour les stands événementiels ?",
+          "answer": "Oui, elles sont conformes à la norme M1 (résistance au feu) et adaptées aux salons professionnels."
+        },
+        {
+          "question": "Peut-on recycler une bâche usagée ?",
+          "answer": "Oui. Kontfeel propose un service de collecte et de valorisation des bâches en objets publicitaires, en partenariat avec un atelier de réinsertion."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de bâche ou banderole ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

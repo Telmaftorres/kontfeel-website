@@ -1,0 +1,164 @@
+{
+  "title": "Comptoir promotionnel",
+  "seoTitle": "Comptoir promotionnel en carton",
+  "seoDescription": "Découvrez notre comptoir promotionnel sur mesure pour mettre en valeur vos produits. Composé de carton, étagère et fronton rectangulaire, il s'adapte à vos besoins.",
+  "parentHref": "/stand-expo/stand-de-degustation",
+  "parentLabel": "Stands de dégustation",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le comptoir promotionnel est un stand de présentation personnalisable, composé d'un<strong> pupitre en carton </strong>avec une trappe de rangement, de deux mâts et d'un fronton rectangulaire. Il est conçu pour mettre en valeur vos produits durant une <strong>dégustation en magasin</strong>. Cette solution est idéale pour booster votre visibilité lors d'événements en GMS. Dans le même esprit, notre <a href=\"/plv/stand-de-degustation-avec-fronton\">stand surmonté d'un mât publicitaire</a> renforce l'impact visuel de votre animation.</p><ul><li>Dimensions 580 x 400 x 900 mm</li><li>Impression numérique HD</li><li>Plateau 680 x 440 mm</li><li>Hauteur totale 1m90</li></ul><p>Astuce : Le comptoir promotionnel est réalisé entièrement en carton, ainsi en fin de vie la PLV est <strong>100% recyclable.</strong></p><p>Découvrez l’ensemble de nos solutions de <a href=\"/plv-carton\">PLV magasin</a> pour rendre votre opération un succès </p>",
+  "image": "/assets/produits/comptoir-promotionnel-carton.jpg",
+  "imageAlt": "Comptoir promotionnel",
+  "gallery": [
+    "/assets/produits/comptoir-promotionnel-sur-mesure.jpg",
+    "/assets/produits/comptoir-promotionnel-personnalisable.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comptoir promotionnel : le comparer aux autres PLV de comptoir",
+      "subtitle": "Le comptoir promotionnel est un stand de présentation complet (pupitre, deux mâts, fronton) pour les animations en magasin. Voici comment il se distingue d'autres supports de comptoir du catalogue Kontfeel.",
+      "columns": [
+        {
+          "label": "Comptoir promotionnel"
+        },
+        {
+          "label": "Panneau de comptoir"
+        },
+        {
+          "label": "Stop pile"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Type de support",
+          "cells": [
+            {
+              "value": "Stand de présentation : pupitre avec trappe de rangement, deux mâts et fronton rectangulaire"
+            },
+            {
+              "value": "Panneau de marque à poser sur un comptoir de vente ou en caisse"
+            },
+            {
+              "value": "PLV à fronton à poser sur un comptoir ou une table"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Réalisé entièrement en carton"
+            },
+            {
+              "value": "Carton recyclé (ou PVC rigide / carton compact selon les objectifs)"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage / contexte",
+          "cells": [
+            {
+              "value": "Dégustation et animation commerciale en magasin (GMS)"
+            },
+            {
+              "value": "Messages promotionnels, opérations spéciales, nouveautés produit ; GMS et magasins spécialisés"
+            },
+            {
+              "value": "Mise en avant de nouveautés culturelles ; librairies, espaces culturels, grandes surfaces"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique HD"
+            },
+            {
+              "value": "Imprimé à la demande"
+            },
+            {
+              "value": "Visuels sur-mesure, fronton imprimé en haute définition"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / dimensions",
+          "cells": [
+            {
+              "value": "580 x 400 x 900 mm, plateau 680 x 440 mm, hauteur totale 1m90"
+            },
+            {
+              "value": "Formats variés, adaptés aux contraintes des distributeurs"
+            },
+            {
+              "value": "Modulable, adapté à la taille des ouvrages"
+            }
+          ]
+        },
+        {
+          "criterion": "Fin de vie",
+          "cells": [
+            {
+              "value": "PLV 100% recyclable"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Comptoir promotionnel",
+      "items": [
+        {
+          "question": "En quoi est fabriqué le comptoir promotionnel et est-il recyclable ?",
+          "answer": "Le comptoir promotionnel est réalisé entièrement en carton : pupitre avec trappe de rangement, deux mâts et fronton rectangulaire. En fin de vie, la PLV est 100% recyclable. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Quelles sont les dimensions du comptoir promotionnel ?",
+          "answer": "Le comptoir mesure 580 x 400 x 900 mm, avec un plateau de 680 x 440 mm et une hauteur totale de 1m90. Le visuel est réalisé en impression numérique HD et entièrement personnalisable à vos couleurs."
+        },
+        {
+          "question": "Dans quel contexte utiliser le comptoir promotionnel ?",
+          "answer": "Il s'agit d'un stand de présentation conçu pour mettre en valeur vos produits durant une dégustation en magasin. C'est une solution idéale pour booster votre visibilité lors d'événements et d'animations commerciales en grande distribution (GMS)."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un comptoir promotionnel ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h. La fabrication démarre après validation du bon à tirer (BAT), avec un bureau d'études et un studio PAO internes et un interlocuteur unique pour suivre le projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Stand de dégustation en carton",
+      "content": "<p>Dans le même esprit que le comptoir promotionnel, Kontfeel a fabriqué pour le secteur de l'événementiel un stand de dégustation en carton, pensé pour inviter les visiteurs à la découverte d'un produit alimentaire en grande surface. L'objectif : attirer le chaland et capter l'attention d'un maximum de visiteurs du magasin, avec de nombreuses possibilités de personnalisation.</p><p>Kontfeel a assuré la conception, la fabrication et la logistique sur mesure, en production française intégrée, pour un dispositif de publicité sur lieu de vente permettant aux consommateurs de venir découvrir de nouvelles recettes en supermarché. Découvrez en détail ce <a href=\"/realisations-plv/stand-de-degustation-en-carton\">comptoir de dégustation en carton pour animation en magasin</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        }
+      ]
+    }
+  ]
+}

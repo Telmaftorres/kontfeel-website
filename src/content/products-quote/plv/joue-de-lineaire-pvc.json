@@ -1,0 +1,141 @@
+{
+  "title": "Joue de linéaire PVC",
+  "seoTitle": "Joue de linéaire PVC personnalisable",
+  "seoDescription": "Découvrez la joue de linéaire PVC personnalisable pour segmenter votre espace en magasin. Informez vos clients avec ce support suspendu grâce à une potence magnétique.",
+  "parentHref": "/signaletique-et-lineaire/joue-de-lineaire-et-descente",
+  "parentLabel": "Joue de linéaire et descente",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>La joue de linéaire PVC est une ILV qui permet de <strong>segmenter </strong>l'offre en linéaire de magasin. Ce support de communication est totalement personnalisable et peut-être un complément d’informations à votre packaging en rayon pour mieux informer les consommateurs.</p><ul><li>Matière PVC souple 500 microns</li><li>Format 600 x 100 mm</li><li>Impression numérique HD</li><li>Découpe à la forme avec 2 perforations </li></ul><p><strong>Astuce</strong> : La joue de linéaire est suspendue grâce à une <strong>potence magnétique</strong> repositionnable et réutilisable. Ce matériel est idéal pour les campagnes de communication magasin pour accentuer la visibilité de votre marque en rayonnage. Complétez votre dispositif avec un <a href=\"/impression/nez-de-tablette-pour-lineaire\">habillage de bord de tablette</a> pour baliser chaque niveau du linéaire.</p><p>Améliorez la visibilité de vos produits grâce à nos solutions de <a href=\"/plv-lineaire\">PLV linéaire</a>, conçus pour faciliter la sélection des articles en rayon.</p>",
+  "image": "/assets/produits/joue-de-lineaire-pvc-en-magasin.jpg",
+  "imageAlt": "Joue de linéaire PVC",
+  "gallery": [
+    "/assets/produits/joue-de-lineaire-pvc-souple.jpg",
+    "/assets/produits/joue-de-lineaire-pvc.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Joue de linéaire PVC face aux autres supports de balisage de rayon",
+      "subtitle": "Repères pour situer la joue de linéaire PVC parmi nos solutions de signalétique de linéaire. Les caractéristiques non documentées pour un support sont indiquées « Non précisé ».",
+      "columns": [
+        {
+          "label": "Joue de linéaire PVC"
+        },
+        {
+          "label": "Stop rayon"
+        },
+        {
+          "label": "Habillage de tablette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple 500 microns"
+            },
+            {
+              "value": "Papier ou PVC"
+            },
+            {
+              "value": "PVC souple"
+            }
+          ]
+        },
+        {
+          "criterion": "Fonction en magasin",
+          "cells": [
+            {
+              "value": "Segmenter l'offre et baliser le linéaire"
+            },
+            {
+              "value": "Baliser le rayon et relayer un message en linéaire"
+            },
+            {
+              "value": "Mettre en avant les gammes sous les articles en rayon"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Suspendue sur le linéaire (kakémono vertical)"
+            },
+            {
+              "value": "Disposé en linéaire"
+            },
+            {
+              "value": "Sous les articles, sur l'avant du plateau de rayon"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Potence magnétique repositionnable et réutilisable, ou fixation adhésive"
+            },
+            {
+              "value": "Twister, adhésif ou magnet selon le support"
+            },
+            {
+              "value": "Aimant ou double-face sous le plateau"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique HD, découpe à la forme"
+            },
+            {
+              "value": "Personnalisée à l'image de la marque, découpe à la forme"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "600 x 100 mm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Joue de linéaire PVC",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la joue de linéaire PVC ?",
+          "answer": "Elle est réalisée en PVC souple 500 microns, au format 600 x 100 mm, avec une découpe à la forme et 2 perforations. Cette ILV sert à segmenter l'offre et à baliser le linéaire de magasin."
+        },
+        {
+          "question": "Comment se fixe la joue de linéaire en rayon ?",
+          "answer": "Elle se suspend grâce à une potence magnétique repositionnable et réutilisable, ce qui permet de la déplacer facilement d'une opération à l'autre. Une fixation adhésive est également possible selon le linéaire."
+        },
+        {
+          "question": "La joue de linéaire est-elle personnalisable ?",
+          "answer": "Oui, elle est totalement personnalisable : l'impression est réalisée en numérique HD et la découpe se fait à la forme selon votre visuel. Elle peut servir de complément d'information à votre packaging en rayon."
+        },
+        {
+          "question": "Avec quels autres supports peut-on l'associer en linéaire ?",
+          "answer": "La joue de linéaire se combine avec un habillage de bord de tablette pour baliser chaque niveau du rayon, et plus largement avec nos solutions de PLV linéaire pour accentuer la visibilité de la marque en rayonnage."
+        }
+      ]
+    }
+  ]
+}

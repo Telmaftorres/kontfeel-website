@@ -1,0 +1,55 @@
+{
+  "title": "PLV carton bouteilles",
+  "seoTitle": "PLV carton bouteilles personnalisable, légère et recyclable — KONTFEEL",
+  "seoDescription": "Mettez en valeur vos bouteilles avec notre PLV en carton bouteilles personnalisable à 100%. Facile à monter et légère, elle est parfaite pour une communication élégante et professionnelle.",
+  "parentHref": "/mobilier-commercial/presentoir-bouteilles",
+  "parentLabel": "Présentoirs bouteilles",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>La PLV carton bouteilles permet la mise en avant de produits lourds de manière élégante et professionnelle. Ce box de sol est aussi 100% recyclage en fin de vie et bénéfice d'une solution de <strong>montage automatique</strong>, ce qui en fait une PLV facile à installer. </p><ul><li>Carton double micro cannelure</li><li>Dimensions 470 x 360 x 1770 mm</li><li>Impression numérique HD</li><li>Découpe à la forme</li></ul><p><strong>A</strong><strong>stuce</strong> : Le design de ce cette PLV carton est à <strong>100% personnalisable</strong>, vous pouvez donc y ajouter votre logo. Simple et rapide à installer, ce box de sol s'adaptent à différents produits grâce à sa <strong>conception sur mesure.</strong> Pour théâtraliser une tête de gondole, associez-le à une <a href=\"/plv/arche-bouteille-en-carton\">arche d'accueil pour vins</a>.</p><p>Retrouvez nos autres solutions de <a href=\"/display-plv/box-automatique\">PLV automatique</a> pour une communication plus efficace en point de vente</p>",
+  "image": "/assets/produits/plv-carton-bouteille.jpg",
+  "imageAlt": "PLV carton bouteilles",
+  "gallery": [
+    "/assets/produits/plv-en-carton-bouteilles.jpg",
+    "/assets/produits/plv-de-sol-en-carton-pour-bouteilles.jpg",
+    "/assets/produits/plv-carton-bouteilles.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la PLV carton bouteilles",
+      "items": [
+        {
+          "question": "La PLV carton bouteilles est-elle facile à installer ?",
+          "answer": "Oui. Ce box de sol bénéficie d'une solution de montage automatique : il se déploie rapidement, sans outillage, ce qui en fait une PLV simple et rapide à mettre en place en point de vente."
+        },
+        {
+          "question": "Supporte-t-elle des produits lourds comme des bouteilles ?",
+          "answer": "Oui. La PLV carton bouteilles est conçue en carton double micro-cannelure (dimensions 470 x 360 x 1770 mm) pour mettre en avant des produits lourds de manière élégante et professionnelle, tout en s'adaptant à différents produits grâce à sa conception sur mesure."
+        },
+        {
+          "question": "Peut-on la personnaliser à notre image ?",
+          "answer": "Le design de cette PLV carton est 100 % personnalisable : vous pouvez y ajouter votre logo. L'impression est réalisée en numérique HD avec découpe à la forme. Notre studio PAO prépare le visuel et la fabrication démarre après validation de votre bon à tirer (BAT)."
+        },
+        {
+          "question": "Est-elle éco-conçue ?",
+          "answer": "Oui. La PLV carton bouteilles est 100 % recyclable en fin de vie. Elle est fabriquée en France en carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), avec une impression à l'encre végétale dans notre atelier certifié Imprim'Vert."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un box carton à montage automatique pour le terrain",
+      "content": "<p>La PLV carton bouteilles fait partie de notre savoir-faire de displays de sol à montage automatique, pensés pour une implantation rapide de l'offre en point de vente. Découvrez notre <a href=\"/realisations-plv/fabrication-de-box-automatique-en-carton\">savoir-faire de box carton prêt à l'emploi</a> : conception, fabrication et logistique sur mesure d'une PLV à montage automatique, multipliable pour créer un corner de marque durant un temps fort en magasin.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Charlotte Vicedo",
+          "quote": "Nous avons commandé des présentoirs à bouteilles le mois dernier : produits de très bonne qualité que ce soit au niveau de la solidité des matériaux cartons que de la qualité d'impression."
+        }
+      ]
+    }
+  ]
+}

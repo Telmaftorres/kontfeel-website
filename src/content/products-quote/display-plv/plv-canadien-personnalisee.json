@@ -1,0 +1,147 @@
+{
+  "title": "PLV canadien personnalisée",
+  "seoTitle": "PLV canadien personnalisée en carton pour albums et vinyles | KONTFEEL",
+  "seoDescription": "Découvrez la PLV canadienne personnalisée avec un casier surélevé sur un socle en carton, idéal pour mettre en valeur vos albums et vinyles en magasin.",
+  "parentHref": "/display-plv/box-canadien",
+  "parentLabel": "Box canadiens",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>La PLV canadien personnalisée offre un casier surélevé sur un socle en carton. L'impression du casier et du socle sont en 1 couleur et le fronton est en quadri, ce qui facilite la communication sur les produits à présenter. Ici les cases de différentes dimensions permettent la mise en avant d'albums et de vinyles en magasin. Pour d'autres configurations, explorez notre <a href=\"/display-plv/box-a-cases\">présentoir modulaire à compartiments</a> ou une <a href=\"/display-plv/plv-colonne-edition\">colonne dédiée aux produits culturels</a>.</p><ul><li>Casier et socle en carton micro bis</li><li>Impression numérique du fronton</li><li>A plat noir + vernis sérigraphie</li><li>Casier monté sous carton unitaire</li></ul>",
+  "image": "/assets/produits/presentoir-canadien-personnalise.jpg",
+  "imageAlt": "PLV canadien personnalisée",
+  "gallery": [
+    "/assets/produits/plv-carton-canadien-personnalise.jpg",
+    "/assets/produits/plv-canadien-personnalisee-avec-impression.jpg",
+    "/assets/produits/plv-canadien-sur-mesure-en-carton.jpg",
+    "/assets/produits/plv-canadien-personnalisee.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV canadien personnalisée et autres canadiens carton",
+      "subtitle": "Repères pour situer cette PLV canadien parmi les configurations à casiers de la gamme display.",
+      "columns": [
+        {
+          "label": "PLV canadien personnalisée"
+        },
+        {
+          "label": "Présentoir canadien carton"
+        },
+        {
+          "label": "Box à cases"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Casier et socle en carton micro bis"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Micro double cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Casier surélevé sur socle, cases de dimensions variées"
+            },
+            {
+              "value": "9 cases, livré semi-monté"
+            },
+            {
+              "value": "Cases modulables"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Casier et socle en 1 couleur, fronton en quadri"
+            },
+            {
+              "value": "Impression numérique, fronton"
+            },
+            {
+              "value": "Personnalisable"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Mise en avant d'albums et de vinyles"
+            },
+            {
+              "value": "Produits culturels (livres, CD, jeux vidéo)"
+            },
+            {
+              "value": "Produits plus ou moins lourds, environnements variés"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison / montage",
+          "cells": [
+            {
+              "value": "Casier monté sous carton unitaire"
+            },
+            {
+              "value": "Livré semi-monté"
+            },
+            {
+              "value": "Selon configuration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV canadien personnalisée",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la PLV canadien personnalisée ?",
+          "answer": "Le casier et le socle sont réalisés en carton micro bis. Chez Kontfeel, le carton micro et double cannelure est recyclable et issu de forêts gérées durablement (certifications FSC et PEFC), avec une impression à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Quelle personnalisation est possible ?",
+          "answer": "L'impression du casier et du socle se fait en 1 couleur tandis que le fronton est imprimé en quadri pour faciliter la communication sur les produits présentés. Les cases peuvent être de différentes dimensions afin d'accueillir, par exemple, albums et vinyles. Notre bureau d'études et notre studio PAO conçoivent le support à partir de votre charte graphique."
+        },
+        {
+          "question": "À quels produits cette PLV canadien est-elle adaptée ?",
+          "answer": "Le format à casiers offre un facing par case et convient à la mise en avant de produits culturels. Ici, les cases de dimensions variées permettent de présenter albums et vinyles en magasin ; d'autres configurations sont étudiables sur demande."
+        },
+        {
+          "question": "Comment obtenir un devis et quels sont les délais ?",
+          "answer": "Vous recevez un devis sur mesure sous 24 à 48h. La fabrication, française, démarre après validation du bon à tirer (BAT), et vous bénéficiez d'un interlocuteur unique tout au long du projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

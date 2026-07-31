@@ -1,0 +1,85 @@
+{
+  "title": "Présentoir et PLV MANGA",
+  "client": "Client confidentiel",
+  "sector": "Édition & Culture",
+  "category": "PLV 3D",
+  "order": 52,
+  "description": "Plébiscitées par les libraires le design de nos fabrications de PLV pour l'univers du manga sont attractives.",
+  "challenge": "Plébiscitées par les libraires le design de nos fabrications de PLV pour l'univers du manga sont attractives.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/PLV-colonne-edition.jpg",
+  "imageAlt": "Présentoir et PLV MANGA",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Présentoir carton et colonne de présentation pour livres\n\nLe design de présentoir carton sur mesure est un excellent moyen pour accompagner la sortie d’un manga ou d’une collection de livres en magasin. Plébiscitées par les libraires, nos fabrications de PLV pour l’édition type : colonne carton, box escalier, tourniquet métallique sont attractives. Elles s’adaptent aux formats des ouvrages et à l’univers de la collection à paraître. Livrés à plat mais aussi parfois montés et remplis, nos présentoirs sont prêts à l’emploi pour être installées rapidement en point de vente.\n\nVous recherchez un [fabricant de PLV](https://www.kontfeel.fr) pour votre prochaine colonne de sol pour la parution de mangas ? [Contactez-nous](https://www.kontfeel.fr/contact). Nous imaginons votre prochaine PLV en 3d en prenant en compte vos contraintes techniques et le cahier des charges des principaux distributeurs comme Hachette, Interforum, Sodis, Dilisco, etc.\n\n## PLV stop pile en librairie\n\nPLV pleine, à poser sur une table ou sur un comptoir, le [stop pile](https://www.kontfeel.fr/plv/stop-pile) est un support incontournable à la présentation des nouveautés en librairie. Sur carton imprimé et découpé à la forme, le stop pile, appelé aussi arrêt de pile est efficace pour animer les tables de présentation des libraires. Publicité sur lieu de vente peu encombrante, ce display s’adapte aux dimensions des ouvrages et à la hauteur de pile souhaitée.\n\nDisponible pour de faible tirage : 50 ou 100 exemplaires mais aussi pour des plus grandes séries : 250, ou 500 exemplaires. Le stop pile convient aux romans, aux polars, aux cahiers de vacances, aux livres de poche, aux bandes dessinées mais aussi aux mangas. Vous avez un projet de fabrication de [stop pile en carton](https://www.kontfeel.fr/plv/stop-pile) ? [Contactez-nous](https://www.kontfeel.fr/contact)."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous concevons une PLV d'édition sur mesure",
+      "subtitle": "La méthode appliquée à ce présentoir manga, du brief libraire à la livraison prête à l'emploi.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude du besoin",
+          "description": "Notre bureau d'études part de l'univers de la collection, des formats des ouvrages à mettre en avant et des contraintes terrain (table, comptoir ou colonne de sol). Nous intégrons aussi le cahier des charges des principaux distributeurs de l'édition (Hachette, Interforum, Sodis, Dilisco). Le devis est établi sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception, PAO & simulation 3D",
+          "description": "Le studio décline le visuel du tome ou de la collection et modélise le présentoir en 3D pour valider l'aspect graphique, l'encombrement et le remplissage des ouvrages avant fabrication. Selon le projet, le support prend la forme d'une colonne carton, d'un box escalier, d'un stop pile ou d'un tourniquet métallique."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "Rien n'est lancé en production sans votre bon à tirer. Cette étape verrouille les couleurs, les découpes à la forme et l'adaptation aux dimensions exactes des livres, pour un rendu fidèle en rayon."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Le dispositif est produit en France en carton recyclable, en impression numérique haute définition. Livré à plat, ou parfois monté et déjà rempli, il arrive prêt à l'emploi pour une installation rapide en librairie. Un interlocuteur unique suit le projet de bout en bout."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV manga & édition",
+      "items": [
+        {
+          "question": "Pourquoi du carton sur mesure plutôt qu'un présentoir standard pour un lancement manga ?",
+          "answer": "Une PLV d'édition doit s'adapter aux formats des ouvrages et à l'univers de la collection à paraître, ce qu'un présentoir standard ne permet pas. Le carton imprimé sur mesure se découpe à la forme du visuel, met en scène le tome dès sa sortie et reste léger à manipuler et à transporter en magasin. Il est en outre recyclable, en cohérence avec une démarche éco-conçue."
+        },
+        {
+          "question": "Quel format de présentoir choisir pour une nouveauté en librairie ?",
+          "answer": "Cela dépend de l'emplacement et de la hauteur de pile visés. Pour une colonne de sol à fort impact, on privilégie la colonne carton ou le box escalier ; pour une table ou un comptoir, le stop pile (arrêt de pile) est peu encombrant et s'ajuste aux dimensions des ouvrages. Notre bureau d'études recommande le support le plus adapté à votre brief."
+        },
+        {
+          "question": "Le dispositif est-il livré prêt à installer ?",
+          "answer": "Oui. Nos présentoirs d'édition sont conçus pour une installation rapide en point de vente : livrés à plat pour optimiser le transport, ou parfois déjà montés et remplis selon le projet. L'objectif est qu'ils soient prêts à l'emploi dès leur arrivée chez le libraire."
+        },
+        {
+          "question": "À partir de quelle quantité peut-on produire, et en combien de temps ?",
+          "answer": "Le stop pile, par exemple, se produit aussi bien en faible tirage (50 ou 100 exemplaires) qu'en plus grandes séries (250 ou 500). Pour le planning, le devis est établi sous 24 à 48h et le délai de fabrication est calé sur le format et le tirage retenus, une fois le BAT validé."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux marqueurs de notre savoir-faire. D'abord le <strong>sur mesure intégral</strong> : conception et fabrication pensées pour épouser les formats des ouvrages et l'univers de la collection, jusqu'à la découpe à la forme du visuel. Ensuite la <strong>fabrication française en production intégrée</strong>, qui garantit une PLV carton recyclable, livrée prête à l'emploi et installable en quelques minutes en librairie.</p><p>L'enseignement clé : une PLV d'édition réussie ne se résume pas à un beau visuel, elle doit aussi respecter les contraintes techniques des grands distributeurs (Hachette, Interforum, Sodis, Dilisco) et s'adapter au point de vente, de la table de présentation à la colonne de sol. C'est précisément ce que sécurisent notre simulation 3D et l'étape de validation BAT. Ce dispositif est ainsi transposable à toute nouveauté éditoriale — romans, BD, mangas — pour accompagner un lancement et animer les tables des libraires.</p>"
+    }
+  ]
+}

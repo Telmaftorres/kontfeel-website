@@ -1,0 +1,137 @@
+{
+  "seoTitle": "Borne de jeu concours interactive — Animation événement | KONTFEEL",
+  "seoDescription": "Borne de jeu concours tactile pour animation salon, magasin ou événement : quiz, roue de la fortune, photobooth, captation leads. Écran tactile, habillage personnalisé, contenu sur mesure.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Bornes de jeu",
+      "subheading": "La borne de jeu qui transforme un visiteur passif en lead qualifié",
+      "intro": "Borne tactile interactive proposant **jeu-concours, quiz, roue de la fortune ou photobooth** : votre marque attire, le visiteur joue, vous collectez l'email. Habillage personnalisé et contenu sur mesure, déployables sur un stand comme en magasin. Un ressort ludique redoutable pour générer des contacts qualifiés.",
+      "image": "/assets/produits/Borne-de-Jeu-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Borne de jeu concours tactile pour animation événementielle",
+      "badges": [
+        {
+          "text": "Captation leads",
+          "green": false
+        },
+        {
+          "text": "Contenu sur mesure",
+          "green": false
+        },
+        {
+          "text": "Habillage marque",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Borne de jeu : du visiteur passif au contact qualifié",
+      "content": "<p>La <strong>borne de jeu concours</strong> est un dispositif d'animation événementielle redoutablement efficace : elle <strong>attire</strong> grâce à la promesse de gagner quelque chose, <strong>engage</strong> par le côté ludique, et <strong>collecte</strong> un email qualifié au passage. Le ROI typique : 200 à 800 contacts par jour de salon selon votre dotation et votre flux.</p><p>Quatre formats de jeu couvrant 95 % des besoins :</p><ul><li><strong>Roue de la fortune</strong> — l'utilisateur fait tourner la roue, gagne un lot (immédiat ou à retirer en magasin). Format le plus addictif, fort taux de participation.</li><li><strong>Quiz produit ou marque</strong> — 3 à 5 questions sur votre univers, à la fin un lot ou un code promo. Pédagogique, parfait pour acculturer une nouvelle audience.</li><li><strong>Photobooth interactif</strong> — l'utilisateur prend une photo avec votre habillage personnalisé, la reçoit par email + partage réseaux sociaux.</li><li><strong>Memory ou jeu d'adresse</strong> — animation longue durée pour boutiques permanentes ou centres commerciaux.</li></ul><p>Borne avec écran tactile 22 à 32 pouces, habillage personnalisé à votre image (impression UV directe sur les panneaux). Application développée sur mesure ou choisie dans notre catalogue. Export automatique des leads collectés en CSV ou intégration directe à votre CRM.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "La borne de jeu en bref",
+      "subtitle": "Les caractéristiques clés du dispositif d'animation par le jeu.",
+      "columns": [
+        {
+          "label": "Bornes de jeu"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Animation événementielle qui attire par la promesse de gain, engage par le côté ludique et collecte un email qualifié au passage."
+            }
+          ]
+        },
+        {
+          "criterion": "Formats de jeu",
+          "cells": [
+            {
+              "value": "Roue de la fortune, quiz produit ou marque, photobooth interactif, memory ou jeu d'adresse — quatre formats couvrant l'essentiel des besoins."
+            }
+          ]
+        },
+        {
+          "criterion": "Écran",
+          "cells": [
+            {
+              "value": "Borne à écran tactile de 22 à 32 pouces."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Habillage personnalisé à votre image par impression UV directe sur les panneaux."
+            }
+          ]
+        },
+        {
+          "criterion": "Application",
+          "cells": [
+            {
+              "value": "Application développée sur mesure ou choisie dans le catalogue."
+            }
+          ]
+        },
+        {
+          "criterion": "Collecte de leads",
+          "cells": [
+            {
+              "value": "Export automatique des leads collectés en CSV ou intégration directe au CRM ; 200 à 800 contacts par jour de salon selon la dotation et le flux."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Bornes de jeu",
+      "items": [
+        {
+          "question": "Quels formats de jeu proposez-vous sur une borne ?",
+          "answer": "Quatre formats couvrent l'essentiel des besoins : la roue de la fortune (l'utilisateur fait tourner la roue et gagne un lot, immédiat ou à retirer en magasin), le quiz produit ou marque (3 à 5 questions, puis un lot ou un code promo), le photobooth interactif (photo avec votre habillage personnalisé, reçue par email et partageable sur les réseaux sociaux) et le memory ou jeu d'adresse, adapté aux animations longue durée en boutique permanente ou centre commercial."
+        },
+        {
+          "question": "Comment la borne est-elle personnalisée ?",
+          "answer": "L'habillage des panneaux est personnalisé à votre image par impression UV directe. L'application de jeu est développée sur mesure ou choisie dans notre catalogue, et la borne s'appuie sur un écran tactile de 22 à 32 pouces."
+        },
+        {
+          "question": "Comment récupère-t-on les contacts collectés ?",
+          "answer": "Les leads collectés pendant l'animation sont exportés automatiquement en CSV ou intégrés directement à votre CRM. Le volume attendu est de l'ordre de 200 à 800 contacts par jour de salon selon votre dotation et votre flux de visiteurs."
+        },
+        {
+          "question": "Comment obtenir un devis ?",
+          "answer": "Kontfeel, fabricant de PLV et de supports d'animation basé en Normandie, étudie chaque projet selon votre objectif et vos cibles. Un devis sur mesure vous est adressé sous 24 à 48 h, avec un interlocuteur unique pour le suivi du projet."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de borne de jeu ? Parlons-en.",
+      "body": "Conception du jeu, fabrication de la borne et intégration. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

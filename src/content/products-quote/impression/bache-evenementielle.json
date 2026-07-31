@@ -1,0 +1,161 @@
+{
+  "title": "Bâche événementielle",
+  "seoTitle": "Bâche événementielle imprimée en Normandie",
+  "seoDescription": "Faites imprimer votre Bâche événementielle chez Kontfeel, votre imprimeur grand format de PLV, signalétique et bâche en PVC en Normandie",
+  "parentHref": "/stand-evenementiel/posters-suspendus-et-x-banners",
+  "parentLabel": "Posters suspendus et X-banners",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>La bâche événementielle est un produit de <strong>communication incontournable </strong>pour assurer la visibilité d’un événement. L’impression en haute définition de vos visuels permet de d’élaborer une<strong> ILV indispensable </strong>à la personnalisation de vos lieux. Sous forme d’encart publicitaire suspendu, la bâche PVC peut aussi servir de signalétique pour décorer les espaces, en complément d’un <a href=\"/impression/kakemono-suspendu\">visuel suspendu en hauteur</a>.</p><ul><li>Matière bâche PVC polyester M1</li><li>Recoupe au format 80 x 200 mm</li><li>Option : finition avec oeillets dans les angles</li><li>Impression sous 4 à 5 jours ouvrés</li></ul><p><strong>Astuce :</strong> La bâche événementielle peut se recycler à la fin de votre manifestation. Avec la matière nous proposons la confection de trousse en <strong>pvc recyclé </strong>ou d’accessoires de bagagerie pour tendre vers le zéro déchet avec le réemploi de votre PLV.</p><p>Retrouvez d’autres réalisations de <a href=\"/stand-evenementiel\">PLV salon </a>pour assurer votre présence lors de vos événement professionnels.</p>",
+  "image": "/assets/produits/bache-evenementielle-en-normandie.jpg",
+  "imageAlt": "Bâche événementielle",
+  "gallery": [
+    "/assets/produits/bache-evenementielle-sur-mesure.jpg",
+    "/assets/produits/bache-evenementielle-imprimee-sur-mesure.jpg",
+    "/assets/produits/bache-evenementielle-en-pvc.jpg",
+    "/assets/produits/bache-evenementielle.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Bâche événementielle : comparatif avec d'autres supports événementiels imprimés",
+      "subtitle": "Repères pour situer la bâche événementielle parmi les supports imprimés Kontfeel adaptés aux salons et au point de vente.",
+      "columns": [
+        {
+          "label": "Bâche événementielle"
+        },
+        {
+          "label": "Nappe personnalisée"
+        },
+        {
+          "label": "Parasol publicitaire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Bâche PVC polyester, classée M1"
+            },
+            {
+              "value": "Polyester, coton ou support intissé, classée M1"
+            },
+            {
+              "value": "Textile anti-feu"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression haute définition"
+            },
+            {
+              "value": "Impression haute définition"
+            },
+            {
+              "value": "Impression à la demande, personnalisation complète"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage / lieu",
+          "cells": [
+            {
+              "value": "Signalétique et encart publicitaire suspendu, événementiel et salons"
+            },
+            {
+              "value": "Stand expo, salon professionnel, magasin"
+            },
+            {
+              "value": "Point de vente, salons et foires"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Recoupe au format 80 x 200 mm"
+            },
+            {
+              "value": "Formes carré, ronde ou rectangulaire, dimensions sur mesure"
+            },
+            {
+              "value": "Différentes tailles disponibles"
+            }
+          ]
+        },
+        {
+          "criterion": "Délai d'impression",
+          "cells": [
+            {
+              "value": "Impression sous 4 à 5 jours ouvrés"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fin de vie / réemploi",
+          "cells": [
+            {
+              "value": "Recyclable ; réemploi possible en trousse PVC recyclé ou accessoires de bagagerie"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Bâche événementielle",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la bâche événementielle ?",
+          "answer": "La bâche événementielle est réalisée en bâche PVC polyester, classée M1. Vos visuels sont imprimés en haute définition pour assurer la visibilité de votre événement."
+        },
+        {
+          "question": "Quel format et quelles options sont disponibles ?",
+          "answer": "La bâche est proposée en recoupe au format 80 x 200 mm. En option, une finition avec œillets dans les angles permet de la suspendre facilement comme encart publicitaire ou signalétique."
+        },
+        {
+          "question": "Quel est le délai d'impression ?",
+          "answer": "L'impression de la bâche événementielle est réalisée sous 4 à 5 jours ouvrés. Comme pour l'ensemble des supports Kontfeel, la fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Que devient la bâche après l'événement ?",
+          "answer": "La bâche événementielle peut se recycler à la fin de votre manifestation. À partir de la matière, nous proposons la confection de trousses en PVC recyclé ou d'accessoires de bagagerie, pour tendre vers le zéro déchet grâce au réemploi de votre PLV."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Mila Andre",
+          "quote": "Nous avons fait appel à Kontfeel pour une impression sur du carton plume grand format. • Très belle impression"
+        },
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Elise Z",
+          "quote": "Nous avons eu une excellente expérience avec Kontfeel. La qualité de service est remarquable — un grand merci à Julie qui est au top : réactive, toujours à l’écoute et disponible."
+        }
+      ]
+    }
+  ]
+}

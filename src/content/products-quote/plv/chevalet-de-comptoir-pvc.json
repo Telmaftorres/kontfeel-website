@@ -1,0 +1,168 @@
+{
+  "title": "Chevalet de comptoir pvc",
+  "seoTitle": "Chevalet de comptoir en PVC",
+  "seoDescription": "Découvrez notre chevalet de comptoir en PVC, idéal pour afficher vos messages ou promotions avec élégance. Robuste, durable et facile à nettoyer, il offre une excellente visibilité à vos annonces.",
+  "parentHref": "/plv/panneau-chevalet",
+  "parentLabel": "Panneaux chevalets et cavaliers de table",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le chevalet de comptoir ou de table en PVC est une ILV élégante et polyvalente pour afficher vos messages ou promotions. Conçu pour être <strong>robuste et durable</strong>, le chevalet offre une excellente visibilité à vos annonces, que ce soit pour des offres spéciales, des menus ou des informations importantes. Sa surface lisse permet d’imprimer vos visuels, tout en étant facile à nettoyer, ce qui le rend idéal pour une utilisation quotidienne dans les espaces de vente au détail ou les restaurants.</p><ul><li>Dimensions format A5</li><li>Matière PVC 500 microns</li><li>Impression numérique</li><li>Livrée à plat</li></ul><p><strong>Astuce</strong> : Cette ILV peut être <strong>découpée à la forme</strong> pour vous permettre de mettre en relief vos design et les rendre ainsi plus impactant. Pour une alternative carton économique sur votre comptoir, voyez aussi le <a href=\"/plv/silhouette-comptoir-personnalise\">petit support découpé à la forme</a>.</p><p>Retrouvez nos solutions de <a href=\"/mobilier-commercial/presentoir-plastique\">PLV plastique</a> pour informer vos clients.</p>",
+  "image": "/assets/produits/chevalet-de-comptoir-pvc-souple.jpg",
+  "imageAlt": "Chevalet de comptoir pvc",
+  "gallery": [
+    "/assets/produits/chevalet-de-comptoir-en-pvc.jpg",
+    "/assets/produits/chevalet-de-comptoir-plastique.jpg",
+    "/assets/produits/chevalet-comptoir-pvc.jpg",
+    "/assets/produits/chevalet-de-table-pvc.jpg",
+    "/assets/produits/chevalet-de-comptoir-en-plastique.jpg",
+    "/assets/produits/chevalet-de-comptoir-pvc.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Chevalet de comptoir PVC : le bon support de comptoir",
+      "subtitle": "Comparez le chevalet de comptoir PVC aux autres supports de comptoir et de chevalet du catalogue Kontfeel.",
+      "columns": [
+        {
+          "label": "Chevalet de comptoir PVC"
+        },
+        {
+          "label": "Panneau chevalet"
+        },
+        {
+          "label": "Panneau de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC 500 microns"
+            },
+            {
+              "value": "Carton ou PVC"
+            },
+            {
+              "value": "Carton recyclé ou PVC rigide / souple"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique"
+            },
+            {
+              "value": "Numérique ou offset selon la quantité"
+            },
+            {
+              "value": "Imprimé à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Format A5, livré à plat"
+            },
+            {
+              "value": "Du petit au grand format"
+            },
+            {
+              "value": "Formats variés"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Surface lisse imprimable, découpe à la forme possible"
+            },
+            {
+              "value": "Forme souhaitée, accessoires (broches, distributeur de flyers, coupons détachables)"
+            },
+            {
+              "value": "Découpe à la forme, intégration de porte-flyers, finitions spécifiques"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Afficher messages, promotions, menus ou informations en comptoir / table"
+            },
+            {
+              "value": "Relayer l'offre commerciale en caisse ou sur un comptoir de vente"
+            },
+            {
+              "value": "Mettre la marque à hauteur des yeux sur un comptoir ou en caisse"
+            }
+          ]
+        },
+        {
+          "criterion": "Entretien",
+          "cells": [
+            {
+              "value": "Surface facile à nettoyer, robuste et durable"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Chevalet de comptoir PVC",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le chevalet de comptoir PVC ?",
+          "answer": "Le chevalet de comptoir (ou de table) est réalisé en PVC 500 microns. Sa surface lisse permet d'imprimer vos visuels en impression numérique tout en restant facile à nettoyer, ce qui le rend adapté à une utilisation quotidienne dans les espaces de vente au détail ou la restauration."
+        },
+        {
+          "question": "Quel format et comment est-il livré ?",
+          "answer": "Le chevalet est proposé au format A5 et livré à plat. Il s'agit d'une ILV élégante et polyvalente, conçue pour être robuste et durable et offrir une bonne visibilité à vos annonces."
+        },
+        {
+          "question": "Peut-on le personnaliser au-delà de l'impression ?",
+          "answer": "Oui. La surface lisse se prête à l'impression de vos visuels, et cette ILV peut être découpée à la forme pour mettre en relief vos designs et les rendre plus impactants. Le bureau d'études et le studio PAO de Kontfeel accompagnent la conception du visuel."
+        },
+        {
+          "question": "Quels sont les délais de devis et de fabrication ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h. La fabrication, française, démarre après validation du bon à tirer (BAT), avec un interlocuteur unique qui suit votre projet du conseil à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — PLV présentoir comptoir cosmétique",
+      "content": "<p>Pour le secteur Beauté &amp; Cosmétique, Kontfeel a conçu une PLV présentoir comptoir cosmétique permettant de présenter de manière très spécifique des produits avec des empreintes. Le projet a été mené en conception, fabrication et logistique sur mesure, avec une production intégrée en fabrication française. Comme le chevalet de comptoir PVC, ce type de support s'installe sur un comptoir pour attirer la curiosité des clients, par exemple en pharmacie et officine. Découvrez notre <a href=\"/realisations-plv/plv-presentoir-comptoir\">savoir-faire pour les présentoirs de comptoir cosmétiques</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Présentoir comptoir animalerie",
+  "seoTitle": "Présentoir comptoir animalerie en carton – PLV personnalisée",
+  "seoDescription": "Présentoir comptoir pour animalerie en carton sur mesure : compact, résistant, personnalisé et facile à monter. Idéal pour valoriser vos produits animaux en caisse ou comptoir.",
+  "parentHref": "/display-plv/pret-a-vendre",
+  "parentLabel": "Prêts à vendre",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Ce présentoir comptoir animalerie allie praticité et <strong>design sur mesure</strong>. Composé d'une cuvette appelé aussi sabot de comptoir et d’un fronton rétractable la PLV maximise la visibilité de la marque tout en restant compact pour distribuer des friandises délicieuses, saines et nutritives pour chiens.</p><ul><li>Matière en carton micro cannelure</li><li>Format sur mesure</li><li>Impression quadri HD</li><li>Fronton rétractable</li></ul><p><strong>Astuce :</strong> Grâce à une <strong>impression personnalisée</strong> fidèle à votre charte graphique, ce support devient un véritable vecteur d’image de marque. Il se livre <strong>prêt à vendre</strong> et s'installe en quelques secondes sans outil et s’adapte parfaitement aux espaces restreints comme les comptoirs ou les caisses. Pour de plus gros volumes, la <a href=\"/display-plv/pret-a-vendre-en-carton\">boîte distributrice rechargeable</a> prend le relais en linéaire.</p><p>Besoin d’un support adapté à votre gamme animalière ? Découvrez nos réalisations de <a href=\"/plv-carton\">PLV magasin</a>.</p>",
+  "image": "/assets/produits/presentoir-pour-friandises-pour-chiens.jpg",
+  "imageAlt": "Présentoir comptoir animalerie",
+  "gallery": [
+    "/assets/produits/presentoir-de-comptoir-en-carton-pour-friandises-pour-chiens.jpg",
+    "/assets/produits/presentoir-carton-sur-mesure-pour-friandises-pour-chiens.jpg",
+    "/assets/produits/plv-pour-friandises-pour-chiens.jpg",
+    "/assets/produits/presentoir-comptoir-animalerie.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir comptoir animalerie",
+      "items": [
+        {
+          "question": "Quels produits peut-on présenter dans un présentoir comptoir animalerie ?",
+          "answer": "Ce présentoir est conçu pour distribuer des friandises et produits animaliers près de la caisse ou sur le comptoir, par exemple des friandises pour chiens. Sa cuvette (aussi appelée sabot de comptoir) et son fronton rétractable maximisent la visibilité de la marque tout en restant compact."
+        },
+        {
+          "question": "En quelle matière est fabriqué ce présentoir ?",
+          "answer": "Il est fabriqué en carton micro-cannelure, au format sur mesure. Chez Kontfeel, le carton est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression utilise des encres végétales dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Comment se met-il en place en magasin ?",
+          "answer": "Il se livre prêt à vendre et s'installe en quelques secondes sans outil. Sa forme compacte s'adapte parfaitement aux espaces restreints comme les comptoirs ou les caisses."
+        },
+        {
+          "question": "Quelle solution pour distribuer de plus gros volumes ?",
+          "answer": "Pour les volumes importants, la boîte distributrice rechargeable prend le relais en linéaire. L'impression personnalisée reste fidèle à votre charte graphique pour faire du support un véritable vecteur d'image de marque."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — PLV de comptoir sur mesure",
+      "content": "<p>Au-delà de l'animalerie, notre expertise du marketing point de vente s'applique à tous les secteurs qui ont besoin d'un support de comptoir attractif. Pour la beauté et la cosmétique, nous avons fabriqué un présentoir de comptoir aux empreintes spécifiques, conçu pour mettre en avant les produits de manière très ciblée et attirer la curiosité des clients en pharmacie et officine. Découvrez ce <a href=\"/realisations-plv/plv-presentoir-comptoir\">présentoir de comptoir cosmétique réalisé sur mesure</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

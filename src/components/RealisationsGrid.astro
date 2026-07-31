@@ -1,0 +1,173 @@
+---
+/**
+ * RealisationsGrid — grille de cartes de réalisations.
+ * Partagé par /realisations (liste-tout) et /realisations/<catégorie>.
+ * Les cartes pointent toujours vers le détail /realisations-plv/<slug>/.
+ */
+import type { CollectionEntry } from 'astro:content'
+
+interface Props {
+  realisations: CollectionEntry<'realisations'>[]
+  emptyLabel?: string
+}
+const { realisations, emptyLabel = 'Aucune réalisation dans cette catégorie pour le moment.' } = Astro.props
+---
+
+{realisations.length === 0 ? (
+  <p class="real-empty">{emptyLabel}</p>
+) : (
+  <ul class="real-grid">
+    {realisations.map(real => {
+      const firstResult = real.data.results[0]
+      const category = real.data.category ?? ''
+      return (
+        <li class="real-card" data-category={category}>
+          <a href={`/realisations-plv/${real.id}`} class="real-card-img-link">
+            <img
+              src={real.data.image}
+              alt={real.data.imageAlt ?? real.data.title}
+              class="real-card-img"
+              loading="lazy"
+            />
+            {firstResult && (
+              <div class="real-card-badge">
+                <span class="badge-value">{firstResult.value}</span>
+                <span class="badge-label">{firstResult.label}</span>
+              </div>
+            )}
+          </a>
+          <div class="real-card-body">
+            <div class="real-card-meta">
+              <span class="real-card-sector">{real.data.sector}</span>
+              {category && (
+                <>
+                  <span class="real-card-sep">·</span>
+                  <span class="real-card-cat">{category}</span>
+                </>
+              )}
+            </div>
+            <h2 class="real-card-title">
+              <a href={`/realisations-plv/${real.id}`}>{real.data.title}</a>
+            </h2>
+            <p class="real-card-desc">{real.data.description}</p>
+            <a href={`/realisations-plv/${real.id}`} class="real-card-link">
+              Lire la réalisation →
+            </a>
+          </div>
+        </li>
+      )
+    })}
+  </ul>
+)}
+
+<style>
+  .real-empty {
+    color: var(--text-muted);
+    font-size: 16px;
+  }
+
+  .real-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 32px;
+  }
+  .real-card {
+    background: white;
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  .real-card:hover { box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+
+  .real-card-img-link {
+    display: block;
+    position: relative;
+    overflow: hidden;
+  }
+  .real-card-img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s;
+  }
+  .real-card:hover .real-card-img { transform: scale(1.03); }
+
+  .real-card-badge {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    background: white;
+    border-radius: var(--radius-sm);
+    padding: 8px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+  }
+  .badge-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--rose);
+    line-height: 1;
+  }
+  .badge-label {
+    font-size: 11px;
+    color: var(--gray-600);
+    line-height: 1.3;
+  }
+
+  .real-card-body {
+    padding: 20px 24px 24px;
+  }
+  .real-card-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .real-card-sector {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--rose-darker);
+    background: var(--rose-light);
+    padding: 3px 8px;
+    border-radius: 99px;
+  }
+  .real-card-sep { font-size: 12px; color: var(--gray-300); }
+  .real-card-cat { font-size: 12px; color: var(--text-muted); }
+
+  .real-card-title {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 10px;
+  }
+  .real-card-title a {
+    color: var(--dark);
+    text-decoration: none;
+  }
+  .real-card-title a:hover { color: var(--rose); }
+
+  .real-card-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--gray-600);
+    margin-bottom: 16px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .real-card-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--rose-dark);
+    text-decoration: none;
+  }
+  .real-card-link:hover { text-decoration: underline; }
+</style>

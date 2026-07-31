@@ -1,0 +1,180 @@
+{
+  "seoTitle": "Démonstration et outils B2B — valise et packaging commercial | KONTFEEL",
+  "seoDescription": "Les outils packaging au service de votre force de vente : valise commerciale, valise de démonstration, valisette carton. Pour présenter votre gamme en clientèle.",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Démonstration et outils B2B",
+      "subheading": "Le packaging qui outille votre force de vente sur le terrain",
+      "intro": "Cette gamme s'adresse à votre **force de vente**, pas au client final : valise commerciale, valise de démonstration, valisette. Autant d'outils que votre commercial transporte **de rendez-vous en rendez-vous** pour présenter votre gamme avec impact. Légers, robustes et calés sur mesure, ils mettent votre offre en scène partout où elle se joue.",
+      "image": "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Valise de présentation commerciale Kontfeel",
+      "gallery": [
+        "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Valise-Commerciale-1170x780-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Pour force de vente",
+          "green": false
+        },
+        {
+          "text": "Transport facile",
+          "green": false
+        },
+        {
+          "text": "Personnalisable",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Valises et outils B2B",
+      "subtitle": "La famille « démonstration » regroupe pour l'instant nos valises commerciales — d'autres outils B2B viendront s'y ajouter.",
+      "products": [
+        {
+          "title": "Valise de présentation et démonstration",
+          "image": "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Valise de présentation commerciale",
+          "tag": "Tournée commerciale",
+          "description": "Valise commerciale, valise de démonstration ou valisette carton. Alvéoles de calage sur mesure, fermeture aimantée, poignée de transport — pour structurer votre présentation produit en clientèle.",
+          "href": "/impression/valise-demonstration-commerciale",
+          "specs": [
+            {
+              "text": "Alvéoles sur mesure"
+            },
+            {
+              "text": "Fermeture aimantée"
+            },
+            {
+              "text": "Poignée transport"
+            },
+            {
+              "text": "Personnalisable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Présenter votre gamme en mobilité",
+      "content": "<p>Quand votre commercial part en rendez-vous client avec ses produits, il a besoin d'un <strong>support qui structure la présentation</strong> — pas juste d'un carton anonyme. La valise commerciale ou valise de démonstration met votre gamme en scène, dégage les produits selon votre logique de présentation, et donne immédiatement l'image d'une marque organisée et professionnelle.</p><p>Cas d'usage typiques :</p><ul><li><strong>Tournée commerciale terrain</strong> — votre VRP a besoin d'une mallette compacte, robuste, qui se déplie en mini-PLV au comptoir du client.</li><li><strong>Salon professionnel</strong> — présenter plusieurs SKU côte à côte, démonter / remonter rapidement entre 2 rendez-vous.</li><li><strong>Formation distributeur ou revendeur</strong> — kit complet préparé pour transmettre une expérience produit cohérente.</li><li><strong>Coffret B2B « starter kit »</strong> — pack offert à un nouveau distributeur, contenant échantillons, brochures, documentation technique.</li></ul><p>Nos valises sont fabriquées sur mesure : dimensions au gabarit de vos produits, alvéoles de calage, fermetures aimantées ou poignée pour transport.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Valise commerciale ou coffret de présentation : quel outil B2B ?",
+      "subtitle": "Deux supports d'aide à la vente fabriqués sur mesure pour équiper vos forces de vente terrain. Repères pour choisir selon votre usage.",
+      "columns": [
+        {
+          "label": "Valise commerciale"
+        },
+        {
+          "label": "Coffret de présentation"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Kit de démonstration, présentation de gammes ou d'échantillons sur le terrain"
+            },
+            {
+              "value": "Démonstration et rangement de produit, valise d'échantillons, nuanciers, boîtes testeurs"
+            }
+          ]
+        },
+        {
+          "criterion": "Matières disponibles",
+          "cells": [
+            {
+              "value": "Carton, bois ou plastique"
+            },
+            {
+              "value": "Boîte en carton ou valisette en plastique"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats / déclinaisons",
+          "cells": [
+            {
+              "value": "Kit de démonstration, valise technique, mallette de rangement, coffret, valisette"
+            },
+            {
+              "value": "Valise d'échantillons, nuanciers, boîtes testeurs"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport et manutention",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Fermeture intégrée, poignée de manutention, calage en carton ou mousse découpé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "À la demande, du prototype à la fabrication en série, sur mesure"
+            },
+            {
+              "value": "Étudié à la demande, sur mesure"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Démonstration et outils B2B",
+      "items": [
+        {
+          "question": "À quoi sert une valise commerciale ?",
+          "answer": "Confiée aux représentants commerciaux, la valise commerciale est une PLV qui prend la forme d'un kit de démonstration, d'une valise technique, d'une mallette de rangement, d'un coffret ou d'une valisette. C'est un outil d'aide à la vente pensé pour présenter vos gammes ou vos échantillons en rendez-vous client, en tournée terrain ou sur salon."
+        },
+        {
+          "question": "En quelle matière sont fabriqués ces outils de démonstration ?",
+          "answer": "Les valises commerciales sont fabriquées à la demande en carton, en bois ou en plastique. Les coffrets de présentation prennent la forme d'une boîte en carton ou d'une valisette en plastique. Le choix dépend de l'usage terrain, du poids des produits à transporter et du niveau de finition recherché."
+        },
+        {
+          "question": "Le support est-il adapté au transport et au calage des produits ?",
+          "answer": "Oui. Les coffrets de présentation intègrent une fermeture, une poignée de manutention et un calage en carton ou en mousse découpé pour protéger les produits pendant le déplacement. Les alvéoles et logements sont étudiés au gabarit de vos produits."
+        },
+        {
+          "question": "Comment se déroule la fabrication d'un outil sur mesure ?",
+          "answer": "La conception est étudiée à la demande, du prototype à la fabrication en série, pour répondre aux contraintes spécifiques de votre force de vente. Chez Kontfeel, le projet est suivi par un interlocuteur unique : étude technique, design et PAO avec contrôle avant impression, puis production après validation. Le devis sur mesure est remis sous 24 à 48 h."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un outil de démonstration B2B à concevoir ?",
+      "body": "Décrivez-nous votre cas d'usage (tournée, salon, formation) et les produits à présenter — on cale les dimensions, les calages et la finition.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

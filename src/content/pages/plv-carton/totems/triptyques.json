@@ -1,0 +1,183 @@
+{
+  "seoTitle": "PLV totem triptyque en carton avec 3 faces",
+  "seoDescription": "Ce support PLV triangulaire est lisible à 360°. Fabriqué en carton, le totem triptyque est un support publicitaire sur sol ou comptoir facile à monter.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totems triptyques",
+      "subheading": "Le totem toblerone à 3 faces, une visibilité à 360° même en rayon encombré",
+      "intro": "Aussi appelé **totem toblerone** pour sa forme triangulaire, le totem triptyque offre **trois faces** d'impression et une visibilité à **360°**. Livré à plat, il s'assemble par encliquetage des trois volets pour former une colonne publicitaire, en version **sol ou comptoir**. Un format simple à monter, pensé pour capter l'attention dans les environnements de vente les plus encombrés.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Totem-3-Faces-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Totems triptyques",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Totems triptyques",
+      "products": [
+        {
+          "title": "Totem 3 faces en carton",
+          "image": "/assets/produits/totem-3-faces%20imprim%C3%A9%20sur%20mesure.jpg",
+          "imageAlt": "Totem 3 faces en carton",
+          "description": "Gagnez en visibilité grâce avec nos experts en designs de PLV pour concevoir votre totem 3 faces en carton.Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/totem-3-faces-en-carton"
+        },
+        {
+          "title": "Totem triangle",
+          "image": "/assets/produits/totem-triangle-sur-mesure.png",
+          "imageAlt": "Totem triangle",
+          "description": "Réalisez des totems publicitaires triangles sur mesure . Tous nos produits sont conçus et fabriqués spécialement pour votre marque.",
+          "href": "/plv/totem-triangle"
+        },
+        {
+          "title": "Totem triangle en carton",
+          "image": "/assets/produits/totem-triangle-en-carton-eco-concu.jpg",
+          "imageAlt": "Totem triangle en carton",
+          "description": "Découvrez notre totem triangle en carton pour communiquer de manière responsable en magasin. Eco conçue cette PLV associe élégance et efficacité grâce à la superposition de panneaux triangulaires.",
+          "href": "/plv/totem-triangle-en-carton"
+        },
+        {
+          "title": "Totem triangulaire en carton",
+          "image": "/assets/produits/totem-triangulaire-en-carton.jpg",
+          "imageAlt": "Totem triangulaire en carton",
+          "description": "Découvrez le totem triangulaire en carton, une solution publicitaire légère et durable, idéale pour un transport facile et une installation longue durée.",
+          "href": "/plv/totem-triangulaire-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Totem-3-Faces-1170x780-Kontfeel_1.jpg\"></a><h2>Totem triangulaire à 3 faces de communication</h2><p>Le totem triptyque, également appelé <strong>totem toblerone </strong>pour sa forme en triangle emblématique, est un support PLV vertical offrant des possibilités multiples d’impression sur ses 3 faces.</p><p>Nos productions de totems triptyques sont livrées à plat et s'installent en assemblant les 3 volets par encliquetage pour former une <strong>colonne publicitaire</strong>.</p><p>Fabriquée à la demande en carton ou en akilux, la PLV toblerone se décline en <strong>tryptique de sol</strong> ou en <strong>PLV de comptoir</strong>, mais reste toujours un support simple à monter en point de vente.<br> </p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Une visibilité à 360° entièrement personnalisable",
+      "content": "<p>Grâce à ses trois faces et à son design triangulaire, le totem triptyque offre une visibilité sous tous les angles : il capte l'attention de loin et met en valeur vos messages aussi bien en magasin que sur un salon professionnel ou dans un espace public.</p><p>Chaque totem est conçu sur mesure pour s'adapter à votre image de marque : vous choisissez les dimensions, les matériaux et les finitions, et nos équipes composent un support qui reflète l'identité de votre entreprise. Nos techniques d'impression haute définition subliment vos visuels pour un rendu impeccable et une communication impactante.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques du totem triptyque",
+      "subtitle": "Les principales spécifications de cette gamme de PLV à 3 faces.",
+      "columns": [
+        {
+          "label": "Totem triptyque"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Triangulaire à 3 faces (totem toblerone), colonne publicitaire verticale"
+            }
+          ]
+        },
+        {
+          "criterion": "Matières",
+          "cells": [
+            {
+              "value": "Carton ou akilux selon le modèle (PVC alvéolaire pour le totem triangle)"
+            }
+          ]
+        },
+        {
+          "criterion": "Visibilité",
+          "cells": [
+            {
+              "value": "Communication à 360°, surface d'affichage maximale sur les 3 faces"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Triptyque de sol ou PLV de comptoir, magasin, GMS, salon et espace public"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Livré à plat, assemblage des 3 volets par encliquetage, simple à monter et à démonter"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dimensions, matériaux, finitions et formes de découpe sur mesure ; impression haute définition"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totems triptyques",
+      "items": [
+        {
+          "question": "Pourquoi choisir un totem triangle ?",
+          "answer": "Si vous recherchez une solution qui ne passe pas inaperçue, qui reflète votre identité de marque et qui stimule l'imagination de vos clients, notre totem triangle personnalisé est le choix parfait. La forme triangulaire de cette PLV offre une perspective visuelle dynamique, attirant l'attention de loin et se démarquant parmi les autres supports publicitaires."
+        },
+        {
+          "question": "Quels sont les avantages d'un totem tryptique par rapport à d'autres supports PLV ?",
+          "answer": "Le principal avantage d'un totem tryptique réside dans sa visibilité à 360°. Grâce à ses trois faces, il offre une surface d'affichage maximale et permet de communiquer efficacement sous tous les angles. Il est idéal pour capter l'attention des clients dans des environnements encombrés comme les magasins ou les salons professionnels. De plus, sa personnalisation complète en fait un outil de communication unique et impactant."
+        },
+        {
+          "question": "Les totems tryptiques sont-ils faciles à installer et à transporter ?",
+          "answer": "Oui, nos totems tryptiques sont conçus pour être pratiques et fonctionnels. Ils sont légers, faciles à monter et à démonter, ce qui facilite leur transport et leur réutilisation. De plus, ils sont stables et résistants pour garantir une visibilité optimale dans la durée, même dans des environnements exigeants."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet totems triptyques ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

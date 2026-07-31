@@ -1,0 +1,755 @@
+---
+/**
+ * DevisForm — Formulaire de demande de devis en 2 étapes (réutilisable).
+ *
+ * Étape 1 : Projet (support, description, quantité, date, fichiers)
+ * Étape 2 : Coordonnées (entreprise, nom, email, tel, CP/ville, RGPD)
+ *
+ * Utilisé par :
+ *  - /devis/ (page standalone)
+ *  - DevisModal.astro (popup déclenchée par data-open-devis ou href="#devis")
+ *
+ * Une seule instance par page (les IDs sont fixes). ChildLayout passe
+ * automatiquement productRef = pageLabel (ex: "Totem carton").
+ *
+ * Props :
+ *   productRef? : string — référence produit pré-remplie + envoyée au PHP
+ *   variant?    : 'page' | 'modal' — ajuste le style/padding
+ */
+
+interface Props {
+  productRef?: string
+  variant?: 'page' | 'modal'
+}
+
+const { productRef = '', variant = 'page' } = Astro.props
+// Les demandes de devis transitent par notre route SSR /api/lead (même origine,
+// pas de CORS), qui relaie au CRM Kontfeel avec le secret côté serveur.
+// (Remplace l'ancien POST direct vers PUBLIC_DEVIS_ENDPOINT, qui exposait l'appel
+//  côté navigateur et était bloqué par la CSP `connect-src`.)
+const endpoint = '/api/lead'
+
+// Cloudflare Turnstile (anti-bot). Clé publique inline au build. Si elle est
+// absente, le widget n'est PAS rendu et /api/lead ne vérifie rien (fail-open) :
+// la protection s'active automatiquement dès que les 2 variables d'env sont
+// définies (PUBLIC_TURNSTILE_SITE_KEY ici + TURNSTILE_SECRET_KEY côté serveur).
+const turnstileSiteKey = import.meta.env.PUBLIC_TURNSTILE_SITE_KEY as string | undefined
+---
+
+<div class:list={['devis-wrap', `devis-wrap--${variant}`]}>
+
+  <form id="devis-form" class="devis-form" novalidate data-product-ref={productRef} data-endpoint={endpoint} data-turnstile-key={turnstileSiteKey ?? ''}>
+
+    {productRef && (
+      <div class="devis-context" role="note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Demande pour&nbsp;: <strong>{productRef}</strong></span>
+      </div>
+    )}
+
+    <!-- ═══ STEPPER ═══ -->
+    <div class="devis-stepper" role="presentation" aria-hidden="true">
+      <span class="step-dot is-active" data-step-dot="1"><span class="step-num">1</span><span class="step-label">Projet</span></span>
+      <span class="step-line"></span>
+      <span class="step-dot" data-step-dot="2"><span class="step-num">2</span><span class="step-label">Coordonnées</span></span>
+    </div>
+
+    <!-- ═══ ÉTAPE 1 — Projet ═══ -->
+    <div class="devis-step" data-step="1">
+      <fieldset class="devis-section">
+        <legend>Votre projet</legend>
+
+        {!productRef && (
+          <div class="devis-field">
+            <label for="d-support">Type de support souhaité *</label>
+            {/* Champ libre (et non menu déroulant) : le visiteur saisit son besoin en
+                toutes lettres. La valeur part telle quelle vers l'API Leads (champ
+                `support` → mappé sur `produit`/`objet` de l'ERP, chaîne libre). */}
+            <input
+              id="d-support"
+              type="text"
+              name="support"
+              required
+              placeholder="Ex : totem carton, présentoir de comptoir, kakémono…"
+            />
+          </div>
+        )}
+
+        <div class="devis-field">
+          <label for="d-description">Description du projet *</label>
+          <textarea
+            id="d-description"
+            name="description"
+            rows="3"
+            required
+            placeholder="Quel produit précis ? Quelle utilisation ? Contraintes (taille, matériau, délai…) ?"
+          ></textarea>
+        </div>
+
+        <div class="devis-row">
+          <div class="devis-field">
+            <label for="d-quantite">Quantité souhaitée *</label>
+            <input id="d-quantite" type="text" name="quantite" required placeholder="Ex : 100 unités" />
+          </div>
+          <div class="devis-field">
+            <label for="d-date">Date de livraison souhaitée</label>
+            <input id="d-date" type="date" name="dateLivraison" />
+          </div>
+        </div>
+
+        <div class="devis-field">
+          <label for="d-files">Visuels / cahier des charges (optionnel)</label>
+          <p class="devis-hint">JPG, PNG, WebP ou PDF — 10 Mo par fichier max.</p>
+          <input
+            id="d-files"
+            type="file"
+            multiple
+            accept="image/jpeg,image/png,image/webp,application/pdf"
+          />
+          <p id="d-files-status" class="devis-files-status hidden"></p>
+          <ul id="d-files-list" class="devis-files-list"></ul>
+        </div>
+      </fieldset>
+
+      <p id="d-status-1" class="devis-status hidden" aria-live="polite"></p>
+
+      <div class="devis-actions">
+        <p class="devis-mention">Étape 1 / 2 · * Champs obligatoires</p>
+        <button id="d-next" type="button" class="devis-submit">
+          Suivant
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- ═══ ÉTAPE 2 — Coordonnées ═══ -->
+    <div class="devis-step is-hidden" data-step="2">
+      <fieldset class="devis-section">
+        <legend>Vos coordonnées</legend>
+
+        <div class="devis-row">
+          <div class="devis-field">
+            <label for="d-societe">Entreprise *</label>
+            <input id="d-societe" type="text" name="societe" required autocomplete="organization" />
+          </div>
+          <div class="devis-field">
+            <label for="d-nom">Nom complet *</label>
+            <input id="d-nom" type="text" name="nom" required autocomplete="name" />
+          </div>
+        </div>
+
+        <div class="devis-row">
+          <div class="devis-field">
+            <label for="d-email">Email *</label>
+            <input id="d-email" type="email" name="email" required autocomplete="email" />
+          </div>
+          <div class="devis-field">
+            <label for="d-tel">Téléphone *</label>
+            <input id="d-tel" type="tel" name="telephone" required autocomplete="tel" />
+          </div>
+        </div>
+
+        <div class="devis-field">
+          <label for="d-cpville">Code postal et ville de livraison</label>
+          <input id="d-cpville" type="text" name="cpVille" placeholder="Ex : 76690 Saint-Georges-sur-Fontaine" autocomplete="address-level2" />
+        </div>
+
+        <!-- Honeypot anti-bot : invisible aux humains -->
+        <div class="devis-hp" aria-hidden="true">
+          <label for="d-website">Site web (laissez vide)</label>
+          <input id="d-website" type="text" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="devis-field devis-rgpd">
+          <label class="devis-check">
+            <input id="d-rgpd" type="checkbox" name="rgpdAccepte" required />
+            <span>
+              J'accepte que mes données soient utilisées pour traiter ma demande de devis,
+              conformément à la <a href="/politique-de-confidentialite">politique de confidentialité</a> *
+            </span>
+          </label>
+        </div>
+
+        {turnstileSiteKey && (
+          <div class="devis-field devis-turnstile">
+            <div
+              class="cf-turnstile"
+              data-sitekey={turnstileSiteKey}
+              data-theme="light"
+              data-action="devis"
+              data-language="fr"
+            ></div>
+          </div>
+        )}
+      </fieldset>
+
+      <p id="d-status-2" class="devis-status hidden" aria-live="polite"></p>
+
+      <div class="devis-actions">
+        <button id="d-prev" type="button" class="devis-back-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Retour
+        </button>
+        <button id="d-submit" type="submit" class="devis-submit">
+          Envoyer ma demande
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </form>
+
+  <!-- État de succès affiché après envoi -->
+  <div id="devis-success" class="devis-success hidden" data-variant={variant}>
+    <div class="devis-success-icon" aria-hidden="true">
+      <svg width="56" height="56" viewBox="0 0 48 48" fill="none">
+        <circle cx="24" cy="24" r="24" fill="var(--rose, #E8336D)" opacity=".12"/>
+        <path d="M15 21.5l7 7 13-13" stroke="var(--rose, #E8336D)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h2>Demande envoyée !</h2>
+    <p>Merci pour votre confiance. Notre équipe analyse votre projet et vous revient sous <strong>48h ouvrées</strong> avec une proposition.</p>
+    {variant === 'page' && <a href="/" class="devis-back">← Retour à l'accueil</a>}
+  </div>
+</div>
+
+<style>
+  /* ═══ Wrapper ═══ */
+  .devis-wrap--page {
+    background: #fff;
+    border: 1px solid var(--gray-100, #e5e7eb);
+    border-radius: 16px;
+    padding: 32px;
+  }
+  @media (max-width: 640px) {
+    .devis-wrap--page { padding: 20px; }
+  }
+
+  /* ═══ Bandeau contexte produit ═══ */
+  .devis-context {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 14px;
+    background: rgba(232, 51, 109, .08);
+    border: 1px solid rgba(232, 51, 109, .22);
+    border-radius: 8px;
+    color: var(--rose-darker, #A82E54);
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+  .devis-context strong { color: var(--dark, #1a1a2e); font-weight: 600; }
+  .devis-context svg { flex-shrink: 0; }
+
+  /* ═══ Stepper ═══ */
+  .devis-stepper {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 24px;
+  }
+  .step-dot {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--gray-500, #6b7280);
+    font-size: 13px;
+    font-weight: 500;
+    transition: color .2s;
+  }
+  .step-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    background: var(--gray-100, #e5e7eb);
+    color: var(--gray-500, #6b7280);
+    font-size: 13px;
+    font-weight: 600;
+    transition: background .2s, color .2s;
+  }
+  .step-dot.is-active { color: var(--dark, #1a1a2e); }
+  .step-dot.is-active .step-num { background: var(--rose-dark, #C73968); color: #fff; }
+  .step-dot.is-done .step-num {
+    background: var(--rose-dark, #C73968); color: #fff;
+  }
+  .step-line {
+    flex: 1; height: 2px;
+    background: var(--gray-100, #e5e7eb);
+    border-radius: 2px;
+    transition: background .2s;
+  }
+  .devis-stepper.is-step-2 .step-line { background: var(--rose, #E8336D); }
+  @media (max-width: 480px) {
+    .step-label { display: none; }
+  }
+
+  /* ═══ Étapes ═══ */
+  .devis-step { animation: stepIn .25s ease-out; }
+  .devis-step.is-hidden { display: none; }
+  @keyframes stepIn {
+    from { opacity: 0; transform: translateX(8px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  /* ═══ Sections ═══ */
+  .devis-section { border: 0; padding: 0; margin: 0; }
+  .devis-section legend {
+    font-size: 15px; font-weight: 700; color: var(--dark, #1a1a2e);
+    padding: 0; margin-bottom: 14px;
+  }
+
+  /* ═══ Layout champs ═══ */
+  .devis-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    margin-bottom: 12px;
+  }
+  @media (max-width: 600px) { .devis-row { grid-template-columns: 1fr; } }
+
+  .devis-field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; }
+  .devis-row .devis-field { margin-bottom: 0; }
+
+  .devis-field label {
+    font-size: 13px; font-weight: 500; color: var(--dark, #1a1a2e);
+  }
+  .devis-hint {
+    font-size: 12px; color: var(--text-muted, #69697B); margin: 0 0 4px;
+  }
+
+  .devis-field input,
+  .devis-field select,
+  .devis-field textarea {
+    width: 100%;
+    padding: 10px 13px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--dark, #1a1a2e);
+    background: #f9fafb;
+    transition: border-color .15s, box-shadow .15s, background .15s;
+    box-sizing: border-box;
+  }
+  .devis-field textarea { resize: vertical; min-height: 72px; }
+  .devis-field input:focus,
+  .devis-field select:focus,
+  .devis-field textarea:focus {
+    outline: none;
+    border-color: var(--rose, #E8336D);
+    box-shadow: 0 0 0 3px rgba(232, 51, 109, .12);
+    background: #fff;
+  }
+  .devis-field input.is-invalid,
+  .devis-field select.is-invalid,
+  .devis-field textarea.is-invalid {
+    border-color: #ef4444;
+  }
+
+  /* ═══ Honeypot ═══ */
+  .devis-hp { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+
+  /* ═══ Files ═══ */
+  .devis-files-status { font-size: 12px; margin: 6px 0 0; }
+  .devis-files-status.is-error { color: #dc2626; }
+  .devis-files-status.is-success { color: #059669; }
+  .devis-files-status.is-info { color: var(--gray-500, #6b7280); }
+  .devis-files-list { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 4px; }
+  .devis-files-list li { font-size: 12px; color: var(--gray-700, #374151); display: flex; align-items: center; gap: 8px; }
+  .devis-files-list a { color: var(--rose, #E8336D); text-decoration: underline; }
+
+  /* ═══ RGPD ═══ */
+  .devis-rgpd { margin-top: 4px; }
+  .devis-turnstile { margin-top: 14px; min-height: 65px; }
+  .devis-check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; font-size: 13px; line-height: 1.5; color: var(--gray-700, #374151); font-weight: 400; }
+  .devis-check input { margin-top: 3px; flex-shrink: 0; width: 16px; height: 16px; }
+  .devis-check a { color: var(--rose, #E8336D); text-decoration: underline; }
+
+  /* ═══ Status ═══ */
+  .devis-status {
+    font-size: 13px; padding: 10px 14px;
+    background: #fef2f2; border: 1px solid #fecaca; border-radius: 8px;
+    color: #ef4444; margin: 12px 0 0;
+  }
+
+  /* ═══ Actions ═══ */
+  .devis-actions {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; flex-wrap: wrap;
+    margin-top: 20px; padding-top: 20px;
+    border-top: 1px solid var(--gray-100, #e5e7eb);
+  }
+  .devis-mention { font-size: 12px; color: var(--gray-500, #6b7280); margin: 0; }
+
+  .devis-submit {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, var(--rose-dark, #C73968) 0%, var(--rose-darker, #A82E54) 100%);
+    color: #fff; border: 0; border-radius: 8px;
+    font-size: 14px; font-weight: 600; font-family: inherit;
+    cursor: pointer; transition: opacity .15s, transform .15s;
+  }
+  .devis-submit:hover:not(:disabled) { opacity: .92; transform: translateY(-1px); }
+  .devis-submit:disabled { opacity: .5; cursor: not-allowed; }
+
+  .devis-back-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 10px 16px;
+    background: transparent;
+    color: var(--gray-700, #374151);
+    border: 1.5px solid var(--gray-100, #e5e7eb);
+    border-radius: 8px;
+    font-size: 14px; font-weight: 500; font-family: inherit;
+    cursor: pointer; transition: border-color .15s, color .15s;
+  }
+  .devis-back-btn:hover { border-color: var(--gray-300, #d1d5db); color: var(--dark, #1a1a2e); }
+
+  /* ═══ Succès ═══ */
+  .devis-success {
+    text-align: center; max-width: 500px; margin: 0 auto;
+    padding: 32px 16px;
+  }
+  .devis-success[data-variant="page"] {
+    background: #fff; border: 1px solid var(--gray-100, #e5e7eb);
+    border-radius: 16px; padding: 48px 32px;
+  }
+  /* Tailwind Preflight pose `svg { display: block }` → le `text-align: center`
+     du conteneur ne centre pas l'icône (bloc). On centre explicitement. */
+  .devis-success-icon { display: flex; justify-content: center; }
+  .devis-success h2 { font-size: 22px; font-weight: 700; color: var(--dark, #1a1a2e); margin: 16px 0 8px; }
+  .devis-success p { color: var(--gray-700, #374151); line-height: 1.6; margin: 0 0 16px; font-size: 14px; }
+  .devis-back { color: var(--rose, #E8336D); font-weight: 500; text-decoration: none; }
+  .devis-back:hover { text-decoration: underline; }
+
+  .hidden { display: none !important; }
+</style>
+
+{/* Turnstile n'est PAS chargé ici : la modale devis est globale (présente sur
+    chaque page), donc charger challenges.cloudflare.com au parse ajouterait — au
+    repos, sans interaction — 1 domaine tiers, ~8 requêtes HTTP et une 401 « pat »
+    inutiles à l'audit. Le script est injecté en LAZY à la 1re interaction avec le
+    formulaire (cf. le <script> d'init ci-dessous) ; le widget .cf-turnstile
+    s'auto-rend dès le chargement du script, bien avant le submit. */}
+
+<script>
+  // @ts-nocheck
+  // Vercel Blob SDK chargé en lazy : on n'importe le bundle qu'au premier upload
+  // (sinon il bloquerait le critical path de toutes les pages via BaseLayout → DevisModal)
+  ;(window as any).__loadDevisBlobUpload = async () => {
+    if ((window as any).__devisBlobUpload) return (window as any).__devisBlobUpload
+    const { upload } = await import('@vercel/blob/client')
+    ;(window as any).__devisBlobUpload = upload
+    return upload
+  }
+</script>
+
+<script>
+  // @ts-nocheck
+  // Logique du formulaire devis — script PROCESSÉ (bundlé + minifié + externalisé
+  // en _astro/*.js par Astro). On supprime ainsi le dernier bloc de JS inline non
+  // minifié de la page. Les valeurs serveur (endpoint CRM, clé publique Turnstile)
+  // transitent désormais par des data-attributes du <form> au lieu de `define:vars`
+  // (qui imposait `is:inline` non minifié).
+  import { getUploadTurnstileToken } from '../lib/turnstile-client'
+  const form = document.getElementById('devis-form')
+  if (form) (function init() {
+    const endpoint = form.dataset.endpoint || '/api/lead'
+    const turnstileSiteKey = form.dataset.turnstileKey || ''
+    const wrap = form.closest('.devis-wrap')
+    const stepper = form.querySelector('.devis-stepper')
+    const successEl = document.getElementById('devis-success')
+    const submit = document.getElementById('d-submit')
+    const nextBtn = document.getElementById('d-next')
+    const prevBtn = document.getElementById('d-prev')
+    const status1 = document.getElementById('d-status-1')
+    const status2 = document.getElementById('d-status-2')
+    const filesInput = document.getElementById('d-files')
+    const filesStatus = document.getElementById('d-files-status')
+    const filesList = document.getElementById('d-files-list')
+
+    let openedAt = Date.now()
+    let uploadedFiles = []
+    let uploading = false
+
+    // ── Turnstile chargé en LAZY (à la 1re interaction avec le formulaire) ──
+    // Évite de charger challenges.cloudflare.com sur chaque page au repos (la
+    // modale devis est globale) → −1 domaine, ~8 requêtes HTTP et l'erreur 401
+    // « pat » en moins à l'audit. Le widget .cf-turnstile (déjà dans le DOM)
+    // s'auto-rend dès que le script est chargé, largement avant le submit.
+    if (turnstileSiteKey) {
+      const loadTurnstile = () => {
+        if (window.__kfTurnstileLoading) return
+        window.__kfTurnstileLoading = true
+        const s = document.createElement('script')
+        s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js'
+        s.async = true
+        s.defer = true
+        document.head.appendChild(s)
+      }
+      form.addEventListener('focusin', loadTurnstile, { once: true })
+      form.addEventListener('pointerdown', loadTurnstile, { once: true })
+    }
+
+    function setFilesStatus(msg, kind) {
+      filesStatus.textContent = msg
+      filesStatus.className = 'devis-files-status'
+      if (kind) filesStatus.classList.add('is-' + kind)
+    }
+    function renderFilesList() {
+      filesList.replaceChildren()
+      uploadedFiles.forEach((f) => {
+        const li = document.createElement('li')
+        const icon = document.createElement('span')
+        icon.textContent = '📎'
+        const a = document.createElement('a')
+        a.href = f.url
+        a.target = '_blank'
+        a.rel = 'noopener'
+        a.textContent = f.name // textContent => le nom de fichier ne peut pas injecter de HTML
+        li.append(icon, ' ', a)
+        filesList.appendChild(li)
+      })
+    }
+    function showStatus(stepNum, msg) {
+      const el = stepNum === 1 ? status1 : status2
+      el.textContent = msg
+      el.classList.remove('hidden')
+    }
+    function hideStatus(stepNum) {
+      const el = stepNum === 1 ? status1 : status2
+      el.classList.add('hidden')
+      el.textContent = ''
+    }
+
+    function goToStep(n) {
+      form.querySelectorAll('[data-step]').forEach((el) => {
+        el.classList.toggle('is-hidden', el.getAttribute('data-step') !== String(n))
+      })
+      // Stepper visuel
+      stepper.classList.toggle('is-step-2', n === 2)
+      form.querySelector('[data-step-dot="1"]').classList.toggle('is-active', n === 1)
+      form.querySelector('[data-step-dot="1"]').classList.toggle('is-done', n === 2)
+      form.querySelector('[data-step-dot="2"]').classList.toggle('is-active', n === 2)
+      // Scroll vers le haut du wrap (utile en page standalone)
+      wrap?.scrollIntoView?.({ behavior: 'smooth', block: 'start' })
+      // Focus le 1er champ de l'étape (accessibilité)
+      const firstInput = form.querySelector(`[data-step="${n}"] input, [data-step="${n}"] select, [data-step="${n}"] textarea`)
+      firstInput?.focus?.({ preventScroll: true })
+    }
+
+    function validateStep(n) {
+      const required = [...form.querySelectorAll(`[data-step="${n}"] [required]`)]
+      let valid = true
+      required.forEach((el) => {
+        const ok = el.checkValidity?.()
+        el.classList.toggle('is-invalid', !ok)
+        if (!ok) valid = false
+      })
+      return valid
+    }
+
+    // ── Reset complet (appelable depuis le modal au reopen) ──
+    window.__resetDevisForm = function () {
+      form.reset()
+      form.querySelectorAll('.is-invalid').forEach((el) => el.classList.remove('is-invalid'))
+      hideStatus(1); hideStatus(2)
+      submit.disabled = false
+      uploadedFiles = []
+      renderFilesList()
+      filesStatus.className = 'devis-files-status hidden'
+      filesStatus.textContent = ''
+      form.classList.remove('hidden')
+      successEl.classList.add('hidden')
+      goToStep(1)
+      openedAt = Date.now()
+      // Recycle le widget Turnstile : un token est à usage unique, il faut un
+      // jeton frais à chaque réouverture du formulaire (sinon « timeout-or-duplicate »).
+      if (window.turnstile) window.turnstile.reset()
+    }
+
+    // ── Navigation entre étapes ──
+    nextBtn?.addEventListener('click', () => {
+      if (uploading) {
+        showStatus(1, "Veuillez attendre la fin de l'upload des fichiers.")
+        return
+      }
+      if (!validateStep(1)) {
+        showStatus(1, 'Veuillez remplir tous les champs obligatoires de cette étape.')
+        return
+      }
+      hideStatus(1)
+      goToStep(2)
+    })
+    prevBtn?.addEventListener('click', () => {
+      hideStatus(2)
+      goToStep(1)
+    })
+
+    // ── Upload Vercel Blob ──
+    filesInput?.addEventListener('change', async (e) => {
+      let files = Array.from(e.target.files || [])
+      if (!files.length) return
+      // Plafond aligné sur MAX_FILES côté serveur (lead.ts) : on ne mint pas de token
+      // d'upload pour des fichiers qui seraient écartés, et on évite de saturer le rate-limit.
+      if (files.length > 20) {
+        files = files.slice(0, 20)
+        setFilesStatus('Maximum 20 fichiers : seuls les 20 premiers sont retenus.', 'info')
+      }
+      for (const f of files) {
+        if (f.size > 10 * 1024 * 1024) {
+          setFilesStatus(`"${f.name}" dépasse 10 Mo. Fichier ignoré.`, 'error')
+          return
+        }
+      }
+      uploading = true
+      nextBtn.disabled = true
+      submit.disabled = true
+      setFilesStatus(`Upload de ${files.length} fichier(s)…`, 'info')
+      try {
+        const upload = await window.__loadDevisBlobUpload()
+        for (const file of files) {
+          // Jeton anti-bot frais par fichier (usage unique) → autorise /api/upload (M2).
+          const turnstileToken = await getUploadTurnstileToken(turnstileSiteKey)
+          const blob = await upload(file.name, file, {
+            access: 'public',
+            handleUploadUrl: '/api/upload',
+            clientPayload: JSON.stringify({ turnstileToken }),
+          })
+          uploadedFiles.push({ name: file.name, url: blob.url })
+        }
+        setFilesStatus(`${uploadedFiles.length} fichier(s) uploadé(s) ✓`, 'success')
+        renderFilesList()
+        filesInput.value = ''
+      } catch (err) {
+        console.error('[devis upload]', err)
+        setFilesStatus(err.message || "Erreur lors de l'upload.", 'error')
+      } finally {
+        uploading = false
+        nextBtn.disabled = false
+        submit.disabled = false
+      }
+    })
+
+    form.addEventListener('input', (e) => {
+      e.target?.classList?.remove('is-invalid')
+    })
+
+    // ── Submit final (étape 2) ──
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault()
+      if (uploading) {
+        showStatus(2, "Veuillez attendre la fin de l'upload des fichiers.")
+        return
+      }
+      // Anti-bot
+      const honey = document.getElementById('d-website')
+      const elapsed = Date.now() - openedAt
+      if (honey?.value || elapsed < 1500) {
+        form.classList.add('hidden')
+        successEl.classList.remove('hidden')
+        return
+      }
+      // Validation des deux étapes
+      const allRequired = [...form.querySelectorAll('[required]')]
+      let valid = true
+      allRequired.forEach((el) => {
+        const ok = el.checkValidity?.()
+        el.classList.toggle('is-invalid', !ok)
+        if (!ok) valid = false
+      })
+      if (!valid) {
+        // Si invalide sur l'étape 1, on y revient
+        const stepOneInvalid = form.querySelector('[data-step="1"] .is-invalid')
+        if (stepOneInvalid) {
+          goToStep(1)
+          showStatus(1, 'Veuillez remplir tous les champs obligatoires de cette étape.')
+        } else {
+          showStatus(2, 'Veuillez remplir tous les champs obligatoires correctement.')
+        }
+        return
+      }
+      submit.disabled = true
+      hideStatus(2)
+      const originalLabel = submit.innerHTML
+      submit.textContent = 'Envoi…'
+      const fd = new FormData(form)
+      const payload = {
+        ...Object.fromEntries(fd),
+        productRef: form.dataset.productRef || '',
+        files: uploadedFiles,
+        source: window.location.href,
+        // Attribution first-touch persistée par le script de BaseLayout (origine réelle
+        // de la visite : UTM / clic pub / référent), sinon null si visite directe.
+        attribution: (function () {
+          try {
+            return JSON.parse(localStorage.getItem('kf_attrib') || 'null')
+          } catch (e) {
+            return null
+          }
+        })(),
+        sentAt: new Date().toISOString(),
+      }
+      delete payload.website
+      payload.rgpdAccepte = !!fd.get('rgpdAccepte')
+      // Jeton Cloudflare Turnstile : injecté par le widget dans l'input caché
+      // `cf-turnstile-response` (donc capté par FormData). On le renomme proprement.
+      const turnstileToken = (fd.get('cf-turnstile-response') || '').toString()
+      delete payload['cf-turnstile-response']
+      payload.turnstileToken = turnstileToken
+      // Turnstile actif mais pas encore de jeton (widget lent / défi non résolu) :
+      // on évite d'envoyer un lead qui serait rejeté (403) côté serveur.
+      if (turnstileSiteKey && !turnstileToken) {
+        showStatus(2, 'Vérification anti-robot en cours. Patientez une seconde puis réessayez.')
+        if (window.turnstile) window.turnstile.reset()
+        submit.disabled = false
+        submit.innerHTML = originalLabel
+        return
+      }
+      const genericError = 'Une erreur est survenue. Vous pouvez réessayer ou nous contacter au 02 78 77 53 93.'
+      try {
+        const res = await fetch(endpoint, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload),
+        })
+        if (!res.ok) {
+          let data = null
+          try { data = await res.json() } catch {}
+          // Retour de champ (ex. email invalide) : on cible le champ concerné
+          // plutôt que d'afficher une erreur générique « réessayer plus tard ».
+          if (res.status === 422 || data?.field === 'email') {
+            const emailInput = document.getElementById('d-email')
+            emailInput?.classList.add('is-invalid')
+            showStatus(2, data?.error || 'Adresse email invalide. Merci de la vérifier.')
+            emailInput?.focus?.()
+          } else {
+            showStatus(2, genericError)
+          }
+          // Le serveur a consommé le jeton Turnstile (usage unique) : on en
+          // regénère un pour permettre une nouvelle tentative.
+          if (window.turnstile) window.turnstile.reset()
+          submit.disabled = false
+          submit.innerHTML = originalLabel
+          return
+        }
+        form.classList.add('hidden')
+        successEl.classList.remove('hidden')
+        successEl.scrollIntoView?.({ behavior: 'smooth', block: 'center' })
+        // Conversion : lead confirme (uniquement apres reponse serveur OK, jamais
+        // sur la branche honeypot anti-bot). GTM ecoute l'event `generate_lead`.
+        window.dataLayer = window.dataLayer || []
+        window.dataLayer.push({
+          event: 'generate_lead',
+          form_type: 'devis',
+          form_variant: successEl.dataset.variant || 'page',
+          product_ref: form.dataset.productRef || '',
+        })
+      } catch (err) {
+        console.error('[devis submit]', err)
+        showStatus(2, genericError)
+        if (window.turnstile) window.turnstile.reset()
+        submit.disabled = false
+        submit.innerHTML = originalLabel
+      }
+    })
+  })()
+</script>

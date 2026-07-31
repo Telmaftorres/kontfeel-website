@@ -1,0 +1,219 @@
+{
+  "seoTitle": "PLV Cartonnette personnalisée en matière recyclable - Kontfeel",
+  "seoDescription": "Packaging économique et sur-mesure, la cartonnette valorise votre produit, qu’il soit en blister, en pack ou en sachet.",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Emballages personnalisés et cartonnettes",
+      "subheading": "L'emballage primaire à votre marque qui vend en rayon comme en e-commerce",
+      "intro": "L'emballage primaire imprimé à votre marque **vend votre produit**, en rayon comme en **e-commerce** : cartonnette, boîte produit ou étui plat. Disponible en petite comme en grande série, il donne accès à toute la palette des **finitions premium**. Conçu sur mesure, il porte votre identité du premier regard jusqu'au déballage.",
+      "image": "/assets/produits/Cartonnette-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Cartonnette personnalisée pour emballage produit",
+      "badges": [
+        {
+          "text": "Petite ou grande série",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Emballages personnalisés et cartonnettes",
+      "products": [
+        {
+          "title": "Cartonnette personnalisée",
+          "image": "/assets/produits/cartonnette-personnalisee-produit-magasin.jpg",
+          "imageAlt": "Cartonnette personnalisée",
+          "description": "Imprimez vos emballages avec des cartonnettes personnalisées de qualité supérieure. Kontfeel, spécialiste de l’emballage et de la PLV sur mesure.",
+          "href": "/impression/cartonnette-personnalisee"
+        },
+        {
+          "title": "Cartonnette imprimée en série",
+          "image": "/assets/produits/cartonnette-petite-serie.jpg",
+          "imageAlt": "Cartonnette imprimée en série",
+          "description": "Confiez-nous l'impression sur mesure de vos cartonettes, recyclables (support peut être suspendu en linéaire de magasin). ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/cartonnette-imprime-en-petite-serie"
+        },
+        {
+          "title": "Cartonnette emballage",
+          "image": "/assets/produits/cartonnette-emballage-en-compact.jpg",
+          "imageAlt": "Cartonnette emballage",
+          "description": "Présentez vos produits de manière transparente grâce à la cartonnette d'emballage, une solution d'emballage écologique et pratique.",
+          "href": "/plv/cartonnette-emballage"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cartonnette : l'emballage primaire qui vend",
+      "content": "<a href=\"/assets/produits/Cartonnette-1170x780px-Kontfeel_1.jpg\"></a><h2>La cartonnette : le packaging minimaliste de votre produit</h2><p>La cartonnette, aussi appelée back card dans le domaine de l’emballage, est un packaging économique qui <strong>met en valeur votre produit </strong>sous différentes formes. Elle peut être accompagnée d’un blister ou d’un sachet thermoscellé pour obtenir un <strong>produit prêt à vendre</strong>.</p><p>La cartonnette se positionne généralement à l'arrière du produit ou sur la partie supérieure comme un cavalier à agrafer ou à adhésiver. Confectionnée avec un trou européen, la cartonnette peut être <strong>suspendue sur une broche</strong> dans le linéaire.</p><p><br>Ce support imprimé en recto seul ou sur les deux faces reprend vos éléments de communication comme : le logo, le descriptif produit, les mentions légales, le code barre, la puce RFID. Une <strong>cardback en carton compact </strong>peut prendre la forme de votre choix : découpe à la forme, fenêtre plastique, partie détachable, etc. Pour une communication respectueuse de l'environnement, nos matériels sont éco-conçus et fabriqués sur du carton recyclable.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Conseil, matières et séries : une cartonnette adaptée à votre produit",
+      "content": "<p>Le type de carton retenu pour vos cartonnettes dépend de vos exigences, de vos contraintes physiques et de votre budget. Le carton est fabriqué à partir de pâte de bois issue de forêts gérées durablement, certifiées PEFC et FSC. Selon la complexité du projet, nous fabriquons aussi bien de petites que de plus grandes séries : chaque projet est unique et notre équipe de spécialistes vous conseille pour vous orienter vers les supports les plus adaptés à votre visibilité et à vos ventes.</p><p>Pour soutenir des produits textiles ou d'autres articles à suspendre en linéaire, la cartonnette sur mesure se décline en carton compact 3 mm recyclé, avec impression numérique quadri et découpe numérique sur mesure. Au-delà du carton compact, l'emballage en cartonnette s'adapte à une grande variété de produits vendus à l'unité ou en vrac : les cartonnettes en carton alimentaire existent en plusieurs épaisseurs et peuvent être complétées par un sac d'emballage ou un blister plastique plus rigide. La cartonnette en carton kraft, fabriquée à partir de fibres de bois non blanchies, offre une couleur brun naturel évoquant l'authenticité ; recyclable et biodégradable, elle s'inscrit dans une démarche éco-responsable.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparer les variantes de cartonnette",
+      "subtitle": "Trois déclinaisons selon le mode de production, l'impression et l'usage en linéaire.",
+      "columns": [
+        {
+          "label": "Cartonnette d'emballage"
+        },
+        {
+          "label": "Cartonnette imprimée en série"
+        },
+        {
+          "label": "Cartonnette personnalisée (carton compact)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset"
+            },
+            {
+              "value": "Numérique quadri"
+            },
+            {
+              "value": "Quadri offset"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton (recyclable)"
+            },
+            {
+              "value": "Carton recyclable, compact 3 mm recyclé"
+            },
+            {
+              "value": "Carton compact"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe / accroche",
+          "cells": [
+            {
+              "value": "Découpe adaptée, trou européen"
+            },
+            {
+              "value": "Découpe numérique sur mesure"
+            },
+            {
+              "value": "Découpes créatives, formes originales, trou européen"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "Dimensions optimisées"
+            },
+            {
+              "value": "Sur mesure"
+            },
+            {
+              "value": "Personnalisées"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage recommandé",
+          "cells": [
+            {
+              "value": "Accrochage produit, mise en rayon, optimisation des coûts de manipulation"
+            },
+            {
+              "value": "Produits textiles ou articles à suspendre en linéaire"
+            },
+            {
+              "value": "Mise en valeur produit, présentation efficace en rayon"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Cartonnettes personnalisées",
+      "items": [
+        {
+          "question": "Comment personnaliser votre cartonnette carton ?",
+          "answer": "Chaque projet est unique : vous choisissez les dimensions exactes de votre cartonnette, qu'il s'agisse d'une petite cartonnette en carton compact ou d'un format plus grand pour afficher des informations détaillées. Différentes options d'épaisseur sont disponibles, d'une version fine à une version plus épaisse, pour une résistance optimale. Côté design, il est possible d'imprimer un visuel sur une ou deux faces selon vos besoins. Nous déterminons ensemble le système de fixation pour vos produits, par exemple en perçant la cartonnette. Notre bureau d'études vous conseille sur les solutions les plus adaptées et nous vous proposons toujours un prototype à valider avant de lancer la production."
+        },
+        {
+          "question": "Quels matériaux et usages pour une cartonnette ?",
+          "answer": "L'emballage en cartonnette est une solution simple et efficace pour emballer une grande variété de produits, vendus à l'unité ou en vrac. Les cartonnettes en carton alimentaire peuvent être fabriquées en plusieurs épaisseurs selon vos produits et complétées par un sac d'emballage ou un blister plastique plus rigide. Cet emballage offre une visibilité claire du contenu, appréciée des consommateurs. La cartonnette en carton kraft, fabriquée à partir de fibres de bois non blanchies, offre une couleur brun naturel qui évoque authenticité et durabilité : recyclable et biodégradable, c'est un choix idéal pour les entreprises soucieuses de leur impact environnemental."
+        },
+        {
+          "question": "La cartonnette est-elle éco-conçue ?",
+          "answer": "Oui. Nos cartonnettes sont éco-conçues et fabriquées sur du carton recyclable, à partir de pâte de bois issue de forêts gérées durablement certifiées PEFC et FSC. Le carton kraft est par ailleurs recyclable et biodégradable. Cette démarche s'inscrit dans notre engagement de fabrication française et d'impression responsable."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Nicolas",
+          "quote": "L' entreprise Kontfeel m'a proposé un service de création professionnel (PLV-Présentoirs personnalisés) quant à mes visuels transmis. Les présentoirs reçus sont donc qualitatifs et faciles à utiliser. Le suivi a été régulier et adéquat. J'en suis donc très satisfait."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une cartonnette à fabriquer ?",
+      "body": "Envoyez-nous votre produit (dimensions, poids) et votre charte — on revient avec un BAT 3D et un prix sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

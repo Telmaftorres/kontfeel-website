@@ -1,0 +1,137 @@
+{
+  "title": "Pouf personnalisé",
+  "seoTitle": "Pouf original et personnalisé issu de bâche publicitaire recyclée",
+  "seoDescription": "Designez de manière unique et personnalisée vos poufs publicitaires! Découvrez maintenant les possibilités uniques de Kontfeel! ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/stand-evenementiel/objets-publicitaires",
+  "parentLabel": "Objets publicitaires",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Ce pouf personnalisé issu de l’<strong>upcycling de PLV</strong> est un objet de décoration qui utilise une <strong>bâche publicitaire</strong> recyclée pour créer un coussin confortable et original. Nos poufs sont fabriqués dans des ateliers qui favorisent la réinsertion sociale et le savoir-faire de couturières basées en France, tout comme notre <a href=\"/mobilier-commercial/chaise-chilienne-personnalisee\">transat imprimé à votre image</a>.</p><ul><li>Matière : bâche PVC obsolète</li><li>Dimensions : 90 x 90 x 15 cm</li><li>Confectionné dans un atelier de ré-insertion</li><li>Demande de création sur mesure</li></ul><p><strong>Astuce : </strong>Ce pouf personnalisé est réalisé sur mesure selon les gisements de PLV collectés et adaptés aux dimensions souhaitées. Ils sont adaptés pour un usage intérieur ou extérieur et étanche grâce aux propriétés de la <a href=\"/stand-expo/bache-publicitaire\">toile imprimée grand format</a> PVC.</p>",
+  "image": "/assets/produits/pouf-personnalise-upcycling.jpg",
+  "imageAlt": "Pouf personnalisé",
+  "gallery": [
+    "/assets/produits/pouf-personnalise-recycle.jpg",
+    "/assets/produits/pouf-personnalise-bache-recycle.jpg",
+    "/assets/produits/pouf-personnalise.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Pouf personnalisé : matière, usage et fabrication",
+      "subtitle": "Repères pour situer le pouf upcyclé en bâche PVC face à d'autres supports en mobilier commercial. Cellules non documentées : « Non précisé ».",
+      "columns": [
+        {
+          "label": "Pouf personnalisé"
+        },
+        {
+          "label": "Présentoir PLV plastique"
+        },
+        {
+          "label": "Présentoir métal"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Bâche PVC obsolète issue de l'upcycling de PLV (toile imprimée grand format)"
+            },
+            {
+              "value": "PVC / PMMA"
+            },
+            {
+              "value": "Métal"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage / implantation",
+          "cells": [
+            {
+              "value": "Objet de décoration, usage intérieur ou extérieur"
+            },
+            {
+              "value": "Équipement de point de vente"
+            },
+            {
+              "value": "PLV permanente en surface de vente, grande distribution"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Confectionné en France dans un atelier de réinsertion, par des couturières"
+            },
+            {
+              "value": "Sur mesure en petites et grandes séries"
+            },
+            {
+              "value": "Fabriqué à la demande en France"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Sur mesure selon les gisements de PLV collectés et les dimensions souhaitées"
+            },
+            {
+              "value": "Découpe sur mesure, impression numérique haute définition, finitions multiples"
+            },
+            {
+              "value": "Formats sur mesure, habillages personnalisés, fronton PVC interchangeable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le pouf personnalisé",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le pouf ?",
+          "answer": "Le pouf est confectionné à partir d'une bâche PVC obsolète, issue de l'upcycling de PLV. La toile imprimée grand format en PVC est récupérée et transformée en coussin."
+        },
+        {
+          "question": "Le pouf peut-il s'utiliser en extérieur ?",
+          "answer": "Oui. Il est adapté à un usage intérieur comme extérieur, et étanche grâce aux propriétés de la toile imprimée grand format en PVC."
+        },
+        {
+          "question": "Quelles sont les dimensions du pouf ?",
+          "answer": "Le pouf mesure 90 x 90 x 15 cm. Il est réalisé sur mesure selon les gisements de PLV collectés et peut être adapté aux dimensions souhaitées."
+        },
+        {
+          "question": "Où et comment le pouf est-il fabriqué ?",
+          "answer": "Il est confectionné en France, dans un atelier de réinsertion sociale qui valorise le savoir-faire de couturières."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — du mobilier sur mesure pour valoriser des produits",
+      "content": "<p>Au-delà du pouf upcyclé, Kontfeel conçoit et fabrique du mobilier commercial sur mesure adapté à chaque univers de marque. Pour la Chambre d'Agriculture de l'Ariège, l'agence a imaginé un dispositif en bois destiné à mettre en valeur des produits locaux du territoire — terrines, soupes ou bières artisanales — en accord avec les valeurs du commanditaire. Découvrez <a href=\"/realisations-plv/le-presentoir-en-boiscree-lharmonie-avec-vos-produits-locaux\">comment le bois met en scène une offre de terroir</a>, de la conception à la fabrication intégrée en France.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Stephanie Venier",
+          "quote": "Une entreprise réactive .... on peut faire fabriquer en France et rester compétitif ! Merci à toute l'équipe Kontfeel"
+        },
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        }
+      ]
+    }
+  ]
+}

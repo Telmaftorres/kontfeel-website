@@ -1,0 +1,216 @@
+{
+  "seoTitle": "Stand parapluie tissu sur mesure avec impression personnalisée en 2x3 ou 4x3",
+  "seoDescription": "Facile à déployer dans des espaces réduits par une personne seule, le stand parapluie pliable en tissu est un support adéquat pour la représentation commerciale.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Stands parapluie, textile et photocall",
+      "subheading": "Le mobilier de salon par excellence, monté en 5 minutes",
+      "intro": "Une **structure parapluie** qui s'ouvre d'un geste, des panneaux magnétiques imprimés HD à votre image, un **montage en 5 minutes** par une seule personne. Parfait pour les salons professionnels, les foires grand public ou un photocall presse. L'outil le plus polyvalent du stand événementiel.",
+      "image": "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+      "imageAlt": "Stand parapluie textile pour salon professionnel",
+      "badges": [
+        {
+          "text": "Montage 5 min",
+          "green": false
+        },
+        {
+          "text": "Sac de transport inclus",
+          "green": false
+        },
+        {
+          "text": "Visuels HD personnalisés",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Stands parapluie, textile et photocall",
+      "products": [
+        {
+          "title": "Mur d’image courbé",
+          "image": "/assets/produits/Mur-Images-Courbe-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Mur d’image courbé",
+          "description": "Le mur d'image courbé permet d'aménager votre espace de marque sur un salon ou en magasin. Entièrement personnalisable grâce à l'impression sur textile M1.",
+          "href": "/stand-expo/mur-image-courbe"
+        },
+        {
+          "title": "Stand parapluie PVC",
+          "image": "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+          "imageAlt": "Stand parapluie PVC",
+          "description": "Appelé aussi mur d’image et proposé en format 2x3, 3x3 ou 4x3, le stand parapluie PVC offre une visiblité importante pour vos salons professionnels.",
+          "href": "/stand-expo/stand-parapluie-pvc"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Stand parapluie : la solution polyvalente pour vos salons",
+      "content": "<a href=\"/assets/produits/Mur-images-1170x780px-Kontfeel_1.jpg\"></a><h2>Votre visuel grand format imprimé en HD sur textile M1</h2><p>Facile à déployer dans des espaces réduits par une personne seule, le stand parapluie en textile est un support adéquat pour la représentation commerciale. Support de communication, répondant à la norme anti-feu, le stand parapluie textile est fourni dans un sac de transport matelassé et se compose d'une structure robuste qui déploie un textile imprimé à votre image.</p><p>Il existe différentes tailles de stand parapluie avec des visuels interchangeables à positionner recto et verso. En l'associant à d'autres supports type borne d'accueil ou roll-up, vous pouvez constituer un kit PLV léger et ré-utilisable pour les équipes de vente.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Formats et qualité d'impression",
+      "content": "<p>Le stand parapluie textile se décline en plusieurs tailles — 2x3, 3x3 ou 4x3 — pour s'adapter aussi bien à un emplacement réduit qu'à un espace de marque plus large. L'impression HD sur tissu pliable affiche clairement votre professionnalisme aux visiteurs qui approchent du stand : logo, identité et valeurs restent lisibles, avec des couleurs qui conservent leur éclat au fil des utilisations.</p><p>Stables et durables après de nombreux montages, ces stands se posent et se démontent rapidement. Modulaires et personnalisables, ils constituent un support indispensable pour présenter votre marque sur une foire, une exposition ou tout autre événement professionnel.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Stand parapluie textile, mur d'image et version PVC",
+      "subtitle": "Repères pour choisir le support adapté à votre événement.",
+      "columns": [
+        {
+          "label": "Stand parapluie textile"
+        },
+        {
+          "label": "Mur d'image courbé"
+        },
+        {
+          "label": "Stand parapluie PVC"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière du visuel",
+          "cells": [
+            {
+              "value": "Textile imprimé (norme M1)"
+            },
+            {
+              "value": "Support textile (norme anti-feu)"
+            },
+            {
+              "value": "Lés plastifiés PVC (norme M1)"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats disponibles",
+          "cells": [
+            {
+              "value": "2x3, 3x3, 4x3"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "2x3, 3x3, 4x3"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "HD, visuels recto-verso interchangeables"
+            },
+            {
+              "value": "Haute définition, visuels remplaçables"
+            },
+            {
+              "value": "Quadri numérique HD, lés interchangeables"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "Sac de transport matelassé"
+            },
+            {
+              "value": "Sac de transport"
+            },
+            {
+              "value": "Trolley de transport à roulettes"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage privilégié",
+          "cells": [
+            {
+              "value": "Espaces réduits, déploiement par une personne seule"
+            },
+            {
+              "value": "Fond textile pour délimiter l'espace de marque"
+            },
+            {
+              "value": "Visibilité importante sur les salons professionnels"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stand parapluie textile",
+      "items": [
+        {
+          "question": "Le stand parapluie textile est-il conforme aux normes des salons professionnels ?",
+          "answer": "Oui. Le textile imprimé répond à la norme M1 (réaction au feu), exigée pour les stands d'exposition et les salons professionnels."
+        },
+        {
+          "question": "Peut-on l'installer seul et facilement le transporter ?",
+          "answer": "Oui. Il se déploie à la manière d'un parapluie par une seule personne, dans des espaces réduits, et il est livré dans un sac de transport matelassé pour un acheminement protégé."
+        },
+        {
+          "question": "Peut-on changer le visuel au fil des événements ?",
+          "answer": "Oui. Les visuels s'impriment en HD et sont interchangeables, à positionner recto et verso. Vous pouvez ainsi réutiliser la structure et renouveler uniquement le visuel selon votre campagne."
+        },
+        {
+          "question": "Comment obtenir un stand parapluie textile personnalisé ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h et accompagne le projet avec son bureau d'études et son studio PAO. La fabrication démarre après validation du BAT (bon à tirer), avec un interlocuteur unique tout au long du projet."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "YéO frais TOULOUSE",
+          "quote": "Nous faisons régulièrement appel à Kontfeel pour la conception de stands de dégustation et nous sommes toujours très satisfait ! Les produits sont toujours de très bonne qualité avec une grande réactivité et une bonne communication pour chaque commande !"
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de stand parapluie ou photocall ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

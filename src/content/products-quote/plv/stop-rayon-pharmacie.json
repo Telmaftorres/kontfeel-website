@@ -1,0 +1,146 @@
+{
+  "title": "Stop rayon pharmacie",
+  "seoTitle": "Stop Rayon, une signalétique de linéaire en magasin",
+  "seoDescription": "Créez des designs de PLV exclusifs et sur mesure avec Kontfeel: des signalétique de linéaire en  pharmacie engageantes.",
+  "parentHref": "/plv/stop-rayon",
+  "parentLabel": "Stop-rayon",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le stop rayon pharmacie est une signalétique de linéaire en magasin. Imprimé à la demande sur un support PVC souple, nous adaptons les formats et réalisons des <strong>découpes spécifiques</strong> selon la marque ou les produits à mettre en avant en point de vente, notamment en officine.</p><ul><li>Matière PVC 300 microns</li><li>Impression quadri offset + vernis UV</li><li>Format fini 12 cm x 22 cm</li><li>Découpe à la forme</li></ul><p><br><strong>Astuce : </strong>Jouez avec les formes et les textures de votre stop rayon pharmacie pour rendre votre linéaire encore plus attrayant. Complétez l'agencement de l'officine avec un <a href=\"/display-plv/presentoir-carton-pharmacie\">présentoir dédié à la parapharmacie</a>. </p><p>Découvrez l'ensemble de nos solutions de <a href=\"/plv-lineaire\">PLV de linéaire</a> pour une implantation optimale.</p>",
+  "image": "/assets/produits/plv-stop-rayon-pharmacie.jpg",
+  "imageAlt": "Stop rayon pharmacie",
+  "gallery": [
+    "/assets/produits/stop-rayon-pharmacie.jpg",
+    "/assets/produits/wobbler-pharmacie.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Stop rayon pharmacie : le situer parmi les PLV de linéaire",
+      "subtitle": "Repères pour choisir le support de balisage adapté à votre officine ou à votre rayon. Chaque support est fabriqué et imprimé à la demande par Kontfeel.",
+      "columns": [
+        {
+          "label": "Stop rayon pharmacie"
+        },
+        {
+          "label": "Joue de linéaire"
+        },
+        {
+          "label": "Fronton de linéaire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Rôle en point de vente",
+          "cells": [
+            {
+              "value": "Signalétique de linéaire en magasin, notamment en officine"
+            },
+            {
+              "value": "Kakémono vertical fixé sur le linéaire pour le baliser"
+            },
+            {
+              "value": "S'installe en hauteur, au sommet des gondoles, pour segmenter l'offre"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple, 300 microns"
+            },
+            {
+              "value": "PVC"
+            },
+            {
+              "value": "PVC ou carton recyclable selon la version"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset + vernis UV"
+            },
+            {
+              "value": "Impression recto verso"
+            },
+            {
+              "value": "Impression numérique HD"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / découpe",
+          "cells": [
+            {
+              "value": "Format fini 12 x 22 cm, découpe à la forme"
+            },
+            {
+              "value": "Découpe à la forme, dimensions sur mesure"
+            },
+            {
+              "value": "Dimensions et découpes personnalisées"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Accroche par twister, adhésif ou magnet selon le linéaire"
+            },
+            {
+              "value": "Potence magnétique ou fixation adhésive"
+            },
+            {
+              "value": "Bande adhésive ou système d'emboîtement selon la version"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stop rayon pharmacie",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le stop rayon pharmacie ?",
+          "answer": "Il est imprimé à la demande sur un support PVC souple de 300 microns, en quadri offset avec vernis UV. Le format fini standard est de 12 x 22 cm, avec une découpe à la forme possible selon la marque ou les produits à mettre en avant."
+        },
+        {
+          "question": "Peut-on personnaliser le format et la forme ?",
+          "answer": "Oui. Kontfeel adapte les formats et réalise des découpes spécifiques selon la marque ou les produits à valoriser en point de vente. Le stop rayon est entièrement personnalisé à l'image de la marque pour accrocher le regard en linéaire."
+        },
+        {
+          "question": "Comme se fixe-t-il en rayon, en officine ?",
+          "answer": "Le stop rayon se décline avec plusieurs solutions d'accroche : twister, adhésif ou magnet pour les gondoles métalliques. Il s'intègre facilement à une signalétique de linéaire et se complète avec des habillages de tablettes ou des porte-coupons."
+        },
+        {
+          "question": "Comment lancer un projet et sous quel délai ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h. Le bureau d'études et le studio PAO préparent le fichier ; la fabrication, française, démarre après validation de votre bon à tirer (BAT). Un interlocuteur unique suit votre projet du conseil à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — baliser un linéaire d'officine et de magasin",
+      "content": "<p>Pour annoncer un lancement de produit ou une promotion, le stop rayon délivre l'information en un coup d'œil au consommateur en magasin. Kontfeel conçoit et fabrique sur mesure ce type de signalétique de linéaire — forme rectangulaire, ronde ou carrée — pour interpeller le client et faciliter la visibilité d'une offre. Découvrez comment nous avons accompagné une <a href=\"/realisations-plv/le-stop-rayon-pour-baliser-votre-lineaire\">signalétique de rayon sur mesure</a> : conception, fabrication et logistique intégrées, en fabrication française.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        },
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ]
+    }
+  ]
+}

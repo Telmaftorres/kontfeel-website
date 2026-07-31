@@ -1,0 +1,147 @@
+{
+  "title": "Porte doc plexi",
+  "seoTitle": "Porte doc plexi : un présentoir visuel et support résistant pour vos documents",
+  "seoDescription": "Le porte doc plexi ou présentoir visuel s'inscrit dans la durée pour la distribution de vos documents et imprimés commerciaux en différents A3, A4, A5 etc.",
+  "parentHref": "/plv/porte-document-en-carton",
+  "parentLabel": "Porte-document et brochures",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<h2>Le porte doc plexi : support résistant pour la distribution de vos documents</h2><p>Le porte doc plexi est une PLV à disposer sur un comptoir ou sur une table pour présenter de la documentation commerciale ou des flyers. Le porte doc plexi est un outil destiné à perdurer dans le temps grâce à la robustesse de la matière plastique.</p><p>Cette PLV peut accueillir des compartiments pour présenter des documents de différentes tailles comme des flyers, des plaquettes ou des cartes de visite. Le porte doc en plexiglas peut être personnalisé avec l’application de stickers échenillé ou grâce à un marquage en sérigraphie pour obtenir une PLV marquée de votre logo.</p>",
+  "image": "/assets/produits/Porte-Documents-Plexi-1170x780-Kontfeel-1_1.jpg",
+  "imageAlt": "Porte doc plexi",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Porte doc plexi : le situer parmi nos supports de distribution",
+      "subtitle": "Comparatif indicatif avec d'autres supports de comptoir et de distribution de notre gamme PLV. Caractéristiques précises sur devis.",
+      "columns": [
+        {
+          "label": "Porte doc plexi"
+        },
+        {
+          "label": "Porte leaflets"
+        },
+        {
+          "label": "Porte affiche"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Plexiglas"
+            },
+            {
+              "value": "Carton 100% recyclable"
+            },
+            {
+              "value": "Plexiglas transparent"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Présenter de la documentation commerciale ou des flyers"
+            },
+            {
+              "value": "Présenter brochures, catalogues et flyers"
+            },
+            {
+              "value": "Protéger documents, posters ou affiches"
+            }
+          ]
+        },
+        {
+          "criterion": "Emplacement",
+          "cells": [
+            {
+              "value": "Comptoir ou table"
+            },
+            {
+              "value": "Comptoir, table ou porte de réfrigérateur"
+            },
+            {
+              "value": "À suspendre, à poser ou sur pied"
+            }
+          ]
+        },
+        {
+          "criterion": "Documents accueillis",
+          "cells": [
+            {
+              "value": "Flyers, plaquettes ou cartes de visite"
+            },
+            {
+              "value": "Brochures, catalogues et flyers"
+            },
+            {
+              "value": "Documents au format A4, A3 ou A2"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Stickers échenillés ou marquage en sérigraphie"
+            },
+            {
+              "value": "Fronton imprimé à vos couleurs, impression quadri HD"
+            },
+            {
+              "value": "Formats et dimensions sur mesure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le porte doc plexi",
+      "items": [
+        {
+          "question": "Où installer un porte doc plexi ?",
+          "answer": "Le porte doc plexi est une PLV à disposer sur un comptoir ou sur une table pour présenter de la documentation commerciale ou des flyers."
+        },
+        {
+          "question": "Quels documents peut-il accueillir ?",
+          "answer": "Cette PLV peut accueillir des compartiments pour présenter des documents de différentes tailles comme des flyers, des plaquettes ou des cartes de visite."
+        },
+        {
+          "question": "Comment personnaliser le porte doc en plexiglas ?",
+          "answer": "Le porte doc en plexiglas peut être personnalisé avec l'application de stickers échenillés ou grâce à un marquage en sérigraphie pour obtenir une PLV marquée de votre logo."
+        },
+        {
+          "question": "Pourquoi choisir le plexiglas pour ce support ?",
+          "answer": "Le porte doc plexi est un outil destiné à perdurer dans le temps grâce à la robustesse de la matière plastique."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir de comptoir conçu sur mesure",
+      "content": "<p>Notre savoir-faire en supports de comptoir s'illustre au-delà du porte doc plexi. Pour la mise en avant de produits cosmétiques, nous avons conçu un <a href=\"/realisations-plv/plv-presentoir-comptoir\">présentoir de caisse personnalisé avec empreintes</a> : conception, fabrication et logistique sur mesure par Kontfeel, en fabrication française.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

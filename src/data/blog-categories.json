@@ -1,0 +1,246 @@
+[
+  {
+    "slug": "conseils-et-astuces-plv",
+    "label": "Conseils et Astuces PLV",
+    "description": "Découvrez tous nos conseils et astuces PLV pour une communication en magasin réussie",
+    "intro": "Un emballage carton ne se limite pas à contenir un produit. Bien conçu, il devient un vecteur d’image, un argument de vente et parfois même un souvenir que le client conserve. Selon vos besoins – protéger, transporter, présenter ou offrir – le choix du type d’emballage est essentiel. Voici un tour d’horizon des principales solutions proposées par Kontfeel, toutes personnalisables à votre image."
+  },
+  {
+    "slug": "coup-de-projecteur-sur-limpression-de-plv",
+    "label": "Coup de projecteur sur l'impression de PLV",
+    "description": "Techniques d'impression de PLV : quadrichromie, numérique grand format, finitions et vernis. Nos conseils pour un rendu impeccable de vos présentoirs.",
+    "intro": "L’impression est l’étape qui donne vie à votre PLV. Quadrichromie, impression numérique grand format, vernis sélectif, dorure à chaud, découpe : chaque procédé influe sur le rendu final, la tenue des couleurs et l’impact en rayon. Dans cette rubrique, nous décryptons les techniques d’impression de la PLV et les finitions qui font la différence, pour vous aider à choisir la solution la plus adaptée à votre support et à votre budget."
+  },
+  {
+    "slug": "experience-shopper",
+    "label": "Expérience Shopper",
+    "description": "La PLV expérientielle la nouvelle tendance du marketing point de vente pour séduire le shopper !",
+    "intro": "Un décor qui intrigue, une mise en lumière qui sublime, un espace qui raconte une histoire : c’est tout l’art de la théâtralisation. En magasin, la bataille de l’attention se joue en quelques secondes. Avec des supports PLV créatifs, vous ne vendez plus seulement un produit. Vous offrez une expérience. Et c’est exactement ce que vos clients sont venus chercher.",
+    "extraBlocks": [
+      {
+        "_template": "text_editorial",
+        "heading": "Soigner l'expérience shopper en magasin : principes et leviers",
+        "content": "<p>L'expérience shopper désigne tout ce que vit le client durant son parcours en magasin : la manière dont son regard est capté, dont il est guidé entre les linéaires et dont l'envie d'acheter se déclenche. Or la décision se joue le plus souvent sur place : selon les données reprises par nos articles, 76 % des décisions d'achat sont prises directement en rayon, ce qui fait de la PLV et de la signalétique des leviers de premier plan. Le présentoir, le fronton, le rappel de marque ou l'écran ne sont donc pas de simples habillages : ils constituent le dernier point de contact entre le consommateur et le produit, au moment précis où il passe à l'acte.</p><p>Au cœur de cette expérience, la théâtralisation consiste à scénographier l'espace de vente pour susciter l'émotion. Elle mobilise décors, mises en lumière, jeux de formats (totem qui guide le regard vers un présentoir au sol, PLV suspendue qui capte l'attention depuis les allées) afin d'immerger le client dans l'univers de la marque et de favoriser l'achat d'impulsion. Le choix des matériaux participe pleinement au récit : un métal robuste, un bois chaleureux et authentique ou un carton léger et recyclable ne transmettent pas les mêmes valeurs. Le merchandising — apparu avec les premières grandes surfaces dans les années 1970 — pose le cadre méthodique de cette mise en scène, en organisant l'implantation des produits pour maximiser visibilité et ventes.</p><p>À ces ressorts physiques s'ajoute aujourd'hui le phygital, qui mêle commerce de détail et outils numériques pour prolonger l'expérience d'achat. Le point de vente conserve ses atouts propres — ambiance, possibilité de toucher, de manipuler, d'être conseillé — tandis que des dispositifs interactifs (écrans, QR codes, bornes tactiles) enrichissent le parcours et personnalisent la relation. Une expérience shopper réussie tient finalement à la cohérence de l'ensemble : un design adapté à la cible et à la période, une atmosphère qui crée du lien émotionnel, et des supports qui informent autant qu'ils séduisent.</p>"
+      },
+      {
+        "_template": "faq",
+        "heading": "Questions fréquentes — expérience shopper et théâtralisation",
+        "items": [
+          {
+            "question": "Qu'est-ce que la théâtralisation en merchandising ?",
+            "answer": "La théâtralisation consiste à scénographier l'espace de vente pour offrir une expérience visuelle qui suscite l'émotion chez le client. Elle mobilise des éléments de décors — arches, podiums, jeux de lumière, PLV suspendues — pour immerger le consommateur dans l'univers de la marque. Au-delà de l'habillage, elle renforce la désirabilité des produits et déclenche plus facilement l'achat d'impulsion."
+          },
+          {
+            "question": "Pourquoi l'expérience shopper est-elle décisive en magasin ?",
+            "answer": "Parce que l'essentiel de la décision se prend sur le lieu de vente : 76 % des décisions d'achat sont prises directement en rayon. La bataille de l'attention se joue en quelques secondes, et la PLV comme l'ILV constituent le dernier point de contact entre le client et le produit, au moment où il passe à l'acte. Soigner cette expérience, c'est donc agir là où se concrétise l'achat."
+          },
+          {
+            "question": "Qu'est-ce que le phygital et qu'apporte-t-il au parcours d'achat ?",
+            "answer": "Le phygital combine commerce physique et outils numériques pour enrichir l'expérience de consommation. Il s'appuie sur des dispositifs interactifs comme les écrans digitaux, les QR codes ou les bornes tactiles, qui offrent une expérience personnalisée tout en préservant les atouts du magasin : ambiance, contact avec le produit et conseil. Le client n'a plus à choisir entre boutique et e-commerce."
+          },
+          {
+            "question": "Comment choisir le matériau d'un présentoir pour valoriser son produit ?",
+            "answer": "Chaque matériau raconte une histoire différente. Le carton, léger, recyclable et économique, convient aux campagnes de courte durée avec un fort potentiel de personnalisation ; le bois véhicule qualité, naturalité et authenticité pour une présence durable ; le métal, robuste et modulable, supporte les produits lourds et résiste à l'usure quotidienne ; le plastique, moderne, souligne une nouveauté ou, en noir, une dimension premium. Le choix dépend de l'image recherchée, de la durée d'usage et de l'emplacement."
+          },
+          {
+            "question": "Quelle différence entre PLV et ILV dans l'expérience client ?",
+            "answer": "La PLV (publicité sur le lieu de vente) a une vocation promotionnelle : elle attire, théâtralise et stimule l'acte d'achat, souvent de façon éphémère. L'ILV (information sur le lieu de vente) a une vocation informative et pérenne : elle oriente le client, balise les linéaires et apporte des éléments de réassurance. Complémentaires, les deux supports offrent ensemble une expérience d'achat fluide et complète."
+          }
+        ]
+      },
+      {
+        "_template": "text_editorial",
+        "heading": "Pour aller plus loin",
+        "content": "<p>Approfondissez l'expérience shopper avec nos analyses : <a href=\"/blog-plv/mettez-en-scene-vos-produits-captez-lattention-suscitez-lemotion\">l'art de scénographier un rayon pour susciter l'émotion</a>, le rôle du <a href=\"/blog-plv/la-plv-au-coeur-du-merchandising\">marketing point de vente et du merchandising</a>, la montée du <a href=\"/blog-plv/le-phygital-pour-augmenter-lexperience-dachat-avec-la-plv-digitale-de-kontfeel\">commerce phygital pour enrichir le parcours d'achat</a>, et les atouts <a href=\"/blog-plv/le-presentoir-en-metal-a-tout-bon-dans-les-rayons\">du présentoir métallique en rayon</a>. Pour concrétiser ces principes en magasin, découvrez notre offre de <a href=\"/plv-carton\">PLV carton et displays sur mesure</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "graphisme-plv",
+    "label": "Graphisme PLV",
+    "description": "Retrouvez sur le blog de kontfeel les informations utiles au Graphisme de PLV sur mesure",
+    "intro": "La réussite d’une PLV repose sur un design graphique impactant, une cohérence visuelle adaptée à votre marque et une ambiance immersive en magasin. En intégrant des éléments interactifs et en tenant compte de l’environnement et des attentes des consommateurs, vous maximisez l’impact de vos supports. Chez Kontfeel, nous concevons des PLV sur mesure, alliant esthétique, innovation et efficacité, pour captiver l’attention et renforcer l’engagement de vos clients en point de vente.",
+    "extraBlocks": [
+      {
+        "_template": "text_editorial",
+        "heading": "Le graphisme de PLV : principes et bonnes pratiques",
+        "content": "<p>Le graphisme d'une publicité sur le lieu de vente n'est pas un habillage décoratif : c'est le premier levier de captation du regard, dans un environnement où une large part des décisions d'achat se prend directement en rayon. Un design efficace repose sur quelques fondamentaux : des visuels percutants, une typographie lisible à plusieurs mètres, une palette de couleurs alignée sur l'identité de marque et un message clair, hiérarchisé pour que l'information clé ressorte en premier. L'enjeu n'est pas de tout dire, mais de donner envie de s'approcher du produit.</p><p>Au-delà du support isolé, la cohérence visuelle est déterminante. Lorsque couleurs, typographies, formes et visuels fonctionnent en synergie d'un support à l'autre, ils facilitent la reconnaissance de la marque et renvoient une image professionnelle et rassurante. Concrètement, cela passe par une palette de couleurs uniforme en harmonie avec le logo, un style graphique récurrent qui plonge le client dans l'univers de la marque, et la répétition des messages-clés (slogan, offre, appel à l'action) sur l'ensemble des supports. Le design doit aussi être pensé pour sa cible : chaque public a ses codes, et un graphisme adapté aux attentes des consommateurs augmente les chances de capter l'attention et d'influencer la décision d'achat.</p><p>Chez Kontfeel, ce travail est porté par un studio de création interne qui couvre toute la chaîne graphique : PAO et infographie pour la déclinaison de chartes, modélisation 3D et DAO pour visualiser les concepts, puis prépresse pour une mise en fabrication conforme. L'impression haute définition sur carton — réalisée à l'encre végétale dans un atelier certifié Imprim'Vert — garantit un rendu fidèle des couleurs et des contrastes, condition indispensable à l'impact recherché en point de vente. Le délai moyen pour un design de PLV sur mesure est de une à deux semaines.</p>"
+      },
+      {
+        "_template": "faq",
+        "heading": "Questions fréquentes — Graphisme PLV",
+        "items": [
+          {
+            "question": "Pourquoi le graphisme est-il déterminant pour une PLV ?",
+            "answer": "Parce qu'une part importante des décisions d'achat se prend en magasin, la PLV doit capter l'attention en quelques secondes. Du choix des visuels à la typographie en passant par les couleurs, chaque détail contribue à transmettre un message clair et à valoriser les produits. Un graphisme percutant fait la différence dans un rayon saturé d'informations."
+          },
+          {
+            "question": "Qu'est-ce que la cohérence visuelle d'une PLV ?",
+            "answer": "C'est le fait que tous les supports d'une marque — couleurs, typographies, formes, visuels — fonctionnent en synergie pour afficher une identité unifiée. Cette cohérence renforce la crédibilité de la marque, facilite sa reconnaissance par les clients en magasin et rend la communication plus efficace. Elle repose notamment sur une palette de couleurs uniforme et un style graphique récurrent."
+          },
+          {
+            "question": "Comment adapter le design graphique à sa cible ?",
+            "answer": "Comprendre son client est le premier pas pour concevoir un design qui engage. Chaque groupe de consommateurs a ses préférences et ses attentes : sobriété pour la cosmétique, couleurs vives pour l'univers enfant, textures brutes pour le bio. Un design adapté à ces codes augmente les chances de capter l'attention en magasin et d'influencer la décision d'achat."
+          },
+          {
+            "question": "Quels éléments graphiques renforcent l'impact d'un support en point de vente ?",
+            "answer": "Une typographie épaisse et contrastée, lisible à distance, un message court et percutant, des couleurs cohérentes avec la charte de la marque et une hiérarchisation claire de l'information. Mettre en avant des mots-clés forts comme « Nouveau » ou « Promotion » et éviter les visuels trop chargés permet de rester lisible et d'attirer immédiatement l'œil."
+          },
+          {
+            "question": "Faut-il faire appel à un studio de création pour son graphisme PLV ?",
+            "answer": "Un studio interne apporte une maîtrise de toute la chaîne graphique : PAO et infographie, modélisation 3D, puis prépresse pour une fabrication conforme. Chez Kontfeel, designers et graphistes traduisent les besoins en concepts visuels qui renforcent l'identité de marque, avec un délai moyen de création d'une à deux semaines et la propriété des fichiers transmise au client."
+          }
+        ]
+      },
+      {
+        "_template": "text_editorial",
+        "heading": "Pour aller plus loin",
+        "content": "<p>Pour approfondir le rôle du design dans l'efficacité d'un support en magasin, lisez notre analyse détaillée sur <a href=\"/blog-plv/le-graphisme-lelement-essentiel-dune-plv-reussie\">l'impact d'un design graphique percutant en point de vente</a>. Pour mettre ces principes en pratique sur des supports concrets, découvrez nos solutions de <a href=\"/plv-carton\">PLV carton personnalisée</a>, du totem au présentoir, entièrement conçues à votre image.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "guide-plv",
+    "label": "Guide PLV",
+    "description": "Découvrez nos guides PLV pour booster vos ventes en magasin. Des conseils pratiques et astuces pour optimiser votre stratégie de publicité sur le lieu de vente.",
+    "intro": "Dans un univers ultra-concurrentiel, distinguez-vous avec des présentoirs de comptoir au style unique. Idéal pour favoriser l’achat coup de cœur, il souligne la nouveauté d’un produit ainsi que votre univers de marque en magasin. Chez Kontfeel, bénéficiez d’une gamme variée de présentoirs, tant dans leur conception, leur forme que leur matériaux.",
+    "extraBlocks": [
+      {
+        "_template": "text_editorial",
+        "heading": "Comprendre la PLV en point de vente : repères pour bien choisir vos supports",
+        "content": "<p>La publicité sur le lieu de vente (PLV) regroupe l'ensemble des supports déployés en magasin pour mettre en avant un produit, une offre ou un univers de marque. Son rôle est de capter le regard puis de déclencher l'achat — souvent un achat d'impulsion, décidé en quelques secondes face au linéaire. Chaque emplacement appelle un support adapté : le comptoir de caisse, dernière étape stratégique du parcours, se prête aux présentoirs de comptoir qui favorisent les ventes additionnelles ; le linéaire, lui, se balise avec des supports comme le stop rayon, fixé à proximité du produit pour fournir une information complémentaire ou signaler une promotion et gagner en visibilité.</p><p>Il convient de distinguer la PLV de l'ILV (information sur le lieu de vente). La PLV est axée sur la promotion et l'incitation à l'achat ; l'ILV, déclinée en signalétique, a une vocation informative : elle oriente le client dans les rayons et lui apporte les informations essentielles pour une expérience d'achat fluide. Loin de s'opposer, ces deux familles de supports sont complémentaires et se renforcent mutuellement pour structurer un point de vente lisible et performant.</p><p>Au-delà du support lui-même, l'efficacité d'une PLV tient à quelques principes simples : un message clair et hiérarchisé, des visuels cohérents avec l'identité de marque, un emplacement choisi sur le parcours client, et un format calibré à l'espace disponible. Chez Kontfeel, fabricant de PLV sur mesure, chaque support est conçu par un bureau d'études en fonction de l'objectif et des cibles de la marque, avec une attention portée à l'éco-conception (carton recyclable, impression à l'encre végétale).</p>"
+      },
+      {
+        "_template": "faq",
+        "heading": "Questions fréquentes — la PLV en magasin",
+        "items": [
+          {
+            "question": "Qu'est-ce que la PLV (publicité sur le lieu de vente) ?",
+            "answer": "La PLV désigne l'ensemble des supports publicitaires déployés en magasin pour mettre en avant un produit ou une offre et inciter à l'achat. Présentoirs, totems, stop-rayons ou signalétique : ces dispositifs cherchent à capter l'attention du client et à provoquer un réflexe d'achat spontané. Dans un environnement saturé d'informations, une PLV bien pensée fait émerger une référence et structure l'espace de vente."
+          },
+          {
+            "question": "Quelle différence entre ILV et PLV ?",
+            "answer": "La PLV (publicité sur le lieu de vente) est axée sur la promotion : elle valorise un produit ou une offre pour déclencher l'achat. L'ILV (information sur le lieu de vente) a une vocation informative : déclinée en signalétique, elle oriente le client dans les rayons et lui apporte les informations utiles. Les deux supports remplissent des objectifs distincts mais restent parfaitement complémentaires en point de vente."
+          },
+          {
+            "question": "Pourquoi utiliser un stop rayon en linéaire ?",
+            "answer": "Le stop rayon est une PLV en carton ou en plastique qui se positionne sur un linéaire, à proximité du produit. Son rôle est de fournir une information complémentaire, de mettre en avant une offre promotionnelle ou d'attirer l'attention vers un produit spécifique. Grâce à sa visibilité accrue par rapport aux produits du rayon, il capte l'intérêt des consommateurs et constitue un atout puissant pour sortir du lot."
+          },
+          {
+            "question": "Pourquoi le comptoir de caisse est-il un emplacement stratégique ?",
+            "answer": "Le comptoir de caisse est la dernière étape du parcours d'achat, là où se concentrent ventes additionnelles et échanges. C'est un point de contact privilégié pour générer des ventes complémentaires de fin de parcours. Un présentoir de comptoir bien conçu y favorise l'achat coup de cœur, souligne une nouveauté et met en valeur votre univers de marque sans nécessiter d'intervention du personnel."
+          },
+          {
+            "question": "Comment choisir le bon support PLV pour son magasin ?",
+            "answer": "Le choix dépend avant tout de l'objectif (promouvoir, informer, valoriser une nouveauté), de la cible et de l'emplacement visé. Un comptoir appelle un présentoir compact, un linéaire un stop rayon ou une joue de linéaire, une allée un totem ou une PLV de sol. Chez Kontfeel, le bureau d'études conçoit chaque support sur mesure en fonction de ces paramètres, en privilégiant un message clair et des visuels cohérents avec l'identité de marque."
+          }
+        ]
+      },
+      {
+        "_template": "text_editorial",
+        "heading": "Pour aller plus loin",
+        "content": "<p>Approfondissez chaque dispositif avec nos guides : un panorama des <a href=\"/blog-plv/coup-doeil-sur-les-differents-types-de-presentoirs-de-comptoir\">formats de présentoirs pour la zone de caisse</a>, un mode d'emploi complet pour <a href=\"/blog-plv/pourquoi-choisir-le-stop-rayon-en-magasin\">baliser efficacement vos linéaires avec un stop rayon</a> et un éclairage sur <a href=\"/blog-plv/quelle-difference-entre-ilv-et-plv-en-marketing-point-de-vente\">la complémentarité entre information et promotion en point de vente</a>. Pour traduire ces principes en supports concrets, découvrez notre gamme de <a href=\"/display-plv/presentoir-comptoir\">présentoirs de comptoir sur mesure</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "lexique-plv",
+    "label": "Lexique PLV",
+    "description": "Découvrez le lexique PLV de Kontfeel : votre fabricant de PLV sur mesure",
+    "intro": "Avez-vous déjà remarqué que certaines présentations ont le mérite de sauter immédiatement aux yeux en magasin ? À peine franchie l’entrée du magasin que le consommateur pose déjà son regard sur les offres proposées en tête de gondole. Ce point si stratégique du lieu de vente offre à votre marque une exposition maximale, à condition de créer une mise en scène qui saura séduire le chaland."
+  },
+  {
+    "slug": "plv-durable-et-rse",
+    "label": "PLV durable et RSE",
+    "description": "Engagement RSE et publicité sur le lieu de vente : découvrez les actions concrètes pour une PLV durable et responsable.",
+    "intro": "Depuis 2022, Kontfeel a pris un tournant significatif en adoptant une démarche RSE ambitieuse, conciliant performance économique et impact positif sur la société et l’environnement. Cette démarche traduit une conviction forte : chaque entreprise doit contribuer activement à la transition écologique. En avril 2024, notre engagement s’intensifie avec une étape marquante : notre participation à la Convention des Entreprises pour le Climat en Normandie !",
+    "extraBlocks": [
+      {
+        "_template": "text_editorial",
+        "heading": "PLV durable et RSE : comprendre les enjeux et les leviers d'action",
+        "content": "<p>La publicité sur le lieu de vente est un secteur à fort impact environnemental : on estime à environ 100 000 tonnes le volume de PLV jetées chaque année en France, pour des supports dont la durée d'utilisation se compte souvent en jours. Réduire cet impact suppose d'agir sur l'ensemble du cycle de vie du support — de l'extraction des matières premières à la production, à l'usage, puis à la fin de vie. C'est tout l'objet de l'éco-conception : choisir des matériaux adaptés à la durée de vie réelle du support, privilégier le recyclé ou le recyclable, et limiter les pertes de matière dès le bureau d'études.</p><p>Le carton occupe une place centrale dans cette démarche. Léger, flexible et recyclable — y compris sous sa forme déjà recyclée — il permet de maîtriser son impact tout en conservant un rendu d'impression de qualité. Chez Kontfeel, le carton micro-cannelure ou double-cannelure est issu de forêts gérées durablement (certifications FSC et PEFC), l'impression se fait à l'encre végétale dans un atelier certifié Imprim'Vert, et la fabrication française s'accompagne d'un transport optimisé (supports qui se plient à plat pour réduire volume et émissions). À ces bonnes pratiques s'ajoute la gestion de la fin de vie : avec Gollect, une initiative de l'entreprise, les supports inutilisés sont collectés, triés puis valorisés via quatre voies — réutilisation, réparation, recyclage ou upcycling.</p><p>La démarche dépasse aujourd'hui la simple conformité écologique. Depuis 2022, Kontfeel a engagé une trajectoire RSE structurée, prolongée en 2024 par sa participation à la Convention des Entreprises pour le Climat (CEC) en Normandie. L'ambition affichée est régénérative : non plus seulement réduire l'empreinte des supports, mais explorer des modèles circulaires capables de transformer la PLV en levier positif pour l'environnement, tout en conservant son efficacité marketing.</p>"
+      },
+      {
+        "_template": "faq",
+        "heading": "Questions fréquentes — PLV durable et RSE",
+        "items": [
+          {
+            "question": "Qu'est-ce que l'éco-conception d'une PLV ?",
+            "answer": "L'éco-conception consiste à intégrer l'impact environnemental dès la conception du support, en raisonnant sur l'ensemble de son cycle de vie : extraction des matières premières, production, utilisation et fin de vie. Concrètement, cela revient à choisir des matériaux adaptés à la durée de vie réelle du support, à privilégier le recyclé ou le recyclable et à réduire les pertes de matière. Des initiatives sectorielles comme celle portée par Shop France (ex-Popai) avec le soutien de l'Ademe ont par exemple permis d'alléger des têtes de gondole d'environ 30 % et d'abandonner certains aimants de fixation."
+          },
+          {
+            "question": "Pourquoi le recyclage des PLV est-il un enjeu important ?",
+            "answer": "Le marché de la PLV génère une production de déchets estimée à environ 100 000 tonnes par an en France, pour des supports à courte durée de vie. Ces déchets représentent une part notable du carton, des métaux, plastiques et bois utilisés dans la distribution. Mettre en place une stratégie de recyclage et de réemploi permet de limiter cet impact et de préserver des ressources naturelles importantes."
+          },
+          {
+            "question": "Quel matériau choisir pour une PLV plus responsable ?",
+            "answer": "Le carton est souvent le choix le plus pertinent pour une PLV éco-responsable : recyclable, il s'utilise aussi sous forme recyclée et offre une grande liberté de formes, de découpes et d'impression. Pour aller plus loin, on privilégie un carton issu de forêts gérées durablement (FSC, PEFC) et une impression à l'encre végétale. Le bon réflexe reste d'ajuster le matériau à la durée de vie attendue du support afin d'éviter le surdimensionnement."
+          },
+          {
+            "question": "Que devient une PLV en fin de vie avec Gollect ?",
+            "answer": "Gollect, une initiative de Kontfeel, assure la collecte sur site, le tri et la valorisation des PLV inutilisées (kakémonos, murs d'image, bâches, drapeaux, oriflammes…). Chaque produit est évalué pour suivre la meilleure voie : valorisation (réutilisation avec visuels mis à jour), réparation par un SAV dédié, recyclage par tri des matériaux, ou upcycling (transformation en nouveaux objets de communication). Le service s'inscrit dans une démarche RSE globale et fait appel à des personnes en réinsertion ; un bilan complet (bilan carbone, matériel sauvé, économie de CO2) est remis à l'issue de l'opération."
+          },
+          {
+            "question": "Qu'est-ce que la Convention des Entreprises pour le Climat (CEC) ?",
+            "answer": "Inspirée de la Convention Citoyenne pour le Climat, la CEC invite les dirigeants à aligner leur modèle économique sur des objectifs environnementaux ambitieux. La CEC Normandie, lancée en avril 2024, a réuni plus de 30 dirigeants d'entreprises normandes et leurs « planet champions » sur un parcours de dix mois en six sessions immersives, autour d'une approche régénérative : préserver la biodiversité, réduire les émissions de gaz à effet de serre et promouvoir une transition équitable. Kontfeel y a participé pour prolonger sa démarche RSE engagée dès 2022."
+          }
+        ]
+      },
+      {
+        "_template": "text_editorial",
+        "heading": "À lire aussi",
+        "content": "<p>Pour approfondir ces sujets, parcourez nos articles dédiés : <a href=\"/blog-plv/le-pouvoir-de-la-plv-responsable-comment-allier-efficacite-marketing-et-engagements-rse\">notre démarche RSE et nos engagements pour une PLV responsable</a>, le détail des <a href=\"/blog-plv/comment-gerer-le-recyclage-de-vos-plv\">solutions pour gérer le recyclage et le réemploi de vos supports</a>, ainsi que le récit de <a href=\"/blog-plv/cec-en-normandie-un-engagement-pour-un-avenir-regeneratif\">notre participation à la Convention des Entreprises pour le Climat en Normandie</a>. Pour passer à la pratique, découvrez nos solutions de <a href=\"/plv-carton\">PLV carton éco-conçue et recyclable</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "divers",
+    "label": "Retail & solutions",
+    "description": "Solutions retail pour appliquer votre stratégie marketing. Découvrez nos conseils et astuces pour optimiser votre PLV et booster vos ventes.",
+    "intro": "Véritable allié du merchandising, le présentoir à étagères permet d’exposer plusieurs produits sur un même support tout en optimisant l’espace disponible. Qu’il soit en bois, en métal ou en carton, il vous offre une grande surface de présentation. Un bon moyen donc de renforcer la visibilité de vos produits et de créer le coup de coeur !"
+  },
+  {
+    "slug": "salons",
+    "label": "Salons profesionnels",
+    "description": "Retrouvez les actualités des salons professionnels et découvrez les dernières tendances en matière de PLV pour booster votre visibilité.",
+    "intro": "Le POPAI, ça vous parle ? Derrière un acronyme anglais qui signifie Point Of Purchase Advertising International, le POPAI désigne une association qui agit au nom de tous les acteurs du Marketing Point de Vente. Comment est-elle organisée ? Qui sont ses adhérents ? Démarrons par les fondamentaux et faisons les présentations.",
+    "extraBlocks": [
+      {
+        "_template": "text_editorial",
+        "heading": "Salons professionnels et marketing point de vente : repères pour s'y retrouver",
+        "content": "<p>Au cœur de l'écosystème des salons professionnels du secteur figure le POPAI, acronyme de <em>Point Of Purchase Advertising International</em>. Cette association professionnelle dédiée au Marketing Point de Vente (MPV) est membre du réseau international <em>Shop !</em>, né en octobre 2015 de la fusion entre le POPAI (créé en 1936) et l'ARE, l'<em>Association for Retail Environment</em> (fondée en 1956). Depuis son siège en Floride, ce réseau fédère plus de 2 100 entreprises adhérentes dans une trentaine de pays, et reste la seule association entièrement consacrée à la promotion du marketing point de vente. En France, POPAI s'organise autour de deux entités : un Institut qui fédère les annonceurs et un Syndicat qui représente les producteurs de solutions MPV, auquel adhèrent plus de 60 sociétés spécialisées — dont Kontfeel, membre depuis sa création.</p><p>Le rendez-vous physique de cette filière est le salon MPV, qui se tient tous les deux ans à Paris, Porte de Versailles. Il rassemble entre 150 et 250 exposants et environ 14 000 professionnels, répartis sur quatre grands secteurs : la PLV permanente et éphémère (théâtralisation, événementiel, habillage et balisage, testeurs), le Digital Retail, l'activation/conseil/design, et l'agencement et le mobilier commercial. Au-delà des stands, le salon propose conférences, ateliers de coaching et showrooms, et décerne les POPAI Awards Paris — un concours d'excellence symbolisé depuis plus de cinquante ans par une statuette en forme d'indien, clin d'œil historique à un totem en bois.</p><p>Le second axe majeur porté par POPAI est l'éco-conception. Depuis 2009, une commission Développement Durable y est dédiée, partant d'un constat sévère : la durée de vie moyenne d'une PLV est d'à peine 15 jours, alors que le secteur génère 100 000 tonnes de déchets par an en France. Pour structurer la démarche, l'éco-agrément Standard D2ECI — la certification ECO POPAI — valorise après audit une approche globale d'éco-conception : privilégier les matières recyclées, adapter le matériau à la durée de vie réelle du support et faciliter le recyclage en favorisant les mono-matériaux. C'est dans cet esprit que Kontfeel mise sur le carton recyclable (certifications FSC et PEFC), l'impression à l'encre végétale (atelier Imprim'Vert) et la fabrication française.</p>"
+      },
+      {
+        "_template": "faq",
+        "heading": "Questions fréquentes — salons professionnels et POPAI",
+        "items": [
+          {
+            "question": "Qu'est-ce que le POPAI ?",
+            "answer": "Le POPAI (Point Of Purchase Advertising International) est une association professionnelle consacrée au Marketing Point de Vente. Membre du réseau international Shop !, il fédère les acteurs de la PLV et du retail. POPAI France s'articule autour d'un Institut, qui rassemble les annonceurs, et d'un Syndicat, qui réunit plus de 60 sociétés productrices de solutions MPV, dont Kontfeel."
+          },
+          {
+            "question": "Qu'est-ce que le salon MPV ?",
+            "answer": "Le salon MPV (Marketing Point de Vente) est le rendez-vous de référence du secteur. Il se tient tous les deux ans à Paris, Porte de Versailles, et rassemble entre 150 et 250 exposants ainsi qu'environ 14 000 professionnels. On y retrouve quatre univers : PLV permanente et éphémère, Digital Retail, activation/conseil/design, et agencement/mobilier commercial."
+          },
+          {
+            "question": "Que sont les POPAI Awards ?",
+            "answer": "Les POPAI Awards Paris sont un concours d'excellence organisé pendant le salon MPV. Il récompense les meilleurs projets issus de tous les domaines du marketing point de vente. Le trophée, une statuette en forme d'indien, fait clin d'œil à un totem en bois ; lors de l'édition citée, près de 200 projets ont été évalués par 80 jurés."
+          },
+          {
+            "question": "Qu'est-ce que la certification ECO POPAI ?",
+            "answer": "ECO POPAI correspond à l'éco-agrément Standard D2ECI, mis en place par la commission Développement Durable de POPAI depuis 2009. Obtenue après audit, cette certification valorise une démarche globale d'éco-conception : recours aux matières recyclées, adaptation du matériau à la durée de vie du support et facilitation du recyclage par les mono-matériaux."
+          },
+          {
+            "question": "Pourquoi l'éco-conception est-elle un enjeu pour les salons et la PLV ?",
+            "answer": "Parce que les chiffres du secteur sont lourds : une PLV a une durée de vie moyenne d'à peine 15 jours et la filière génère environ 100 000 tonnes de déchets par an en France. L'éco-conception est présentée par POPAI comme le changement le plus important du métier, en réponse à des attentes consommateurs de plus en plus fortes sur l'impact environnemental."
+          }
+        ]
+      },
+      {
+        "_template": "text_editorial",
+        "heading": "À lire aussi",
+        "content": "<p>Pour approfondir le rôle des salons professionnels et de l'éco-conception dans le marketing point de vente, consultez notre article dédié à <a href=\"/blog-plv/popai-eco-conception-et-salon-mpv\">l'association POPAI, sa commission développement durable et le salon MPV</a>. Et si vous préparez votre présence sur un salon, découvrez nos solutions de <a href=\"/stand-evenementiel\">stands et matériel d'exposition</a> conçus pour donner de la visibilité à votre marque en événementiel.</p>"
+      }
+    ]
+  }
+]

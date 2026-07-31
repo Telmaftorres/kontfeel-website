@@ -1,0 +1,165 @@
+{
+  "title": "Boîte présentoir de produits",
+  "seoTitle": "Boîte présentoir de produits - Concevez- votre PLV sur mesure",
+  "seoDescription": "Créez des présentoirs de produits de qualité et uniques pour vos marques de produits avec Kontfeel.Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/display-plv/presentoir-de-comptoir-avec-empreintes",
+  "parentLabel": "Présentoirs à empreinte",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>La boîte présentoir de produits permet de présenter l'ensemble d'une gamme. Equipé d'empreintes spécifiques, le présentoir en carton est 100% recyclable et se personnalise aux couleurs de la marque avec l'impression sur demande.</p><ul><li>Matière carton micro double</li><li>Impression quadri numérique</li><li>Découpe sur mesure</li><li>Livraison à plat avec notice de montage</li></ul><p>Pour un maintien encore plus précis de chaque référence, optez pour un <a href=\"/display-plv/presentoir-carton-avec-trous-de-calage\">support à perforations sur mesure</a>. Et pour valoriser une gamme par paliers, le <a href=\"/display-plv/presentoir-a-escalier-carton\">modèle à gradins en carton</a> reste très efficace en rayon.</p>",
+  "image": "/assets/produits/Bo%C3%AEte%20pr%C3%A9sentoir%20de%20produits.jpg",
+  "imageAlt": "Boîte présentoir de produits",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Boîte présentoir de produits : la situer parmi les displays de comptoir carton",
+      "subtitle": "Comparatif factuel entre la boîte présentoir et d'autres formats de présentation Kontfeel, pour choisir selon vos produits et leur implantation.",
+      "columns": [
+        {
+          "label": "Boîte présentoir de produits"
+        },
+        {
+          "label": "Présentoir escalier / à gradins"
+        },
+        {
+          "label": "Présentoir à perforations sur mesure"
+        },
+        {
+          "label": "Sabot de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro double, 100 % recyclable"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton avec perforations sur mesure"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Principe de présentation",
+          "cells": [
+            {
+              "value": "Empreintes spécifiques pour présenter toute une gamme"
+            },
+            {
+              "value": "Mise en hauteur par paliers / facings multiples"
+            },
+            {
+              "value": "Maintien précis de chaque référence par perforations"
+            },
+            {
+              "value": "Un ou plusieurs facings, format compact"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression quadri numérique, découpe sur mesure, aux couleurs de la marque"
+            },
+            {
+              "value": "Impression personnalisée, fronton possible"
+            },
+            {
+              "value": "Découpe et perforations adaptées aux produits"
+            },
+            {
+              "value": "Fronton et impression personnalisés"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison",
+          "cells": [
+            {
+              "value": "À plat avec notice de montage"
+            },
+            {
+              "value": "À plat avec notice ou monté"
+            },
+            {
+              "value": "À plat, sur mesure"
+            },
+            {
+              "value": "À plat avec notice, monté vide ou monté rempli"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir ou table"
+            },
+            {
+              "value": "Comptoir ou rayon"
+            },
+            {
+              "value": "Comptoir, maintien d'une gamme"
+            },
+            {
+              "value": "Caisse, comptoir ou table"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Boîte présentoir de produits",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la boîte présentoir de produits ?",
+          "answer": "Elle est réalisée en carton micro double, 100 % recyclable. Le carton est issu de forêts gérées durablement (certifications FSC et PEFC) et imprimé à l'encre végétale dans notre atelier certifié Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Comment personnaliser la boîte présentoir ?",
+          "answer": "La boîte se personnalise aux couleurs de votre marque par impression quadri numérique, avec une découpe sur mesure. Des empreintes spécifiques peuvent être intégrées pour présenter et maintenir chaque référence d'une même gamme. Notre bureau d'études et notre studio PAO conçoivent le support selon votre charte graphique."
+        },
+        {
+          "question": "Comment est-elle livrée et montée ?",
+          "answer": "La boîte présentoir est livrée à plat, accompagnée d'une notice de montage. Ce conditionnement réduit le volume de transport et facilite l'installation en point de vente."
+        },
+        {
+          "question": "Quels produits peut-on y présenter ?",
+          "answer": "Elle est conçue pour présenter l'ensemble d'une gamme sur un comptoir ou une table. Pour un maintien encore plus précis de chaque référence, un support à perforations sur mesure est possible ; et pour valoriser une gamme par paliers, le modèle à gradins en carton reste très efficace en rayon."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir escalier en carton pour une maison d'édition",
+      "content": "<p>Une maison d'édition spécialisée dans le développement personnel a souhaité mettre en avant en librairie l'une de ses collections phares, « Les petites boîtes » — des coffrets de cartes colorés aux thématiques variées. Le défi : valoriser ces produits sur le comptoir de librairie et se démarquer en toute subtilité.</p><p>Notre agence a conçu et fabriqué un présentoir escalier en carton qui donne de la hauteur aux produits et multiplie les facings tout en maîtrisant l'encombrement. Comme la boîte présentoir de produits, la solution s'appuie sur un carton recyclable, une conception sur mesure et une fabrication française intégrée.</p><p>Découvrez le détail de ce projet d'édition&nbsp;: <a href=\"/realisations-plv/donnez-de-la-hauteur-a-vos-produits-avec-le-presentoir-escalier-en-carton\">mettre ses ouvrages en valeur au comptoir d'une librairie</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anais Roulland",
+          "quote": "Très bonne expérience avec cette société, nos produits finaux correspondent à nos attentes. De plus, il est possible de créer des produits en fonction de nos besoins, entreprise à l'écoute et réactive, je recommande !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

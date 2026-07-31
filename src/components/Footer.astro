@@ -1,0 +1,306 @@
+---
+/**
+ * Footer — Identique sur toutes les pages
+ *
+ * Règles SEO cocon :
+ *   ✅ Liens vers les 6 pages piliers (inter-silo autorisé)
+ *   ✅ Liens vers pages légales, contact, plan du site
+ *   ❌ Aucun lien vers des pages enfants
+ *   🔒 Pages légales obligatoires (sans valeur SEO) → <ObfuscatedLink>,
+ *      pour ne pas diluer l'équité PageRank vers ces destinations.
+ */
+import ObfuscatedLink from './ObfuscatedLink.astro'
+import { GOOGLE_REVIEWS } from '../data/google-reviews'
+
+const year = new Date().getFullYear()
+// Sur la home (forte autorité), on autorise l'équité PageRank vers les pages
+// légales en rendant des <a href> standards. Partout ailleurs, on obfusque.
+const isHome = Astro.url.pathname === '/'
+---
+
+<footer>
+  <div class="footer-inner">
+
+    <!-- Colonne 1 : À propos -->
+    <div class="footer-about">
+      <a href="/" aria-label="KONTFEEL — Accueil">
+        <img src="/assets/images/logo-footer.svg" alt="KONTFEEL" class="footer-logo" width="140" height="42" />
+      </a>
+      <p class="footer-desc">
+        Imprimeur de PLV sur-mesure et fabricant de matériel de stand expo et mobilier commercial éco-responsable. Bureau d'études et production locale en Normandie.
+      </p>
+      <a
+        class="footer-reviews"
+        href={GOOGLE_REVIEWS.profileUrl}
+        target="_blank"
+        rel="noopener noreferrer nofollow"
+        aria-label={`Avis Google : ${GOOGLE_REVIEWS.rating} sur 5, ${GOOGLE_REVIEWS.reviewCount} avis`}
+      >
+        <svg class="footer-reviews-g" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+          <path fill="#4285F4" d="M23.52 12.27c0-.82-.07-1.6-.2-2.36H12v4.46h6.47a5.53 5.53 0 0 1-2.4 3.63v3h3.88c2.27-2.09 3.57-5.17 3.57-8.73z"/>
+          <path fill="#34A853" d="M12 24c3.24 0 5.96-1.08 7.95-2.9l-3.88-3c-1.08.72-2.45 1.15-4.07 1.15-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09A12 12 0 0 0 12 24z"/>
+          <path fill="#FBBC05" d="M5.27 14.29a7.2 7.2 0 0 1 0-4.58V6.62H1.29a12 12 0 0 0 0 10.76l3.98-3.09z"/>
+          <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.44-3.44A11.98 11.98 0 0 0 12 0 12 12 0 0 0 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75z"/>
+        </svg>
+        <span class="footer-reviews-body">
+          <span class="footer-reviews-top">
+            <strong>{GOOGLE_REVIEWS.rating.toLocaleString('fr-FR')}</strong>
+            <span class="footer-reviews-stars" aria-hidden="true">★★★★★</span>
+          </span>
+          <span class="footer-reviews-count">{GOOGLE_REVIEWS.reviewCount} avis Google</span>
+        </span>
+      </a>
+    </div>
+
+    <!-- Colonne 2 : Adresses -->
+    <div class="footer-col">
+      <h2>Adresses</h2>
+      <address class="footer-address">
+        <strong>Siège social</strong><br />
+        72 Rue de la République<br />
+        76140 Le Petit Quevilly
+      </address>
+      <address class="footer-address">
+        <strong>Site de production</strong><br />
+        491 Av. de Bonport<br />
+        76320 Saint-Pierre-lès-Elbeuf
+      </address>
+    </div>
+
+    <!-- Colonne 3 : Informations légales -->
+    <div class="footer-col">
+      <h2>Informations</h2>
+      <nav aria-label="Liens légaux">
+        <ObfuscatedLink href="/mentions-legales"             bypass={isHome}>Mentions légales</ObfuscatedLink>
+        <ObfuscatedLink href="/cgv"                           bypass={isHome}>CGV</ObfuscatedLink>
+        <ObfuscatedLink href="/politique-de-confidentialite"  bypass={isHome}>Confidentialité</ObfuscatedLink>
+        <a href="/plan-du-site">Plan du site</a>
+      </nav>
+    </div>
+
+    <!-- Colonne 4 : Contact & services -->
+    <div class="footer-col">
+      <h2>Contact</h2>
+      <a class="footer-phone" href="tel:0278775393">02 78 77 53 93</a>
+      <nav aria-label="Liens de contact">
+        <a href="/contact">Nous contacter</a>
+        <a href="/devis">Demande de devis</a>
+        <a href="/realisations">Réalisations</a>
+        <a href="/blog-plv">Actualités PLV</a>
+      </nav>
+    </div>
+
+  </div>
+
+  <!-- Barre de bas de page -->
+  <div class="footer-bottom">
+    <p>© {year} Kontfeel — Entreprise engagée avec le soutien de la Région Normandie</p>
+    <div class="footer-certifs" aria-label="Certifications et labels">
+      <span class="footer-cert">
+        <img src="/assets/footer/logo-footer-cec.webp" alt="Convention des Entreprises pour le Climat (CEC)" width="104" height="100" loading="lazy" />
+      </span>
+      <span class="footer-cert">
+        <img src="/assets/footer/logo-footer-ecovadis.webp" alt="EcoVadis — médaille Silver, top 15 % (février 2025)" width="107" height="100" loading="lazy" />
+      </span>
+      <span class="footer-cert">
+        <img src="/assets/footer/logo-footer-imprim-vert.webp" alt="Imprim'Vert" width="287" height="100" loading="lazy" />
+      </span>
+      <span class="footer-cert footer-cert--normandie">
+        <img src="/assets/footer/logo-region-normandie.webp" alt="Région Normandie" width="354" height="100" loading="lazy" />
+      </span>
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    background: var(--dark);
+    color: var(--gray-300);
+    font-size: 13px;
+    padding: 56px 0 0;
+  }
+
+  /* ── Grille principale ── */
+  .footer-inner {
+    max-width: var(--header-max-w);
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 1.8fr 1.3fr 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  /* ── Colonne À propos ── */
+  .footer-about {}
+
+  .footer-logo {
+    height: 38px;
+    width: auto;
+    display: block;
+    margin-bottom: 20px;
+    /* Variante dédiée (logo-footer.svg) : texte en blanc, picto en couleurs.
+       Pas de filtre d'inversion — il écraserait les couleurs du picto. */
+  }
+
+  .footer-desc {
+    color: var(--text-muted-dark);
+    line-height: 1.6;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+
+  .footer-address {
+    font-style: normal;
+    font-size: 12px;
+    color: var(--text-muted-dark);
+    line-height: 1.8;
+  }
+
+  .footer-address + .footer-address {
+    margin-top: 14px;
+  }
+
+  .footer-address strong {
+    color: var(--white);
+    font-weight: 600;
+  }
+
+  .footer-address a {
+    color: var(--text-muted-dark);
+    text-decoration: none;
+    transition: color .15s;
+    /* Cible tactile ≥24px (WCAG 2.5.8) — le texte 12px ne suffit pas seul */
+    display: inline-block;
+    padding: 5px 0;
+  }
+
+  .footer-address a:hover { color: var(--white); }
+
+  /* ── Encart avis Google (colonne À propos) ── */
+  .footer-reviews {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: var(--radius-sm, 8px);
+    background: rgba(255, 255, 255, .04);
+    text-decoration: none;
+    transition: border-color .15s, background .15s;
+  }
+  .footer-reviews:hover {
+    border-color: rgba(255, 255, 255, .32);
+    background: rgba(255, 255, 255, .07);
+  }
+  .footer-reviews-g { flex-shrink: 0; }
+  .footer-reviews-body { display: flex; flex-direction: column; line-height: 1.2; }
+  .footer-reviews-top { display: flex; align-items: center; gap: 6px; }
+  .footer-reviews-top strong { color: var(--white); font-size: 15px; font-weight: 700; }
+  .footer-reviews-stars { color: #FBBC04; font-size: 12px; letter-spacing: 1px; }
+  .footer-reviews-count { color: var(--text-muted-dark); font-size: 11px; margin-top: 2px; }
+
+  /* ── Téléphone (colonne Contact) ── */
+  .footer-col a.footer-phone {
+    display: inline-block;
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: .01em;
+  }
+  .footer-col a.footer-phone:hover { opacity: .85; }
+
+  /* ── Colonnes liens ── */
+  .footer-col h2 {
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+  }
+
+  .footer-col nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .footer-col a {
+    color: var(--text-muted-dark);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .15s;
+    line-height: 1.4;
+  }
+
+  .footer-col a:hover { color: var(--white); }
+
+  /* ── Barre basse ── */
+  .footer-bottom {
+    max-width: var(--header-max-w);
+    margin: 40px auto 0;
+    padding: 24px 24px;
+    border-top: 1px solid rgba(255, 255, 255, .08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .footer-bottom p {
+    color: var(--text-muted-dark);
+    font-size: 12px;
+  }
+
+  /* ── Certifications (groupe de logos, dans la barre basse) ── */
+  .footer-certifs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Pastille blanche : les logos ont un fond clair, illisible sur le footer sombre.
+     Padding minimal pour laisser respirer le logo sans excès de blanc autour. */
+  .footer-cert {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    border-radius: var(--radius-sm, 8px);
+    padding: 3px 7px;
+  }
+
+  .footer-cert img {
+    display: block;
+    height: 44px;
+    width: auto;
+  }
+
+  .footer-cert--normandie img {
+    height: 40px;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 900px) {
+    .footer-inner {
+      grid-template-columns: 1fr 1fr;
+    }
+    .footer-about {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .footer-inner {
+      grid-template-columns: 1fr;
+    }
+    .footer-bottom {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>

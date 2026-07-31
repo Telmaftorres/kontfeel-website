@@ -1,0 +1,199 @@
+{
+  "seoTitle": "PLV drapeau publicitaire personnalisé pour salon - Kontfeel",
+  "seoDescription": "Composée d'une structure en carbone renforcé, la PLV drapeau publicitaire en impression HD est idéale pour vos salons et stand exposition.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Drapeaux, oriflammes et beach flags",
+      "subheading": "Le drapeau qui signale votre présence à 50 m à la ronde",
+      "intro": "Oriflamme à voile, beach flag ou drapeau plume : le mât en **fibre de verre** s'élève à 2,5, 3,5 ou 5 m pour rendre votre marque repérable **au-dessus de la foule**. Base lestée, piquet sol ou socle béton selon le terrain. Le repère vertical idéal pour attirer vers votre stand depuis l'autre bout du salon.",
+      "image": "/assets/produits/Drapeau-Kontfeel-1170x780px_1.jpg",
+      "imageAlt": "Drapeau oriflamme publicitaire pour événement extérieur",
+      "badges": [
+        {
+          "text": "Visible à 50 m",
+          "green": false
+        },
+        {
+          "text": "Hauteur 2,5 à 5 m",
+          "green": false
+        },
+        {
+          "text": "Polyester résistant",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Drapeaux, oriflammes et beach flags",
+      "products": [
+        {
+          "title": "Drapeau de comptoir",
+          "image": "/assets/produits/drapeau-de-comptoir.jpg",
+          "imageAlt": "Drapeau de comptoir",
+          "description": "Recherchez un professionnel de la PLV pour l'impression de drapeau de comptoir personnalisé pour un impact marketing fort",
+          "href": "/stand-expo/drapeau-de-comptoir"
+        },
+        {
+          "title": "Drapeau extérieur 2m60",
+          "image": "/assets/produits/Drapeau%20ext%C3%A9rieur%202m60.jpg",
+          "imageAlt": "Drapeau extérieur 2m60",
+          "description": "Kontfeel vous offre des conceptions de PLV 100% personnalisées et sur mesure. Fabriquez le drapeau extérieur le plus original. ✆ 02 78 77 53 93",
+          "href": "/stand-expo/drapeau-exterieur-2m60"
+        },
+        {
+          "title": "Drapeau publicitaire",
+          "image": "/assets/produits/drapeau-publicitaire-imprime.png",
+          "imageAlt": "Drapeau publicitaire",
+          "description": "Confection et impression drapeau publicitaire personnalisé, sollicitez votre fabricant de PLV pour recevoir un catalogue complet de nos solutions de drapeaux et oriflammes",
+          "href": "/stand-expo/drapeau-publicitaire"
+        },
+        {
+          "title": "PLV Drapeau textile",
+          "image": "/assets/produits/PLV%20Drapeau%20textile%20dimensions.jpg",
+          "imageAlt": "PLV Drapeau textile",
+          "description": "Kontfeel crée des solutions de PLV sur mesure et personnalisées: Drapeau textile publicitaire pour intérieur et extérieur",
+          "href": "/stand-expo/plv-drapeau-textile"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Oriflamme, beach flag ou plume : quelle voile choisir ?",
+      "content": "<a href=\"/assets/produits/Drapeau-Kontfeel-1170x780px_1.jpg\"></a><h2>Hissez haut votre communication avec une PLV drapeau</h2><p>Le drapeau, aussi appelé oriflamme, est un support incontournable de la <strong>communication outdoor</strong>. Disponible en différents formats, la PLV drapeau est composée d'une structure en carbone renforcé sur laquelle nous installons une voile imprimée par sublimation avec coutures de finition.</p><p>Livrée sous sac de transport, la PLV drapeau est très simple à installer avec son pied en croix de stabilisation. Disponible également avec un support platine et une bouée de lestage en supplément, <strong>l'oriflamme</strong> sera le support idéal en cas d'intempéries durant une manifestation sportive ou un événement commercial à l'extérieur.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Une gamme de drapeaux pour toutes vos manifestations",
+      "content": "<p>Fabricant de drapeaux publicitaires, Kontfeel vous aide à rester visible, même de loin, lors de tout type de manifestation : événement sportif, salon, réception ou point de vente. L'oriflamme valorise un stand d'exposition comme elle met en avant une offre en magasin. Léger et facile à transporter, ce support s'installe rapidement, en intérieur comme en extérieur.</p><p>Nos drapeaux s'adaptent à l'espace disponible et à vos besoins spécifiques. Ils peuvent être complétés par des bases lestées pour une stabilité optimale et reposent sur des matériaux résistants aux intempéries, pour une utilisation durable. L'impression HD met en avant votre logo, votre offre ou tout autre message personnalisé auprès de vos clients et prospects.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques de la PLV drapeau",
+      "subtitle": "Les spécifications techniques de notre gamme d'oriflammes.",
+      "columns": [
+        {
+          "label": "Drapeau / oriflamme"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Carbone renforcé"
+            }
+          ]
+        },
+        {
+          "criterion": "Voile",
+          "cells": [
+            {
+              "value": "Voile imprimée par sublimation avec coutures de finition"
+            }
+          ]
+        },
+        {
+          "criterion": "Stabilisation",
+          "cells": [
+            {
+              "value": "Pied en croix de stabilisation"
+            }
+          ]
+        },
+        {
+          "criterion": "Options intempéries",
+          "cells": [
+            {
+              "value": "Support platine et bouée de lestage en supplément"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "Livrée sous sac de transport"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Communication outdoor : intérieur et extérieur, événement sportif ou commercial"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats",
+          "cells": [
+            {
+              "value": "Disponible en différents formats"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Drapeaux, oriflammes et beach flags",
+      "items": [
+        {
+          "question": "Pour quelles occasions utiliser un drapeau publicitaire ?",
+          "answer": "Nos drapeaux publicitaires sont conçus pour s'adapter parfaitement à l'espace disponible et répondre à vos besoins spécifiques. Que ce soit pour animer un événement ou dynamiser un point de vente, nos solutions de PLV maximisent la visibilité de votre marque et captent l'attention de vos clients et prospects. Légers et élégants, ces drapeaux personnalisés sont parfaits pour vos salons commerciaux. De plus, ils peuvent être complétés par des bases lestées pour une stabilité optimale et des matériaux résistants aux intempéries, pour une utilisation durable en extérieur comme en intérieur."
+        },
+        {
+          "question": "Quels sont les avantages du support drapeau pour ma marque ?",
+          "answer": "Les drapeaux publicitaires sont des outils de communication visuels et dynamiques qui attirent l'attention de loin. Leur mouvement naturel avec le vent capte l'œil et crée un impact visuel durable, parfait pour faire connaître votre marque ou vos offres. De plus, ils sont faciles à installer, résistants aux conditions extérieures et offrent une visibilité à 360°, ce qui maximise votre portée."
+        },
+        {
+          "question": "Puis-je personnaliser le drapeau en fonction de mon identité visuelle ?",
+          "answer": "Absolument. Nos drapeaux publicitaires sont entièrement personnalisables. Vous pouvez choisir la taille, les couleurs, le type d'impression (recto seul ou recto-verso) et même le style de pied pour adapter le drapeau à votre environnement. Nous travaillons avec vous pour créer un support qui reflète fidèlement l'image de votre marque et répond à vos besoins spécifiques."
+        },
+        {
+          "question": "Vos drapeaux sont-ils adaptés à une utilisation en extérieur ?",
+          "answer": "Oui, nos drapeaux publicitaires sont conçus pour résister aux éléments extérieurs, qu'il s'agisse du vent, de la pluie ou des rayons UV. Fabriqués avec des matériaux de haute qualité, comme le polyester résistant, et fournis avec des pieds adaptés, ils garantissent une durabilité optimale pour une utilisation quotidienne en extérieur sans compromettre leur éclat ni leur lisibilité."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de drapeau, oriflamme ou beach flag ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,385 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro'
+import Breadcrumb from '../components/Breadcrumb.astro'
+import { silos } from '../data/silos'
+import realisationCategories from '../data/realisation-categories.json'
+import { getCollection } from 'astro:content'
+
+// Comptes dynamiques (pour les chiffres-clés de l'en-tête)
+const posts = (await getCollection('posts')).filter(p => (p.data as any).date)
+const realisations = (await getCollection('realisations')).filter(r => (r.data as any).active !== false)
+const postsCount = posts.length
+const realisationsCount = realisations.length
+
+const crumbs = [
+  { label: 'Accueil', href: '/' },
+  { label: 'Plan du site' },
+]
+
+// Pages institutionnelles & ressources
+// NB : le lien `llms.txt` (index du site pour les crawlers IA, cf. convention
+// llmstxt.org et src/pages/llms.txt.ts) est volontairement placé ici, en dernier
+// item — seul lien HTML interne vers le fichier, pour le rendre découvrable via
+// le graphe de liens sans l'exposer dans le footer global.
+const ressources = [
+  { label: 'Accueil',                href: '/' },
+  { label: 'Nos réalisations',       href: '/realisations' },
+  { label: 'Blog & actualités PLV',  href: '/blog-plv' },
+  { label: 'Demande de devis',       href: '/devis' },
+  { label: 'Contact',                href: '/contact' },
+  { label: 'Plan du site',           href: '/plan-du-site' },
+  { label: 'llms.txt',               href: '/llms.txt' },
+]
+const legal = [
+  { label: 'Conditions générales de vente', href: '/cgv' },
+  { label: 'Mentions légales',              href: '/mentions-legales' },
+  { label: 'Politique de confidentialité',  href: '/politique-de-confidentialite' },
+]
+---
+
+<BaseLayout
+  title="Plan du site | KONTFEEL"
+  description="Plan du site kontfeel.fr — retrouvez facilement toutes nos pages : gammes de PLV et présentoirs, réalisations, actualités et informations légales."
+>
+  <Breadcrumb crumbs={crumbs} />
+
+  <!-- ── En-tête ── -->
+  <section class="ps-hero">
+    <div class="ps-hero-inner">
+      <p class="ps-eyebrow">Navigation</p>
+      <h1>Plan du site</h1>
+      <p class="ps-lead">
+        Toutes nos pages, organisées par univers. Explorez nos gammes de PLV et de présentoirs,
+        nos réalisations et nos ressources, ou utilisez les accès rapides ci-dessous.
+      </p>
+      <div class="ps-stats">
+        <div class="ps-stat"><strong>{silos.length}</strong><span>univers produits</span></div>
+        <div class="ps-stat"><strong>{realisationsCount}</strong><span>réalisations</span></div>
+        <div class="ps-stat"><strong>{postsCount}</strong><span>articles de blog</span></div>
+      </div>
+      <nav class="ps-jump" aria-label="Accès rapide aux sections">
+        <a href="#univers">Univers produits</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#ressources">Ressources &amp; informations</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="ps-wrap">
+
+    <!-- ── Univers produits (arborescence cocon) ── -->
+    <section id="univers" class="ps-section">
+      <header class="ps-section-head">
+        <h2>Nos univers produits</h2>
+        <p>Les 7 grandes familles de PLV et de présentoirs, avec leurs catégories et sous-catégories.</p>
+      </header>
+
+      <div class="ps-silos">
+        {silos.map(rubrique => (
+          <article class="ps-card">
+            <h3 class="ps-card-title">
+              <a href={rubrique.href}>{rubrique.label}</a>
+            </h3>
+
+            {rubrique.children && rubrique.children.length > 0 && (
+              <ul class="ps-tree">
+                {rubrique.children.map(cat => (
+                  <li class="ps-tree-item">
+                    <a class="ps-cat" href={cat.href}>{cat.label}</a>
+
+                    {cat.children && cat.children.length > 0 && (
+                      <ul class="ps-subtree">
+                        {cat.children.map(sub => (
+                          <li><a href={sub.href}>{sub.label}</a></li>
+                        ))}
+                      </ul>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <!-- ── Réalisations ── -->
+    <section id="realisations" class="ps-section">
+      <header class="ps-section-head">
+        <h2>Réalisations</h2>
+        <p>
+          {realisationsCount} projets PLV livrés, classés par typologie.
+          <a class="ps-inline-link" href="/realisations">Voir toutes les réalisations →</a>
+        </p>
+      </header>
+
+      <div class="ps-chips">
+        {realisationCategories.map(cat => (
+          <a class="ps-chip" href={`/realisations/${cat.slug}`}>{cat.label}</a>
+        ))}
+      </div>
+    </section>
+
+    <!-- ── Ressources & informations ── -->
+    <section id="ressources" class="ps-section">
+      <header class="ps-section-head">
+        <h2>Ressources &amp; informations</h2>
+        <p>Pages utiles, contact et informations légales.</p>
+      </header>
+
+      <div class="ps-links">
+        <div class="ps-linkcol">
+          <h3>Ressources</h3>
+          <ul>
+            {ressources.map(l => <li><a href={l.href}>{l.label}</a></li>)}
+          </ul>
+        </div>
+        <div class="ps-linkcol">
+          <h3>Informations légales</h3>
+          <ul>
+            {legal.map(l => <li><a href={l.href}>{l.label}</a></li>)}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</BaseLayout>
+
+<style>
+  /* ── En-tête ── */
+  .ps-hero {
+    background: linear-gradient(160deg, var(--rose-light) 0%, var(--white) 70%);
+    border-bottom: 1px solid var(--gray-100);
+  }
+  .ps-hero-inner {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 40px 24px 48px;
+  }
+  .ps-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--rose-dark);
+    margin: 0 0 10px;
+  }
+  .ps-hero h1 {
+    font-size: clamp(30px, 5vw, 44px);
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.1;
+    margin: 0 0 14px;
+  }
+  .ps-lead {
+    font-size: 16px;
+    color: var(--gray-700);
+    line-height: 1.7;
+    max-width: 660px;
+    margin: 0 0 26px;
+  }
+
+  /* Chiffres-clés */
+  .ps-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 26px;
+  }
+  .ps-stat {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    padding: 14px 22px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 3px rgba(26, 26, 46, .04);
+  }
+  .ps-stat strong {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--rose);
+    line-height: 1;
+  }
+  .ps-stat span {
+    font-size: 13px;
+    color: var(--gray-500);
+    margin-top: 4px;
+  }
+
+  /* Accès rapide */
+  .ps-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .ps-jump a {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--gray-900);
+    background: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: 999px;
+    padding: 8px 16px;
+    text-decoration: none;
+    transition: border-color .15s, color .15s, background .15s;
+  }
+  .ps-jump a:hover {
+    border-color: var(--rose);
+    color: var(--rose);
+    background: var(--rose-light);
+  }
+
+  /* ── Corps ── */
+  .ps-wrap {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 8px 24px 88px;
+  }
+  .ps-section { margin-top: 56px; }
+  .ps-section-head { margin-bottom: 24px; }
+  .ps-section-head h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 8px;
+  }
+  .ps-section-head p {
+    font-size: 15px;
+    color: var(--gray-500);
+    line-height: 1.6;
+    margin: 0;
+  }
+  .ps-inline-link {
+    color: var(--rose-dark);
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .ps-inline-link:hover { color: var(--rose-dark); }
+
+  /* ── Cartes univers (masonry via colonnes) ── */
+  .ps-silos {
+    columns: 320px;
+    column-gap: 24px;
+  }
+  .ps-card {
+    break-inside: avoid;
+    -webkit-column-break-inside: avoid;
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 24px;
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    padding: 22px 24px 8px;
+    box-shadow: 0 1px 3px rgba(26, 26, 46, .04);
+    transition: box-shadow .18s, border-color .18s, transform .18s;
+  }
+  .ps-card:hover {
+    box-shadow: 0 8px 24px rgba(26, 26, 46, .08);
+    border-color: var(--gray-300);
+    transform: translateY(-2px);
+  }
+  .ps-card-title {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 14px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--rose-light);
+  }
+  .ps-card-title a {
+    color: var(--dark);
+    text-decoration: none;
+    transition: color .15s;
+  }
+  .ps-card-title a:hover { color: var(--rose); }
+
+  .ps-tree { list-style: none; margin: 0; padding: 0; }
+  .ps-tree-item { margin-bottom: 14px; }
+  .ps-cat {
+    display: inline-block;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--gray-900);
+    text-decoration: none;
+    transition: color .15s;
+  }
+  .ps-cat:hover { color: var(--rose); }
+
+  .ps-subtree {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0 0 0 14px;
+    border-left: 2px solid var(--gray-100);
+  }
+  .ps-subtree li { margin: 6px 0; }
+  .ps-subtree a {
+    font-size: 13.5px;
+    color: var(--gray-500);
+    text-decoration: none;
+    transition: color .15s;
+  }
+  .ps-subtree a:hover { color: var(--rose); }
+
+  /* ── Chips réalisations ── */
+  .ps-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .ps-chip {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--gray-900);
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    padding: 14px 20px;
+    text-decoration: none;
+    box-shadow: 0 1px 3px rgba(26, 26, 46, .04);
+    transition: border-color .15s, color .15s, transform .15s;
+  }
+  .ps-chip:hover {
+    border-color: var(--rose);
+    color: var(--rose);
+    transform: translateY(-2px);
+  }
+
+  /* ── Liens ressources / légal ── */
+  .ps-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+  }
+  .ps-linkcol {
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    padding: 24px 26px;
+    box-shadow: 0 1px 3px rgba(26, 26, 46, .04);
+  }
+  .ps-linkcol h3 {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--gray-500);
+    margin: 0 0 16px;
+  }
+  .ps-linkcol ul { list-style: none; margin: 0; padding: 0; }
+  .ps-linkcol li { margin-bottom: 10px; }
+  .ps-linkcol li:last-child { margin-bottom: 0; }
+  .ps-linkcol a {
+    font-size: 15px;
+    color: var(--gray-900);
+    text-decoration: none;
+    transition: color .15s, padding-left .15s;
+  }
+  .ps-linkcol a:hover { color: var(--rose); padding-left: 4px; }
+
+  @media (max-width: 600px) {
+    .ps-stat { flex: 1 1 30%; padding: 12px 16px; }
+  }
+</style>

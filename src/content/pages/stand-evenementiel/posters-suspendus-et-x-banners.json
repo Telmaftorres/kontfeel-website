@@ -1,0 +1,108 @@
+{
+  "seoTitle": "Poster suspendu et X-banner — Formats salon léger | KONTFEEL",
+  "seoDescription": "X-banner pliable et poster suspendu personnalisé pour salons : signalétique légère, montage 1 minute, transport en pochette. Visuel imprimé HD, format 60×160 ou 80×180 cm.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Posters suspendus et X-banners",
+      "subheading": "Les formats les plus légers et économiques de la signalétique salon",
+      "intro": "Quand le roll-up est encore trop lourd ou trop cher, le **X-banner** et le **poster suspendu** prennent le relais : structure aluminium ou fibre ultra-légère, visuel sur toile polyester, transport en pochette. Les supports idéaux pour les **opérations multi-sites** où il faut diffuser à grande échelle.",
+      "image": "/assets/produits/PLV-X-banner-160-x-60-cm.jpg",
+      "imageAlt": "X-banner publicitaire pliable pour salon",
+      "badges": [
+        {
+          "text": "Ultra léger",
+          "green": false
+        },
+        {
+          "text": "Montage 1 minute",
+          "green": false
+        },
+        {
+          "text": "Transport en pochette",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Posters suspendus et X-banners",
+      "products": [
+        {
+          "title": "Bâche événementielle",
+          "image": "/assets/produits/bache-evenementielle-en-normandie.jpg",
+          "imageAlt": "Bâche événementielle",
+          "description": "Faites imprimer votre Bâche événementielle chez Kontfeel, votre imprimeur grand format de PLV, signalétique et bâche en PVC en Normandie",
+          "href": "/impression/bache-evenementielle"
+        },
+        {
+          "title": "Poster suspendu",
+          "image": "/assets/produits/Kakemono-Suspendu-1170x780px.jpg",
+          "imageAlt": "Poster suspendu",
+          "description": "Nos réalisations de poster suspendu sont disponibles sur différents supports : en papier, tissu, PVC. Imprimé à la demande dans le format que vous souhaitez.",
+          "href": "/stand-expo/poster-suspendu"
+        },
+        {
+          "title": "Structure en X",
+          "image": "/assets/produits/Structure-X-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Structure en X",
+          "description": "Structure en X banner pour expo, mobile et légère, elle offre la possibilité de suspendre votre communication grâce aux oeillets positionnés aux coins de la bâche.",
+          "href": "/stand-expo/structure-en-x"
+        },
+        {
+          "title": "X banner 160 x 60 cm",
+          "image": "/assets/produits/PLV-X-banner-160-x-60-cm.jpg",
+          "imageAlt": "X banner 160 x 60 cm",
+          "description": "Chez Kontfeel, découvrez des conceptions de PLV uniques avec des X Banner 160 x 60 cm, 100% sur mesure et personnalisables selon vos envies et vos besoins.",
+          "href": "/stand-expo/x-banner-160-x-60-cm"
+        },
+        {
+          "title": "X banner 200 x 80 cm",
+          "image": "/assets/produits/x-banner-80-x-200-cm.jpg",
+          "imageAlt": "X banner 200 x 80 cm",
+          "description": "Notre X Banner 200x80cm est spécifiquement adapté pour atteindre vos objectifs. Facile à déployer en stand expo ou salon, et léger.",
+          "href": "/stand-expo/x-banner-200-x-80-cm"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "X-banner et poster suspendu : le format light de la signalétique",
+      "content": "<p>Le <strong>X-banner</strong> et le <strong>poster suspendu</strong> sont les versions <strong>light et économiques</strong> de la signalétique événementielle. Là où un roll-up enrouleur coûte 80-150 € l'unité, un X-banner descend à 25-50 €. La structure en X (4 tiges fibre de verre montées en croisillon) tend une toile polyester avec quatre œillets — montage en 1 minute, transport en pochette plate.</p><p>Quatre cas où ces formats sont le bon choix :</p><ul><li><strong>Opération multi-sites</strong> où vous devez équiper 10, 50 ou 100 magasins simultanément — coût unitaire imbattable, envoi en colis postal léger.</li><li><strong>Stand de salon avec multi-zones</strong> où vous voulez piqueter votre espace avec 4-6 petits supports plutôt qu'un seul roll-up grand format.</li><li><strong>Hall d'accueil entreprise</strong> avec poster suspendu au plafond pour signalétique d'événement interne (séminaire, conférence).</li><li><strong>Réassort express</strong> quand un roll-up est endommagé en cours de salon — le X-banner est disponible en 48h en production standard.</li></ul><p>Formats standards X-banner : 60×160 cm et 80×180 cm. Toile polyester texturé anti-reflet, impression sublimation pleine surface. Le poster suspendu utilise 2 baguettes aluminium clipsées en haut et bas, suspendu par câble. Toutes les structures sont réutilisables, le visuel est interchangeable.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de X-banner ou poster suspendu ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

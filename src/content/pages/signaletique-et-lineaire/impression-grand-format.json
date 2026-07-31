@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Impression grand format — Bâche, poster XL, fresque murale | KONTFEEL",
+  "seoDescription": "Impression grand format sur mesure : bâche PVC avec œillets, poster XL, fresque murale adhésive. Visuels d'impact pour façade, événement, salon, mur de fond.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Impression grand format",
+      "subheading": "Quand un format A0 ne suffit plus — bâches publicitaires, posters XL, fresques murales jusqu'à 5 mètres de large. La signalétique d'impact, imprimée en haute définition, taillée pour la façade ou le mur de fond d'événement.",
+      "image": "/assets/produits/bache-publicitaire.jpg",
+      "imageAlt": "Bâche publicitaire grand format personnalisée",
+      "badges": [
+        { "text": "Jusqu'à 5 m de large", "green": false },
+        { "text": "Fabrication française", "green": false },
+        { "text": "Impression HD", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quel grand format pour quel usage ?",
+      "content": "<p>L'<strong>impression grand format</strong> regroupe tous les visuels au-delà du format A0 (84 × 119 cm) — c'est l'échelle de la façade, du mur d'événement, du décor de salon. Le choix du support dépend de la <strong>surface de pose et de la durée d'exposition</strong>.</p><p>Quatre cas d'usage typiques :</p><ul><li><strong>Façade extérieure ou rambarde de chantier</strong> : la <strong>bâche PVC avec œillets</strong>, résistante aux UV et au vent, fixée par tendeurs.</li><li><strong>Mur de fond d'événement, salon professionnel</strong> : le <strong>poster XL contrecollé</strong> sur Akilux ou panneau PVC, posé en quelques minutes.</li><li><strong>Couvrir un mur intérieur magasin</strong> (lancement, opération) : la <strong>fresque murale adhésive</strong> qui se pose et se retire sans résidu.</li><li><strong>Habiller un véhicule, un food-truck, un stand mobile</strong> : la <strong>bâche PVC microperforée</strong> ou les panneaux Akilux découpés.</li></ul><p>Notre parc d'impression couvre les formats jusqu'à <strong>5 mètres de laize sans raccord</strong>. Au-delà, nous gérons l'aboutage pour des fresques de plusieurs dizaines de mètres.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un visuel XL à imprimer ?",
+      "body": "Donnez-nous les dimensions exactes, le support de pose (mur, façade, structure) et la durée d'exposition — on cale le matériau et l'œilletage adaptés.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

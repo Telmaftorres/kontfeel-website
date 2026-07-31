@@ -1,0 +1,193 @@
+{
+  "seoTitle": "Stickers de sol personnalisés : l'adhésif sur-mesure",
+  "seoDescription": "Le sticker de sol est un incontournable pour accompagner le parcours client en magasin. Kontfeel crée pour vous des PLV de rayon personnalisées à votre image.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Sticker de sol personnalisé",
+      "subheading": "Le marquage au sol antidérapant qui guide le client jusqu'au produit",
+      "intro": "Le sticker de sol relaie votre communication **directement au sol**, à l'intérieur du magasin, pour accompagner le parcours client. Imprimé en numérique ou en sérigraphie avec un **vernis antidérapant**, il s'installe très facilement pour signaler une nouveauté ou une opération commerciale. Un complément de balisage idéal aux côtés des stop-rayons et des joues de linéaire.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Sticker-Sol-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Sticker de sol personnalisé",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Sticker de sol personnalisé",
+      "products": [
+        {
+          "title": "Stickers de sol antidérapant",
+          "image": "/assets/produits/stickers-de-sol-antiderapant-en-magasin.jpg",
+          "imageAlt": "Stickers de sol antidérapant",
+          "description": "Découvrez nos stickers de sol antidérapant pour promouvoir votre opération spéciale et guider vos clients vers les zones clés de votre magasin. Résistants et sécurisés, ils sont parfaits pour les points de vente.",
+          "href": "/impression/stickers-de-sol-antiderapant"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Sticker-Sol-1170x780-Kontfeel_1.jpg\"></a><h2>La signalétique qui enrichit le parcours client en magasin.</h2><p>Le sticker de sol permet de <strong>relayer votre communication</strong> directement sur le sol en intérieur. Support imprimé en numérique ou en sérigraphie avec un vernis antidérapant, il s'installe très facilement pour informer d’une <strong>nouveauté </strong>ou d’une <strong>opération commerciale</strong>.<br><br>Utilisé comme complément de balisage avec des stop-rayons ou des joues de linéaires, les dimensions et la forme du sticker de sol sont <strong>totalement personnalisables</strong> : carré, rectangle, arrondi ou découpé à la forme sur-mesure. Vous souhaitez assurer votre visibilité en point de vente, contactez-nous pour en savoir plus sur l'impression de stickers de sol.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Un support imprimé conçu pour résister au passage",
+      "content": "<p>Le sticker de sol est réalisé en vinyle robuste, pensé pour résister à l'usure et aux passages répétés tout au long de l'opération. L'impression numérique haute définition rend les messages parfaitement lisibles, tandis que le vernis antidérapant sécurise les déplacements des clients sur le point de vente. Il s'installe rapidement sur toute surface lisse et conserve son aspect comme sa tenue au sol pendant plusieurs mois.</p><p>Au-delà du balisage, le sticker de sol guide les flux de clients, met en avant promotions et nouveautés, signale un événement particulier et permet de délimiter certaines zones au sein de l'espace de vente. Par son format au sol et ses visuels, il rend le parcours d'achat plus engageant et attire le regard vers vos produits.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques du sticker de sol",
+      "subtitle": "Les spécifications de ce support de signalétique au sol.",
+      "columns": [
+        {
+          "label": "Sticker de sol personnalisé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Vinyle robuste"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique haute définition ou sérigraphie"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Vernis antidérapant"
+            }
+          ]
+        },
+        {
+          "criterion": "Formes disponibles",
+          "cells": [
+            {
+              "value": "Carré, rectangle, rond ou découpe à la forme sur-mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Pose",
+          "cells": [
+            {
+              "value": "Installation rapide sur toute surface lisse"
+            }
+          ]
+        },
+        {
+          "criterion": "Tenue",
+          "cells": [
+            {
+              "value": "Plusieurs mois, résistant aux passages répétés"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Balisage, guidage des flux, promotions, délimitation de zones"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Sticker de sol personnalisé",
+      "items": [
+        {
+          "question": "Pourquoi utiliser des stickers de sol en point de vente ?",
+          "answer": "Les stickers de sol offrent une manière originale et engageante de communiquer avec vos clients durant leurs parcours en magasin. Ils les immergent dans un environnement élaboré à votre image. Par leur côté pratique, ils dirigent les flux de clients, mettent en avant des promotions et soulignent un événement particulier. Ils servent aussi à délimiter certaines zones au sein des espaces de vente."
+        },
+        {
+          "question": "En quoi les stickers améliorent l'expérience client en magasin ?",
+          "answer": "Les stickers PLV guident les visiteurs vers des produits spécifiques et permettent de mettre en avant vos promotions et nouveautés. En captant l'attention des passants, les stickers attirent le regard sur vos produits et stimulent vos ventes. Par leur format ludique et leurs visuels colorés, ils rendent le parcours d'achat plus engageant et immersif."
+        },
+        {
+          "question": "Comment personnaliser vos stickers de sol ?",
+          "answer": "Chez Kontfeel, nous personnalisons toutes nos PLV à votre image. Vous pouvez donc choisir leurs tailles, formes, visuels, couleurs et finitions. Nos équipes travaillent à vos côtés pour concevoir des supports autocollants qui répondent parfaitement à vos besoins. Pour les stickers de sol, nous recommandons un vernis antidérapant qui vous assure une meilleure sécurité. De nombreuses finitions sont disponibles pour créer un effet visuel unique."
+        },
+        {
+          "question": "Combien de temps durent les stickers de sol ?",
+          "answer": "Bien qu'ils soient le plus souvent utilisés pour des opérations spéciales, nos stickers de sol sont conçus pour être résistants, conserver leur aspect et rester parfaitement fixés au sol durant plusieurs mois."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet sticker de sol personnalisé ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "seoTitle": "Nappe personnalisée pour stand expo, salon professionnel ou magasin",
+  "seoDescription": "Transformez vos tables en espaces de communication avec la nappe personnalisée, incontournable lors d’un salon professionnel, stand expo.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Nappes personnalisées",
+      "subheading": "Le détail qui transforme une table louée en mobilier de marque",
+      "intro": "Nappe événementielle ajustée à la **table standard de salon** (180×80 cm en général), en tissu polyester anti-tache **imprimé sublimation pleine surface**. Votre logo et vos visuels couvrent toutes les retombées : face avant, côtés, parfois face arrière. Un moyen simple et peu coûteux d'habiller votre espace jusqu'au moindre détail.",
+      "image": "/assets/produits/Nappe-publicitaire-1170x780-Kontfeel-1_1.jpg",
+      "imageAlt": "Nappe publicitaire personnalisée pour table de salon",
+      "badges": [
+        {
+          "text": "Tissu anti-tache",
+          "green": false
+        },
+        {
+          "text": "Impression pleine surface",
+          "green": false
+        },
+        {
+          "text": "Lavable en machine",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Nappes personnalisées",
+      "products": [
+        {
+          "title": "Nappe personnalisee avec logo",
+          "image": "/assets/produits/nappe-personnalisee-avec-logo.jpg",
+          "imageAlt": "Nappe personnalisee avec logo",
+          "description": "Imprimez votre nappe personnalisée avec votre logo de marque sur un tissu résistant, de haute qualité. Idéal pour les salons professionnels.",
+          "href": "/impression/nappe-personnalisee-avec-logo"
+        },
+        {
+          "title": "Nappe publicitaire personnalisée",
+          "image": "/assets/produits/nappe-publicitaire-blanc-avec-impression-logo-personnalise.png",
+          "imageAlt": "Nappe publicitaire personnalisée",
+          "description": "Kontfeel crée sur mesure des nappes publicitaires avec photo ou logo en qualité HD. Pour salons, foires ou expos. ➤ ✆ 02 78 77 53 93",
+          "href": "/stand-expo/nappe-publicitaire-personnalise%CC%81e"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Nappe personnalisée : le détail qui fait toute la différence",
+      "content": "<a href=\"/assets/produits/Nappe-publicitaire-1170x780-Kontfeel-1_1.jpg\"></a><h2>L'impression sur textile de votre nappe publicitaire</h2><p>La nappe personnalisée assure la visibilité de votre marque en point de vente ou sur un salon. Incontournable lors d’une représentation commerciale, la nappe publicitaire habille et transforme vos tables en espace de communication.</p><p>Imprimées en haute définition, notre large gamme de nappe commerciale s'étend de la nappe polyester ou coton au support intissé. Fabriquées à la demande, les dimensions et les formes sont multiples : carré, ronde, rectangulaire. Associées à d’autres matériels type roll up, mur d’image ou stand parapluie, nos réalisations de nappes personnalisées, classée M1, permettent de constituer un kit PLV complet pour les équipes commerciales.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Une table transformée en espace de communication",
+      "content": "<p>Confier la réalisation d'une nappe sur mesure pour table d'exposition permet de se démarquer de ses concurrents sur un salon, en magasin ou lors d'une réception. Ce type de nappe personnalisable maximise la visibilité de la marque tout en véhiculant une image qualitative et professionnelle de l'entreprise.</p><p>Pensée comme une PLV pour salons professionnels, expositions ou réceptions, la nappe ne manque pas de faire son effet auprès des personnes qui s'approchent du stand. En un instant, une simple table se transforme en véritable table commerciale pour recevoir clients, prospects et partenaires.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Choisir la matière de sa nappe personnalisée",
+      "subtitle": "Repères pour comparer les supports textiles de notre gamme de nappes commerciales.",
+      "columns": [
+        {
+          "label": "Nappe polyester"
+        },
+        {
+          "label": "Nappe coton"
+        },
+        {
+          "label": "Support intissé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Type de support",
+          "cells": [
+            {
+              "value": "Textile polyester"
+            },
+            {
+              "value": "Textile coton"
+            },
+            {
+              "value": "Support intissé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression haute définition"
+            },
+            {
+              "value": "Impression haute définition"
+            },
+            {
+              "value": "Impression haute définition"
+            }
+          ]
+        },
+        {
+          "criterion": "Classement au feu",
+          "cells": [
+            {
+              "value": "Gamme classée M1"
+            },
+            {
+              "value": "Gamme classée M1"
+            },
+            {
+              "value": "Gamme classée M1"
+            }
+          ]
+        },
+        {
+          "criterion": "Formes disponibles",
+          "cells": [
+            {
+              "value": "Carré, ronde, rectangulaire"
+            },
+            {
+              "value": "Carré, ronde, rectangulaire"
+            },
+            {
+              "value": "Carré, ronde, rectangulaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "À la demande, dimensions sur mesure"
+            },
+            {
+              "value": "À la demande, dimensions sur mesure"
+            },
+            {
+              "value": "À la demande, dimensions sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Stand, salon, table d'exposition, magasin"
+            },
+            {
+              "value": "Stand, salon, table d'exposition, magasin"
+            },
+            {
+              "value": "Stand, salon, table d'exposition, magasin"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Nappes personnalisées",
+      "items": [
+        {
+          "question": "Quelles matières proposez-vous pour une nappe personnalisée ?",
+          "answer": "Notre gamme de nappes commerciales s'étend de la nappe en polyester ou en coton au support intissé. Les visuels sont imprimés en haute définition pour restituer fidèlement votre identité de marque."
+        },
+        {
+          "question": "Quelles dimensions et quelles formes sont disponibles ?",
+          "answer": "Les nappes sont fabriquées à la demande : les dimensions et les formes sont multiples (carré, ronde, rectangulaire) afin de s'adapter à vos tables d'exposition et à votre stand."
+        },
+        {
+          "question": "Vos nappes sont-elles conformes aux normes des salons ?",
+          "answer": "Oui. Nos réalisations de nappes personnalisées sont classées M1 (réaction au feu), une conformité attendue sur les salons professionnels et les stands événementiels."
+        },
+        {
+          "question": "Peut-on associer la nappe à d'autres supports de stand ?",
+          "answer": "Oui. Associée à d'autres matériels de type roll-up, mur d'image ou stand parapluie, la nappe permet de constituer un kit PLV complet et cohérent pour les équipes commerciales."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "aline villard",
+          "quote": "Suite à deux commandes de nappes personnalisées avec le logo d'une entreprise, j'ai été très satisfaite du contact commercial, du prix et de la qualité des produits. Je recommande !"
+        },
+        {
+          "name": "Florian Gotti",
+          "quote": "Excellente réactivité pour une commande urgente. Nous avons également beaucoup apprécié la qualité du des échanges vocaux et de l'impression des nappes."
+        },
+        {
+          "name": "arcania sofinor",
+          "quote": "Nous avons fait des nappes pour nos salons professionnels. Tres bon relationnel, équipe réactive et soucieuse de bien faire. Nappes reçues dans les temps et de bonne qualité."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de nappe personnalisée ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

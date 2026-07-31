@@ -1,0 +1,64 @@
+{
+  "title": "Comptoir carton reboard",
+  "seoTitle": "Comptoir carton reboard sur mesure : présentoir écologique pour salons et expos",
+  "seoDescription": "Découvrez le comptoir carton reboard, un choix écologique pour vos expositions et salons professionnels.",
+  "parentHref": "/stand-evenementiel/comptoirs-accueil",
+  "parentLabel": "Comptoirs d'accueil",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Le comptoir carton reboard est un comptoir de présentation fabriqué à partir de <strong>carton alvéolaire rigide</strong>, un matériau léger et extrêmement résistant. Cette PLV est conçue pour présenter un produit spécifique et pour être facilement installé pour les expositions, les salons professionnels et l’installation en <strong>points de vente </strong>dans la durée. </p><ul><li>Carton Lightboard 16MM</li><li>Dimensions 1400 x 500 x 1800 mm</li><li>Impression numérique 100 % personnalisable </li><li>Découpe à la forme</li></ul><p><strong>A</strong><strong>stuce</strong> : Le carton reboard ou alvéolaire est une solution respectueuse de l’environnement puisqu’elle est entièrement <strong>recyclable en fin de vie</strong>. Ce comptoir peut être complété de différents accessoires, comme ici avec un <a href=\"/plv/panneau-de-comptoir-porte-doc\">support porte-brochures de comptoir</a> sur le côté.</p><p>Retrouvez nos autres solutions de <a href=\"/display-plv/presentoir-eco-concu\">PLV écologique</a> pour une communication plus responsable en magasin.</p>",
+  "image": "/assets/produits/plv-carton-reboard.jpg",
+  "imageAlt": "Comptoir carton reboard",
+  "gallery": [
+    "/assets/produits/comptoir-en-carton-reboard.jpg",
+    "/assets/produits/plv-comptoir-carton-reboard.jpg",
+    "/assets/produits/comptoir-carton-reboard.jpg",
+    "/assets/produits/stand-comptoir-carton-reboard.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le comptoir carton reboard",
+      "items": [
+        {
+          "question": "Qu'est-ce que le carton reboard et pourquoi le choisir pour un comptoir ?",
+          "answer": "Le carton reboard, ou carton alvéolaire, est un matériau rigide à la fois léger et extrêmement résistant. Notre comptoir utilise du carton Lightboard 16 mm, ce qui lui permet de présenter durablement vos produits tout en restant facile à installer sur un point de vente ou lors d'un salon professionnel."
+        },
+        {
+          "question": "Quelles sont les dimensions de ce comptoir ?",
+          "answer": "Le comptoir carton reboard est proposé au format 1400 x 500 x 1800 mm. Comme l'ensemble de nos PLV, il est fabriqué à la demande : notre bureau d'études peut adapter la conception à vos contraintes et à vos produits."
+        },
+        {
+          "question": "Le comptoir est-il personnalisable ?",
+          "answer": "Oui, le comptoir est 100 % personnalisable grâce à l'impression numérique et à la découpe à la forme. Notre studio assure la création graphique et le contrôle PAO, et la fabrication démarre après validation de votre BAT (bon à tirer)."
+        },
+        {
+          "question": "Peut-on ajouter des accessoires à ce comptoir ?",
+          "answer": "Oui. Le comptoir peut être complété de différents accessoires, par exemple un support porte-brochures de comptoir disposé sur le côté. Le carton alvéolaire reste par ailleurs entièrement recyclable en fin de vie, pour une communication plus responsable en magasin."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — la PLV carton au service des salons et points de vente",
+      "content": "<p>Le comptoir carton reboard partage l'esprit de nos PLV pensées pour durer en magasin comme sur un salon : robustes, faciles à installer et fiables pour une utilisation répétée. Découvrez comment Kontfeel a conçu un <a href=\"/realisations-plv/limpression-de-plv-economique\">large choix de supports robustes et réutilisables</a>, fabriqués en France et adaptés à chaque besoin événementiel.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Alexandra Balouka",
+          "quote": "J’ai commandé des présentoirs de sol et de comptoir pour présenter ma marque de produits cosmétiques en magasin et je suis très satisfaite non seulement du résultat très professionnel mais également du service que l’on m’a proposé. Merci"
+        },
+        {
+          "name": "Nicolas",
+          "quote": "L' entreprise Kontfeel m'a proposé un service de création professionnel (PLV-Présentoirs personnalisés) quant à mes visuels transmis. Les présentoirs reçus sont donc qualitatifs et faciles à utiliser. Le suivi a été régulier et adéquat. J'en suis donc très satisfait."
+        },
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        }
+      ]
+    }
+  ]
+}

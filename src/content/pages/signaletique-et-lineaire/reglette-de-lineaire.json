@@ -1,0 +1,146 @@
+{
+  "seoTitle": "Réglette de linéaire en rouleaux pour votre merchandising",
+  "seoDescription": "Les rouleaux de réglette de linéaire sont indispensables pour compléter et baliser le rayon. Appelée également bande de rive en marketing point de vente.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Réglette de linéaire",
+      "subheading": "Le rouleau qui habille le devant du linéaire, au niveau des prix",
+      "intro": "La réglette de linéaire, aussi appelée **bande de rive**, habille le **devant des rayons** à l'endroit même où se trouvent les étiquettes de prix. Fournie en **rouleaux** imprimés à la demande, elle balise le linéaire et développe la visibilité de votre marque au plus près du produit. Un support discret mais très présent dans le champ de vision du client.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Bande-de-Rive-Kontfeel-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Réglette de linéaire",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Réglette de linéaire",
+      "products": [
+        {
+          "title": "Bandeau de linéaire",
+          "image": "/assets/produits/bandeau-de-lineaire-en-papier.jpg",
+          "imageAlt": "Bandeau de linéaire",
+          "description": "Mettez en avant vos produits avec un bandeau de linéaire papier, une solution qui allie esthétique et durabilité pour une présentation optimale de votre marque.",
+          "href": "/impression/bandeau-de-lineaire"
+        },
+        {
+          "title": "Bande de rive",
+          "image": "/assets/produits/Bande-de-Rive-1170x780px-Kontfeel-1_1.jpg",
+          "imageAlt": "Bande de rive",
+          "description": "Communiquez sur les faces avant des étagères avec la réglette de linéaire, un support PLV réalisé sur-mesure pour augmenter votre visibilité. ",
+          "href": "/impression/bande-de-rive"
+        },
+        {
+          "title": "Bande de rive en bobine",
+          "image": "/assets/produits/Bande%20de%20rive%20en%20rouleau_1.jpg",
+          "imageAlt": "Bande de rive en bobine",
+          "description": "Conception de PLV sur mesure : bandes de rive en bobine s'adaptent aux différentes implantations merchandising des magasins.",
+          "href": "/impression/bande-de-rive-en-bobine"
+        },
+        {
+          "title": "Bande de rive en PVC personnalisée",
+          "image": "/assets/produits/bande-de-rive-en-pvc-souple.jpg",
+          "imageAlt": "Bande de rive en PVC personnalisée",
+          "description": "Découvrez notre bande de rive en PVC personnalisée, prédécoupée selon vos besoins pour s'adapter à chaque projet. Résistante et durable, elle convient parfaitement aux environnements humides.",
+          "href": "/plv/bande-de-rive-en-pvc-personnalisee"
+        },
+        {
+          "title": "Bande de rive en rouleaux",
+          "image": "/assets/produits/Bande%20de%20rive%20en%20rouleau%20ou%20bobine.jpg",
+          "imageAlt": "Bande de rive en rouleaux",
+          "description": "Kontfeel vous propose l'Impression personnalisée de bande de rive en rouleaux ou en bobine pour le merchandising en magasin.Dimensions standardisées ou sur mesure.",
+          "href": "/impression/bande-de-rive-en-rouleaux"
+        },
+        {
+          "title": "Bande de rive PVC",
+          "image": "/assets/produits/bande-de-rives-plv-pour-lineaire-de-magasin.jpg",
+          "imageAlt": "Bande de rive PVC",
+          "description": "Concevez avec Kontfeel des bandes de rive PVC uniques et personnalisées ! Notre impressionHD vous permettra de créer un look original qui attirera l'attention.",
+          "href": "/plv/bande-de-rive-pvc"
+        },
+        {
+          "title": "Kit de réglettes publicitaires",
+          "image": "/assets/produits/kit-de-reglettes-publicitaires.jpg",
+          "imageAlt": "Kit de réglettes publicitaires",
+          "description": "Distinguez-vous en installant un Kit de réglettes publicitaire pour magasin à glisser en face avant du linéaire. Contactez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/kit-de-reglettes-publicitaires"
+        },
+        {
+          "title": "Réglette de linéaire parapharmacie",
+          "image": "/assets/produits/impressions-reglette-de-lineaire-parapharmacie.jpg",
+          "imageAlt": "Réglette de linéaire parapharmacie",
+          "description": "Optimisez l’agencement de vos produits en parapharmacie avec une réglette de linéaire en PVC rigide sur mesure. Idéale pour organiser, segmenter et valoriser vos gammes, elle améliore la visibilité en rayon et l’expérience client. Découvrez nos solutions ",
+          "href": "/plv/reglette-de-lineaire-parapharmacie"
+        },
+        {
+          "title": "Réglette de linéaire pharmacie",
+          "image": "/assets/produits/reglette-de-lineaire-en-pharmacie.png",
+          "imageAlt": "Réglette de linéaire pharmacie",
+          "description": "Découvrez notre produit phare, la réglette de linéaire conçue pour s'adapter parfaitement à une pharmacie. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/reglette-de-lineaire-pharmacie"
+        },
+        {
+          "title": "Réglette linéaire en pvc",
+          "image": "/assets/produits/impression%20R%C3%A9glette%20lin%C3%A9aire%20en%20pvc.jpg",
+          "imageAlt": "Réglette linéaire en pvc",
+          "description": "Concevez votre PLV réglette linéaire en pvc souple pour une signalétique incontournable en magasin. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/reglette-lineaire-en-pvc"
+        },
+        {
+          "title": "Rouleaux de réglette de linéaire",
+          "image": "/assets/produits/rouleau-de-reglette-en-papier.jpg",
+          "imageAlt": "Rouleaux de réglette de linéaire",
+          "description": "Optimisez vos linéaires avec des rouleaux de réglette en papier personnalisés. Impression quadri, hauteur 34 mm, rouleaux de 10 à 100 m pour un merchandising rapide et impactant en point de vente.",
+          "href": "/impression/rouleaux-de-reglette-de-lineaire"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Bande-de-Rive-Kontfeel-1170x780-Kontfeel_1.jpg\"></a><h2>Impression de réglettes en rouleaux pour des implantations sur-mesure</h2><p>Les rouleaux de réglette de linéaire sont indispensables pour compléter et baliser efficacement le rayon.<br>Également appelé <strong>bande de rive </strong>ou <strong>rouleaux publicitaires</strong>, ce support imprimé habille le devant des linéaires à l’endroit où se trouvent les étiquettes de prix.</p><p>La réglette imprimée fournie en rouleaux développe la visibilité de la marque et s'adapte facilement aux différentes longueurs des <strong>tablettes des magasins</strong>.</p><p>Disponibles sur papier, sur support PVC ou encore avec un verso adhésif, nos <strong>bobines de PLV</strong> publicitaires sont imprimées à la hauteur souhaitée.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet réglette de linéaire ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

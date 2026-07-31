@@ -1,0 +1,196 @@
+---
+/**
+ * BaseLayout — Layout de base partagé par toutes les pages
+ *
+ * Props :
+ *   title       : string   — <title> de la page (obligatoire)
+ *   description : string   — meta description (obligatoire)
+ *   siloSlug    : string?  — si défini, active le mega-menu du silo courant dans la navbar
+ *   currentPath : string?  — URL courante pour l'état actif (défaut : Astro.url.pathname)
+ *   ogImage     : string?  — URL absolue de l'image Open Graph
+ */
+import Navbar from '../components/Navbar.astro'
+import Footer from '../components/Footer.astro'
+import DevisModal from '../components/DevisModal.astro'
+import Analytics from '@vercel/analytics/astro'
+import { abs } from '../lib/seo'
+import '../styles/global.css'
+
+interface Props {
+  title: string
+  description: string
+  siloSlug?: string
+  currentPath?: string
+  ogImage?: string
+  productRef?: string
+  hideDevisModal?: boolean
+  lcpImage?: string
+  lcpImageMobile?: string
+}
+
+const {
+  title,
+  description,
+  siloSlug,
+  currentPath = Astro.url.pathname,
+  ogImage = '/assets/solutions/Solutions-PLV-Kontfeel.jpg',
+  productRef,
+  hideDevisModal = false,
+  lcpImage,
+  lcpImageMobile,
+} = Astro.props
+
+// Sur la home, on déploie tous les silos en mega-menu (vue d'ensemble du site).
+// Dans un silo, on conserve le mega-menu contextuel uniquement.
+const showAllMegaMenus = currentPath === '/' && !siloSlug
+
+// URL canonique absolue, SANS trailing slash (la home reste "/"). Sert à la fois
+// la balise <link rel="canonical"> et og:url, pour une canonicalisation cohérente
+// avec le choix trailingSlash:'never' (cf. astro.config.mjs).
+const canonicalURL = new URL(Astro.url.pathname.replace(/(.+)\/$/, '$1'), Astro.site).href
+---
+
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- Google Tag Manager — chargement DIFFÉRÉ (perf) : GTM est injecté à la
+         première interaction utilisateur, ou au repos du navigateur après `load`
+         (filet de 3,5 s max pour les visites sans interaction). Objectif : sortir
+         le script tiers du chemin critique (LCP/TBT) sans perdre le tracking. -->
+    <script is:inline>
+      (function (w, d) {
+        var done = false;
+        function loadGTM() {
+          if (done) return; done = true;
+          w.dataLayer = w.dataLayer || [];
+          w.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+          var f = d.getElementsByTagName('script')[0];
+          var j = d.createElement('script');
+          j.async = true;
+          j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PGXHQXMR';
+          f.parentNode.insertBefore(j, f);
+        }
+        var evts = ['scroll', 'mousemove', 'touchstart', 'pointerdown', 'keydown'];
+        evts.forEach(function (e) {
+          w.addEventListener(e, loadGTM, { once: true, passive: true });
+        });
+        w.addEventListener('load', function () {
+          if ('requestIdleCallback' in w) w.requestIdleCallback(loadGTM, { timeout: 3500 });
+          else setTimeout(loadGTM, 3500);
+        });
+      })(window, document);
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- SEO -->
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:title"       content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image"       content={abs(Astro.site, ogImage)} />
+    <meta property="og:url"         content={canonicalURL} />
+    <meta property="og:locale"      content="fr_FR" />
+    <meta property="og:site_name"   content="KONTFEEL" />
+
+    <!-- LCP image preload responsive (si fourni par la page). Le mobile précharge
+         une variante WebP plus légère ; le desktop la version large. Non émis pour
+         les pages qui ne passent pas lcpImage (comportement inchangé ailleurs). -->
+    {lcpImage && (
+      <link rel="preload" as="image" href={lcpImageMobile ?? lcpImage} media="(max-width: 768px)" type="image/webp" fetchpriority="high" />
+    )}
+    {lcpImage && (
+      <link rel="preload" as="image" href={lcpImage} media="(min-width: 769px)" type="image/webp" fetchpriority="high" />
+    )}
+
+    <!-- DM Sans auto-hébergée (woff2 variable, @font-face dans global.css) : preload
+         du sous-jeu critique roman latin pour éviter le FOIT (crossorigin requis). -->
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans/dm-sans-latin-v17.woff2" crossorigin />
+
+    <!-- Favicons (officiels Kontfeel) -->
+    <link rel="icon"             type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon"             type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="icon"             type="image/x-icon"            href="/favicon.ico" />
+    <link rel="apple-touch-icon"                                href="/assets/apple-touch-icon.png" />
+    <link rel="mask-icon"        href="/safari-pinned-tab.svg" color="#E8467C" />
+  </head>
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGXHQXMR"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- ═══ NAVBAR (en-tête 2 lignes : marque + rubriques) ═══ -->
+    <Navbar currentSiloSlug={siloSlug} currentPath={currentPath} showAllMegaMenus={showAllMegaMenus} />
+
+    <!-- ═══ CONTENU ═══ -->
+    <main>
+      <slot />
+    </main>
+
+    <!-- ═══ FOOTER ═══ -->
+    <Footer />
+
+    <!-- ═══ MODALE DEVIS (globale) ═══ -->
+    {!hideDevisModal && <DevisModal productRef={productRef} />}
+
+    <!-- ═══ Attribution first-touch (UTM / clic pub / référent) ═══
+         Capte l'origine de la 1ʳᵉ visite et la persiste (localStorage) jusqu'à la
+         soumission du formulaire devis. Sans ça, les UTM — présents sur l'URL
+         d'entrée — sont perdus dès que le visiteur navigue. Inline (la CSP autorise
+         'unsafe-inline'), sans tiers (green-IT). Lu par DevisForm au submit. -->
+    <script is:inline>
+      ;(function () {
+        try {
+          var KEY = 'kf_attrib'
+          if (localStorage.getItem(KEY)) return // first-touch : ne jamais écraser l'origine
+          var q = new URLSearchParams(location.search)
+          var utm = {}
+          ;[
+            'utm_source',
+            'utm_medium',
+            'utm_campaign',
+            'utm_term',
+            'utm_content',
+            'gclid',
+            'gbraid',
+            'wbraid',
+            'fbclid',
+          ].forEach(
+            function (k) {
+              var v = q.get(k)
+              if (v) utm[k] = v.slice(0, 200)
+            },
+          )
+          var extRef = ''
+          try {
+            var ref = document.referrer || ''
+            if (ref && new URL(ref).host !== location.host) extRef = ref.slice(0, 300)
+          } catch (e) {}
+          // Rien à attribuer (accès direct / navigation interne sans UTM) → on ne stocke rien.
+          if (!Object.keys(utm).length && !extRef) return
+          localStorage.setItem(
+            KEY,
+            JSON.stringify({
+              utm: utm,
+              referrer: extRef,
+              landing: (location.pathname + location.search).slice(0, 300),
+              ts: new Date().toISOString().slice(0, 10),
+            }),
+          )
+        } catch (e) {}
+      })()
+    </script>
+
+    <!-- ═══ Vercel Web Analytics (first-party, sans cookie) ═══ -->
+    <Analytics />
+
+  </body>
+</html>

@@ -1,0 +1,391 @@
+{
+  "seoTitle": "PLV Services, CHR & Institutionnel — Comptoir d'accueil, signalétique | KONTFEEL",
+  "seoDescription": "Comptoirs d'accueil, signalétique et présentoirs pour café-hôtel-restaurant, banque, administration et service public. Codes institutionnels, information claire. Fabrication française.",
+  "siloSlug": "solutions-metiers",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Services, CHR & Institutionnel",
+      "subheading": "L'accueil et l'information qui parlent le langage institutionnel",
+      "intro": "Comptoirs d'accueil, signalétique d'information et présentoirs pour le **café-hôtel-restaurant**, la banque, l'administration et le service public. Codes institutionnels respectés, **message clair** et durabilité adaptée au contexte d'usage. Des supports sobres et fiables, à la hauteur des lieux qui reçoivent du public.",
+      "image": "/assets/produits/Comptoir d'accueil en carton.jpg",
+      "imageAlt": "Comptoir d'accueil carton pour CHR et institutionnel",
+      "badges": [
+        {
+          "text": "Information claire",
+          "green": false
+        },
+        {
+          "text": "Durabilité adaptée",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#chr-table",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "chr-table",
+      "nav_label": "CHR : table",
+      "heading": "CHR : table, menu et carte du jour",
+      "subtitle": "Au restaurant, au café et en brasserie, la PLV de table est l'outil de vente du serveur : annoncer le menu du jour, mettre en avant la suggestion du chef, présenter la carte des vins, déclencher l'addition de dessert. Chevalet de table, cavalier carton, panneau chevalet — petits formats à fort impact sur le ticket moyen.",
+      "products": [
+        {
+          "title": "Cavalier de comptoir",
+          "image": "/assets/produits/Chevalet-Comptoir-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Cavalier de comptoir pour CHR et bar",
+          "tag": "Best-seller",
+          "description": "Cavalier de comptoir — affiche menu du jour, suggestion du chef ou produit phare directement à la vue du client au bar ou en caisse.",
+          "href": "/impression/cavalier-de-comptoir",
+          "specs": [
+            {
+              "text": "Menu du jour"
+            }
+          ]
+        },
+        {
+          "title": "Cavalier de table",
+          "image": "/assets/produits/cavalier%20de%20table_1.jpg",
+          "imageAlt": "Cavalier de table pour restaurant",
+          "description": "Cavalier de table compact — petit format pliable posé sur chaque table pour mettre en avant une boisson, un dessert ou une opération saisonnière.",
+          "href": "/impression/cavalier-de-table"
+        },
+        {
+          "title": "Cavalier de comptoir en carton",
+          "image": "/assets/produits/cavlier-de-comptoir-en%20carton.jpg",
+          "imageAlt": "Cavalier de comptoir en carton recyclable",
+          "description": "Variante carton recyclable du cavalier comptoir — solution éco-responsable pour les enseignes CHR engagées dans une démarche RSE visible côté client.",
+          "href": "/impression/cavalier-de-comptoir-en-carton"
+        },
+        {
+          "title": "Chevalet de comptoir PVC",
+          "image": "/assets/produits/chevalet-de-comptoir-pvc-souple.jpg",
+          "imageAlt": "Chevalet de comptoir PVC souple pour CHR",
+          "description": "Chevalet PVC souple — résiste aux salissures, à l'humidité et au nettoyage répété en environnement CHR. Idéal pour menu du jour réutilisable.",
+          "href": "/plv/chevalet-de-comptoir-pvc",
+          "specs": [
+            {
+              "text": "Lavable"
+            }
+          ]
+        },
+        {
+          "title": "Panneau chevalet de comptoir",
+          "image": "/assets/produits/Panneau%20chevalet%20de%20comptoir%20optique.jpg",
+          "imageAlt": "Panneau chevalet de comptoir pour brasserie et café",
+          "description": "Panneau chevalet de comptoir grand format — visible depuis l'entrée du restaurant ou du bar, signale la formule midi, le brunch ou l'happy hour.",
+          "href": "/plv/panneau-chevalet-de-comptoir"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "chr-terrasse",
+      "nav_label": "CHR : terrasse",
+      "heading": "CHR : terrasse et ambiance extérieure",
+      "subtitle": "La terrasse, le trottoir, la devanture : le premier point de vente du CHR, c'est la rue. Parasol publicitaire pour la marque alcool ou boisson partenaire, chaise chilienne signature pour les rooftops et bars d'été, pouf publicitaire pour les espaces lounge, stop-trottoir pour annoncer l'offre, drapeau extérieur pour signaler l'établissement de loin.",
+      "products": [
+        {
+          "title": "Parasol publicitaire personnalisé",
+          "image": "/assets/produits/Fabricant-parasol-publicitaire-rond-diametre-200-cm.png",
+          "imageAlt": "Parasol publicitaire personnalisé pour terrasse CHR",
+          "tag": "Best-seller terrasse",
+          "description": "Parasol publicitaire pour terrasse CHR — impression haute définition de la marque, robustesse face au vent et aux UV. L'objet partenaire le plus visible de l'été.",
+          "href": "/mobilier-commercial/parasol-publicitaire-personnalise",
+          "specs": [
+            {
+              "text": "Marque partenaire"
+            }
+          ]
+        },
+        {
+          "title": "Chaise chilienne personnalisée",
+          "image": "/assets/produits/PLV-chaise-chilienne.png",
+          "imageAlt": "Chaise chilienne personnalisée pour terrasse",
+          "tag": "Rooftop",
+          "description": "Chaise chilienne (transat) personnalisée — équipement signature des rooftops, bars d'hôtel et terrasses urbaines premium. Support marque très photogénique.",
+          "href": "/mobilier-commercial/chaise-chilienne-personnalisee"
+        },
+        {
+          "title": "Pouf personnalisé",
+          "image": "/assets/produits/pouf-personnalise-upcycling.jpg",
+          "imageAlt": "Pouf publicitaire personnalisé pour espace lounge",
+          "description": "Pouf publicitaire upcycling — équipement modulable pour espace lounge éphémère, salon professionnel, événement de marque ou bar pop-up.",
+          "href": "/mobilier-commercial/pouf-personnalise"
+        },
+        {
+          "title": "Nappe personnalisée",
+          "image": "/assets/produits/nappe-personnalisee-avec-logo.jpg",
+          "imageAlt": "Nappe personnalisée avec logo pour CHR",
+          "description": "Nappe personnalisée avec logo — équipement table CHR pour événement marque (soirée partenaire, animation produit, salon professionnel).",
+          "href": "/impression/nappe-personnalisee-avec-logo"
+        },
+        {
+          "title": "Stop-trottoir bois",
+          "image": "/assets/produits/Stop-Trottoir-Bois-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Stop trottoir bois pour devanture restaurant",
+          "tag": "Devanture",
+          "description": "Stop-trottoir bois — annonce le menu du jour, l'happy hour ou l'événement de la soirée sur le trottoir devant l'établissement. Codes traditionnels brasserie.",
+          "href": "/mobilier-commercial/stop-trottoir"
+        },
+        {
+          "title": "Drapeau extérieur 2m60",
+          "image": "/assets/produits/Drapeau%20ext%C3%A9rieur%202m60.jpg",
+          "imageAlt": "Drapeau extérieur 2m60 pour CHR et signalétique magasin",
+          "description": "Drapeau extérieur 2,60 m — signale l'établissement de très loin, accroche le passant le long d'un axe routier ou dans une zone commerciale.",
+          "href": "/stand-expo/drapeau-exterieur-2m60"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "comptoir-accueil",
+      "nav_label": "Comptoir accueil",
+      "heading": "Comptoir d'accueil et réception entreprise",
+      "subtitle": "Réception d'entreprise, hall d'hôtel, accueil salon professionnel, kick-off interne, événement client : le comptoir d'accueil est la première impression. Plusieurs grammaires possibles selon la durée et le ton : carton recyclable pour l'événement court, textile pour le road-show, PVC pour la réutilisation multi-événements.",
+      "products": [
+        {
+          "title": "Comptoir carton personnalisé",
+          "image": "/assets/produits/Comptoir%20carton%20personnalise_1.jpg",
+          "imageAlt": "Comptoir carton personnalisé pour accueil entreprise",
+          "tag": "Best-seller",
+          "description": "Comptoir carton entièrement personnalisé — livré à plat, monté en quelques minutes. Solution éco-responsable pour un événement client, salon ou kick-off.",
+          "href": "/stand-expo/comptoir-carton-personnalise",
+          "specs": [
+            {
+              "text": "Montage rapide"
+            },
+            {
+              "text": "Recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Comptoir PVC",
+          "image": "/assets/produits/Comptoir-PVC.jpg",
+          "imageAlt": "Comptoir PVC pour réception salon professionnel",
+          "tag": "Réutilisable",
+          "description": "Comptoir PVC rigide réutilisable sur plusieurs événements — idéal pour les marques qui enchaînent les salons, les tournées commerciales ou les pop-up corners.",
+          "href": "/stand-expo/comptoir-pvc"
+        },
+        {
+          "title": "Comptoir textile",
+          "image": "/assets/produits/Comptoir-Textile-1170x780-Kontfeel-1_1.jpg",
+          "imageAlt": "Comptoir textile pour stand et salon",
+          "description": "Comptoir textile tendu — sublime l'identité visuelle de la marque sur la face avant, structure aluminium démontable, rendu salon professionnel premium.",
+          "href": "/stand-expo/comptoir-textile"
+        },
+        {
+          "title": "Comptoir publicitaire PVC",
+          "image": "/assets/produits/Comptoir-Publicitaitre-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Comptoir publicitaire PVC pour événement et salon",
+          "description": "Comptoir publicitaire PVC — robustesse pour événements répétés, surface de communication généreuse, identité 360° de la marque.",
+          "href": "/stand-expo/comptoir-publicitaire-pvc"
+        },
+        {
+          "title": "Comptoir à cocktail",
+          "image": "/assets/produits/comptoir-a-cocktail-avec-fronton-sur-mats.jpg",
+          "imageAlt": "Comptoir à cocktail carton pour réception et événement",
+          "tag": "Cocktail",
+          "description": "Comptoir à cocktail avec fronton sur mâts — pour les soirées privées, lancements produit, événements clients ou afterworks marque.",
+          "href": "/stand-expo/comptoir-a-cocktail-en-carton"
+        },
+        {
+          "title": "Stand animation commerciale",
+          "image": "/assets/produits/Stand%20animation%20commerciale%20carton%20pour%20magasin.jpg",
+          "imageAlt": "Stand animation commerciale carton pour magasin",
+          "description": "Stand d'animation commerciale tout-en-un — pour les opérations marque en magasin, opérations terrain ou événements clients en concession.",
+          "href": "/stand-expo/stand-animation-commerciale"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "banque-assurance",
+      "nav_label": "Banque & agence",
+      "heading": "Banque, assurance et agence",
+      "subtitle": "En agence bancaire, agence d'assurance ou centre service client : la PLV soutient les campagnes produit (crédit immobilier, épargne, assurance auto, mutuelle santé), met à disposition les plaquettes commerciales et organise la file d'attente. Codes graphiques sobres et institutionnels, message clair.",
+      "products": [
+        {
+          "title": "Panneau de comptoir",
+          "image": "/assets/produits/Panneau-Comptoir-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Panneau de comptoir pour agence bancaire",
+          "tag": "Best-seller agence",
+          "description": "Panneau de comptoir pour agence — relais d'une campagne commerciale au moment de l'entretien conseiller, lisible des deux côtés du bureau.",
+          "href": "/plv/panneau-de-comptoir"
+        },
+        {
+          "title": "Panneau de comptoir porte-documents",
+          "image": "/assets/produits/panneau-de-comptoir-porte-doc.jpg",
+          "imageAlt": "Panneau de comptoir avec porte-documents pour agence",
+          "description": "Panneau comptoir avec porte-document intégré — combine message campagne et mise à disposition de la plaquette produit ou de la simulation à emporter.",
+          "href": "/plv/panneau-de-comptoir-porte-doc"
+        },
+        {
+          "title": "Porte-document plexi",
+          "image": "/assets/produits/Porte-Documents-Plexi-1170x780-Kontfeel-1_1.jpg",
+          "imageAlt": "Porte-document plexi pour agence et hall d'accueil",
+          "tag": "Permanent",
+          "description": "Porte-document plexiglas — solution durable pour les plaquettes commerciales en agence bancaire ou assurance, rechargement simple par le personnel.",
+          "href": "/plv/porte-doc-plexi"
+        },
+        {
+          "title": "Brochure 4 pages",
+          "image": "/assets/produits/brochure-4-pages-pour-plv.jpg",
+          "imageAlt": "Brochure 4 pages pour communication produit agence",
+          "description": "Brochure 4 pages — support produit commercial classique en agence : présentation de l'offre, conditions principales, simulation type, contact conseiller.",
+          "href": "/impression/brochure-4-pages"
+        },
+        {
+          "title": "Chevalet de comptoir porte-cartes",
+          "image": "/assets/produits/presentoir-panneau-carton-avec-porte-carte.jpg",
+          "imageAlt": "Chevalet de comptoir porte-cartes pour agence",
+          "description": "Chevalet comptoir avec porte-cartes intégré — pour mise à disposition des cartes de visite conseiller et des coupons d'engagement client.",
+          "href": "/plv/chevalet-de-comptoir-porte-cartes"
+        },
+        {
+          "title": "Porte-affiche",
+          "image": "/assets/produits/Porte%20affiche%20sur%20mesure.jpg",
+          "imageAlt": "Porte-affiche pour campagne agence et hall",
+          "description": "Porte-affiche sur mesure — relais d'une campagne nationale (taux crédit immo, ouverture livret, lancement produit assurance) dans le hall ou la vitrine de l'agence.",
+          "href": "/plv/porte-affiche"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "salons-b2b",
+      "nav_label": "Salons B2B",
+      "heading": "Salons professionnels et événements B2B",
+      "subtitle": "Salons sectoriels, congrès professionnels, conférences clients, road-shows : l'équipement de stand B2B doit être visible, rapide à monter et résistant aux multiples manipulations. Roll-up, kakémono, X-banner, drapeau publicitaire, stand parapluie — la grammaire universelle du salon professionnel.",
+      "products": [
+        {
+          "title": "Roll-up publicitaire",
+          "image": "/assets/produits/Roll%20up%20publicitaire%20eco.jpg",
+          "imageAlt": "Roll up publicitaire eco pour salon B2B",
+          "tag": "Best-seller salons",
+          "description": "Roll-up publicitaire — équipement de stand universel : enrouleur stable, montage en 10 secondes, transport en housse. Sortie du salon, rentre au bureau.",
+          "href": "/stand-expo/roll-up-publicitaire",
+          "specs": [
+            {
+              "text": "Montage 10s"
+            }
+          ]
+        },
+        {
+          "title": "Kakémono sur pied",
+          "image": "/assets/produits/Kakemono-Pied-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Kakémono sur pied pour stand de salon",
+          "description": "Kakémono sur pied — signalétique verticale grande hauteur pour stand de salon, hall d'accueil entreprise ou point d'animation événementiel.",
+          "href": "/stand-expo/kakemono-sur-pied"
+        },
+        {
+          "title": "Kakémono éco",
+          "image": "/assets/produits/kakemono%20eco.jpg",
+          "imageAlt": "Kakémono éco-responsable pour salon",
+          "tag": "Éco",
+          "description": "Kakémono éco-responsable — solution moins-disant carbone pour les marques engagées RSE qui veulent réduire l'empreinte de leurs supports événementiels.",
+          "href": "/stand-expo/kakemono-eco"
+        },
+        {
+          "title": "X-banner 200 x 80 cm",
+          "image": "/assets/produits/x-banner-80-x-200-cm.jpg",
+          "imageAlt": "X banner 200 x 80 cm pour événement",
+          "description": "X-banner format 200 × 80 cm — structure en X très légère, montage rapide, idéale pour accueil de hall ou point info salon professionnel.",
+          "href": "/stand-expo/x-banner-200-x-80-cm"
+        },
+        {
+          "title": "Stand parapluie PVC",
+          "image": "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+          "imageAlt": "Stand parapluie PVC pour salon professionnel",
+          "tag": "Stand entier",
+          "description": "Stand parapluie PVC : la solution stand entier auto-déployant — emporté en housse, déployé en 5 minutes par une seule personne, prêt à accueillir.",
+          "href": "/stand-expo/stand-parapluie-pvc"
+        },
+        {
+          "title": "Drapeau publicitaire",
+          "image": "/assets/produits/drapeau-publicitaire-imprime.png",
+          "imageAlt": "Drapeau publicitaire imprimé pour événement",
+          "description": "Drapeau publicitaire vertical (oriflamme, beach flag) — signalétique grande hauteur pour événement extérieur, identification de stand, signalisation routière marketing.",
+          "href": "/stand-expo/drapeau-publicitaire"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "administration",
+      "nav_label": "Administration",
+      "heading": "Administration et service public",
+      "subtitle": "Mairie, préfecture, CAF, Pôle Emploi, hôpital, collectivité territoriale : la PLV publique informe, oriente et accompagne l'usager. Porte-document pour les formulaires Cerfa, dépliant d'information santé/prévention, silhouette comptoir pour signaler un guichet, flyer pour campagne d'élection ou de sensibilisation.",
+      "products": [
+        {
+          "title": "Porte-document en PVC recyclé",
+          "image": "/assets/produits/porte-documents-en-bache-recycle.jpg",
+          "imageAlt": "Porte-document en PVC recyclé pour administration",
+          "tag": "Éco",
+          "description": "Porte-document en PVC recyclé — robustesse pour les formulaires en libre-service en hall de mairie, CAF, hôpital. Démarche éco-responsable visible.",
+          "href": "/impression/porte-document-en-pvc-recycle",
+          "specs": [
+            {
+              "text": "Matière recyclée"
+            }
+          ]
+        },
+        {
+          "title": "Dépliant 3 volets",
+          "image": "/assets/produits/depliant-3-volets-plv-salon.jpg",
+          "imageAlt": "Dépliant 3 volets pour information publique",
+          "description": "Dépliant 3 volets — format de référence des campagnes d'information publique (santé, prévention, droits sociaux). Compact, lisible, distribuable à grande échelle.",
+          "href": "/impression/depliant-3-volets"
+        },
+        {
+          "title": "Dépliant 4 pages",
+          "image": "/assets/produits/D%C3%A9pliant%204%20pages%20pour%20plv%20de%20comptoir.jpg",
+          "imageAlt": "Dépliant 4 pages pour communication agence",
+          "description": "Dépliant 4 pages — format intermédiaire pour expliquer un dispositif administratif détaillé : démarche, pièces à fournir, contact référent.",
+          "href": "/impression/depliant-4-pages"
+        },
+        {
+          "title": "Flyer promotionnel A5",
+          "image": "/assets/produits/Flyers%20promo%20A5.jpg",
+          "imageAlt": "Flyer A5 pour campagne d'information publique",
+          "description": "Flyer A5 — campagne d'information ponctuelle (élection, événement local, ouverture service, journée portes ouvertes administration).",
+          "href": "/impression/flyer-promotionnel-a5"
+        },
+        {
+          "title": "Silhouette comptoir personnalisée",
+          "image": "/assets/produits/silhouette-de%20comptoir%20personnalis%C3%A9.jpg",
+          "imageAlt": "Silhouette comptoir personnalisée pour campagne publique",
+          "description": "Silhouette comptoir — signale un guichet, oriente le visiteur vers un service, sert de relais à une campagne nationale de prévention en collectivité.",
+          "href": "/plv/silhouette-comptoir-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Services et institutionnel : la PLV qui informe",
+      "content": "<p>CHR, banque, administration, service public : ces secteurs partagent une priorité — <strong>informer clairement et accueillir</strong>. La PLV n'est pas là pour pousser à l'achat impulsif mais pour <strong>orienter le visiteur</strong>, <strong>poser un cadre institutionnel</strong> et <strong>matérialiser une présence de marque</strong> dans des espaces souvent neutres.</p><p>Les enjeux merchandising du secteur :</p><ul><li><strong>Café-hôtel-restaurant (CHR)</strong> — chevalet de table pour menu du jour, totem d'extérieur pour la terrasse, porte-menu, cavalier de table, comptoir d'accueil thématisé (saisonnier, événementiel).</li><li><strong>Banque et assurance</strong> — totem agence pour campagnes (crédit immobilier, épargne, assurance auto), présentoir comptoir pour plaquettes produits, signalétique de file d'attente.</li><li><strong>Administration et service public</strong> — porte-documents pour formulaires Cerfa, signalétique d'orientation, totem de campagne d'information (santé, prévention, élection).</li><li><strong>Comptoir d'accueil entreprise</strong> — réception, salon professionnel, événement client, kick-off interne : un comptoir carton imprimé à votre image, monté en quelques minutes.</li></ul><p>Nous accompagnons des chaînes CHR, des établissements bancaires, des collectivités et des entreprises de service sur leur signalétique permanente et leurs campagnes ponctuelles.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV services, CHR ou institutionnel ?",
+      "body": "Type d'établissement, campagne ou signalétique permanente, volume et durée d'exploitation — on cale la solution adaptée à votre cadre.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "Présentoir comptoir pharmacie",
+  "seoTitle": "Présentoir comptoir pharmacie pour produits cosmétiques et autres",
+  "seoDescription": "Nous concevons sur mesure des présentoirs de comptoir pour améliorer la visibilité des produits cosmétiques en officine.",
+  "parentHref": "/plv/stop-pile",
+  "parentLabel": "Sabots et stop-piles",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir comptoir pharmacie est une PLV idéale pour présenter une gamme de produits cosmétiques en officine. Fabriqué à la demande, le display de comptoir est composé d'une cale et d'un fronton imprimé pour assurer une excellente visibilité de la marque en point de vente. Pour des produits de santé compacts, voyez aussi notre <a href=\"/display-plv/presentoir-produits-de-sante\">support libre-service en officine</a> ou un <a href=\"/display-plv/presentoir-de-comptoir-carton\">display de caisse économique</a>.</p><ul><li>Matière carton micro cannelure</li><li>Impression quadri offset</li><li>Dimensions 200 x 200 x 175 / 325 mm</li><li>Découpe à la forme</li></ul>",
+  "image": "/assets/produits/Presentoir%20comptoir%20pharmacie%20en%20carton.jpg",
+  "imageAlt": "Présentoir comptoir pharmacie",
+  "gallery": [
+    "/assets/produits/Presentoir%20de%20comptoir%20pharmacie.jpg",
+    "/assets/produits/Presentoir%20sur%20comptoir%20pharmacie.jpg",
+    "/assets/produits/Presentoir%20comptoir%20pharmacie.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir comptoir pharmacie : quelle PLV pour quel emplacement en officine ?",
+      "subtitle": "Le présentoir comptoir pharmacie face aux autres displays carton Kontfeel adaptés à l'officine, pour choisir selon votre implantation et vos produits.",
+      "columns": [
+        {
+          "label": "Présentoir comptoir pharmacie"
+        },
+        {
+          "label": "Sabot de comptoir"
+        },
+        {
+          "label": "Présentoir escalier pharmacie"
+        },
+        {
+          "label": "Présentoir pharmacie (sol)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Carton robuste recyclable"
+            },
+            {
+              "value": "Carton recyclable (micro / micro double)"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Sur le comptoir ou une table"
+            },
+            {
+              "value": "En caisse, sur comptoir ou sur table"
+            },
+            {
+              "value": "Comptoir avec mise en avant à étages"
+            },
+            {
+              "value": "Au sol, en linéaire ou en officine"
+            }
+          ]
+        },
+        {
+          "criterion": "Présentation des produits",
+          "cells": [
+            {
+              "value": "Cale de maintien + fronton imprimé"
+            },
+            {
+              "value": "Un ou plusieurs facings, compact"
+            },
+            {
+              "value": "Plusieurs étages pour multiplier les facings"
+            },
+            {
+              "value": "Multi-étages, position comptoir ou linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression / fronton",
+          "cells": [
+            {
+              "value": "Impression quadri offset, fronton personnalisé"
+            },
+            {
+              "value": "Fronton imprimé à la marque"
+            },
+            {
+              "value": "Impression quadri offset, finition vernis brillant"
+            },
+            {
+              "value": "Impression quadri offset, finitions pelliculage"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Peu encombrant, visibilité de la gamme cosmétique au comptoir"
+            },
+            {
+              "value": "Facilite la distribution près de la caisse"
+            },
+            {
+              "value": "Maîtrise l'encombrement tout en augmentant les facings"
+            },
+            {
+              "value": "Met en avant un assortiment plus large au sol"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Cosmétiques et produits de santé compacts en officine"
+            },
+            {
+              "value": "Nouveautés et produits saisonniers en pharmacie"
+            },
+            {
+              "value": "Mise en avant de plusieurs références au comptoir"
+            },
+            {
+              "value": "Beauté, soins, cosmétiques en pharmacie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Présentoir comptoir pharmacie",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le présentoir comptoir pharmacie ?",
+          "answer": "Le présentoir comptoir pharmacie est fabriqué en carton micro-cannelure, recyclable et issu de forêts gérées durablement (certifications FSC et PEFC). L'impression est réalisée en quadri offset à l'encre végétale, dans notre atelier certifié Imprim'Vert et en fabrication française. C'est une PLV éco-conçue, peu encombrante, idéale pour présenter une gamme cosmétique en officine."
+        },
+        {
+          "question": "Peut-on personnaliser le présentoir à l'image de notre marque ?",
+          "answer": "Oui. Le présentoir est fabriqué à la demande : il associe une cale de maintien adaptée à vos produits et un fronton imprimé à votre charte graphique, avec découpe à la forme. Notre bureau d'études et notre studio PAO conçoivent le support selon vos produits et vos objectifs, puis vous restez interlocuteur d'un responsable de projet unique tout au long de la fabrication."
+        },
+        {
+          "question": "Quels sont les délais pour obtenir un présentoir comptoir pharmacie ?",
+          "answer": "Nous vous adressons un devis sur mesure sous 24 à 48 heures. La fabrication ne démarre qu'après validation du BAT (bon à tirer), afin que le rendu corresponde exactement à votre projet avant impression."
+        },
+        {
+          "question": "À quels produits ce présentoir de comptoir est-il adapté ?",
+          "answer": "Il convient particulièrement aux produits cosmétiques et aux produits de santé compacts présentés au comptoir d'une officine. Pour des références plus nombreuses ou un format de sol, nous proposons aussi d'autres displays de la même famille (sabot de comptoir, présentoir escalier, display de sol pharmacie), étudiés au cas par cas avec vous."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une PLV cosmétique sur mesure pour Fleurance Nature",
+      "content": "<p>Fleurance Nature, marque de cosmétiques bio et de produits de beauté naturels, souhaitait un meuble PLV à son image pour valoriser ses produits en pharmacie : des codes forts et simples, fidèles à son ancrage terroir et à son engagement environnemental. Notre agence de marketing point de vente a conçu et fabriqué sur mesure un présentoir dédié à cet univers, de la conception à la logistique.</p><p>Cette réalisation illustre notre approche du comptoir et du linéaire en officine : un support éco-conçu qui sublime une gamme cosmétique tout en respectant l'identité de la marque. <a href=\"/realisations-plv/sublimez-vos-produits-en-pharmacie-avec-une-plv-cosmetique\">Voir notre PLV cosmétique pour la pharmacie</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Alexandra Balouka",
+          "quote": "J’ai commandé des présentoirs de sol et de comptoir pour présenter ma marque de produits cosmétiques en magasin et je suis très satisfaite non seulement du résultat très professionnel mais également du service que l’on m’a proposé. Merci"
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        }
+      ]
+    }
+  ]
+}

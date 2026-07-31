@@ -1,0 +1,85 @@
+{
+  "title": "Impression de réglettes en rouleaux",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "Événementielle",
+  "order": 39,
+  "description": "Nos réglettes en rouleaux sont imprimés en PVC ou sur papier en quelques jours ouvrés pour compléter votre plan merchandising",
+  "challenge": "Nos réglettes en rouleaux sont imprimés en PVC ou sur papier en quelques jours ouvrés pour compléter votre plan merchandising",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Reglette-de-lineaire.jpg",
+  "imageAlt": "Impression de réglettes en rouleaux",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Baliser le linéaire à l’aide de bande de rive en rouleau\n\nLa réglette en rouleau est un support publicitaire indispensable pour être visible en rayon de magasin. A insérer dans un porte étiquette ou à poser à la manière d’un bandeau, les réglettes sont livrées en rouleau et se découpent facilement pour être implantées.\n\nNos réglettes en rouleaux sont imprimées en PVC ou sur papier en quelques jours ouvrés pour compléter votre plan merchandising ou sublimer vos dispositifs PLV. Vous souhaitez faire imprimer vos bandes de rives ou vos réglettes de linéaire ? [Contactez-nous](https://www.kontfeel.fr/contact).\n\n## Réglettes en rouleaux sur PVC, en papier ou en adhésif.\n\nNous proposons l’impression de réglettes en rouleaux sur PVC pour offrir un support publicitaire indéchirable et résistant dans le temps. Nous réalisons également l’impression de bande de rive sur support adhésif idéal pour habiller un display carton ou un meuble frigorifique.\n\nSupport publicitaire complémentaire à l’installation de joue de linéaire, de [stop rayon](https://www.kontfeel.fr/plv/stop-rayon), de kakémono suspendu, nous assurons également l’impression de bandes de rive découpées. Vous avez un projet de PLV linéaire ? [Contactez-nous](https://www.kontfeel.fr/contact)."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "De votre plan merchandising à la pose en rayon",
+      "subtitle": "La méthode KONTFEEL pour produire vos réglettes et bandes de rive en rouleaux.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude du besoin",
+          "description": "Nous partons de votre plan merchandising : support à choisir (PVC, papier ou adhésif), hauteur de réglette, longueur et mode d'implantation (à insérer dans un porte-étiquette ou à poser en bandeau). Un devis est établi sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception graphique & PAO",
+          "description": "Notre studio prépare le visuel en impression quadri et cale la mise en page sur le format du rouleau. Vous restez propriétaire des fichiers créés."
+        },
+        {
+          "number": "03",
+          "heading": "Validation du BAT",
+          "description": "Vous validez les visuels, le format et le calage avant lancement. La fabrication ne démarre qu'après accord sur le bon à tirer."
+        },
+        {
+          "number": "04",
+          "heading": "Impression française & livraison en rouleaux",
+          "description": "Impression en atelier certifié Imprim'Vert, puis conditionnement en rouleaux (jusqu'à 10 mètres sur demande) prêts à découper et implanter en rayon. Logistique gérée avec un interlocuteur unique."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — réglettes et bandes de rive en rouleaux",
+      "items": [
+        {
+          "question": "PVC, papier ou adhésif : quel support choisir ?",
+          "answer": "Le PVC 180 microns est indéchirable et résistant dans le temps : c'est le support à privilégier pour un balisage durable en rayon. Le papier convient pour des opérations plus ponctuelles. L'adhésif est idéal pour habiller directement un display carton ou un meuble frigorifique. Nous vous orientons selon votre plan merchandising lors du devis."
+        },
+        {
+          "question": "Comment les réglettes en rouleaux s'implantent-elles en rayon ?",
+          "answer": "Livrées en rouleaux, elles se découpent facilement à la longueur voulue. Selon le type de linéaire, vous les insérez dans un porte-étiquette ou vous les posez à la manière d'un bandeau pour signaler une offre ou une marque en rayon."
+        },
+        {
+          "question": "Ce support complète-t-il d'autres dispositifs de balisage ?",
+          "answer": "Oui. La réglette en rouleau vient en complément des autres supports d'ILV de linéaire : joues de linéaire, stop-rayon, kakémonos suspendus. Nous réalisons aussi l'impression de bandes de rive découpées pour compléter votre dispositif PLV."
+        },
+        {
+          "question": "Vos impressions s'inscrivent-elles dans une démarche éco-responsable ?",
+          "answer": "Nos impressions sont réalisées en France, en atelier certifié Imprim'Vert et à l'encre végétale. Selon le support retenu, nous vous conseillons l'option la plus adaptée à votre besoin de résistance comme à votre exigence environnementale."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Cette réalisation illustre deux marqueurs de notre savoir-faire : une conception et une fabrication <strong>sur mesure</strong>, calées sur le plan merchandising du client, et une <strong>production intégrée en France</strong>, de la PAO jusqu'au conditionnement en rouleaux.</p><p>L'enseignement clé tient au choix du support. La réglette en rouleau est un détail du balisage de linéaire, mais c'est un détail qui dure : en PVC 180 microns indéchirable, elle reste nette et résistante dans le temps là où un support fragile s'abîme vite en rayon. Selon l'usage — insertion en porte-étiquette, pose en bandeau ou habillage adhésif d'un meuble frigorifique — c'est l'adéquation entre le support, le format et l'implantation qui fait l'efficacité du dispositif, plus que la complexité de la fabrication.</p>"
+    }
+  ]
+}

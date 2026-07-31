@@ -1,0 +1,111 @@
+---
+/**
+ * AuthorBox - Encart « À propos de l'auteur » (fin d'article de blog et de
+ * fiche réalisation). Photo + nom + rôle + bio courte + lien vers la page
+ * auteur (E-E-A-T : un humain identifiable signe le contenu).
+ *
+ * Le balisage Person est porté par le JSON-LD des pages (authorRef → nœud
+ * complet sur la page auteur), pas par cet encart : aucun microdata ici.
+ */
+import { AUTHOR, authorHref } from '../data/author'
+
+interface Props {
+  /** Libellé d'en-tête (défaut : « À propos de l'auteur »). */
+  heading?: string
+}
+const { heading = "À propos de l'auteur" } = Astro.props
+---
+
+<aside class="author-box" aria-label={heading}>
+  <img
+    class="author-box-photo"
+    src={AUTHOR.photo}
+    alt={`Portrait de ${AUTHOR.name}`}
+    width="88"
+    height="88"
+    loading="lazy"
+  />
+  <div class="author-box-body">
+    <p class="author-box-eyebrow">{heading}</p>
+    <p class="author-box-name">
+      <a href={authorHref()}>{AUTHOR.name}</a>
+      <span class="author-box-role">{AUTHOR.jobTitle}</span>
+    </p>
+    <p class="author-box-bio">{AUTHOR.shortBio}</p>
+    <p class="author-box-links">
+      <a href={authorHref()}>Voir sa page auteur →</a>
+      <a href={AUTHOR.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+    </p>
+  </div>
+</aside>
+
+<style>
+  .author-box {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin: 40px 0 8px;
+    padding: 24px 26px;
+    background: var(--gray-50, #f9fafb);
+    border: 1px solid var(--gray-100, #f3f4f6);
+    border-radius: var(--radius, 12px);
+  }
+  .author-box-photo {
+    flex-shrink: 0;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: var(--gray-100, #f3f4f6);
+  }
+  .author-box-eyebrow {
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--rose-dark, #be185d);
+    margin: 0 0 6px;
+  }
+  .author-box-name {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+    margin: 0 0 8px;
+    font-size: 17px;
+    font-weight: 700;
+  }
+  .author-box-name a {
+    color: var(--dark, #1a1a2e);
+    text-decoration: none;
+  }
+  .author-box-name a:hover { color: var(--rose, #e11d74); }
+  .author-box-role {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: var(--gray-500, #6b7280);
+  }
+  .author-box-bio {
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--gray-700, #374151);
+    margin: 0 0 10px;
+  }
+  .author-box-links {
+    display: flex;
+    gap: 18px;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .author-box-links a {
+    color: var(--rose-dark, #be185d);
+    text-decoration: none;
+  }
+  .author-box-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  @media (max-width: 560px) {
+    .author-box { flex-direction: column; }
+    .author-box-photo { width: 72px; height: 72px; }
+  }
+</style>

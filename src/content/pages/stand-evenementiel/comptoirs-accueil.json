@@ -1,0 +1,108 @@
+{
+  "seoTitle": "Comptoir d'accueil mobile pour salon et événement | KONTFEEL",
+  "seoDescription": "Comptoir d'accueil pour salon professionnel et événement : comptoir parapluie textile pliable, comptoir carton sur mesure, comptoir PVC permanent. Montage rapide, espace de rangement intérieur.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Comptoirs d'accueil",
+      "subheading": "Le poste de commande de votre stand, entre accueil et rangement",
+      "intro": "Espace de discussion avec le visiteur, point de dépôt de la documentation et **rangement caché** du matériel commercial. Trois versions selon votre logistique : **parapluie textile** (nomade, pliable), **carton sur mesure** (économique, opération courte) ou **PVC permanent** (long terme, look premium). Le meuble qui structure et anime votre espace.",
+      "image": "/assets/produits/Comptoir-Textile-1170x780-Kontfeel-1_1.jpg",
+      "imageAlt": "Comptoir d'accueil textile parapluie pour salon",
+      "badges": [
+        {
+          "text": "Carton, textile ou PVC",
+          "green": false
+        },
+        {
+          "text": "Rangement intérieur",
+          "green": false
+        },
+        {
+          "text": "Personnalisé à votre image",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Comptoirs d'accueil",
+      "products": [
+        {
+          "title": "Comptoir publicitaire",
+          "image": "/assets/produits/Comptoir-Publicitaitre-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Comptoir publicitaire",
+          "description": "Découvrez notre comptoir publicitaire pliant en PVC, livré à plat avec un sac de transport et une notice de montage. Facile à installer et pratique avec rangements intérieurs.",
+          "href": "/stand-expo/comptoir-publicitaire-pvc"
+        },
+        {
+          "title": "Comptoir PVC",
+          "image": "/assets/produits/Comptoir-PVC.jpg",
+          "imageAlt": "Comptoir PVC",
+          "description": "Le comptoir PVC permet de faire tester des produits et d'être particulièrement visibles grâce à l'impression personnalisé de la base et du fronton.",
+          "href": "/stand-expo/comptoir-pvc"
+        },
+        {
+          "title": "Stand dégustation réutilisable",
+          "image": "/assets/produits/stand%20degustation%20reutilisable.jpg",
+          "imageAlt": "Stand dégustation réutilisable",
+          "description": "Uniques et personnalisés pour votre entreprise, nos stands de dégustation s'adaptent à vos exigences et à votre budget.",
+          "href": "/stand-expo/stand-degustation-reutilisable"
+        },
+        {
+          "title": "Comptoir textile",
+          "image": "/assets/produits/Comptoir-Textile-1170x780-Kontfeel-1_1.jpg",
+          "imageAlt": "Comptoir textile",
+          "description": "Dispositif léger, le présentoir de comptoir textile est facilement transportable et offre un mobilier réutilisable. Contactez-nous pour du sur-mesure.",
+          "href": "/stand-expo/comptoir-textile"
+        },
+        {
+          "title": "Comptoir carton reboard",
+          "image": "/assets/produits/plv-carton-reboard.jpg",
+          "imageAlt": "Comptoir carton reboard",
+          "description": "Découvrez le comptoir carton reboard, un choix écologique pour vos expositions et salons professionnels.",
+          "href": "/display-plv/comptoir-carton-reboard"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Comptoir parapluie, carton ou PVC : quel format ?",
+      "content": "<p>Le <strong>comptoir d'accueil</strong> est le mobilier autour duquel s'organise l'interaction commerciale sur un stand. C'est là que le visiteur s'arrête, dépose ses sacs, écoute votre pitch, prend votre documentation. Selon votre logistique et la durée d'utilisation, trois familles répondent à des besoins distincts.</p><p>Quatre questions pour trancher :</p><ul><li><strong>Vous tournez sur plusieurs salons par an</strong> avec transport en voiture ? → <strong>comptoir parapluie textile</strong> — structure pliable, sac de transport assorti au stand parapluie, montage en 5 minutes.</li><li><strong>Opération courte ou animation ponctuelle</strong> (1-3 jours) où le budget est tendu ? → <strong>comptoir carton</strong> sur mesure imprimé HD — livré à plat, monté sur place, jeté ou recyclé après l'opération.</li><li><strong>Show-room, accueil permanent entreprise ou stand de marque haut de gamme</strong> ? → <strong>comptoir PVC ou bois</strong> — structure rigide, finitions premium, durabilité 5-10 ans.</li><li><strong>Animation dégustation</strong> avec contraintes hygiène (alimentaire, cosmétique) ? → comptoir avec plateau lavable et empreintes prévues pour produits.</li></ul><p>Tous nos comptoirs intègrent un <strong>espace de rangement caché</strong> (sacs commerciaux, brochures de réserve, manteaux, eau). Personnalisation HD : logo grand format sur la face avant, identité visuelle déclinée sur les côtés et le plateau.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de comptoir d'accueil ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

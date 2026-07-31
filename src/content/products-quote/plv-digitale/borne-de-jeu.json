@@ -1,0 +1,160 @@
+{
+  "title": "Borne de jeu",
+  "seoTitle": "Borne de jeu la PLV pour une expérience shopper innovante",
+  "seoDescription": "Nos dispositifs borne de jeux sont spécialement conçues pour faire vivre au grand public de véritables expériences de jeu en point de vente.",
+  "parentHref": "/stand-evenementiel/bornes-digitales",
+  "parentLabel": "Bornes digitales",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>La mécanique du jeu pour une expérience shopper innovante</h2><p>Nos dispositifs de borne de jeu sont spécialement conçus pour faire vivre au grand public de véritables expériences de jeu en point de vente.</p><p>Nous imaginons un design de borne PLV à votre image et nous adaptons la technologie, le logiciel ou l'électronique à embarquer selon l'utilisation et le lieu dans lequel la PLV borne sera installée. Nos solutions de borne de jeu personnalisables encouragent la création de trafic et l'animation en magasin et permettent également la collecte de datas si nécessaire.</p>",
+  "image": "/assets/produits/Borne-de-Jeu-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Borne de jeu",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Borne de jeu et autres supports de PLV digitale",
+      "subtitle": "Repères pour situer la borne de jeu parmi les solutions interactives Kontfeel.",
+      "columns": [
+        {
+          "label": "Borne de jeu"
+        },
+        {
+          "label": "Borne tactile"
+        },
+        {
+          "label": "Totem écran"
+        },
+        {
+          "label": "Borne tablette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Faire vivre une expérience de jeu en point de vente"
+            },
+            {
+              "value": "Diffuser un contenu interactif au bout des doigts"
+            },
+            {
+              "value": "Communiquer de façon dynamique via un écran"
+            },
+            {
+              "value": "Recevoir une tablette tactile sur un support PLV"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Création de trafic et animation par le jeu"
+            },
+            {
+              "value": "Premier contact ludique avec les visiteurs"
+            },
+            {
+              "value": "Image très haute définition qui capte l'attention"
+            },
+            {
+              "value": "Mise en œuvre rapide, support sobre et élégant"
+            }
+          ]
+        },
+        {
+          "criterion": "Interaction / données",
+          "cells": [
+            {
+              "value": "Tactile, collecte de données (datas) en option"
+            },
+            {
+              "value": "Tactile, jeux concours et collecte d'opt-in"
+            },
+            {
+              "value": "Écran parfois tactile, information enrichie"
+            },
+            {
+              "value": "Tablette tactile, diffusion vidéo et applications"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Magasin, salon, exposition, réception"
+            },
+            {
+              "value": "Magasin, stand de salon, hall d'accueil"
+            },
+            {
+              "value": "Point de vente, salon, hall d'accueil d'entreprise"
+            },
+            {
+              "value": "Magasin, showroom, salon (sur pied ou comptoir)"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Design de borne à votre image (logo, visuels imprimés)"
+            },
+            {
+              "value": "Fabrication sur mesure et contenus interactifs dédiés"
+            },
+            {
+              "value": "Personnalisation complète du châssis du totem vidéo"
+            },
+            {
+              "value": "Décor PLV en option, compatible nombreuses marques"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Elise Z",
+          "quote": "Nous avons eu une excellente expérience avec Kontfeel. La qualité de service est remarquable — un grand merci à Julie qui est au top : réactive, toujours à l’écoute et disponible."
+        },
+        {
+          "name": "Anais Roulland",
+          "quote": "Très bonne expérience avec cette société, nos produits finaux correspondent à nos attentes. De plus, il est possible de créer des produits en fonction de nos besoins, entreprise à l'écoute et réactive, je recommande !"
+        },
+        {
+          "name": "Elodie Loisel",
+          "quote": "Très bonne expérience, tout s'est très bien passé. Toute l'équipe est à l'écoute et le travail sur nos PLV est mangifique ! Merci pour votre beau travail !"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Borne de jeu",
+      "items": [
+        {
+          "question": "Peut-on personnaliser la borne de jeu à l'image de notre marque ?",
+          "answer": "Oui. Nous imaginons un design de borne PLV à votre image et adaptons la technologie, le logiciel ou l'électronique à embarquer selon l'utilisation et le lieu d'installation. La borne renforce la visibilité de la marque grâce au logo, aux informations et aux visuels imprimés."
+        },
+        {
+          "question": "La borne de jeu permet-elle de collecter des données clients ?",
+          "answer": "Oui, si nécessaire. Nos solutions de borne de jeu sont entièrement personnalisables et permettent la collecte de datas, en complément de la création de trafic et de l'animation qu'elles génèrent en magasin."
+        },
+        {
+          "question": "Dans quels contextes installer une borne de jeu ?",
+          "answer": "La borne de jeu interactive et tactile s'utilise pour mettre en place des opérations attractives en point de vente, mais aussi pendant des salons, des expositions ou des réceptions. Elle est conçue pour faire vivre au grand public de véritables expériences de jeu là où elle est installée."
+        },
+        {
+          "question": "Comment se déroule un projet de borne de jeu avec Kontfeel ?",
+          "answer": "Notre bureau d'études et notre studio PAO conçoivent le dispositif selon votre objectif et le lieu d'installation, avec un interlocuteur unique dédié au projet. Un devis sur mesure est établi sous 24 à 48 h et la fabrication démarre après validation du BAT (bon à tirer)."
+        }
+      ]
+    }
+  ]
+}

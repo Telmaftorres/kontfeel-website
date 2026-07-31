@@ -1,0 +1,261 @@
+{
+  "seoTitle": "Balisage rayon magasin : habillage TG, fronton ILV, joue linéaire | KONTFEEL",
+  "seoDescription": "Balisage rayon en magasin : habillage tête de gondole, fronton ILV, joue de linéaire, cross merchandising. Solutions PLV pour structurer et signaler vos rayons.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Balisage rayon",
+      "subheading": "Signaler une zone, identifier une marque, structurer un linéaire. Quatre familles de supports pour baliser le parcours du client dès qu'il entre dans le rayon — de la tête de gondole spectaculaire au rappel de marque discret sur l'étagère.",
+      "image": "/assets/produits/Habillage-TG-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Habillage tête de gondole en magasin",
+      "gallery": [
+        "/assets/produits/Habillage-TG-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Fronton présentoir carton pharmacie.jpg",
+        "/assets/produits/joue-de-lineaire-pvc-en-magasin.jpg",
+        "/assets/produits/PLV-cross-Merchandising.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Visibilité en rayon",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 familles de balisage rayon",
+      "subtitle": "Choisissez selon l'emplacement à signaler et la durée de présence souhaitée.",
+      "products": [
+        {
+          "title": "Habillage tête de gondole",
+          "image": "/assets/produits/Habillage-TG-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Habillage tête de gondole",
+          "tag": "Prise de TG complète",
+          "description": "Le kit complet pour transformer une tête de gondole en îlot de marque : joues latérales, fronton, façade. Impact maximal pour les opérations de lancement ou de marque.",
+          "href": "/mobilier-commercial/habillage-TG",
+          "specs": [
+            {
+              "text": "Joues + fronton + façade"
+            },
+            {
+              "text": "Carton ou PVC renforcé"
+            },
+            {
+              "text": "Impact maximal"
+            },
+            {
+              "text": "Opérations marque"
+            }
+          ]
+        },
+        {
+          "title": "Fronton et ILV",
+          "image": "/assets/produits/Fronton présentoir carton pharmacie.jpg",
+          "imageAlt": "Fronton et ILV au-dessus du rayon",
+          "tag": "Signalisation haute",
+          "description": "Le panneau d'information en hauteur — au-dessus du rayon, en bordure haute. Signale la marque, l'univers ou le nom du rayon. Visible depuis le bout de l'allée.",
+          "href": "/signaletique-et-lineaire/fronton-et-ilv",
+          "specs": [
+            {
+              "text": "Format horizontal haut"
+            },
+            {
+              "text": "PVC ou carton"
+            },
+            {
+              "text": "Visibilité longue distance"
+            },
+            {
+              "text": "Identité de marque"
+            }
+          ]
+        },
+        {
+          "title": "Joue de linéaire et descente",
+          "image": "/assets/produits/joue-de-lineaire-pvc-en-magasin.jpg",
+          "imageAlt": "Joue de linéaire en PVC",
+          "tag": "Marquage de zone",
+          "description": "Le marquage vertical sur les côtés du rayon ou en descente d'allée. Délimite le territoire d'une marque ou d'un univers produit sans gêner la prise en main.",
+          "href": "/signaletique-et-lineaire/joue-de-lineaire-et-descente",
+          "specs": [
+            {
+              "text": "Vertical, côté du rayon"
+            },
+            {
+              "text": "PVC ou carton"
+            },
+            {
+              "text": "Renforce identité marque"
+            },
+            {
+              "text": "Plusieurs formats"
+            }
+          ]
+        },
+        {
+          "title": "Cross merchandising",
+          "image": "/assets/produits/PLV-cross-Merchandising.jpg",
+          "imageAlt": "PLV cross merchandising en magasin",
+          "tag": "Vente croisée",
+          "description": "Sortir un produit de son rayon pour le proposer ailleurs (à côté d'un complémentaire). Broche, cravate, présentoir attaché — déclenche l'achat d'opportunité.",
+          "href": "/mobilier-commercial/cross-merchandising",
+          "specs": [
+            {
+              "text": "Broche ou présentoir clipsé"
+            },
+            {
+              "text": "Hors rayon habituel"
+            },
+            {
+              "text": "Vente croisée"
+            },
+            {
+              "text": "Plusieurs formats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À quel endroit du rayon voulez-vous être vu ?",
+      "content": "<p>Le <strong>balisage rayon</strong> regroupe les supports qui <strong>marquent un territoire visuel</strong> en magasin — par opposition à la signalétique promo qui change tous les 15 jours, ou aux supports imprimés distribués au client.</p><p>Quatre intentions, quatre familles :</p><ul><li><strong>Vous voulez « prendre » une tête de gondole en entier</strong> et la transformer en mini-stand de votre marque ? → un <strong>habillage TG</strong> qui couvre joues, fronton et façade.</li><li><strong>Vous voulez signaler le rayon</strong> — son nom, son univers, votre logo en hauteur ? → un <strong>fronton et ILV</strong> au-dessus du rayon ou en bordure haute.</li><li><strong>Vous voulez baliser les côtés d'un rayon</strong> ou marquer une descente d'allée ? → une <strong>joue de linéaire</strong> ou <strong>descente</strong> verticale, en PVC ou carton.</li><li><strong>Vous voulez sortir un produit de son rayon habituel</strong> pour le proposer à côté d'un produit complémentaire (vente croisée) ? → une PLV de <strong>cross merchandising</strong> — broche, cravate ou présentoir attaché à un autre rayon.</li></ul><p>Tous ces supports sont conçus pour <strong>tenir dans le temps</strong> (PVC ou carton renforcé) — ils ne sont pas faits pour une promo éclair (regardez plutôt la section promotion & organisation pour ça).</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel support pour quel objectif ?",
+      "subtitle": "Croisez votre intention avec le support adapté.",
+      "columns": [
+        {
+          "label": "Habillage TG"
+        },
+        {
+          "label": "Fronton ILV"
+        },
+        {
+          "label": "Joue linéaire"
+        },
+        {
+          "label": "Cross merch"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Visibilité longue distance",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Couvre toute la TG",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Identité de marque durable",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Déclenche vente croisée",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Coût installation",
+          "cells": [
+            {
+              "value": "Élevé"
+            },
+            {
+              "value": "Moyen"
+            },
+            {
+              "value": "Faible"
+            },
+            {
+              "value": "Faible"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un rayon à structurer ?",
+      "body": "Plan de magasin en main, décrivez-nous ce que vous voulez signaler — on cale le bon support et le bon format au bon endroit.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

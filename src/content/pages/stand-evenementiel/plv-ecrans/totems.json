@@ -1,0 +1,36 @@
+{
+  "seoTitle": "Totem écran digital — Affichage dynamique permanent | KONTFEEL",
+  "seoDescription": "Totem digital avec écran 32 à 55 pouces intégré pour accueil, showroom, magasin permanent. Habillage personnalisé partie haute et basse, lecture USB ou WiFi, fabrication française.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totem écran",
+      "subheading": "Le totem digital fixe qui équipe durablement votre point de vente",
+      "intro": "Structure colonne rigide de **1,80 à 2,20 m** intégrant un **écran 32 à 55 pouces**, avec habillage personnalisé en partie haute (votre logo) et basse (slogan ou produits). Pensé pour un accueil d'entreprise, un showroom, un hall de salon récurrent ou une grande surface. Alimentation secteur, contenu géré simplement.",
+      "image": "/assets/produits/Totem-Ecran-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Totem écran digital permanent avec habillage personnalisé",
+      "badges": [
+        { "text": "Écran 32 à 55\"", "green": false },
+        { "text": "Hauteur 1,80 à 2,20 m", "green": false },
+        { "text": "Branchement secteur", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Totem écran : l'affichage dynamique en mobilier permanent",
+      "content": "<p>Le <strong>totem écran</strong> est la version permanente et grand format de la PLV digitale : structure rigide en colonne, écran 32 à 55 pouces visible à hauteur des yeux, habillage personnalisé qui transforme la borne en mobilier de marque. Une fois installé, il devient un point fixe d'animation du lieu — accueil, hall, allée, vitrine.</p><p>Quatre situations où c'est le bon investissement :</p><ul><li><strong>Accueil d'entreprise ou hall corporate</strong> — diffusion d'actualités internes, valorisation des projets en cours, recrutement.</li><li><strong>Showroom permanent</strong> (automobile, immobilier, design) — démos vidéo produit, visite virtuelle, témoignages clients en boucle.</li><li><strong>Magasin grande surface ou centre commercial</strong> — affichage promotions hebdomadaires sans réimprimer, mise à jour à distance via WiFi.</li><li><strong>Lieu événementiel récurrent</strong> (salle de conférence, centre de congrès) — signalétique d'événement personnalisable selon l'occupant du jour.</li></ul><p>Format portrait (le plus courant) ou paysage. Écran professionnel garantie 3 ans, durée de fonctionnement 16/24h. Lecture autonome USB (mise à jour manuelle) ou intégration WiFi avec CMS web (mise à jour à distance depuis votre bureau). Habillage haut/bas en impression UV directe sur le mobilier, déclinable à chaque opération.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de totem écran ? Parlons-en.",
+      "body": "Conception, fabrication, intégration écran et habillage. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

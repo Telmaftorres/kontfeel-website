@@ -1,0 +1,224 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BlogCategoryNav from './BlogCategoryNav.astro';
+import BlockRenderer from './blocks/BlockRenderer.astro';
+import JsonLd from './JsonLd.astro';
+import { collectionSchema } from '../lib/seo';
+import blogCategories from '../data/blog-categories.json';
+
+interface Props {
+  /** Slug de la catégorie (doit exister dans blog-categories.json). */
+  slug: string;
+}
+const { slug } = Astro.props;
+
+const cat = blogCategories.find(c => c.slug === slug);
+if (!cat) {
+  throw new Error(`BlogCategory : catégorie inconnue "${slug}" (absente de blog-categories.json)`);
+}
+
+const matching = await getCollection('posts', p => !!p.data.date && p.data.category === slug);
+const posts = matching.sort((a, b) =>
+  new Date(b.data.date!).getTime() - new Date(a.data.date!).getTime()
+);
+
+const schema = collectionSchema(Astro.site, {
+  name: cat.label,
+  url: `/blog-plv/${slug}`,
+  description: cat.description,
+  crumbs: [
+    { name: 'Accueil', item: '/' },
+    { name: 'Actualités PLV', item: '/blog-plv' },
+    { name: cat.label, item: `/blog-plv/${slug}` },
+  ],
+});
+---
+
+<BaseLayout
+  title={`${cat.label} — Actualités PLV | KONTFEEL`}
+  description={cat.description}
+>
+  <JsonLd schema={schema} />
+  <section class="blog-list">
+    <div class="blog-container">
+
+      <nav class="cat-breadcrumb" aria-label="Fil d'ariane">
+        <a href="/">Accueil</a>
+        <span>›</span>
+        <a href="/blog-plv">Actualités PLV</a>
+        <span>›</span>
+        <span>{cat.label}</span>
+      </nav>
+
+      <header class="blog-header">
+        <h1 class="blog-title">{cat.label}</h1>
+        {cat.intro && <p class="blog-intro">{cat.intro}</p>}
+      </header>
+
+      <BlogCategoryNav activeSlug={slug} />
+
+      {posts.length === 0 ? (
+        <p class="blog-empty">Articles à venir dans cette catégorie.</p>
+      ) : (
+        <ul class="blog-grid">
+          {posts.map(post => {
+            const date = new Date(post.data.date!).toLocaleDateString('fr-FR', {
+              year: 'numeric', month: 'long', day: 'numeric'
+            });
+            return (
+              <li class="blog-card">
+                {post.data.image && (
+                  <a href={`/blog-plv/${post.id}`}>
+                    <img
+                      src={post.data.image}
+                      alt={post.data.imageAlt ?? post.data.title}
+                      class="blog-card-img"
+                      loading="lazy"
+                    />
+                  </a>
+                )}
+                <div class="blog-card-body">
+                  <div class="blog-card-tags">
+                    <span class="blog-card-tag">{cat.label}</span>
+                  </div>
+                  <h2 class="blog-card-title">
+                    <a href={`/blog-plv/${post.id}`}>{post.data.title}</a>
+                  </h2>
+                  {post.data.description && (
+                    <p class="blog-card-desc">{post.data.description}</p>
+                  )}
+                  <div class="blog-card-meta">
+                    <time datetime={post.data.date}>{date}</time>
+                    <span>·</span>
+                    <span>{post.data.author}</span>
+                  </div>
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+
+      {Array.isArray(cat.extraBlocks) && cat.extraBlocks.length > 0 && (
+        <div class="blog-cat-extra">
+          <BlockRenderer blocks={cat.extraBlocks} />
+        </div>
+      )}
+
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .blog-list {
+    padding: 64px 0 96px;
+  }
+  .blog-container {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .cat-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+  }
+  .cat-breadcrumb a {
+    color: var(--text-muted);
+    text-decoration: none;
+  }
+  .cat-breadcrumb a:hover { color: var(--rose); }
+
+  .blog-header {
+    margin-bottom: 40px;
+  }
+  .blog-title {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+  }
+  .blog-intro {
+    font-size: 17px;
+    color: var(--gray-600);
+    line-height: 1.6;
+    max-width: 760px;
+  }
+  .blog-empty {
+    color: var(--text-muted);
+    font-size: 16px;
+    padding: 24px 0 48px;
+  }
+
+  .blog-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 32px;
+  }
+  .blog-card {
+    background: white;
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  .blog-card:hover { box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+  .blog-card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+  }
+  .blog-card-body {
+    padding: 20px 24px 24px;
+  }
+  .blog-card-tags {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  .blog-card-tag {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--rose-darker);
+    background: var(--rose-light);
+    padding: 3px 8px;
+    border-radius: 99px;
+  }
+  .blog-card-title {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 10px;
+  }
+  .blog-card-title a {
+    color: var(--dark);
+    text-decoration: none;
+  }
+  .blog-card-title a:hover { color: var(--rose); }
+  .blog-card-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--gray-600);
+    margin-bottom: 16px;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .blog-card-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+</style>

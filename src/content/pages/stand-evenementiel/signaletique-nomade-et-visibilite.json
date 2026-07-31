@@ -1,0 +1,198 @@
+{
+  "seoTitle": "Signalétique nomade et visibilité — Roll-up, drapeau, bâche, parasol | KONTFEEL",
+  "seoDescription": "Signalez votre présence en événement : roll-up, kakémono, X-banner, drapeau, oriflamme, beach flag, bâche, parasol, nappe. Tous transportables et imprimés sur mesure.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Signalétique nomade et visibilité",
+      "subheading": "Se faire repérer dans la foule d'un salon ou d'un événement",
+      "intro": "Tous ces supports **voyagent avec vous** pour signaler votre présence là où vous exposez. Six familles pour marquer votre marque à hauteur d'œil, en aérien, à l'extérieur ou sur table. De quoi rester visible quel que soit l'angle et la distance.",
+      "image": "/assets/produits/Kakemono-Pied-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Kakémono sur pied pour salon professionnel",
+      "gallery": [
+        "/assets/produits/Kakemono-Pied-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Drapeau-Kontfeel-1170x780px_1.jpg",
+        "/assets/produits/bache-publicitaire.jpg",
+        "/assets/produits/Nappe-publicitaire-1170x780-Kontfeel-1_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Transportable",
+          "green": false
+        },
+        {
+          "text": "Pose < 5 min",
+          "green": false
+        },
+        {
+          "text": "Visuel imprimé HD",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 6 familles de signalétique nomade",
+      "subtitle": "À combiner pour multiplier les angles de vue — vertical, aérien, extérieur, table.",
+      "products": [
+        {
+          "title": "Roll-up et kakémono",
+          "image": "/assets/produits/Kakemono-Pied-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Roll-up et kakémono sur pied",
+          "tag": "Hauteur d'œil",
+          "description": "L'incontournable du salon : roll-up enroulable ou kakémono à pied. 85×200 cm standard, montage 30 secondes, transport en housse rigide.",
+          "href": "/stand-expo/roll-up",
+          "specs": [
+            {
+              "text": "Format 85×200 cm"
+            },
+            {
+              "text": "Enroulable ou à pied"
+            },
+            {
+              "text": "Housse de transport"
+            },
+            {
+              "text": "Montage 30 s"
+            }
+          ]
+        },
+        {
+          "title": "Poster suspendu et X-banner",
+          "image": "/assets/produits/x-banner-200-x-80-cm.jpg",
+          "imageAlt": "X-banner et poster suspendu",
+          "tag": "Aérien / haut",
+          "description": "Vu depuis l'allée par-dessus la foule. X-banner sur structure légère, poster suspendu en bâche événementielle, accroche en hauteur.",
+          "href": "/stand-evenementiel/posters-suspendus-et-x-banners",
+          "specs": [
+            {
+              "text": "X-banner ou poster"
+            },
+            {
+              "text": "Format 200×80 ou XXL"
+            },
+            {
+              "text": "Visible de loin"
+            },
+            {
+              "text": "Bâche événementielle"
+            }
+          ]
+        },
+        {
+          "title": "Drapeau, oriflamme et beach flag",
+          "image": "/assets/produits/Drapeau-Kontfeel-1170x780px_1.jpg",
+          "imageAlt": "Drapeau publicitaire extérieur",
+          "tag": "Extérieur, en hauteur",
+          "description": "3 à 5 m de hauteur sur mât ou socle lesté. Pour parking, entrée de salon, abords événementiels. Forme classique, en goutte ou en aile.",
+          "href": "/stand-expo/drapeau",
+          "specs": [
+            {
+              "text": "3 à 5 m de haut"
+            },
+            {
+              "text": "Drapeau / oriflamme / beach flag"
+            },
+            {
+              "text": "Socle lesté ou piquet"
+            },
+            {
+              "text": "Tissu polyester"
+            }
+          ]
+        },
+        {
+          "title": "Bâche sur mesure et banderoles",
+          "image": "/assets/produits/bache-publicitaire.jpg",
+          "imageAlt": "Bâche publicitaire grand format",
+          "tag": "Mur grand format",
+          "description": "Bâche PVC grand format pour mur, façade, palissade ou ligne d'arrivée. Impression quadri pleine, œillets sertis pour fixation.",
+          "href": "/stand-evenementiel/bache-sur-mesure-et-banderoles",
+          "specs": [
+            {
+              "text": "PVC grand format"
+            },
+            {
+              "text": "Œillets sertis"
+            },
+            {
+              "text": "Toutes dimensions"
+            },
+            {
+              "text": "Impression quadri"
+            }
+          ]
+        },
+        {
+          "title": "Parasol publicitaire",
+          "image": "/assets/produits/Fabricant-de-parasol-publicitaire-rond-diametre-200-cm.png",
+          "imageAlt": "Parasol publicitaire imprimé",
+          "tag": "Couverture extérieur",
+          "description": "Parasol pliable rond 200 cm, imprimé sur quartiers. Pour terrasse, animation extérieure, point de rendez-vous d'événement.",
+          "href": "/impression/parasol-publicitaire",
+          "specs": [
+            {
+              "text": "Rond Ø 200 cm"
+            },
+            {
+              "text": "Pliable, transportable"
+            },
+            {
+              "text": "Impression sur quartiers"
+            },
+            {
+              "text": "Pied lesté en option"
+            }
+          ]
+        },
+        {
+          "title": "Nappe personnalisée",
+          "image": "/assets/produits/Nappe-publicitaire-1170x780-Kontfeel-1_1.jpg",
+          "imageAlt": "Nappe personnalisée pour stand",
+          "tag": "Sur la table",
+          "description": "Nappe imprimée pour table d'accueil, dégustation, démonstration produit. Tissu polyester ou intissé, ajustée au gabarit standard de table.",
+          "href": "/impression/nappe-personnalisee",
+          "specs": [
+            {
+              "text": "Tissu polyester"
+            },
+            {
+              "text": "Format table standard"
+            },
+            {
+              "text": "Impression sublimation"
+            },
+            {
+              "text": "Lavable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Comment se faire repérer dans la foule ?",
+      "content": "<p>Sur un salon, un festival, un événement public, votre visibilité dépend de <strong>combien d'angles de vue</strong> vous occupez. Un seul kakémono à l'entrée du stand ne suffit pas — il faut <strong>multiplier les points d'accroche</strong> à différentes hauteurs et distances.</p><p>Six zones de visibilité à équiper :</p><ul><li><strong>Hauteur d'œil, vertical, sur pied</strong> (1,8 à 2 m) → <strong>roll-up</strong> ou <strong>kakémono à pied</strong>. Le réflexe pour signaler un stand depuis l'allée.</li><li><strong>En l'air, suspendu</strong> ou structure haute (2,5 m+) → <strong>poster suspendu</strong> ou <strong>X-banner</strong>. Vu de loin, par-dessus la foule.</li><li><strong>À l'extérieur, mât ou potence</strong> (3 à 5 m) → <strong>drapeau, oriflamme, beach flag</strong>. Pour parking, abords, entrée.</li><li><strong>Surface murale grand format</strong> (mur, façade, palissade) → <strong>bâche sur mesure</strong> ou <strong>banderole</strong>.</li><li><strong>Couverture extérieure / terrasse</strong> → <strong>parasol publicitaire</strong> imprimé. Visible en hauteur, fonctionnel à la fois.</li><li><strong>Sur la table d'accueil ou de dégustation</strong> → <strong>nappe personnalisée</strong>. Détail qui rend tout le stand cohérent.</li></ul><p>Tous ces supports ont une chose en commun : ils <strong>se transportent</strong> dans une housse ou un tube. Vous montez votre stand en moins d'une heure et vous repartez le soir avec.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un événement à équiper en signalétique ?",
+      "body": "Décrivez-nous le contexte (salon intérieur, festival, animation extérieure) et la zone à couvrir — on cale les supports les plus pertinents pour multiplier vos angles de vue.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

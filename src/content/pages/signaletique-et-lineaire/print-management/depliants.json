@@ -1,0 +1,248 @@
+{
+  "seoTitle": "Dépliants publicitaires sur mesure — impression et façonnage | KONTFEEL",
+  "seoDescription": "Dépliants sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Dépliants",
+      "subheading": "L'imprimé compact qui détaille votre offre et se glisse partout",
+      "intro": "Le dépliant détaille un **produit, un service ou un événement** dans un format compact et facile à distribuer. Il accompagne vos campagnes en magasin comme sur vos salons et s'intègre naturellement à un présentoir ou une PLV de comptoir pour rester à portée de main. Selon le volume d'information à transmettre, chaque pliage trouve son format.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/depliant-3-volets-plv-salon.jpg",
+      "imageAlt": "Dépliant publicitaire 3 volets imprimé pour la PLV et la signalétique en magasin - Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Dépliants",
+      "products": [
+        {
+          "title": "Flyer 4 pages",
+          "image": "/assets/produits/flyer-4-page.jpg",
+          "imageAlt": "Flyer 4 pages",
+          "description": "Découvrez le flyer de 4 pages, un outil de communication polyvalent et efficace pour présenter vos produits, services ou événements. Compact et facile à distribuer, il attire rapidement l'attention de vos clients.",
+          "href": "/impression/flyer-4-pages"
+        },
+        {
+          "title": "Flyer promotionnel A5",
+          "image": "/assets/produits/Flyers%20promo%20A5.jpg",
+          "imageAlt": "Flyer promotionnel A5",
+          "description": "Confiez nous l'impression de votre flyer promotionnel A5 pour l'intégrer à votre présentoir ou PLV. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/flyer-promotionnel-a5"
+        },
+        {
+          "title": "Dépliant 3 volets",
+          "image": "/assets/produits/depliant-3-volets-plv-salon.jpg",
+          "imageAlt": "Dépliant 3 volets",
+          "description": "Kontfeel propose des conceptions de PLV sur mesure et personnalisées, y compris des dépliants 3 volets. Contactez-nous aujourd'hui !",
+          "href": "/impression/depliant-3-volets"
+        },
+        {
+          "title": "Dépliant 4 pages",
+          "image": "/assets/produits/D%C3%A9pliant%204%20pages%20pour%20plv%20de%20comptoir.jpg",
+          "imageAlt": "Dépliant 4 pages",
+          "description": "Dépliant 4 pages au format A5 sur papier couche satiné, personnalisé et de qualité. Découvrez Kontfeel pour mettre vos produits en avant!",
+          "href": "/impression/depliant-4-pages"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>Les dépliants regroupent les <strong>imprimés publicitaires</strong> destinés à présenter en détail un produit, un service ou un événement. Compacts et faciles à distribuer, ils accompagnent vos campagnes en magasin comme sur vos salons, et s'intègrent naturellement à un présentoir ou à une PLV de comptoir pour rester à portée de main de vos clients.</p><p>Selon le volume d'information à transmettre, chaque format trouve son usage : un imprimé synthétique pour une offre du moment, un dépliant plié pour une lecture plus ordonnée et progressive. Tous sont personnalisables à votre image et imprimés sur papier couché satiné, avec une finition mate ou satinée.</p><ul><li><strong>Flyer 4 pages</strong> : format carré compact, papier couché satiné certifié PEFC, impression quadri recto/verso et pelliculage mat.</li><li><strong>Flyer promotionnel A5</strong> : papier couché 170 g, impression recto/verso et pli simple, adapté aux offres spéciales et aux QR codes.</li><li><strong>Dépliant 3 volets</strong> : six pages à deux plis roulés sur papier couché satiné 170 g/m², pour une documentation détaillée et structurée.</li><li><strong>Dépliant 4 pages</strong> : format A5 à pli central sur papier couché satiné, pour un message clair dès le premier coup d'œil.</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparatif des formats de dépliants",
+      "subtitle": "Repères pour choisir le format adapté à votre volume d'information et à votre diffusion.",
+      "columns": [
+        {
+          "label": "Flyer 4 pages"
+        },
+        {
+          "label": "Flyer promotionnel A5"
+        },
+        {
+          "label": "Dépliant 3 volets"
+        },
+        {
+          "label": "Dépliant 4 pages"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Format carré compact"
+            },
+            {
+              "value": "A5"
+            },
+            {
+              "value": "Six pages à deux plis roulés"
+            },
+            {
+              "value": "A5 à pli central"
+            }
+          ]
+        },
+        {
+          "criterion": "Papier",
+          "cells": [
+            {
+              "value": "Couché satiné certifié PEFC"
+            },
+            {
+              "value": "Couché 170 g"
+            },
+            {
+              "value": "Couché satiné 170 g/m²"
+            },
+            {
+              "value": "Couché satiné"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri recto/verso"
+            },
+            {
+              "value": "Recto/verso"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Pliage",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Pli simple"
+            },
+            {
+              "value": "Deux plis roulés"
+            },
+            {
+              "value": "Pli central"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Pelliculage mat"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Mate ou satinée"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage privilégié",
+          "cells": [
+            {
+              "value": "Offre du moment, message synthétique"
+            },
+            {
+              "value": "Offres spéciales et QR codes"
+            },
+            {
+              "value": "Documentation détaillée et structurée"
+            },
+            {
+              "value": "Message clair dès le premier coup d'œil"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Dépliants",
+      "items": [
+        {
+          "question": "Quel format de dépliant choisir ?",
+          "answer": "Le choix dépend du volume d'information à transmettre. Pour une offre du moment ou un message synthétique, un imprimé compact comme le flyer 4 pages ou le flyer promotionnel A5 suffit. Pour une documentation plus complète, un dépliant plié — 3 volets (six pages, deux plis roulés) ou 4 pages à pli central — permet une lecture plus ordonnée et progressive."
+        },
+        {
+          "question": "Les dépliants sont-ils personnalisables ?",
+          "answer": "Oui. Tous nos dépliants sont personnalisables à votre image et imprimés sur papier couché satiné, avec une finition mate ou satinée. L'impression se fait en haute définition, et le flyer promotionnel A5 peut par exemple intégrer un QR code pour relier votre support imprimé à vos contenus en ligne."
+        },
+        {
+          "question": "Vos dépliants s'intègrent-ils à d'autres supports en magasin ?",
+          "answer": "Oui. Compacts et faciles à distribuer, les dépliants accompagnent vos campagnes en magasin comme sur vos salons. Ils s'intègrent naturellement à un présentoir ou à une PLV de comptoir pour rester à portée de main de vos clients."
+        },
+        {
+          "question": "Vos impressions sont-elles éco-responsables ?",
+          "answer": "Kontfeel privilégie une fabrication maîtrisée : impression à l'encre végétale dans un atelier certifié Imprim'Vert, papiers issus de forêts gérées durablement (certifications PEFC et FSC). Le flyer 4 pages est par exemple imprimé sur papier couché satiné certifié PEFC."
+        },
+        {
+          "question": "Comment obtenir un devis pour vos dépliants ?",
+          "answer": "Vous pouvez demander un devis sur mesure, établi sous 24 à 48 h. Un interlocuteur unique suit votre projet, du design à la PAO jusqu'à la validation du bon à tirer (BAT) avant lancement de l'impression."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet dépliants ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "seoTitle": "PLV Beauté, Cosmétique & Luxe — Présentoirs et packaging premium | KONTFEEL",
+  "seoDescription": "PLV haut de gamme pour cosmétique, parfumerie et joaillerie. Finitions luxe (dorure, vernis sélectif, gaufrage), calage sur mesure, codes premium. Fabrication française.",
+  "siloSlug": "solutions-metiers",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Beauté, Cosmétique & Luxe",
+      "subheading": "Le premium qui respecte les codes de la beauté et du luxe",
+      "intro": "Présentoirs comptoir, vitrines, coffrets et packagings premium pour la **cosmétique, la parfumerie, la joaillerie** et les maisons de luxe. Finitions soignées (dorure à chaud, vernis sélectif, gaufrage) et **calage flacon précis**, dans le strict respect des codes haut de gamme. Chaque support met votre produit en scène comme un objet de désir.",
+      "image": "/assets/produits/Presentoir-Cosmetique-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Présentoir cosmétique premium pour produits de beauté",
+      "badges": [
+        {
+          "text": "Finitions luxe",
+          "green": false
+        },
+        {
+          "text": "Calage sur mesure",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#comptoir",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "comptoir",
+      "nav_label": "Comptoir cosmétique",
+      "heading": "Comptoir parfumerie et corner cosmétique",
+      "subtitle": "Au comptoir parfumerie ou en corner cosmétique grand magasin, la PLV doit permettre l'essai produit, organiser les références au cordeau et soutenir le rituel du conseil beauté. Calage flacon précis, hauteur étudiée pour le testeur, finitions à la hauteur de la marque.",
+      "products": [
+        {
+          "title": "Présentoir cosmétique",
+          "image": "/assets/produits/Presentoir-Cosmetique-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir cosmétique premium carton",
+          "tag": "Best-seller",
+          "description": "PLV comptoir signature pour la mise en avant d'une gamme cosmétique en parfumerie, grand magasin ou corner — codes premium, finitions soignées, lecture immédiate du produit hero.",
+          "href": "/display-plv/presentoir-cosmetique",
+          "specs": [
+            {
+              "text": "Finitions premium"
+            },
+            {
+              "text": "Multi-références"
+            }
+          ]
+        },
+        {
+          "title": "PLV cosmétique avec empreintes",
+          "image": "/assets/produits/presentoir-cosmetique-carton%20avec%20empreinte%20sp%C3%A9cifique.jpg",
+          "imageAlt": "Présentoir cosmétique carton avec empreintes calage flacon",
+          "tag": "Calage flacon",
+          "description": "Présentoir à empreintes découpées sur mesure pour caler chaque flacon au millimètre — indispensable pour un lancement parfumerie ou un soin premium présenté à l'unité.",
+          "href": "/display-plv/presentoir-cosmetique-avec-empreintes",
+          "specs": [
+            {
+              "text": "Empreintes sur mesure"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir testeur en carton",
+          "image": "/assets/produits/presentoir-testeur-en-carton-produits-cosmetiques.jpg",
+          "imageAlt": "Présentoir testeur carton pour produits cosmétiques",
+          "tag": "Essai produit",
+          "description": "Présentoir testeur dédié à l'essai en magasin — pivot du parcours beauté en parfumerie. Différencie clairement le testeur du produit de vente, encourage l'expérimentation cliente.",
+          "href": "/display-plv/presentoir-testeur-en-carton"
+        },
+        {
+          "title": "Présentoir escalier beauté",
+          "image": "/assets/produits/plv-escalier-cosmetique-personnalise.jpg",
+          "imageAlt": "Présentoir escalier cosmétique personnalisé",
+          "description": "Présentoir escalier dédié beauté — graduation des niveaux pour la lisibilité d'une gamme multi-références ou multi-formats (mini, format vente, coffret).",
+          "href": "/display-plv/presentoir-escalier-beaute"
+        },
+        {
+          "title": "PLV comptoir à étages",
+          "image": "/assets/produits/PLV%20comptoir%20a%20%C3%A9tages.jpg",
+          "imageAlt": "PLV comptoir cosmétique avec étages",
+          "description": "PLV multi-étages pour comptoir — densifie l'offre cosmétique sur une empreinte au sol réduite, idéale pour les corners aux mètres carrés comptés.",
+          "href": "/display-plv/plv-comptoir-avec-etages"
+        },
+        {
+          "title": "Présentoir maquillage",
+          "image": "/assets/produits/presentoir-maquillage-et-cosmetique.jpg",
+          "imageAlt": "Présentoir maquillage et cosmétique permanent",
+          "tag": "Permanent",
+          "description": "Mobilier permanent pour gamme maquillage et cosmétique en boutique — ancrage marque sur la durée, finitions et matériaux qualitatifs, intégration corner sur mesure.",
+          "href": "/mobilier-commercial/presentoir-maquillage",
+          "specs": [
+            {
+              "text": "Mobilier durable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "vitrine",
+      "nav_label": "Vitrine boutique",
+      "heading": "Vitrine boutique et corner luxe",
+      "subtitle": "La vitrine est le premier rendez-vous du public avec la marque — théâtralisation saisonnière (Noël, fête des mères, collection capsule), décor de fond pour les corners joaillerie et parfumerie, podium vitrine pour mettre en scène la pièce hero. Tout est dans le détail : finition, lumière, mise à distance.",
+      "products": [
+        {
+          "title": "Kit PLV vitrine",
+          "image": "/assets/produits/Kit%20PLV%20vitrine%20sur%20mesure.jpg",
+          "imageAlt": "Kit PLV vitrine sur mesure pour boutique",
+          "tag": "Décor saisonnier",
+          "description": "Kit complet vitrine sur mesure pour théâtraliser une campagne saisonnière — décor d'ambiance, podium, panneaux et accessoires assortis livrés à plat, montage rapide en boutique.",
+          "href": "/mobilier-commercial/kit-plv-vitrine",
+          "specs": [
+            {
+              "text": "Tout-en-un"
+            },
+            {
+              "text": "Montage rapide"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir fond de vitrine",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20fond%20de%20vitrine%20de%20bijouterie.jpg",
+          "imageAlt": "Présentoir fond de vitrine de bijouterie",
+          "tag": "Joaillerie",
+          "description": "Décor de fond de vitrine — particulièrement adapté à la joaillerie et à la parfumerie, où la pièce doit être isolée sur un fond neutre travaillé pour capter le regard.",
+          "href": "/mobilier-commercial/presentoir-fond-de-vitrine"
+        },
+        {
+          "title": "Présentoir vitrine",
+          "image": "/assets/produits/presentoir-env-vitrine-pour-cosmetique.jpg",
+          "imageAlt": "Présentoir vitrine pour cosmétique",
+          "description": "Présentoir d'ambiance pour vitrine cosmétique — module sur mesure adapté aux dimensions et à la profondeur de chaque vitrine boutique.",
+          "href": "/mobilier-commercial/presentoir-vitrine"
+        },
+        {
+          "title": "Podium vitrine carton",
+          "image": "/assets/produits/kit-vitrine-podium-carton.jpg",
+          "imageAlt": "Podium vitrine carton pour boutique",
+          "description": "Podium carton dédié vitrine — mise en scène théâtralisée d'un flacon hero ou d'un coffret édition limitée, niveaux graduables pour composer une scénographie.",
+          "href": "/plv/podium-vitrine-carton"
+        },
+        {
+          "title": "Silhouette carton de vitrine",
+          "image": "/assets/produits/silhouette-de-vitrine-en-carton.jpg",
+          "imageAlt": "Silhouette carton de vitrine personnalisée",
+          "description": "Silhouette découpée en carton pour vitrine — décor à formes libres pour relayer une campagne d'image, un visuel égérie ou un univers saisonnier.",
+          "href": "/plv/silhouette-carton-de-vitrine"
+        },
+        {
+          "title": "Vitrophanie personnalisée",
+          "image": "/assets/produits/vitrophanie-personnalisee-magasin.jpg",
+          "imageAlt": "Vitrophanie personnalisée magasin pour vitrine",
+          "description": "Sticker vitrine repositionnable — habillage de vitre pour campagne courte, opération éphémère, identification corner ou pop-up store éphémère.",
+          "href": "/impression/vitrophanie-personnalisee"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "sol",
+      "nav_label": "Sol & podium",
+      "heading": "Podium et sol haut de gamme",
+      "subtitle": "En grand magasin ou en pop-up retail, le présentoir de sol cosmétique fait office de tête de gondole haut de gamme — multi-références, finitions soignées, mise en lumière possible. Le podium isole la pièce hero pour en faire un événement.",
+      "products": [
+        {
+          "title": "Podium cosmétique",
+          "image": "/assets/produits/plv-podium-cosmetique.jpg",
+          "imageAlt": "Podium cosmétique PLV carton",
+          "tag": "Produit hero",
+          "description": "Podium cosmétique pour mise en scène d'un lancement — isolement du produit star, hauteur graduable, codes minimalistes pour ne pas distraire l'œil du flacon.",
+          "href": "/mobilier-commercial/podium-cosmetique",
+          "specs": [
+            {
+              "text": "Mise en avant hero"
+            }
+          ]
+        },
+        {
+          "title": "Podium PLV en carton",
+          "image": "/assets/produits/Podium%20PLV%20en%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Podium PLV en carton sur mesure pour cosmétique",
+          "description": "Podium carton sur mesure — solution agile pour une opération courte (4-12 semaines) : empreinte au sol calibrée, identité de marque sublimée, recyclable.",
+          "href": "/plv/podium-plv-en-carton"
+        },
+        {
+          "title": "Présentoir produits de beauté",
+          "image": "/assets/produits/presentoir-produits%20de%20beaute%20et%20coiffure.jpg",
+          "imageAlt": "Présentoir produits de beauté et coiffure",
+          "description": "Présentoir de sol polyvalent pour gamme beauté et coiffure — utile en GMS sélective, parfumerie de chaîne et concept-store, robuste sur la durée de campagne.",
+          "href": "/display-plv/presentoir-produits-de-beaute"
+        },
+        {
+          "title": "PLV cosmétique en carton",
+          "image": "/assets/produits/box-plv-cosmetique.jpg",
+          "imageAlt": "PLV cosmétique carton box display",
+          "description": "PLV cosmétique au format box display — solution clé en main pour une mise en avant rapide en parfumerie ou GMS, livrée prête à poser.",
+          "href": "/display-plv/plv-cosmetique-en-carton"
+        },
+        {
+          "title": "Présentoir cosmétique personnalisé",
+          "image": "/assets/produits/presentoir-cosmetique-personnalise.jpg",
+          "imageAlt": "Présentoir cosmétique entièrement personnalisé",
+          "description": "Présentoir entièrement personnalisé à l'identité de marque — forme, matière, finitions, calage produit — pour un lancement signature et une expérience boutique cohérente.",
+          "href": "/display-plv/presentoir-cosmetique-personnalise",
+          "specs": [
+            {
+              "text": "100 % sur mesure"
+            }
+          ]
+        },
+        {
+          "title": "Cadre lumineux personnalisé",
+          "image": "/assets/produits/cadre-lumineux-led-personnalise-.jpg",
+          "imageAlt": "Cadre lumineux LED personnalisé pour cosmétique luxe",
+          "tag": "Mise en lumière",
+          "description": "Cadre lumineux LED rétro-éclairé pour habiller un corner cosmétique premium ou une vitrine — message visuel impactant, éclairage du produit central.",
+          "href": "/plv-digitale/cadre-lumineux-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "gammes-beaute",
+      "nav_label": "Catégories beauté",
+      "heading": "Maquillage, soins, joaillerie : la PLV catégorielle",
+      "subtitle": "Chaque univers beauté a ses codes spécifiques. Le masque de beauté s'expose en linéaire à plat, la joaillerie demande un présentoir avec rigueur géométrique, le soin BIO joue la naturalité, le maquillage densifie les références. PLV calibrée par catégorie pour un merchandising cohérent.",
+      "products": [
+        {
+          "title": "Présentoir masque de beauté",
+          "image": "/assets/produits/presentoir-masque-de-beaute-en-lineaire.jpg",
+          "imageAlt": "Présentoir masque de beauté en linéaire",
+          "tag": "Masque",
+          "description": "Présentoir spécifique pour masques de beauté en linéaire — segmentation par formule (hydratant, purifiant, anti-âge), encourage la prise en main et la lecture des bénéfices.",
+          "href": "/display-plv/presentoir-masque-de-beaute"
+        },
+        {
+          "title": "Présentoir cosmétiques BIO",
+          "image": "/assets/produits/presentoir%20PLV%20cosmetique.jpg",
+          "imageAlt": "Présentoir cosmétiques BIO en carton",
+          "tag": "Naturalité",
+          "description": "Présentoir aux codes naturalité — kraft, ton neutre, sobriété graphique — pour les gammes cosmétique bio et clean beauty en magasin spécialisé ou parapharmacie.",
+          "href": "/display-plv/presentoir-produits-cosmetiques-bio",
+          "specs": [
+            {
+              "text": "Codes clean beauty"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir bijoux carton",
+          "image": "/assets/produits/presentoir%20bijoux%20personnalise.jpg",
+          "imageAlt": "Présentoir bijoux carton personnalisé",
+          "tag": "Joaillerie",
+          "description": "Présentoir bijoux sur mesure pour joaillerie de marque ou bijoux fantaisie premium — rigueur géométrique, calage des pièces, finitions discrètes mais qualitatives.",
+          "href": "/display-plv/presentoir-bijoux-carton"
+        },
+        {
+          "title": "PLV démonstration cosmétique",
+          "image": "/assets/produits/plv-de-demonstration-cosmetique.jpg",
+          "imageAlt": "PLV démonstration cosmétique en magasin",
+          "description": "PLV dédiée à la démonstration produit en magasin — animation par une vendeuse-conseil, mise en avant d'un rituel beauté ou d'un protocole soin.",
+          "href": "/plv/plv-demonstration-cosmetique"
+        },
+        {
+          "title": "Présentoir avec trous de calage",
+          "image": "/assets/produits/plv-carton-calage-produits.jpg",
+          "imageAlt": "Présentoir carton avec trous de calage flacons",
+          "description": "Présentoir à trous de calage — solution mécanique pour fixer flacons de parfum, tubes de soin ou contenants verre sur leur emplacement précis, sans déplacement client.",
+          "href": "/display-plv/presentoir-carton-avec-trous-de-calage"
+        },
+        {
+          "title": "Présentoir avec découpes produits",
+          "image": "/assets/produits/plv-carton-empreintes-produits.jpg",
+          "imageAlt": "Présentoir carton avec découpes produits",
+          "description": "Découpes produits intégrées pour révéler le flacon ou l'étui par fenêtre — effet vitrine intégrée, valorisation graphique de la silhouette du contenant.",
+          "href": "/display-plv/presentoir-carton-avec-decoupes-produits"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "coffrets",
+      "nav_label": "Coffrets & écrins",
+      "heading": "Coffrets cadeaux, écrins et édition limitée",
+      "subtitle": "Les coffrets concentrent l'expérience de marque : unboxing théâtralisé, finitions premium (dorure, gaufrage, fermeture aimantée), positionnement cadeau pour Noël, fête des mères, anniversaire de marque ou capsule artistique. Le packaging devient produit.",
+      "products": [
+        {
+          "title": "Coffret écrin",
+          "image": "/assets/produits/Ecrin-1170x780px-Kontfeel-2_1.jpg",
+          "imageAlt": "Coffret écrin premium pour cosmétique et luxe",
+          "tag": "Best-seller",
+          "description": "Coffret écrin premium pour cosmétique, parfumerie ou joaillerie — pelliculage soft-touch, dorure à chaud, calage produit. Référence cadeau de fin d'année.",
+          "href": "/impression/coffret-ecrin",
+          "specs": [
+            {
+              "text": "Finitions premium"
+            }
+          ]
+        },
+        {
+          "title": "Coffret écrin à fermeture aimantée",
+          "image": "/assets/produits/coffret-ecrin-avec-fermeture-aimant.jpg",
+          "imageAlt": "Coffret écrin avec fermeture aimantée",
+          "tag": "Premium",
+          "description": "Coffret à rabat aimanté — ouverture théâtrale, sensation tactile premium, idéal pour les lancements signature et les éditions limitées numérotées.",
+          "href": "/impression/coffret-ecrin-avec-fermeture-aimantee"
+        },
+        {
+          "title": "Coffret présentation",
+          "image": "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret de présentation premium",
+          "description": "Coffret de présentation produit — utilisé pour les RP, les VIP, ou les opérations commerciales spéciales. Personnalisation poussée des finitions et du calage.",
+          "href": "/impression/coffret-presentation"
+        },
+        {
+          "title": "Coffret presse",
+          "image": "/assets/produits/Dossier-Presse-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Coffret presse pour relations presse beauté",
+          "tag": "RP",
+          "description": "Coffret presse pour les lancements marque envoyés aux journalistes et créateurs de contenu — outil incontournable des stratégies d'influence dans la beauté.",
+          "href": "/impression/coffret-presse"
+        },
+        {
+          "title": "Étui coffret",
+          "image": "/assets/produits/Etui-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Étui coffret packaging cosmétique",
+          "description": "Étui coffret combiné — packaging produit avec dimension cadeau intégrée. Solution intermédiaire entre l'étui standard et le coffret premium.",
+          "href": "/impression/etui-coffret"
+        },
+        {
+          "title": "Box escalier édition",
+          "image": "/assets/produits/Box%20%C3%A0%20escalier%20%C3%A9dition.jpg",
+          "imageAlt": "Box escalier édition limitée pour cosmétique",
+          "description": "Présentoir box escalier pour collections capsule et éditions limitées — théâtralisation au sol d'une série numérotée ou d'une collaboration artistique.",
+          "href": "/display-plv/box-escalier-edition"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "packaging-b2b",
+      "nav_label": "Packaging & B2B",
+      "heading": "Packaging primaire et outils B2B",
+      "subtitle": "Au-delà du retail : packaging produit (étui, fourreau, cartonnette), valise visiteuse pour le démarchage en parfumerie sélective, équipement de stand sur les salons B2B (Cosmoprof Bologne, TFWA Cannes, MakeUp in…). La chaîne complète qui prolonge la PLV au-delà du linéaire.",
+      "products": [
+        {
+          "title": "Étui carton packaging",
+          "image": "/assets/produits/etui-plv-carton-packaging.jpg",
+          "imageAlt": "Étui carton packaging cosmétique premium",
+          "tag": "Packaging produit",
+          "description": "Étui carton packaging primaire pour parfum, soin ou maquillage — premier point de contact tactile avec le produit, support des finitions premium de la marque.",
+          "href": "/impression/etui-carton-packaging",
+          "specs": [
+            {
+              "text": "Packaging primaire"
+            }
+          ]
+        },
+        {
+          "title": "Cartonnette personnalisée",
+          "image": "/assets/produits/cartonnette-personnalisee-produit-magasin.jpg",
+          "imageAlt": "Cartonnette personnalisée pour produit magasin",
+          "description": "Cartonnette imprimée pour le packaging produit ou la cartonnette d'expédition e-commerce — passerelle entre logistique et expérience de marque.",
+          "href": "/impression/cartonnette-personnalisee"
+        },
+        {
+          "title": "Fourreau cosmétique",
+          "image": "/assets/produits/fourreau-carton-produits-cosmetiques.jpg",
+          "imageAlt": "Fourreau carton pour produits cosmétiques",
+          "description": "Fourreau carton spécifique pour produits cosmétiques — protège le flacon tout en habillant la silhouette du contenant, finition gaufrage ou vernis sélectif.",
+          "href": "/impression/fourreau-packaging-produits-cosmetiques"
+        },
+        {
+          "title": "Packaging fourreau sur mesure",
+          "image": "/assets/produits/packaging-fourreau-sur-mesure-en-carton.jpg",
+          "imageAlt": "Packaging fourreau sur mesure en carton",
+          "description": "Fourreau packaging entièrement sur mesure — découpe, fenêtre, embossage, gaufrage. Pour les marques qui font de la boîte un élément central de leur signature.",
+          "href": "/impression/packaging-fourreau-sur-mesure"
+        },
+        {
+          "title": "Valise commerciale",
+          "image": "/assets/produits/Valise-Commerciale-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Valise commerciale visiteuse beauté",
+          "tag": "Visiteuse",
+          "description": "Valise visiteuse pour le démarchage en parfumerie sélective et grands magasins — présentation organisée de la gamme par la commerciale au moment du rendez-vous.",
+          "href": "/impression/valise-commerciale"
+        },
+        {
+          "title": "Stand enrouleur luxe",
+          "image": "/assets/produits/stand%20enrouleu%20luxejpg.jpg",
+          "imageAlt": "Stand enrouleur luxe pour salons beauté",
+          "tag": "Salons B2B",
+          "description": "Stand enrouleur premium pour Cosmoprof Bologne, TFWA Cannes ou MakeUp in… — habille un stand salon avec une signature visuelle haut de gamme et une logistique facilitée.",
+          "href": "/stand-expo/stand-enrouleur-luxe",
+          "specs": [
+            {
+              "text": "Cosmoprof / TFWA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Beauté et luxe : la PLV au service du produit hero",
+      "content": "<p>Dans le luxe, la cosmétique premium et la parfumerie, <strong>la PLV ne doit pas voler la vedette au produit</strong> — elle doit le mettre en scène avec une discrétion intentionnelle. <strong>Codes graphiques minimalistes</strong>, <strong>finitions premium</strong> (noir mat, dorure à chaud, vernis sélectif, gaufrage discret), <strong>calage parfait du flacon</strong> qui doit être présenté sans bouger d'un millimètre, <strong>matériaux nobles</strong> ou carton très qualitatif.</p><p>Les enjeux merchandising du secteur :</p><ul><li><strong>Lancement parfumerie ou cosmétique premium</strong> — présentoir comptoir avec calage flacon testeur, miroir intégré possible, finition pelliculage soft-touch + dorure.</li><li><strong>Vitrine boutique et corner luxe</strong> — décor de vitrine, podium, panneau de présentation avec ambiance saisonnière (collection capsule, Noël, fête des mères).</li><li><strong>Coffret cadeau et édition limitée</strong> — coffret personnalisé pour fêtes de fin d'année, anniversaire de marque ou collaboration artistique, expérience d'unboxing théâtralisée.</li><li><strong>Tête de gondole en grand magasin</strong> — présentoir de sol haut de gamme, multi-références, avec testeurs intégrés et ambiance lumineuse possible.</li></ul><p>Nous accompagnons des marques de cosmétique premium, parfumerie et joaillerie sur leurs lancements, leurs opérations saisonnières et leur signalétique permanente.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV beauté, cosmétique ou luxe ?",
+      "body": "Univers de marque, charte graphique, dimensions du flacon, finitions cibles — on conçoit la PLV en gardant le produit hero.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

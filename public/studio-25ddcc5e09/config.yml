@@ -1,0 +1,601 @@
+# ──────────────────────────────────────────────────────────────────
+# Sveltia CMS — configuration Kontfeel
+#
+# Édition locale : ouvrir /admin/index.html dans Chrome/Edge puis
+# cliquer sur « Work with Local Repository ».
+# ──────────────────────────────────────────────────────────────────
+
+backend:
+  name: github
+  repo: aldokuritsu/NewKF2026-3
+  branch: main
+
+media_folder: public/assets
+public_folder: /assets
+
+# ───────────── Fragments réutilisables (YAML anchors) ─────────────
+_defs:
+  cta_field: &cta_field
+    - { name: label, label: Libellé, widget: string }
+    - { name: href,  label: Lien,    widget: string }
+
+  cta_with_variant: &cta_with_variant
+    - { name: label, label: Libellé, widget: string }
+    - { name: href,  label: Lien,    widget: string }
+    - name: variant
+      label: Style
+      widget: select
+      options: [primary, secondary]
+      default: primary
+      required: false
+
+# ───────────── Blocs partagés (utilisés dans plusieurs collections)
+_blockDefs:
+  blocks_field: &blocks_field
+    name: blocks
+    label: Blocs de contenu
+    widget: list
+    typeKey: _template
+    summary: "{{fields._template}}"
+    types:
+
+      # ── hero_home ──
+      - name: hero_home
+        label: Hero (Accueil)
+        summary: "Hero — {{fields.heading}}"
+        fields:
+          - { name: heading,     label: Titre,         widget: string }
+          - { name: subheading,  label: Sous-titre,    widget: string, required: false }
+          - { name: description, label: Description,   widget: text,   required: false }
+          - { name: bgImage,     label: Image de fond, widget: image,  required: false }
+          - name: ctas
+            label: Boutons d'action
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields: *cta_with_variant
+          - name: stats
+            label: Statistiques
+            widget: list
+            required: false
+            summary: "{{fields.value}} — {{fields.label}}"
+            fields:
+              - { name: value, label: Valeur,  widget: string }
+              - { name: label, label: Libellé, widget: string }
+          - name: certifs
+            label: Certifications / labels
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: Libellé, widget: string }
+
+      # ── hero (pilier / enfant) ──
+      - name: hero
+        label: Hero (Pilier / Enfant)
+        summary: "Hero — {{fields.heading}}"
+        fields:
+          - { name: heading,    label: Titre,        widget: string }
+          - { name: subheading, label: Sous-titre,   widget: string,   required: false }
+          - { name: intro,      label: Introduction, widget: markdown, required: false }
+          - { name: image,      label: Image,        widget: image,    required: false }
+          - { name: imageAlt,   label: Texte alt,    widget: string,   required: false }
+          - name: badges
+            label: Badges
+            widget: list
+            required: false
+            summary: "{{fields.text}}"
+            fields:
+              - { name: text,  label: Texte, widget: string }
+              - { name: green, label: Style vert, widget: boolean, default: false, required: false }
+          - name: certifs
+            label: Certifications
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: Libellé, widget: string }
+          - name: ctas
+            label: Boutons d'action
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields: *cta_with_variant
+
+      # ── client_logos ──
+      - name: client_logos
+        label: Logos clients
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: eyebrow,  label: Eyebrow,    widget: string, required: false }
+          - { name: heading,  label: Titre,      widget: string }
+          - { name: subtitle, label: Sous-titre, widget: string, required: false }
+          - name: logos
+            label: Logos
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name,  label: Nom de la marque, widget: string }
+              - { name: image, label: Logo,             widget: image,  required: false }
+              - { name: alt,   label: Texte alt,        widget: string, required: false }
+              - { name: text,  label: Texte (fallback), widget: string, required: false }
+
+      # ── google_reviews ──
+      - name: google_reviews
+        label: Avis Google
+        summary: "Avis Google — {{fields.heading}}"
+        fields:
+          - { name: heading,      label: Titre,                          widget: string, required: false }
+          - { name: subtitle,     label: Sous-titre,                     widget: string, required: false }
+          - { name: rating,       label: "Note globale (ex. 4.9)",       widget: number, value_type: float, min: 0, max: 5, required: false }
+          - { name: reviewCount,  label: "Nombre d'avis (ex. 180+)",     widget: string, required: false }
+          - { name: profileUrl,   label: "Lien fiche Google Business",   widget: string, required: false }
+          - { name: profileLabel, label: "Libellé du lien (optionnel)",  widget: string, required: false }
+          - name: items
+            label: Avis
+            widget: list
+            summary: "{{fields.name}} — {{fields.rating}}★"
+            fields:
+              - { name: name,   label: Auteur,       widget: string }
+              - { name: date,   label: Date,         widget: string, required: false }
+              - { name: rating, label: "Note (1-5)", widget: number, value_type: int, min: 1, max: 5, default: 5 }
+              - { name: quote,  label: Avis,         widget: text }
+
+      # ── solutions_grid ──
+      - name: solutions_grid
+        label: Grille de solutions
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading,   label: Titre,            widget: string }
+          - { name: subtitle,  label: Sous-titre,       widget: string, required: false }
+          - { name: linkLabel, label: Libellé des liens, widget: string, required: false }
+          - name: solutions
+            label: Solutions
+            widget: list
+            summary: "{{fields.heading}}"
+            fields:
+              - { name: image,    label: Image,      widget: image,  required: false }
+              - { name: imageAlt, label: Texte alt,  widget: string, required: false }
+              - { name: heading,  label: Titre,      widget: string }
+              - { name: description, label: Description, widget: text, required: false }
+              - { name: href,     label: Lien,       widget: string, required: false }
+              - { name: tag,      label: Tag,        widget: string, required: false }
+              - name: products
+                label: Produits liés
+                widget: list
+                required: false
+                summary: "{{fields.text}}"
+                fields:
+                  - { name: text, label: Texte, widget: string }
+
+      # ── products_grid ──
+      - name: products_grid
+        label: Grille de produits
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading,  label: Titre,      widget: string }
+          - { name: subtitle, label: Sous-titre, widget: string, required: false }
+          - name: products
+            label: Produits
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title,    label: Titre,      widget: string, required: false }
+              - { name: heading,  label: Titre alt,  widget: string, required: false }
+              - { name: image,    label: Image,      widget: image,  required: false }
+              - { name: imageAlt, label: Texte alt,  widget: string, required: false }
+              - { name: description, label: Description, widget: text, required: false }
+              - { name: excerpt,  label: Extrait,    widget: text,   required: false }
+              - { name: href,     label: Lien,       widget: string, required: false }
+              - { name: tag,      label: Tag,        widget: string, required: false }
+              - name: specs
+                label: Spécifications
+                widget: list
+                required: false
+                summary: "{{fields.text}}"
+                fields:
+                  - { name: text, label: Texte, widget: string }
+
+      # ── text_editorial ──
+      - name: text_editorial
+        label: Texte éditorial
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading, label: Titre,    widget: string,   required: false }
+          - { name: content, label: Contenu,  widget: markdown }
+
+      # ── process ──
+      - name: process
+        label: Notre processus
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading,  label: Titre,      widget: string }
+          - { name: subtitle, label: Sous-titre, widget: text,   required: false }
+          - name: steps
+            label: Étapes
+            widget: list
+            summary: "{{fields.number}} — {{fields.heading}}"
+            fields:
+              - { name: number,   label: Numéro,    widget: string }
+              - { name: image,    label: Image,     widget: image,  required: false }
+              - { name: imageAlt, label: Texte alt, widget: string, required: false }
+              - { name: heading,  label: Titre,     widget: string }
+              - { name: description, label: Description, widget: text, required: false }
+              - { name: detail,   label: Détail,    widget: text,   required: false }
+              - name: tags
+                label: Tags
+                widget: list
+                required: false
+                summary: "{{fields.text}}"
+                fields:
+                  - { name: text, label: Texte, widget: string }
+          - name: cta
+            label: Bouton d'action
+            widget: object
+            required: false
+            fields: *cta_field
+
+      # ── realizations ──
+      - name: realizations
+        label: Réalisations
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading,  label: Titre,       widget: string }
+          - { name: subtitle, label: Sous-titre,  widget: text,   required: false }
+          - { name: ctaLabel, label: Libellé CTA, widget: string, required: false }
+          - { name: ctaHref,  label: Lien CTA,    widget: string, required: false }
+          - name: items
+            label: Réalisations
+            widget: list
+            summary: "{{fields.heading}}"
+            fields:
+              - { name: image,    label: Image,      widget: image,  required: false }
+              - { name: imageAlt, label: Texte alt,  widget: string, required: false }
+              - { name: category, label: Catégorie,  widget: string, required: false }
+              - { name: heading,  label: Titre,      widget: string }
+              - { name: excerpt,  label: Extrait,    widget: text,   required: false }
+              - { name: href,     label: Lien,       widget: string, required: false }
+              - { name: stat,     label: Stat,       widget: string, required: false }
+              - { name: featured, label: Mis en avant, widget: boolean, default: false, required: false }
+              - { name: isNew,    label: Nouveau,    widget: boolean, default: false, required: false }
+
+      # ── eco_section ──
+      - name: eco_section
+        label: Section éco
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: eyebrow,     label: Eyebrow,    widget: string, required: false }
+          - { name: heading,     label: Titre,      widget: string }
+          - { name: description, label: Description, widget: text,  required: false }
+          - { name: image,       label: Image,      widget: image,  required: false }
+          - { name: imageAlt,    label: Texte alt,  widget: string, required: false }
+          - name: arguments
+            label: Arguments
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            fields:
+              - { name: icon,  label: Icône,  widget: string, required: false }
+              - { name: title, label: Titre,  widget: string }
+              - { name: text,  label: Texte,  widget: text,   required: false }
+          - name: certifs
+            label: Certifications détaillées
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label,       label: Libellé,     widget: string }
+              - { name: description, label: Description, widget: string, required: false }
+          - name: certifications
+            label: Certifications (labels seuls)
+            widget: list
+            required: false
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: Libellé, widget: string }
+          - name: cta
+            label: Bouton d'action
+            widget: object
+            required: false
+            fields: *cta_field
+
+      # ── testimonials ──
+      - name: testimonials
+        label: Témoignages
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading,  label: Titre,      widget: string }
+          - { name: subtitle, label: Sous-titre, widget: text,   required: false }
+          - name: items
+            label: Témoignages
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name,    label: Nom,        widget: string }
+              - { name: role,    label: Rôle,       widget: string, required: false }
+              - { name: company, label: Entreprise, widget: string, required: false }
+              - { name: quote,   label: Citation,   widget: text }
+              - { name: stars, label: Étoiles, widget: number, default: 5, min: 0, max: 5, required: false }
+
+      # ── cta_banner ──
+      - name: cta_banner
+        label: Bandeau CTA
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading,  label: Titre,      widget: string }
+          - { name: body,     label: Corps,      widget: text,   required: false }
+          - { name: btnLabel, label: Libellé du bouton, widget: string }
+          - { name: btnHref,  label: Lien du bouton,    widget: string }
+
+      # ── comparison_table ──
+      - name: comparison_table
+        label: Tableau comparatif
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading,  label: Titre,      widget: string }
+          - { name: subtitle, label: Sous-titre, widget: text,   required: false }
+          - name: columns
+            label: Colonnes
+            widget: list
+            summary: "{{fields.label}}"
+            fields:
+              - { name: label, label: Libellé, widget: string }
+          - name: rows
+            label: Lignes
+            widget: list
+            summary: "{{fields.criterion}}"
+            fields:
+              - { name: criterion, label: Critère, widget: string }
+              - name: cells
+                label: Cellules (une par colonne)
+                widget: list
+                summary: "{{fields.value}}"
+                fields:
+                  - { name: value, label: Valeur, widget: string }
+
+      # ── faq ──
+      - name: faq
+        label: FAQ
+        summary: "{{fields.heading}}"
+        fields:
+          - { name: heading, label: Titre, widget: string }
+          - name: items
+            label: Questions
+            widget: list
+            summary: "{{fields.question}}"
+            fields:
+              - { name: question, label: Question, widget: string }
+              - { name: answer,   label: Réponse,  widget: text }
+
+      # ── product_buy ──
+      - name: product_buy
+        label: Bloc d'achat (Stripe)
+        summary: "Achat — {{fields.productSlug}}"
+        fields:
+          - { name: heading, label: Titre, widget: string, default: "Commander en ligne", required: false }
+          - name: productSlug
+            label: Slug du produit
+            widget: string
+            hint: "Doit correspondre à un fichier dans Produits (ex : totem-carton-automatique)"
+
+# ───────────── Collections ─────────────
+collections:
+
+  # ── Accueil (fichier unique) ──────────────────────────────────
+  - name: home
+    label: Accueil
+    files:
+      - name: index
+        label: Page d'accueil
+        file: src/content/home/index.json
+        format: json
+        fields:
+          - { name: seoTitle,       label: Titre SEO,       widget: string }
+          - { name: seoDescription, label: Description SEO, widget: text, required: false }
+          - { name: ogImage,        label: Image Open Graph, widget: image, required: false }
+          - *blocks_field
+
+  # ── Pages (arbre unique : rubrique › catégorie › sous-catégorie) ──
+  #
+  # Depuis la refonte 2026, piliers et pages enfants vivent dans un seul
+  # arbre miroir des URLs (src/content/pages/<chemin>.json) :
+  #   plv-carton.json                       → /plv-carton/
+  #   plv-carton/totems.json                → /plv-carton/totems/
+  #   plv-carton/totems/elliptiques.json    → /plv-carton/totems/elliptiques/
+  # La collection « silos » a été supprimée (fusionnée ici).
+  - name: pages
+    label: Pages (rubriques & catégories)
+    label_singular: Page
+    folder: src/content/pages
+    format: json
+    extension: json
+    create: true
+    nested: { depth: 3 }
+    path: "{{slug}}"
+    slug: "{{slug}}"
+    identifier_field: seoTitle
+    fields:
+      - { name: seoTitle,       label: Titre SEO,       widget: string }
+      - { name: seoDescription, label: Description SEO, widget: text,   required: false }
+      - { name: siloSlug,       label: Rubrique (slug), widget: string, required: false, hint: "Slug de la rubrique de 1er niveau (informatif)" }
+      - { name: ogImage,        label: Image Open Graph, widget: image, required: false }
+      - *blocks_field
+
+  # ── Produits e-commerce (catalogue Stripe Checkout) ───────────
+  - name: products-checkout
+    label: Produits (e-commerce)
+    label_singular: Produit e-commerce
+    folder: src/content/products-checkout
+    format: json
+    extension: json
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: slug
+    fields:
+      - name: slug
+        label: Identifiant (slug)
+        widget: string
+        hint: "Sans espaces ni majuscules, tirets à la place des espaces. Ex : presentoir-comptoir — c'est cette valeur à copier dans le bloc Achat."
+      - { name: name,             label: Nom du produit,       widget: string }
+      - { name: shortDescription, label: Description courte,   widget: text }
+      - { name: description,      label: Description complète, widget: text }
+      - name: price
+        label: Prix TTC (€)
+        widget: number
+        value_type: float
+        step: 0.01
+        min: 0
+        hint: "Prix en euros, virgule autorisée. Ex : 89.90"
+      - name: currency
+        label: Devise
+        widget: select
+        options: [eur, usd, gbp, chf]
+        default: eur
+      - { name: image,    label: Image principale, widget: image }
+      - { name: imageAlt, label: Texte alt image,  widget: string, required: false }
+      - name: specs
+        label: Spécifications
+        widget: list
+        required: false
+        summary: "{{fields.label}} — {{fields.value}}"
+        fields:
+          - { name: label, label: Libellé, widget: string }
+          - { name: value, label: Valeur,  widget: string }
+      - name: variants
+        label: Variantes (choix unique)
+        widget: list
+        required: false
+        summary: "{{fields.label}} — {{fields.price}} €"
+        hint: "Si défini, le client doit choisir une variante. Son prix remplace le prix de base."
+        fields:
+          - { name: id,    label: ID interne, widget: string, hint: "Sans espace, ex : h180" }
+          - { name: label, label: Libellé,    widget: string }
+          - name: price
+            label: Prix TTC (€)
+            widget: number
+            value_type: float
+            step: 0.01
+            min: 0
+          - { name: default, label: Par défaut, widget: boolean, default: false, required: false }
+      - name: options
+        label: Options additionnelles (multi-choix)
+        widget: list
+        required: false
+        summary: "{{fields.label}} — +{{fields.price}} €"
+        hint: "Le client peut cocher plusieurs options. Chaque option ajoute son surcoût."
+        fields:
+          - { name: id,    label: ID interne, widget: string, hint: "Sans espace, ex : pelliculage" }
+          - { name: label, label: Libellé,    widget: string }
+          - name: price
+            label: Surcoût TTC (€)
+            widget: number
+            value_type: float
+            step: 0.01
+            min: 0
+      - name: shippingCountries
+        label: Pays de livraison (codes ISO)
+        widget: list
+        required: false
+        default: ["FR", "BE", "CH", "LU"]
+        summary: "{{fields.code}}"
+        field: { name: code, label: Code pays, widget: string }
+      - name: active
+        label: Produit actif (achetable)
+        widget: boolean
+        default: true
+
+  # ── Articles (Markdown) ───────────────────────────────────────
+  - name: posts
+    label: Articles
+    label_singular: Article
+    folder: src/content/posts
+    format: frontmatter
+    extension: md
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: title, label: Titre, widget: string }
+      - { name: date,  label: Date,  widget: datetime, required: false }
+      - { name: image, label: "Image (miniature / carte / partage)", widget: image, required: false }
+      - { name: imageAlt, label: "Texte alternatif de l'image", widget: string, required: false }
+      - { name: youtube, label: "ID vidéo YouTube (optionnel)", widget: string, required: false, hint: "Ex. 8OzCYzd5GIw — si renseigné, la vidéo s'affiche en tête d'article à la place de l'image." }
+      - { name: body,  label: Contenu, widget: markdown }
+
+  # ── Réalisations (études de cas) ──────────────────────────────
+  #   src/content/realisations/<slug>.json → détail /realisations-plv/<slug>/
+  #   `category` (parmi les 7) → page /realisations/<cat> où la fiche apparaît.
+  - name: realisations
+    label: Réalisations
+    label_singular: Réalisation
+    folder: src/content/realisations
+    format: json
+    extension: json
+    create: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}} — {{category}}"
+    fields:
+      - { name: title,  label: Titre,   widget: string }
+      - { name: client, label: Client,  widget: string, hint: "Ex : Client confidentiel" }
+      - { name: sector, label: Secteur, widget: string, hint: "Ex : Retail & GMS" }
+      - name: category
+        label: Catégorie
+        widget: select
+        hint: "Page catégorie où la réalisation apparaît (/realisations/<cat>)."
+        options:
+          - PLV 3D
+          - PLV de comptoir
+          - PLV de sol
+          - Événementielle
+          - ILV
+          - Signalétique
+          - Théâtralisation
+      - { name: order, label: Ordre d'affichage, widget: number, required: false, value_type: int, hint: "Tri croissant (1 = en tête) ; vide = en fin de liste." }
+      - { name: description, label: "Description (carte + intro)", widget: text }
+      - { name: challenge,   label: "Défi / contexte",            widget: text }
+      - { name: solution,    label: "Solution apportée",          widget: text }
+      - name: results
+        label: Résultats chiffrés
+        widget: list
+        required: false
+        summary: "{{fields.value}} — {{fields.label}}"
+        fields:
+          - { name: value, label: Valeur,  widget: string, hint: "Ex : +35 %" }
+          - { name: label, label: Libellé, widget: string, hint: "Ex : de ventes" }
+      - name: image
+        label: Image principale
+        widget: image
+        media_folder: /public/assets/realisations
+        public_folder: /assets/realisations
+        hint: "Nouveaux téléversements → public/assets/realisations/"
+      - { name: imageAlt, label: Texte alt image,  widget: string, required: false }
+      - name: quote
+        label: Citation client
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: text,   label: Texte,    widget: text }
+          - { name: author, label: Auteur,   widget: string }
+          - { name: role,   label: Fonction, widget: string }
+      - { name: relatedPost, label: "Article lié (slug)", widget: string, required: false, hint: "Slug d'un article (sans chemin) → /blog-plv/<slug>." }
+      - name: relatedLinks
+        label: Liens connexes
+        widget: list
+        required: false
+        summary: "{{fields.label}}"
+        fields:
+          - { name: label, label: Libellé, widget: string }
+          - { name: href,  label: URL,     widget: string }
+      - name: tldr
+        label: "Encadré « En bref »"
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+          - { name: before,    label: Texte avant le lien,              widget: text }
+          - { name: linkLabel, label: "Libellé du lien (≠ titre cible)", widget: string }
+          - { name: linkHref,  label: URL du lien,                      widget: string }
+          - { name: after,     label: Texte après le lien,              widget: text, required: false }
+      - { name: active, label: Réalisation active (visible), widget: boolean, default: true }
+      - *blocks_field

@@ -1,0 +1,145 @@
+{
+  "title": "PLV Nuancier de couleurs",
+  "seoTitle": "PLV Nuancier de couleurs - Conception sur mesure & Personnalisée | Kontfeel",
+  "seoDescription": "Kontfeel: conceptions innovantes et sur mesure de PLV nuancier de couleurs. Laissez-vous inspirer par l’expertise de Kontfeel.",
+  "parentHref": "/signaletique-et-lineaire/fronton-et-ilv",
+  "parentLabel": "Fronton et ILV",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>La PLV nuancier de couleurs permet de présenter les trois teintes possibles en magasin. Facile d'accès auprès du visiteur, le nuancier s'accroche facilement au produit de la marque grâce à patte de fixation prévue au dos du nuancier. Pour une présentation murale plus grand format, découvrez aussi le <a href=\"/mobilier-commercial/presentoir-nuancier\">panneau d'échantillons en dibond</a>.</p><ul><li>Matière PS CHOC 2 MM</li><li>Impression quadri numérique</li><li>Découpe à la forme et pliage à chaud</li><li>Pose des échantillons</li></ul>",
+  "image": "/assets/produits/PLV%20nuancier%20de%20couleurs.jpg",
+  "imageAlt": "PLV Nuancier de couleurs",
+  "gallery": [
+    "/assets/produits/PLV%20nuancier%20de%20couleurs%20en%20plastique.jpg",
+    "/assets/produits/Echantillon%20nuancier%20de%20couleurs.jpg",
+    "/assets/produits/PLV%20nuancier%20de%20couleurs%20suspendu.jpg",
+    "/assets/produits/PLV%20nuancier%20de%20couleurs%20magasin.jpg",
+    "/assets/produits/plv-nuancier-en-magasin-bricolage%20%281%29.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV nuancier de couleurs : la situer parmi les supports d'échantillons et de rappel de marque",
+      "subtitle": "Pour présenter des teintes et des matières en point de vente, plusieurs supports cohabitent chez Kontfeel. Comparez-les selon des critères factuels pour orienter votre choix.",
+      "columns": [
+        {
+          "label": "PLV nuancier de couleurs"
+        },
+        {
+          "label": "Panneau d'échantillons en dibond"
+        },
+        {
+          "label": "PLV imprimée sur PVC"
+        },
+        {
+          "label": "Rappel de marque plexi"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PS CHOC 2 mm"
+            },
+            {
+              "value": "Dibond"
+            },
+            {
+              "value": "PVC rigide ou souple"
+            },
+            {
+              "value": "Plexiglass cristal ou opaque"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Présenter plusieurs teintes au plus près du produit"
+            },
+            {
+              "value": "Présentation murale d'échantillons grand format"
+            },
+            {
+              "value": "Visuel d'ambiance, texte ou QR code en point de vente"
+            },
+            {
+              "value": "Rappel de logo ou de marque sur comptoir ou vitrine"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression quadri numérique, découpe à la forme, pliage à chaud"
+            },
+            {
+              "value": "Impression sur dibond (Non précisé)"
+            },
+            {
+              "value": "Impression quadri numérique, découpe sur mesure, pli à chaud"
+            },
+            {
+              "value": "Impression quadri en vitrophanie, gravure laser, polissage des chants"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Accroché au produit via patte de fixation au dos"
+            },
+            {
+              "value": "Présentation murale"
+            },
+            {
+              "value": "Sur le lieu de vente"
+            },
+            {
+              "value": "Comptoir ou vitrine de magasin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV nuancier de couleurs",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le nuancier de couleurs ?",
+          "answer": "Le nuancier est réalisé en PS CHOC 2 mm, avec une découpe à la forme et un pliage à chaud. L'impression est une quadri numérique. Pour une présentation murale plus grand format, le panneau d'échantillons en dibond constitue une alternative."
+        },
+        {
+          "question": "Comment le nuancier se fixe-t-il en magasin ?",
+          "answer": "Une patte de fixation prévue au dos du nuancier permet de l'accrocher facilement au produit de la marque. Il reste ainsi facile d'accès auprès du visiteur et présente les différentes teintes au plus près de l'article concerné."
+        },
+        {
+          "question": "Le nuancier peut-il être personnalisé aux couleurs de notre marque ?",
+          "answer": "Oui. Le support est imprimé en quadri numérique et découpé à la forme sur mesure, ce qui permet de reproduire vos teintes et votre identité visuelle. Le studio de création Kontfeel (PAO, infographie, prépresse) prépare les fichiers en amont, le client restant propriétaire des visuels créés."
+        },
+        {
+          "question": "Quels sont les délais et le déroulé d'un projet ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h. La fabrication, réalisée en France, démarre après validation du BAT (bon à tirer), avec un interlocuteur unique dédié au suivi de votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Meryem CHBARROU",
+          "quote": "Création de plusieurs présentoirs de très bonne qualité. Ils sont bien rigides. L'impression du design n'est pas floue, et les couleurs ressortent bien. Je suis assez satisfaite de cette collaboration. Je recommande."
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

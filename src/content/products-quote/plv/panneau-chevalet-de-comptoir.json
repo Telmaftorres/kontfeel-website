@@ -1,0 +1,146 @@
+{
+  "title": "Panneau chevalet de comptoir",
+  "seoTitle": "Panneau Chevalet de Comptoir personnalisé pour magasin d'Optique",
+  "seoDescription": "Kontfeel conçoit des PLV uniques sur mesure et personnalisées pour votre panneau chevalet de comptoir optique. Idéal pour magasin d'optique.",
+  "parentHref": "/plv/panneau-chevalet",
+  "parentLabel": "Panneaux chevalets et cavaliers de table",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le panneau chevalet de comptoir permet à la marque d'être visible en magasin d'optique. L'impression du visuel en haute définition offre une PLV de table ou de comptoir facile à installer grâce au chevalet de maintien installé au dos du support.</p><ul><li>Matière du panneau PVC 2MM</li><li>Impression quadri numérique</li><li>Format 300 x 300 mm</li><li>Collage au verso d'un chevalet carton</li></ul><p>Pour une version souple repositionnable sur vitrine, découvrez le <a href=\"/plv/panneau-de-comptoir-pvc\">support de comptoir électrostatique</a>, ou un <a href=\"/plv/chevalet-de-comptoir-pvc\">chevalet de table rigide en PVC</a> pour vos messages quotidiens.</p>",
+  "image": "/assets/produits/Panneau%20chevalet%20de%20comptoir%20optique.jpg",
+  "imageAlt": "Panneau chevalet de comptoir",
+  "gallery": [
+    "/assets/produits/Panneau%20chevalet%20de%20comptoir%20en%20plastique.jpg",
+    "/assets/produits/Panneau%20de%20comptoir%20avec%20chevalet%20au%20dos.jpg",
+    "/assets/produits/Panneau%20chevalet%20de%20comptoir.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Panneau chevalet de comptoir : quelle PLV de caisse choisir ?",
+      "subtitle": "Comparatif avec d'autres supports de comptoir de la gamme PLV Kontfeel, pour positionner votre message à hauteur des yeux en magasin.",
+      "columns": [
+        {
+          "label": "Panneau chevalet de comptoir"
+        },
+        {
+          "label": "Panneau de comptoir PVC"
+        },
+        {
+          "label": "Cavalier de comptoir en carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC 2 mm"
+            },
+            {
+              "value": "PVC souple"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique haute définition"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Impression offset, pelliculage brillant ou mat"
+            }
+          ]
+        },
+        {
+          "criterion": "Maintien / fixation",
+          "cells": [
+            {
+              "value": "Chevalet carton collé au verso"
+            },
+            {
+              "value": "Base électrostatique sur surfaces lisses (sans colle ni adhésif), repositionnable à volonté"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "PLV de table ou de comptoir, message publicitaire en caisse"
+            },
+            {
+              "value": "Affichage repositionnable sur vitrine ou surface lisse"
+            },
+            {
+              "value": "Annonce de nouveauté culturelle (édition)"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "300 x 300 mm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Panneau chevalet de comptoir",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le panneau chevalet de comptoir ?",
+          "answer": "Le panneau est réalisé en PVC 2 mm, avec un chevalet en carton collé au verso pour le maintenir debout sur une table ou un comptoir. Le visuel est imprimé en quadrichromie numérique haute définition."
+        },
+        {
+          "question": "Quel format propose ce panneau et peut-il être personnalisé ?",
+          "answer": "Le format proposé est 300 x 300 mm, avec impression du visuel en haute définition. La PLV est conçue à la demande à l'image de la marque ; le bureau d'études Kontfeel adapte le support à votre objectif et à vos cibles, et un studio PAO contrôle le fichier avant fabrication."
+        },
+        {
+          "question": "Où installer ce panneau en point de vente ?",
+          "answer": "C'est une PLV de table ou de comptoir, facile à installer grâce au chevalet de maintien au dos. Elle met sous les yeux des clients un message publicitaire en caisse ou sur un comptoir de vente, par exemple en magasin d'optique. Pour une version souple repositionnable sur vitrine, Kontfeel propose un support de comptoir électrostatique, et un chevalet de table rigide en PVC pour les messages quotidiens."
+        },
+        {
+          "question": "Kontfeel a-t-il une démarche éco-responsable ?",
+          "answer": "Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier certifié Imprim'Vert, dans le cadre d'une fabrication française. Le devis est établi sous 24 à 48 h et la fabrication démarre après validation du bon à tirer (BAT)."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

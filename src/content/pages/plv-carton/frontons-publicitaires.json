@@ -1,0 +1,181 @@
+{
+  "seoTitle": "Frontons publicitaires carton : tête de gondole et fronton sur mât | KONTFEEL",
+  "seoDescription": "Frontons publicitaires en carton : fronton de tête de gondole (signalétique fixe au-dessus du rayon) ou fronton sur mât (visibilité en îlot, rond-point, animation). Fabrication française sur mesure.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Frontons publicitaires",
+      "subheading": "Le panneau qui prend la hauteur — visible depuis le bout de l'allée, signe d'une marque, d'un univers ou d'une opération. Deux familles : le fronton fixé au-dessus du rayon (tête de gondole, linéaire) et le fronton sur mât qui surplombe un îlot ou un rond-point d'animation.",
+      "image": "/assets/produits/fronton-publicitaire-en-carton.jpg",
+      "imageAlt": "Fronton publicitaire en carton personnalisé",
+      "gallery": [
+        "/assets/produits/fronton-publicitaire-en-carton.jpg",
+        "/assets/produits/fronton-haut-tete-de-gondole.png",
+        "/assets/produits/fronton-sur-mat-en-carton.jpg",
+        "/assets/produits/fronton-sur-mat-en-ilot.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        },
+        {
+          "text": "Visibilité longue distance",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 2 familles de frontons",
+      "subtitle": "Fixé au mobilier ou élevé sur mât — le choix dépend de l'emplacement et de la hauteur visée.",
+      "products": [
+        {
+          "title": "Fronton de tête de gondole",
+          "image": "/assets/produits/fronton-haut-tete-de-gondole.png",
+          "imageAlt": "Fronton de tête de gondole en carton",
+          "tag": "Signalétique fixe en hauteur",
+          "description": "Le panneau qui surplombe une TG ou un linéaire, fixé sur le mobilier. Donne un sommet visible à la zone et signale la marque ou l'opération depuis le bout de l'allée.",
+          "href": "/plv-carton/frontons-publicitaires/tetes-de-gondoles",
+          "specs": [
+            {
+              "text": "Fixé au mobilier"
+            },
+            {
+              "text": "Format horizontal large"
+            },
+            {
+              "text": "Carton ou PVC"
+            },
+            {
+              "text": "Découpe possible"
+            }
+          ]
+        },
+        {
+          "title": "Fronton sur mât",
+          "image": "/assets/produits/fronton-sur-mat-en-carton.jpg",
+          "imageAlt": "Fronton sur mât en carton pour îlot",
+          "tag": "Îlot et animation",
+          "description": "Le fronton porté par deux mâts verticaux — pour les îlots au milieu du magasin, ronds-points d'entrée ou stands d'animation. Visible à 360°, sans support mural.",
+          "href": "/plv/fronton-sur-mat-en-carton",
+          "specs": [
+            {
+              "text": "Mâts autoportés"
+            },
+            {
+              "text": "Visible à 360°"
+            },
+            {
+              "text": "Pour îlots et animations"
+            },
+            {
+              "text": "Découpe de forme possible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Fronton fixe ou fronton sur mât ?",
+      "content": "<p>Un <strong>fronton publicitaire</strong> sert toujours la même intention : <strong>se faire voir depuis loin</strong>. Mais selon l'endroit où vous vous trouvez dans le magasin, le support change radicalement.</p><p>Quatre questions pour cibler le bon format :</p><ul><li><strong>Vous voulez surplomber un rayon ou une tête de gondole</strong> de manière fixe — visible depuis l'allée principale ? → le <strong>fronton de tête de gondole</strong> qui se clipse en haut du mobilier.</li><li><strong>Vous montez un îlot d'animation au milieu du magasin</strong> (rond-point, allée centrale) sans support mural ? → le <strong>fronton sur mât</strong>, qui s'élève au-dessus de votre PLV sur des montants verticaux.</li><li><strong>Vous voulez une découpe de forme</strong> (logo, silhouette, bouteille) plutôt qu'un rectangle classique ? → les deux formats acceptent la <strong>découpe sur mesure</strong>.</li><li><strong>Vous avez une opération courte (15 jours)</strong> ou une présence longue (3 à 6 mois) ? → le carton ondulé suffit pour le court terme, le carton compact ou le PVC pour le long terme.</li></ul><p>Les deux formats sont conçus pour être <strong>montés en magasin par le distributeur</strong>, livrés à plat et assemblés en quelques minutes.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel fronton pour quel emplacement ?",
+      "subtitle": "Croisez la zone à signaler avec le format adapté.",
+      "columns": [
+        {
+          "label": "Fronton TG"
+        },
+        {
+          "label": "Fronton sur mât"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Au-dessus d'un rayon",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Au milieu d'un îlot",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Visibilité 360°",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe de forme",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Autoporté (sans mobilier)",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un fronton à concevoir ?",
+      "body": "Plan d'implantation en main, dites-nous où vous voulez être vu — on cale le format, la hauteur et la découpe pour que ça porte dès le bout de l'allée.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

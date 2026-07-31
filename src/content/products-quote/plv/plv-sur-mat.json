@@ -1,0 +1,142 @@
+{
+  "title": "PLV sur mât",
+  "seoTitle": "PLV sur mât avec panneau imprimé pour magasin 100% recyclable",
+  "seoDescription": "Kontfeel assure la Fabrication sur mesure de PLV sur mât pour optimiser la visibilité de l'offre en magasin lors de temps fort promotionnel.",
+  "parentHref": "/plv/fronton-sur-mat-en-carton",
+  "parentLabel": "Frontons sur mât",
+  "siloSlug": "plv-carton",
+  "body": "<p>La PLV sur mât personnalisée est 100% recyclable. Le pied en carton assure la stabilité du fronton suspendu pour offrir une excellente visibilité en magasin. Le mât en carton permet de maintenir un panneau imprimé et découpé à la demande sur les deux faces, ce qui offre une grande flexibilité en termes de personnalisation. Enfin, la livraison à plat et le montage facile du fronton permettent une économie de temps et de coûts logistiques. Pour couvrir une plus grande surface en magasin, optez pour le <a href=\"/plv/fronton-sur-mat-gms\">modèle grand format dédié à la GMS</a>, ou complétez l’implantation rayon avec une <a href=\"/plv/cravate-de-lineaire\">accroche visuelle posée en bout de gondole</a>. </p><ul><li>Conception sur mesure</li><li>Impression offset + vernis</li><li>Fronton 590 x 590 mm</li><li>Hauteur totale 2m10</li></ul>",
+  "image": "/assets/produits/PLV%20sur%20mat%20en%20carton.jpg",
+  "imageAlt": "PLV sur mât",
+  "gallery": [
+    "/assets/produits/Impression%20de%20PLV%20sur%20mat%20.jpg",
+    "/assets/produits/PLV%20sur%20mat%20magasin.jpg",
+    "/assets/produits/plv-sur-mat.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV sur mât, fronton de linéaire ou totem carton : comment choisir",
+      "subtitle": "Comparatif de trois supports PLV carton de Kontfeel pour signaler une offre en hauteur en point de vente.",
+      "columns": [
+        {
+          "label": "PLV sur mât"
+        },
+        {
+          "label": "Fronton de linéaire"
+        },
+        {
+          "label": "Totem carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Principe",
+          "cells": [
+            {
+              "value": "Mât en carton maintenant un fronton suspendu, panneau imprimé et découpé à la demande"
+            },
+            {
+              "value": "PLV chapeau installée en hauteur pour segmenter l'offre et attirer l'attention"
+            },
+            {
+              "value": "PLV verticale à fort impact, grande visibilité pour un faible encombrement au sol"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton, 100% recyclable"
+            },
+            {
+              "value": "Carton (fronton carton) ou PVC selon le modèle"
+            },
+            {
+              "value": "Carton micro-cannelure ou double-cannelure recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Faces d'affichage",
+          "cells": [
+            {
+              "value": "Deux faces (panneau imprimé recto/verso)"
+            },
+            {
+              "value": "Impression sur 1 ou 2 faces (fronton carton)"
+            },
+            {
+              "value": "Deux faces (totem elliptique)"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression / finition",
+          "cells": [
+            {
+              "value": "Impression offset + vernis"
+            },
+            {
+              "value": "Impression numérique HD (fronton de linéaire en PVC)"
+            },
+            {
+              "value": "Impression à la demande, encre végétale"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation type",
+          "cells": [
+            {
+              "value": "Fronton suspendu, grand format dédié à la GMS"
+            },
+            {
+              "value": "Sommet des gondoles, têtes de gondole, îlot de palette"
+            },
+            {
+              "value": "Point de vente, promo récurrente en GMS / pharmacie"
+            }
+          ]
+        },
+        {
+          "criterion": "Logistique",
+          "cells": [
+            {
+              "value": "Livraison à plat et montage facile"
+            },
+            {
+              "value": "Fronton sur mât livré dans colis unitaire optimisé"
+            },
+            {
+              "value": "Pliage à plat, fabrication française"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV sur mât",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la PLV sur mât et est-elle recyclable ?",
+          "answer": "La PLV sur mât est fabriquée en carton et 100% recyclable. Le pied en carton assure la stabilité du fronton suspendu, et le mât en carton maintient le panneau imprimé. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Quelles sont les dimensions de la PLV sur mât ?",
+          "answer": "Le modèle est de conception sur mesure : le fronton mesure 590 x 590 mm pour une hauteur totale de 2 m 10. Le panneau est imprimé et découpé à la demande sur ses deux faces, ce qui offre une grande flexibilité de personnalisation."
+        },
+        {
+          "question": "Peut-on personnaliser la PLV sur mât et l'imprimer recto/verso ?",
+          "answer": "Oui. Le panneau est imprimé et découpé à la demande sur les deux faces, avec une impression offset finie au vernis. Le visuel est ainsi adapté à votre opération promotionnelle et visible sous plusieurs angles en magasin."
+        },
+        {
+          "question": "La PLV sur mât est-elle adaptée aux grandes surfaces ?",
+          "answer": "Oui. Sa verticalité offre une excellente visibilité en magasin, et un modèle grand format dédié à la GMS permet de couvrir une plus grande surface. La livraison à plat et un montage facile réduisent le temps et les coûts logistiques de mise en place."
+        }
+      ]
+    }
+  ]
+}

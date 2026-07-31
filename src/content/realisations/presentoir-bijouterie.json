@@ -1,0 +1,85 @@
+{
+  "title": "Présentoir en vitrine de bijouterie",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "PLV de comptoir",
+  "order": 42,
+  "description": "Confiez l’impression de votre présentoir bijouterie à des professionnels de la Publicité sur le Lieu de Vente et du Marketing Opérationnel",
+  "challenge": "Confiez l’impression de votre présentoir bijouterie à des professionnels de la Publicité sur le Lieu de Vente et du Marketing Opérationnel",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/presentoir-bijouterie.jpg",
+  "imageAlt": "Présentoir en vitrine de bijouterie",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Fabrication de présentoir bijouterie pour vitrine\n\nFabricant de PLV pour le compte de créateurs de bijoux et de marques de luxe, nous intervenons pour la réalisation de présentoir bijouterie unique en bois, métal ou en plexiglass. Nous imaginons une PLV montre ou un support pour colliers afin de sublimer des créations en vitrine ou sur les comptoirs des magasins mais aussi des boutiques de luxe.\n\nAvec de nombreuses finitions possibles, nos modèles de PLV sont uniques et répondent à la demande de grands créateurs ou de marques prestigieuses de la joaillerie en France. Vous avez un projet de fabrication de présentoir bijouterie ? Contactez-nous pour le design de [rappel de marque](https://www.kontfeel.fr/plv/rappel-de-marque) ou de porte bijoux sur mesure.\n\n## Impression de PLV en plastique sur mesure\n\nConfiez l’impression de votre présentoir bijouterie à des professionnels du marketing point de vente. Imprimées en numérique sur support plastique, nos productions sont fabriquées pour accentuer votre visibilité en boutique. L’implantation de présentoirs en vitrine de magasin permet de présenter aux yeux des visiteurs les nouveautés.\n\nMontres, bracelets, bagues ou colliers sont alors sublimées et mis en scène sur un support original. Régulièrement renouvelées lors des temps forts comme la Saint Valentin, la Fête des Mères ou Noël, nos décors et modèles de présentoir sont éco-conçus et fabriqués à la demande. Vous souhaitez développer une [PLV vitrine](https://www.kontfeel.fr/mobilier-commercial/plv-vitrine) ? [Contactez-nous.](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Notre méthode pour un présentoir bijouterie sur mesure",
+      "subtitle": "Du brief au support livré : la démarche suivie par Kontfeel pour concevoir et fabriquer un présentoir de vitrine adapté à la joaillerie.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Nous partons de votre cahier des charges : type de pièces à mettre en scène (montres, bracelets, bagues ou colliers), contexte d'implantation en vitrine ou sur comptoir, codes de la marque. Le bureau d'études définit le matériau le plus pertinent — bois, métal ou plexiglass pour le support, PVC pour les éléments imprimés — et arrête le format. Le devis est établi sous 24 à 48 h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & maquette",
+          "description": "Le studio PAO traduit le projet en visuels : dessin du support, calage des finitions et de l'impression numérique recto/verso. Pour un présentoir bijouterie unique, nous travaillons la découpe à la forme et la rainure afin que le support sublime chaque création sans la concurrencer visuellement."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "Avant lancement, vous validez le bon à tirer : visuels, formats et finitions. Cette étape garantit que le présentoir respecte la charte de la marque et le rendu attendu avant que la fabrication ne démarre."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "La production est réalisée en France, dans notre atelier certifié Imprim'Vert : impression numérique sur support plastique, montage du socle PVC, découpe et conditionnement sous étui carton unitaire. Nous assurons ensuite la logistique jusqu'à votre point de vente, avec un interlocuteur unique sur tout le projet."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir de vitrine bijouterie",
+      "items": [
+        {
+          "question": "Pourquoi un présentoir en PVC et plastique imprimé pour de la bijouterie ?",
+          "answer": "Le support plastique imprimé en numérique permet d'accentuer la visibilité d'une marque en vitrine ou sur comptoir tout en restant un support léger et personnalisable. Sur ce projet, le présentoir associe un PVC 5 mm imprimé recto/verso et un socle PVC 10 mm avec découpe à la forme et rainure : de quoi mettre en scène montres, bracelets, bagues ou colliers sur un support original. Selon le positionnement de la marque, le présentoir peut aussi être réalisé en bois, métal ou plexiglass."
+        },
+        {
+          "question": "Ce type de présentoir convient-il à des marques de luxe et à la joaillerie ?",
+          "answer": "Oui. Kontfeel intervient comme fabricant de PLV pour le compte de créateurs de bijoux et de marques prestigieuses de la joaillerie en France. Les présentoirs sont conçus sur mesure, avec de nombreuses finitions possibles, pour sublimer des créations en vitrine ou sur les comptoirs de magasins et de boutiques de luxe."
+        },
+        {
+          "question": "Le présentoir peut-il être renouvelé pour les temps forts commerciaux ?",
+          "answer": "C'est précisément l'usage de ce type de support. Fabriqués à la demande, nos décors et modèles de présentoir sont régulièrement renouvelés lors des temps forts comme la Saint-Valentin, la Fête des Mères ou Noël, afin de présenter les nouveautés aux visiteurs."
+        },
+        {
+          "question": "Le support est-il éco-conçu ?",
+          "answer": "Oui. Nos décors et modèles de présentoir sont éco-conçus et fabriqués à la demande, dans une logique de production maîtrisée. La fabrication française et l'atelier certifié Imprim'Vert s'inscrivent dans la démarche d'éco-conception de Kontfeel."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux constantes de nos réalisations : un présentoir <strong>conçu et fabriqué sur mesure</strong>, et une <strong>production intégrée en France</strong>. Le support — PVC 5 mm imprimé recto/verso en numérique, socle PVC 10 mm, découpe à la forme et rainure, conditionnement sous étui carton unitaire — a été pensé pour mettre en scène des pièces de bijouterie en vitrine ou sur comptoir.</p><p>L'enseignement clé : pour la joaillerie et les marques de luxe, l'enjeu n'est pas seulement la visibilité, mais la capacité du support à <strong>sublimer la création sans la concurrencer</strong>. Le choix du matériau (bois, métal ou plexiglass selon le positionnement), la finesse des finitions et la fabrication à la demande permettent d'adapter chaque présentoir à la marque et de le renouveler au fil des temps forts commerciaux, tout en restant éco-conçu.</p>"
+    }
+  ]
+}

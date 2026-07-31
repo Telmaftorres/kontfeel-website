@@ -1,0 +1,261 @@
+{
+  "seoTitle": "Présentoirs de sol gros volume et promo : box, palette, canadien | KONTFEEL",
+  "seoDescription": "Présentoirs de sol pour opérations massives : box automatiques, box palettes, box canadiens, barquettes empilables. Forte capacité, mise en place rapide, fabrication française.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoirs gros volume et promo",
+      "subheading": "Pour les opérations massives qui doivent passer en magasin sans friction. Quatre formats taillés pour la forte rotation, l'animation commerciale ou le remplissage palette — livrés à plat, montés en quelques gestes ou directement remplis selon votre logistique.",
+      "image": "/assets/produits/box-automatique-1170x780px-kontfeel_2.jpg",
+      "imageAlt": "Box automatique en carton pour grande distribution",
+      "gallery": [
+        "/assets/produits/box-automatique-1170x780px-kontfeel_2.jpg",
+        "/assets/produits/Box-1-4-Palette-1170x780px-Kontfeel-1_1.jpg",
+        "/assets/produits/Box-Canadien-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/PLV_20barquette_20inject_C3_A9e.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Forte capacité",
+          "green": false
+        },
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Mise en place rapide",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 formats gros volume",
+      "subtitle": "De la palette habillée au box auto-montable : choisissez en fonction de votre logistique et du rythme de réassort souhaité.",
+      "products": [
+        {
+          "title": "Box automatique",
+          "image": "/assets/produits/box-automatique-1170x780px-kontfeel_2.jpg",
+          "imageAlt": "Box automatique en carton",
+          "tag": "Auto-montable",
+          "description": "Livré à plat, monté en quelques secondes. Idéal quand votre distributeur n'a pas le temps d'assembler — le pli pré-rainuré fait le travail.",
+          "href": "/display-plv/box-automatique",
+          "specs": [
+            {
+              "text": "Pli auto-montable"
+            },
+            {
+              "text": "Livré à plat"
+            },
+            {
+              "text": "Mise en place < 30 s"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Box palette",
+          "image": "/assets/produits/Box-1-4-Palette-1170x780px-Kontfeel-1_1.jpg",
+          "imageAlt": "Box quart de palette en carton",
+          "tag": "Standards logistiques",
+          "description": "Quart, demi ou pleine palette. S'intègre dans vos flux palettisés et habille la palette d'origine — capacité forte, mise en valeur immédiate.",
+          "href": "/display-plv/box-palette",
+          "specs": [
+            {
+              "text": "1/4, 1/2 ou pleine palette"
+            },
+            {
+              "text": "Format 80×120 cm"
+            },
+            {
+              "text": "Habillage complet"
+            },
+            {
+              "text": "Capacité élevée"
+            }
+          ]
+        },
+        {
+          "title": "Box canadien",
+          "image": "/assets/produits/Box-Canadien-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Box canadien à cases",
+          "tag": "Multi-références",
+          "description": "Présentoir à cases ou compartiments pour séparer plusieurs SKU. Idéal pour les opérations multi-références (mix-tarif, gammes complètes).",
+          "href": "/display-plv/box-canadien",
+          "specs": [
+            {
+              "text": "Cases / compartiments"
+            },
+            {
+              "text": "Multi-références"
+            },
+            {
+              "text": "Identification claire"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Box barquettes empilables",
+          "image": "/assets/produits/PLV_20barquette_20inject_C3_A9e.jpg",
+          "imageAlt": "Box à barquettes empilables",
+          "tag": "Réassort facile",
+          "description": "Le présentoir reste en place — vous remplacez juste les barquettes pleines. Réassort éclair pour snacks, cosmétiques, accessoires de petite taille.",
+          "href": "/presentoir-sol/box-barquettes-emplilables",
+          "specs": [
+            {
+              "text": "Barquettes interchangeables"
+            },
+            {
+              "text": "Réassort rapide"
+            },
+            {
+              "text": "Présentoir réutilisable"
+            },
+            {
+              "text": "Petit format unitaire"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quel format pour quelle opération ?",
+      "content": "<p>Les <strong>présentoirs de sol gros volume</strong> ont une mission précise : <strong>écouler beaucoup de produits, vite, sans mobiliser de force de vente sur place</strong>. On les croise sur les têtes de gondoles GMS, dans les allées promo et sur les ronds-points en entrée de magasin.</p><p>Quatre questions pour cibler le bon format :</p><ul><li><strong>Vous avez une palette à habiller</strong> (en quart, demi ou palette pleine) ? → le <strong>box palette</strong>, calé sur les standards logistiques 80×120 cm.</li><li><strong>Vous voulez un présentoir « auto-montable »</strong> qui se déploie en quelques secondes en magasin ? → le <strong>box automatique</strong>, livré à plat, monté d'un geste.</li><li><strong>Vous présentez plusieurs références à séparer</strong> par compartiments ? → le <strong>box canadien</strong> à cases ou le <strong>display de sol à compartiments</strong>.</li><li><strong>Vous voulez recharger en barquettes successives</strong> (snacks, cosmétiques, accessoires) ? → les <strong>barquettes empilables</strong>, qui se remplacent sans démonter le présentoir.</li></ul><p>Tous ces formats sont conçus pour la <strong>mise en place rapide</strong> par votre distributeur — instructions de montage simples, encombrement palettisé maîtrisé, recyclabilité du carton.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel format pour quel contexte ?",
+      "subtitle": "Croisez votre contrainte logistique avec le format adapté.",
+      "columns": [
+        {
+          "label": "Box auto"
+        },
+        {
+          "label": "Box palette"
+        },
+        {
+          "label": "Box canadien"
+        },
+        {
+          "label": "Barquettes"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Capacité produit",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en place rapide",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Multi-références",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Réassort en magasin",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Standard palettisé",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une opération promo à déployer ?",
+      "body": "Donnez-nous votre cible (GMS, spécialisé), votre volume et votre rétro-planning — on cale le format le plus simple à mettre en place.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

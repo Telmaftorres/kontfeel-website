@@ -1,0 +1,219 @@
+{
+  "seoTitle": "Supports imprimés et documents magasin : brochures, posters, stickers KONTFEEL",
+  "seoDescription": "Tous vos supports imprimés magasin : print management, bloc coupons, vitrophanie, posters, brochures, dépliants, stickers et étiquettes. Impression personnalisée.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Supports imprimés et documents",
+      "subheading": "Tout ce qui sort de l'imprimante et qui sert votre point de vente — affiches, vitrines, coupons, brochures, dépliants, étiquettes. Sept familles couvertes en interne, du tirage unitaire au print management multi-points-de-vente.",
+      "image": "/assets/produits/Print management.jpg",
+      "imageAlt": "Service de print management Kontfeel",
+      "gallery": [
+        "/assets/produits/Print management.jpg",
+        "/assets/produits/affiche-A1.jpg",
+        "/assets/produits/impression-vitrophanie-magasin.jpg",
+        "/assets/produits/Depliant 4 pages.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Print management",
+          "green": false
+        },
+        {
+          "text": "Multi-supports",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 7 familles d'imprimés et documents",
+      "subtitle": "Trois grandes intentions — distribuer, afficher, coller — et un service transverse de print management.",
+      "products": [
+        {
+          "title": "Print management",
+          "image": "/assets/produits/Print management.jpg",
+          "imageAlt": "Service print management Kontfeel",
+          "tag": "Service multi-PdV",
+          "description": "Le service transverse : on stocke vos fichiers, on imprime à la demande, on livre point de vente par point de vente. Idéal pour réseaux multi-magasins.",
+          "href": "/impression/print-management",
+          "specs": [
+            {
+              "text": "Stockage fichiers"
+            },
+            {
+              "text": "Impression à la demande"
+            },
+            {
+              "text": "Livraison multi-sites"
+            },
+            {
+              "text": "Réassort express"
+            }
+          ]
+        },
+        {
+          "title": "Posters et affiches",
+          "image": "/assets/produits/affiche-A1.jpg",
+          "imageAlt": "Poster A1 imprimé",
+          "tag": "Affichage mural",
+          "description": "Affiches A0 à A5, posters grand format, fiches produit. Pour les murs, vitrines, frontons et pupitres. Papier mat, satin ou brillant, pelliculage en option.",
+          "href": "/signaletique-et-lineaire/print-management/posters",
+          "specs": [
+            {
+              "text": "A0 à A5"
+            },
+            {
+              "text": "Papier mat / satin / brillant"
+            },
+            {
+              "text": "Pelliculage en option"
+            },
+            {
+              "text": "Tirages courts ou longs"
+            }
+          ]
+        },
+        {
+          "title": "Vitrophanie",
+          "image": "/assets/produits/impression-vitrophanie-magasin.jpg",
+          "imageAlt": "Vitrophanie sur vitrine de magasin",
+          "tag": "Vitrine",
+          "description": "Adhésif transparent ou opaque pour vitrine de magasin. Découpe sur mesure, impression quadri ou monochrome — habille la devanture sans masquer la lumière.",
+          "href": "/signaletique-et-lineaire/adhesif/vitrophanie",
+          "specs": [
+            {
+              "text": "Vitrine et baie vitrée"
+            },
+            {
+              "text": "Découpe sur mesure"
+            },
+            {
+              "text": "Transparent ou opaque"
+            },
+            {
+              "text": "Pose extérieur ou intérieur"
+            }
+          ]
+        },
+        {
+          "title": "Brochures",
+          "image": "/assets/produits/Porte brochures twist and lock.jpg",
+          "imageAlt": "Brochures imprimées sur mesure",
+          "tag": "Distribution comptoir",
+          "description": "Brochure agrafée, dépliée ou pliée. À distribuer en comptoir, salon ou par voie postale. Format A5, A4 ou personnalisé, papier 80 à 250 g.",
+          "href": "/signaletique-et-lineaire/print-management/brochures",
+          "specs": [
+            {
+              "text": "Format A5 / A4 / sur mesure"
+            },
+            {
+              "text": "Papier 80 à 250 g"
+            },
+            {
+              "text": "Agrafée ou collée"
+            },
+            {
+              "text": "Tirage court possible"
+            }
+          ]
+        },
+        {
+          "title": "Dépliants",
+          "image": "/assets/produits/Depliant 4 pages.jpg",
+          "imageAlt": "Dépliant 4 pages imprimé",
+          "tag": "Distribution rapide",
+          "description": "Flyer A5, dépliant 2/3/4 volets, leaflet promotionnel. Le format « rapide à lire » qui circule en sac, en mailing ou en porte-à-porte.",
+          "href": "/signaletique-et-lineaire/print-management/depliants",
+          "specs": [
+            {
+              "text": "Flyer A5 / A6"
+            },
+            {
+              "text": "Dépliant 2/3/4 volets"
+            },
+            {
+              "text": "Papier 100 à 170 g"
+            },
+            {
+              "text": "Bon rapport coût / impact"
+            }
+          ]
+        },
+        {
+          "title": "Bloc coupons",
+          "image": "/assets/produits/bloc-coupon-balisage-avec-attache-lineaire.jpg",
+          "imageAlt": "Bloc coupons détachables",
+          "tag": "Réduction & jeu",
+          "description": "Carnet à coupons détachables — bons de réduction, jeu concours, plv jeu. Avec ou sans chevalet, attache linéaire incluse pour pose immédiate.",
+          "href": "/signaletique-et-lineaire/print-management/bloc-coupons",
+          "specs": [
+            {
+              "text": "Coupons détachables"
+            },
+            {
+              "text": "Avec ou sans chevalet"
+            },
+            {
+              "text": "Attache linéaire"
+            },
+            {
+              "text": "Promo / jeu concours"
+            }
+          ]
+        },
+        {
+          "title": "Stickers et étiquettes",
+          "image": "/assets/produits/etiquette-en-rouleau-kontfeel_1.jpg",
+          "imageAlt": "Étiquettes en rouleau personnalisées",
+          "tag": "Adhésif petit format",
+          "description": "Étiquettes en rouleau, stickers en relief, gommettes promo. Pour le marquage produit, l'identification ou le sticker promo collé sur l'emballage.",
+          "href": "/signaletique-et-lineaire/stickers-et-etiquettes",
+          "specs": [
+            {
+              "text": "En rouleau ou en planche"
+            },
+            {
+              "text": "Découpe sur mesure"
+            },
+            {
+              "text": "Marquage produit"
+            },
+            {
+              "text": "Sticker en relief possible"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À distribuer, à afficher ou à coller ?",
+      "content": "<p>Cette section regroupe <strong>tout ce qui est imprimé</strong> et qui ne tient pas physiquement à une étagère ou un présentoir. C'est large — du flyer glissé dans un sac au sticker collé sur une vitre — et l'angle de choix dépend de <strong>ce que vous comptez en faire</strong> :</p><ul><li><strong>Distribuer au client</strong> (sa main, son sac, sa boîte aux lettres) → <strong>brochures</strong>, <strong>dépliants</strong>, <strong>bloc coupons</strong>.</li><li><strong>Afficher dans le magasin</strong> (mur, vitrine, fronton) → <strong>posters / affiches</strong>, <strong>vitrophanie</strong>.</li><li><strong>Coller sur une surface</strong> (produit, étagère, accessoire) → <strong>stickers et étiquettes</strong>.</li><li><strong>Gérer tout ça à grande échelle</strong> (plusieurs magasins, plusieurs opérations par an) → notre service <strong>print management</strong> : on stocke les fichiers, on imprime à la demande, on livre point de vente par point de vente.</li></ul><p>Tous les supports de cette section sont produits en interne — courts délais possibles, BAT numérique avant tirage, certifications papier (FSC, PEFC) sur demande.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un mix d'imprimés à coordonner ?",
+      "body": "Mailing, magasin, salon, opération multi-PdV — décrivez-nous votre dispositif et on cale le print management complet, du fichier à la livraison.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Panneau de gondole",
+  "seoTitle": "Panneau de gondole en carton",
+  "seoDescription": "Découvrez notre gamme de panneaux de gondole en carton, une PLV idéale pour l'aménagement de vos linéaires en magasin. Personnalisable et facile à installer, ce produit allie durabilité et esthétique.",
+  "parentHref": "/signaletique-et-lineaire/fronton-et-ilv",
+  "parentLabel": "Fronton et ILV",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le panneau de gondole est une PLV efficace pour l'aménagement de vos linéaires en point de vente. Fabriqué en carton, cette PLV est disponible en diverses dimensions et se personnalise pour refléter l'image de votre marque du magasin. Grâce à son système de <strong>montage par emboitement</strong>, l'installation est pratique, permettant une mise en place rapide.</p><ul><li>Matière carton micro cannelure</li><li>Dimensions 120 cm x 50 cm</li><li>Impression numérique HD</li><li>Livré à plat</li></ul><p><strong>Astuce</strong> : Pour fixer le panneau de gondole, nous pouvons ajouter une solution de <strong>double face ou de magnétique</strong> sous la patte de fixation pour s'adapter à tous les types de gondoles. Pour prolonger la communication verticalement, associez-le à une <a href=\"/plv/descente-de-lineaire\">banderole de hauteur de rayon</a> ou à un <a href=\"/plv/kakemono-de-lineaire\">visuel suspendu de gondole</a>.</p><p>Retrouvez l’ensemble de nos solutions de <a href=\"/plv-lineaire\">PLV linéaire</a> pour un rayonnage optimisé. </p>",
+  "image": "/assets/produits/panneau-de-gondole-en-carton.jpg",
+  "imageAlt": "Panneau de gondole",
+  "gallery": [
+    "/assets/produits/panneau-de-gondole-carton.jpg",
+    "/assets/produits/panneau-de-tete-gondole.jpg",
+    "/assets/produits/panneau-de-gondole.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Panneau de gondole face aux autres supports de linéaire",
+      "subtitle": "Comparatif du panneau de gondole avec d'autres PLV de balisage de rayon proposées par Kontfeel. Les caractéristiques non documentées pour un support sont indiquées « Non précisé ».",
+      "columns": [
+        {
+          "label": "Panneau de gondole"
+        },
+        {
+          "label": "Joue de linéaire"
+        },
+        {
+          "label": "Fronton"
+        },
+        {
+          "label": "Stop rayon"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "PVC"
+            },
+            {
+              "value": "Carton ou PVC"
+            },
+            {
+              "value": "Papier ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique HD"
+            },
+            {
+              "value": "Recto verso"
+            },
+            {
+              "value": "Numérique HD"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage / installation",
+          "cells": [
+            {
+              "value": "Emboîtement, livré à plat"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Système d'emboîtement"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Double-face ou magnétique sous la patte (option)"
+            },
+            {
+              "value": "Potence magnétique ou fixation adhésive"
+            },
+            {
+              "value": "Magnets ou adhésifs"
+            },
+            {
+              "value": "Twister, adhésif ou magnet"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation type",
+          "cells": [
+            {
+              "value": "Aménagement du linéaire en point de vente"
+            },
+            {
+              "value": "Fixé verticalement sur le linéaire pour le baliser"
+            },
+            {
+              "value": "En hauteur, au sommet des gondoles"
+            },
+            {
+              "value": "Signalétique en linéaire pour relayer un message"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Panneau de gondole",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le panneau de gondole ?",
+          "answer": "Le panneau de gondole est fabriqué en carton micro-cannelure. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, dans une démarche de PLV éco-conçue et de fabrication française."
+        },
+        {
+          "question": "Quelles sont les dimensions et comment se personnalise-t-il ?",
+          "answer": "Le format de référence est de 120 cm x 50 cm, mais le panneau est disponible en diverses dimensions. Il se personnalise pour refléter l'image de votre marque ou du magasin, avec une impression numérique HD."
+        },
+        {
+          "question": "Comment fixer le panneau de gondole sur les rayons ?",
+          "answer": "Le panneau est livré à plat et s'installe par emboîtement pour une mise en place rapide. Pour la fixation, nous pouvons ajouter une solution de double face ou de magnétique sous la patte de fixation afin de s'adapter à tous les types de gondoles."
+        },
+        {
+          "question": "Quels sont les délais et le déroulé d'une commande ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h. La fabrication démarre après validation du bon à tirer (BAT), avec un interlocuteur unique qui suit votre projet de la conception à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Balisage de linéaire en magasin (Retail & GMS)",
+      "content": "<p>Pour le secteur Retail & GMS, Kontfeel a accompagné un projet de balisage de linéaire combinant plusieurs techniques de merchandising : PLV, stop rayon, fronton et habillage de tête de gondole. L'enjeu : permettre aux consommateurs d'identifier plus rapidement, en un coup d'œil, la promotion en tête de gondole ou la nouveauté en linéaire.</p><p>La réponse a reposé sur une conception, une fabrication et une logistique sur mesure, en production intégrée et fabrication française. Les équipes sont aussi intervenues sur les planogrammes pour clarifier l'offre et réorganiser les gammes disponibles en rayonnages.</p><p>Découvrez le détail de cette opération de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">mise en avant d'offres en rayon</a>.</p>"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "PLV cosmétique en carton",
+  "seoTitle": "PLV cosmétique en carton sur mesure",
+  "seoDescription": "Découvrez notre PLV cosmétique sur mesure, un meuble display en carton à quatre étages, idéal pour mettre en valeur vos produits de beauté en point de vente",
+  "parentHref": "/display-plv/fsdu",
+  "parentLabel": "Présentoirs étagères et FSDU",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le mobilier PLV cosmétique est un display en carton conçu pour la présentation de produits de beauté en point de vente. Ce dispositif comprend quatre étages et des entretoises, permettant une répartition homogène du poids et une <strong>capacité de charge importante</strong>. Cette PLV est réalisée sur mesure et peut s’adapter à vos contraintes d’implantation en boutique.</p><ul><li>Matière carton micro cannelure</li><li>Dimensions sur mesure</li><li>Impression Numérique HD</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : Ce display PLV cosmétique peut être <strong>complétée par des empreintes</strong> dans les étagères pour tenir des produits et présenter un dispositif merchandising en carton 100% recyclable en fin de vie. Pour les gammes bio, voyez notre <a href=\"/display-plv/presentoir-produits-cosmetiques-bio\">colonne beauté à cinq niveaux</a>, ou un modèle entièrement calé sur mesure avec le <a href=\"/display-plv/presentoir-cosmetique-personnalise\">présentoir cosmétique sur mesure</a>.</p><p>Retrouvez l’ensemble de nos <a href=\"/plv-carton\">PLV magasin</a> pour un point de vente efficace.</p>",
+  "image": "/assets/produits/box-plv-cosmetique.jpg",
+  "imageAlt": "PLV cosmétique en carton",
+  "gallery": [
+    "/assets/produits/plv-cosmetique-personnalisee.jpg",
+    "/assets/produits/plv-cosmetique-carton-sur-mesure.jpg",
+    "/assets/produits/plv-cosmetique-en-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV cosmétique en carton : quelle variante pour votre univers beauté ?",
+      "subtitle": "Comparatif factuel entre la PLV cosmétique en carton et les autres supports de présentation cosmétique fabriqués sur mesure par Kontfeel.",
+      "columns": [
+        {
+          "label": "PLV cosmétique en carton"
+        },
+        {
+          "label": "Présentoir cosmétique à empreintes"
+        },
+        {
+          "label": "Présentoir carton pharmacie"
+        },
+        {
+          "label": "Présentoir cosmétique bois"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure éco-conçu, 100 % recyclable"
+            },
+            {
+              "value": "Carton, impression quadri offset vernis UV"
+            },
+            {
+              "value": "Carton micro-cannelure, multi-étages"
+            },
+            {
+              "value": "Bois (essences à faible impact, certifié PEFC)"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Présentation de produits de beauté en point de vente"
+            },
+            {
+              "value": "Présentation de tubes, pots, sticks et crayons"
+            },
+            {
+              "value": "Mise en avant en pharmacie et parapharmacie"
+            },
+            {
+              "value": "Présentation permanente en institut et parfumerie"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Quatre étages et entretoises pour répartir le poids ; empreintes possibles dans les étagères"
+            },
+            {
+              "value": "Empreintes spécifiques calées sur la forme des produits"
+            },
+            {
+              "value": "Fronton et découpe à la forme, montage facilité"
+            },
+            {
+              "value": "Élégance naturelle du bois pour un usage durable"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Display de sol sur mesure adapté à vos contraintes en boutique"
+            },
+            {
+              "value": "Comptoir ou linéaire, livré à plat"
+            },
+            {
+              "value": "Comptoir ou linéaire en officine"
+            },
+            {
+              "value": "Mobilier de présentation au sol"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV cosmétique en carton",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la PLV cosmétique en carton ?",
+          "answer": "Elle est réalisée en carton micro-cannelure éco-conçu, 100 % recyclable en fin de vie. Le carton est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression utilise de l'encre végétale dans notre atelier certifié Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "La PLV cosmétique peut-elle être personnalisée ?",
+          "answer": "Oui, le display est réalisé sur mesure et s'adapte à vos contraintes d'implantation en boutique. Il comprend quatre étages et des entretoises pour une répartition homogène du poids, et peut être complété par des empreintes dans les étagères afin de caler vos produits. La personnalisation passe par notre bureau d'études et notre studio PAO."
+        },
+        {
+          "question": "Quels produits de beauté peut-on présenter dessus ?",
+          "answer": "Le dispositif est conçu pour la présentation de produits cosmétiques en point de vente : soins, maquillage, produits d'hygiène. Les empreintes dans les étagères permettent de tenir des produits de formes variées et de présenter un dispositif merchandising cohérent avec votre marque."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un devis ?",
+          "answer": "Nous établissons un devis sur mesure sous 24 à 48 heures. La fabrication démarre après validation du bon à tirer (BAT), avec un interlocuteur unique qui suit votre projet de la conception à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une PLV cosmétique pour la marque bio Respire",
+      "content": "<p>La marque de cosmétiques bio Respire, jeune marque de produits d'hygiène et de beauté 100 % naturels (déodorants, shampoings solides, dentifrices, soins du visage et du corps), a fait appel à notre expertise pour valoriser sa gamme dans les pharmacies et parapharmacies, avec une seule idée en tête : mettre en avant ses produits naturels avec simplicité et efficacité.</p><p>Nous avons conçu et fabriqué sur mesure un présentoir colonne adapté, en production intégrée française. Découvrez le détail de cette <a href=\"/realisations-plv/le-presentoir-de-sol-en-carton-la-plv-cosmetique-indispensable\">réalisation pour une marque de beauté naturelle</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

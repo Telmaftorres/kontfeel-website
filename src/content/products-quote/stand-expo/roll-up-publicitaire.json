@@ -1,0 +1,142 @@
+{
+  "title": "Roll up publicitaire",
+  "seoTitle": "PLV Roll Up Publicitaire pour magasin ou salon professionnel",
+  "seoDescription": "Roll up publicitaires, bannières autres - Toute Conception sur mesure dont vous avez besoin ! Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/stand-expo/roll-up",
+  "parentLabel": "Roll-up et kakémonos",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Le roll up publicitaire est une PLV économique offrant une excellente visibilité en magasin ou durant un salon professionnel. L'impression de la bâche en très haute définition permet de diffuser des messages ou de reproduire des visuels en grand format. Pour une production en volume encore plus légère, jetez un œil au <a href=\"/stand-expo/kakemono-eco\">modèle allégé en tissu</a> ; et pour varier les formes d'accroche, le <a href=\"/stand-expo/x-banner-160-x-60-cm\">support en X compact</a> se monte en quelques secondes.</p><ul><li>Roll-up éco</li><li>Impression numérique HD</li><li>Carter en aluminium + canne de maintien</li><li>Format standard : 85 x 200 cm</li></ul>",
+  "image": "/assets/produits/Roll%20up%20publicitaire%20eco.jpg",
+  "imageAlt": "Roll up publicitaire",
+  "gallery": [
+    "/assets/produits/Roll%20up%20publicitaire%20sur%20mesure.jpg",
+    "/assets/produits/Roll%20up%20publicitaire%20standard.jpg",
+    "/assets/produits/impression%20PLV%20Roll%20up%20publicitaire.jpg",
+    "/assets/produits/PLV%20Roll%20up%20publicitaire.jpg",
+    "/assets/produits/Roll-up%20publicitaire.jpg",
+    "/assets/produits/Roll%20up%20publicitaire.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Roll up publicitaire : quel enrouleur selon votre usage ?",
+      "subtitle": "Comparatif des supports enrouleurs de la gamme pour choisir le format adapté à votre point de vente ou votre salon.",
+      "columns": [
+        {
+          "label": "Roll up publicitaire"
+        },
+        {
+          "label": "Roll up certifié M1"
+        },
+        {
+          "label": "Stand enrouleur luxe"
+        },
+        {
+          "label": "Roll up XXL"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Support imprimé",
+          "cells": [
+            {
+              "value": "Bâche imprimée en très haute définition"
+            },
+            {
+              "value": "Bâche polyester, impression quadrichromie"
+            },
+            {
+              "value": "Impression très haute définition"
+            },
+            {
+              "value": "Bâche grand format, impression haute résolution"
+            }
+          ]
+        },
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Carter aluminium + canne de maintien"
+            },
+            {
+              "value": "Structure aluminium avec enrouleur, hauteur 2 m"
+            },
+            {
+              "value": "Pied chromé massif"
+            },
+            {
+              "value": "Support grand format type mur d'image"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "PLV économique, mise en place rapide"
+            },
+            {
+              "value": "Conforme à la norme M1, plusieurs formats"
+            },
+            {
+              "value": "Finition haut de gamme, sac de transport matelassé"
+            },
+            {
+              "value": "Impact visuel maximal, peut intégrer des QR codes"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Magasin, salon professionnel"
+            },
+            {
+              "value": "Événements soumis à la norme anti-feu"
+            },
+            {
+              "value": "Accueil et représentation premium"
+            },
+            {
+              "value": "Grand format, fond de stand"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Roll up publicitaire",
+      "items": [
+        {
+          "question": "Où peut-on utiliser un roll up publicitaire ?",
+          "answer": "Le roll up s'utilise lors des foires et salons, dans les espaces d'accueil (hall d'entreprise, showroom, magasin), pour une opération temporaire comme pour un affichage durable en point de vente. Peu encombrant une fois enroulé, il se transporte facilement et s'installe en un clin d'œil."
+        },
+        {
+          "question": "Peut-on changer le visuel du roll up ?",
+          "answer": "Oui. Le remplacement du visuel est un processus simple et rapide, sans outils spécifiques. Vous pouvez donc réutiliser la structure d'une campagne à l'autre en ne renouvelant que la bâche imprimée."
+        },
+        {
+          "question": "Le roll up est-il conforme aux normes de sécurité ?",
+          "answer": "Nos enrouleurs personnalisables sont disponibles en version certifiée M1 (réaction au feu), fabriqués avec des matériaux conformes à cette norme et une structure en aluminium résistante, adaptés aux salons professionnels qui l'exigent."
+        },
+        {
+          "question": "Comment personnaliser mon roll up ?",
+          "answer": "L'impression se fait en très haute définition à partir de votre visuel. Notre studio PAO prépare et contrôle le fichier avant impression, et la fabrication démarre après validation du bon à tirer (BAT). Le devis est établi sous 24 à 48 h."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Mila GROUPE EMILE",
+          "quote": "Impressions au top pour un stand de salon : impeccable ! Hyper réactifs, service rapide et efficace. Un grand merci à Julie pour ses précieux conseils et sa bonne humeur 😊 Je recommande vivement !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+---
+/**
+ * Page d'accueil — KONTFEEL
+ *
+ * Lit src/content/home/index.json directement (format natif Sveltia CMS —
+ * plus de client GraphQL, plus de patch rich-text).
+ */
+import BaseLayout    from '../layouts/BaseLayout.astro'
+import BlockRenderer from '../components/blocks/BlockRenderer.astro'
+import JsonLd        from '../components/JsonLd.astro'
+import homeData      from '../content/home/index.json'
+import { organizationSchema, orgRef, abs, SITE_NAME } from '../lib/seo'
+import { getLatestRealisations, toRealizationItem } from '../lib/realisations'
+
+// Bloc « réalisations » de la home alimenté dynamiquement par les dernières
+// réalisations publiées (cf. src/lib/realisations.ts — tri partagé avec
+// /realisations). On préserve le titre/sous-titre/CTA édités dans le JSON,
+// on ne remplace que les `items`.
+const latestRealisations = await getLatestRealisations(5)
+const latestItems = latestRealisations.map(toRealizationItem)
+
+const blocks = ((homeData.blocks ?? []) as any[]).map(b =>
+  b._template === 'realizations' && latestItems.length
+    ? { ...b, items: latestItems }
+    : b
+)
+// LCP : plus de preload nécessaire — le hero est désormais une vraie <img>
+// eager + fetchpriority=high dans le HTML initial (cf. HeroHomeBlock), donc
+// découverte immédiate par le preload-scanner. Un preload en doublon d'un
+// <picture> à sources media risquerait un double téléchargement.
+
+// Données structurées de l'accueil : Organisation (entité du site, référencée
+// ensuite comme publisher/brand) + WebSite. Pas de SearchAction : la recherche
+// est cliente (pas de page de résultats /search?q=).
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    organizationSchema(Astro.site),
+    {
+      '@type': 'WebSite',
+      '@id': abs(Astro.site, '/') + '#website',
+      url: abs(Astro.site, '/'),
+      name: SITE_NAME,
+      inLanguage: 'fr-FR',
+      publisher: orgRef(Astro.site),
+    },
+  ],
+}
+---
+
+<BaseLayout
+  title={homeData.seoTitle ?? 'KONTFEEL — Fabricant de PLV sur mesure'}
+  description={homeData.seoDescription ?? 'Fabricant français de PLV sur mesure : présentoirs, mobilier commercial et signalétique pour vos points de vente. Devis sous 48h.'}
+  ogImage={(homeData as any).ogImage ?? undefined}
+>
+  <JsonLd schema={homeSchema} />
+  <BlockRenderer blocks={blocks} />
+</BaseLayout>

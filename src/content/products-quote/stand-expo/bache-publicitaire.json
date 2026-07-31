@@ -1,0 +1,147 @@
+{
+  "title": "Bâche publicitaire",
+  "seoTitle": "Impression de bâche publicitaire personnalisée - Kontfeel",
+  "seoDescription": "Vous recherchez une solution de banderole sur-mesure pour être visible en magasin ? Découvrez nos bâches de haute qualité pour l’intérieur ou l’extérieur.",
+  "parentHref": "/stand-evenementiel/bache-sur-mesure-et-banderoles",
+  "parentLabel": "Bâche sur mesure et banderoles",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>Maximisez votre visibilité avec la bâche publicitaire</h2><p>La bâche publicitaire, aussi appelée <strong>banderole publicitaire</strong>, est un outil de communication grand format incontournable dans le monde de la publicité.</p><p> Ce type de PLV vous offre une visibilité optimale et une multitude d’options pour promouvoir efficacement votre message et votre marque en magasin. Fabriquées sur des supports résistants, nos bâches sont personnalisées par l<strong>'impression en couleurs de très haute qualité</strong>.</p><p> Le format d’une bâche publicitaire se personnalise également. Elle peut être<strong> adaptée en fonction de vos besoins </strong>et de vos contraintes d’exposition.</p>",
+  "image": "/assets/produits/bache-publicitaire.jpg",
+  "imageAlt": "Bâche publicitaire",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Bâche publicitaire : quelle finition choisir ?",
+      "subtitle": "Comparatif des déclinaisons réelles de notre gamme de bâches grand format, pour orienter votre choix selon l'usage et l'environnement d'exposition.",
+      "columns": [
+        {
+          "label": "Bâche publicitaire personnalisée"
+        },
+        {
+          "label": "Bâche événementielle"
+        },
+        {
+          "label": "Banderole de palette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC grand format"
+            },
+            {
+              "value": "PVC polyester"
+            },
+            {
+              "value": "Carton ondulé imprimé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Intérieur et extérieur"
+            },
+            {
+              "value": "Salons et événementiel (norme M1)"
+            },
+            {
+              "value": "Habillage de podiums et îlots promotionnels"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions",
+          "cells": [
+            {
+              "value": "Œillets en laiton tous les 40 cm, élastiques sur demande"
+            },
+            {
+              "value": "Œillets d'angle, finitions personnalisables"
+            },
+            {
+              "value": "Livrée en rouleaux hauteur 80 cm"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri haute définition grand format"
+            },
+            {
+              "value": "Quadri HD"
+            },
+            {
+              "value": "Impression HD"
+            }
+          ]
+        },
+        {
+          "criterion": "Tenue extérieure",
+          "cells": [
+            {
+              "value": "Résiste aux intempéries durablement"
+            },
+            {
+              "value": "Selon support, plutôt usage salon"
+            },
+            {
+              "value": "Usage point de vente intérieur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Bâche publicitaire",
+      "items": [
+        {
+          "question": "Quelle impression est utilisée pour les bâches publicitaires ?",
+          "answer": "Vos bâches sont imprimées en quadri haute définition grand format, pour une résolution optimale lisible même de loin. L'impression est réalisée dans notre atelier certifié Imprim'Vert, à l'encre végétale sans solvants nocifs."
+        },
+        {
+          "question": "Une bâche en PVC tient-elle en extérieur ?",
+          "answer": "Oui. Les bâches en PVC sont conçues pour résister aux intempéries et permettent un affichage en extérieur durable, sans décoloration ni déchirure. Des œillets renforcés en laiton et des élastiques sont proposés sur demande pour simplifier l'installation."
+        },
+        {
+          "question": "Vos bâches sont-elles conformes pour les stands événementiels ?",
+          "answer": "Oui. Nos bâches événementielles sont conformes à la norme M1 (réaction au feu), ce qui les rend adaptées aux salons professionnels et aux espaces recevant du public. Le format se personnalise selon vos contraintes d'exposition."
+        },
+        {
+          "question": "Que deviennent les bâches usagées ?",
+          "answer": "Kontfeel propose un service de collecte et de valorisation partout en France : chaque bâche est évaluée puis transformée en objets publicitaires (trousse, pochette, sac cabas…), confectionnés dans un atelier de réinsertion professionnelle. Une démarche cohérente avec notre fabrication française et éco-conçue."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Habillage de palette grand format en rouleau",
+      "content": "<p>Pour une marque du retail et de la GMS, nos équipes ont imprimé un cache palette en rouleau, support PLV pratique et impactant, facile et très rapide à installer en magasin. Spécialiste de la publicité sur le lieu de vente, Kontfeel décline ce type d'habillage grand format sur différents supports (papier, PVC) pour augmenter la visibilité des marques durant leurs campagnes promotionnelles. Conception, fabrication et logistique sur mesure, en production intégrée française. Une logique proche de la banderole de palette imprimée, déclinaison de notre gamme de bâches. <a href=\"/realisations-plv/impression-de-cache-palette-en-rouleau\">Voir l'habillage de palette en rouleau</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ]
+    }
+  ]
+}

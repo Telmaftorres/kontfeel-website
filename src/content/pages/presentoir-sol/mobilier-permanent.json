@@ -1,0 +1,261 @@
+{
+  "seoTitle": "Mobilier permanent magasin — Bois, métal, plexi, colonne édition | KONTFEEL",
+  "seoDescription": "Mobilier permanent pour magasin : présentoirs bois, métal, plastique-plexi, colonnes édition. Durabilité longue, finitions premium, fabrication française sur mesure.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Mobilier permanent",
+      "subheading": "Vous équipez votre point de vente pour des années, pas pour une opération promo. Quatre familles de mobilier robuste — bois, métal, plexi, colonne édition — conçues pour durer, se nettoyer et se réassortir indéfiniment.",
+      "image": "/assets/produits/Presentoir-Bois-1170x780-V2_1.jpg",
+      "imageAlt": "Présentoir bois magasin permanent",
+      "gallery": [
+        "/assets/produits/Presentoir-Bois-1170x780-V2_1.jpg",
+        "/assets/produits/Presentoir-Metal-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Presentoir-Plexi-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/presentoir-colonne-a-broches.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Durabilité longue",
+          "green": false
+        },
+        {
+          "text": "Finitions premium",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 familles de mobilier permanent",
+      "subtitle": "Matériau d'abord — chaque famille a son univers de marque et ses contraintes d'usage. La structure suit.",
+      "products": [
+        {
+          "title": "Présentoir bois pour magasin",
+          "image": "/assets/produits/Presentoir-Bois-1170x780-V2_1.jpg",
+          "imageAlt": "Présentoir bois pour magasin",
+          "tag": "Chaleur & premium",
+          "description": "Le matériau naturel par excellence — bois massif, contreplaqué, OSB. Pour cavistes, vinothèques, boutiques bio, épicerie fine, boutique cadeau.",
+          "href": "/display-plv/presentoir-bois",
+          "specs": [
+            {
+              "text": "Bois massif ou contreplaqué"
+            },
+            {
+              "text": "Finitions huilées / vernies"
+            },
+            {
+              "text": "Univers naturel et premium"
+            },
+            {
+              "text": "Durée 5+ ans"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir métal et permanent",
+          "image": "/assets/produits/Presentoir-Metal-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir métal robuste",
+          "tag": "Robustesse",
+          "description": "Acier laqué, broches, roulettes, modulaire. Pour produits lourds, bricolage, automobile, sport, GMS — quand il faut tenir la charge et la circulation.",
+          "href": "/mobilier-commercial/presentoir-metal",
+          "specs": [
+            {
+              "text": "Acier laqué"
+            },
+            {
+              "text": "Forte capacité de charge"
+            },
+            {
+              "text": "Modulaire / sur roulettes"
+            },
+            {
+              "text": "Durée 7+ ans"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir plastique et plexiglas",
+          "image": "/assets/produits/Presentoir-Plexi-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir plexiglas haute brillance",
+          "tag": "Transparence & hygiène",
+          "description": "Plexiglas haute brillance, PVC, polycarbonate. Look haute-couture, surfaces nettoyables. Cosmétique, parfumerie, maquillage, pharmacie, joaillerie.",
+          "href": "/mobilier-commercial/presentoir-plexi",
+          "specs": [
+            {
+              "text": "Plexi haute brillance"
+            },
+            {
+              "text": "Surfaces nettoyables"
+            },
+            {
+              "text": "Look premium"
+            },
+            {
+              "text": "Durée 5+ ans"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir colonne édition",
+          "image": "/assets/produits/presentoir-colonne-a-broches.jpg",
+          "imageAlt": "Présentoir colonne édition à broches",
+          "tag": "Verticalité",
+          "description": "Format colonne haute, broches multiples ou tablettes. Pour la librairie, la presse, les accessoires d'édition — capacité forte sur petite emprise au sol.",
+          "href": "/display-plv/presentoir-colonne",
+          "specs": [
+            {
+              "text": "Format colonne haut"
+            },
+            {
+              "text": "Broches ou tablettes"
+            },
+            {
+              "text": "Petite emprise au sol"
+            },
+            {
+              "text": "Librairie / presse / édition"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Carton ou permanent — quand basculer ?",
+      "content": "<p>Le <strong>mobilier permanent</strong> n'a pas le même cycle de vie qu'une PLV carton. On y investit quand on veut <strong>installer durablement</strong> sa marque dans un point de vente — pas pour une opération de 6 semaines.</p><p>Le bon réflexe : passer en permanent quand <strong>au moins deux</strong> de ces critères sont réunis :</p><ul><li>Présence longue durée (≥ 12 mois) au même emplacement.</li><li>Nettoyage / désinfection régulier (alimentaire, pharmacie, cosmétique).</li><li>Charge importante ou produits lourds qui dépassent les capacités du carton.</li><li>Cahier des charges esthétique premium (luxe, vinothèque, boutique spécialisée).</li></ul><p>Quatre matériaux principaux, chacun avec sa logique :</p><ul><li><strong>Bois</strong> — chaleur, naturel, premium. Cavistes, vinothèques, boutiques bio, boutiques cadeau.</li><li><strong>Métal</strong> — robustesse, capacité de charge, modularité. GMS, bricolage, automobile, sport.</li><li><strong>Plastique / plexi</strong> — transparence, hygiène, look haute-couture. Cosmétique, maquillage, parfumerie.</li><li><strong>Colonne édition</strong> — verticalité, broches multiples. Librairie, presse, accessoires, édition.</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel matériau pour quel contexte ?",
+      "subtitle": "Le matériau pèse plus que la forme dans le choix d'un mobilier permanent.",
+      "columns": [
+        {
+          "label": "Bois"
+        },
+        {
+          "label": "Métal"
+        },
+        {
+          "label": "Plexi"
+        },
+        {
+          "label": "Colonne édition"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Charge importante / produits lourds",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Univers premium / luxe",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Nettoyabilité (alim/cosmé/pharma)",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Modulable / déplaçable",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Petite emprise au sol",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Vous équipez votre point de vente pour la durée ?",
+      "body": "Partagez-nous votre cahier des charges (matériau, dimensions, charge, contraintes hygiène) — on conçoit le mobilier permanent qui tient sur 5 à 10 ans.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

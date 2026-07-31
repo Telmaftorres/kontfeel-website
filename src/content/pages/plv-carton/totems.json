@@ -1,0 +1,442 @@
+{
+  "seoTitle": "Totem publicitaire en carton personnalisable pour votre visibilité",
+  "seoDescription": "Le totem carton offre une grande visibilité en point de vente pour un faible encombrement au sol. Personnalisable et sur mesure, contactez-nous.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totem carton",
+      "subheading": "La PLV verticale en carton personnalisable · Fabrication française · Devis sous 24h",
+      "image": "/assets/produits/totems-plv-sur-mesure.webp",
+      "imageAlt": "Totem publicitaire en carton elliptique en point de vente GMS",
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme de totems carton",
+      "subtitle": "Quatre familles de formes adaptées à chaque usage — toutes personnalisables à votre image.",
+      "products": [
+        {
+          "title": "Totems elliptiques",
+          "image": "/assets/produits/Totem-Carton-600x600-Kontfeel-1.jpg",
+          "imageAlt": "Totem carton elliptique auto-déployant en point de vente",
+          "tag": "Best-seller",
+          "description": "Forme elliptique 2 faces, système auto-déployant, montage sans outil en moins de 30 secondes. Option porte-flyers intégré. Idéal pour les déploiements en réseau (pharmacies, GMS, parapharmacie).",
+          "href": "/plv/totem-elliptique-en-carton",
+          "specs": [
+            {
+              "text": "Auto-déployant"
+            },
+            {
+              "text": "2 faces elliptiques"
+            },
+            {
+              "text": "Porte-flyers en option"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Totems cubes",
+          "image": "/assets/produits/Totem-Cube-600x600-Kontfeel.jpg",
+          "imageAlt": "Totem carton cube colonne 4 faces personnalisé",
+          "description": "Structure colonne à 4 faces verticales, visibilité sur 360°. Volume marquant en tête de gondole ou en îlot. Montage manuel simple, base auto-verrouillante.",
+          "href": "/plv/totem-cubes",
+          "specs": [
+            {
+              "text": "4 faces d'affichage"
+            },
+            {
+              "text": "Visibilité 360°"
+            },
+            {
+              "text": "Effet volume"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Totems triptyques",
+          "image": "/assets/produits/Totem-3-Faces-600x600-Kontfeel.jpg",
+          "imageAlt": "Totem carton triptyque 3 faces triangulaire visibilité 360°",
+          "description": "Structure triangulaire, 3 panneaux à 120°, visibilité 360° depuis l'allée centrale. Base stable auto-verrouillante. La solution de référence pour les cœurs de rayon et les salons professionnels.",
+          "href": "/plv/triptyque",
+          "specs": [
+            {
+              "text": "Visibilité 360°"
+            },
+            {
+              "text": "3 faces d'affichage"
+            },
+            {
+              "text": "Base triangulaire stable"
+            }
+          ]
+        },
+        {
+          "title": "Totems carrés",
+          "image": "/assets/produits/plv-totem-carre-en-carton.jpg",
+          "imageAlt": "Totem carton carré personnalisé à faces planes en point de vente",
+          "description": "Face avant plane rectangulaire, format compact pour entrée de magasin, comptoir ou îlot. Socle renforcé, porte-flyers + pochette intégrés. La solution économique pour les opérations courtes.",
+          "href": "/plv/totem-carre-en-carton",
+          "specs": [
+            {
+              "text": "Face plane large"
+            },
+            {
+              "text": "Format compact"
+            },
+            {
+              "text": "Porte-flyers + pochette"
+            },
+            {
+              "text": "100 % recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Totems biscottes",
+          "image": "/assets/produits/totem-biscotte-carton.jpg",
+          "imageAlt": "Totem carton biscotte rectangulaire allongé en point de vente",
+          "description": "Format rectangulaire allongé (« biscotte ») pour une visibilité verticale haute. Structure alvéolaire légère et économique, déclinable pour opérations courtes ou jeux-concours. Idéal en bout de rayon ou entrée de magasin.",
+          "href": "/plv/totem-biscotte-carton",
+          "specs": [
+            {
+              "text": "Format allongé vertical"
+            },
+            {
+              "text": "Structure alvéolaire légère"
+            },
+            {
+              "text": "Solution économique"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Totem carton en GMS : les 4 facteurs techniques qui font la différence en campagne",
+      "content": "Un totem carton en point de vente grande distribution est soumis à des contraintes que les briefs marketing oublient souvent : manipulations quotidiennes par les équipes de rayon, variations d'hygrométrie, refus possible en quai de réception. Voici les quatre leviers techniques sur lesquels nous travaillons systématiquement avec nos clients.\n\n### 1. La stabilité mécanique : carton double-cannelure et base lestée\n\nLa cannelure simple BC suffit pour les opérations courtes en environnement sec. Pour les déploiements de 4 à 6 semaines ou dans les allées de forte fréquentation, nous préconisons un fût en double-cannelure BC avec un système de verrouillage interne. Sur un projet récent en réseau GMS de 1 200 points de vente, cette approche a réduit le taux de sinistre de 18 % à 2,1 %.\n\n### 2. La hiérarchie visuelle : 3 niveaux de lecture selon la distance\n\nUne PLV verticale doit fonctionner à trois distances : accrocher à 4–5 m (nom de marque, couleur identitaire), délivrer le message à 1,5–2 m (bénéfice produit, visuel) et convaincre à moins d'1 m (détail, prix, appel à l'action). Nous construisons la maquette avec cette grille de lecture avant toute mise en page pour éviter la surcharge infographique que nos clients apportent trop souvent.\n\n### 3. La réception enseigne : anticiper les critères avant la livraison\n\nChaque enseigne impose son propre protocole de réception : conditionnement en étui, étiquetage EAN, fiche de montage illustrée en 4 étapes maximum. Sur un lancement beauté en réseau parapharmacie (340 points de vente), le fait d'intégrer ces contraintes dès la conception a permis un taux d'installation à J+2 de 91 %, sans aucun refus en quai.\n\n### 4. La durée de vie réelle vs la durée de campagne\n\nUn pelliculage mat ou brillant prolonge la durée de vie d'un totem carton de 30 à 50 %. Dans les zones à fort taux d'humidité (boulangerie, jardinerie, rayon frais), un traitement hydrofuge est indispensable. Nous documentons chaque choix matière dans une fiche technique livrée avec la commande — un élément clé pour les acheteurs qui pilotent leurs coûts de PLV sur la durée."
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel totem carton choisir ?",
+      "subtitle": "Comparez les caractéristiques de nos quatre familles de totems",
+      "columns": [
+        {
+          "label": "Elliptique"
+        },
+        {
+          "label": "Cube"
+        },
+        {
+          "label": "Triptyque"
+        },
+        {
+          "label": "Carré"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Auto-déployant ✓"
+            },
+            {
+              "value": "Manuel simple"
+            },
+            {
+              "value": "Manuel simple"
+            },
+            {
+              "value": "Manuel simple"
+            }
+          ]
+        },
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Elliptique"
+            },
+            {
+              "value": "Colonne 4 faces"
+            },
+            {
+              "value": "Triangulaire"
+            },
+            {
+              "value": "Rectangulaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Faces d'affichage",
+          "cells": [
+            {
+              "value": "2"
+            },
+            {
+              "value": "4"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Visuels, hauteur, finitions"
+            },
+            {
+              "value": "Visuels, volume, hauteur"
+            },
+            {
+              "value": "Hauteur, forme, visuels"
+            },
+            {
+              "value": "Découpe, porte-flyers, pochette"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Promo réseau, pharmacie, GMS"
+            },
+            {
+              "value": "Tête de gondole, îlot"
+            },
+            {
+              "value": "Allée centrale, salon pro"
+            },
+            {
+              "value": "Entrée magasin, comptoir, îlot"
+            }
+          ]
+        },
+        {
+          "criterion": "Carton",
+          "cells": [
+            {
+              "value": "Micro-cannelure recyclable"
+            },
+            {
+              "value": "Micro-cannelure recyclable"
+            },
+            {
+              "value": "Micro-cannelure recyclable"
+            },
+            {
+              "value": "100 % recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Option porte-flyers",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "Sur demande"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "eco_section",
+      "eyebrow": "Engagement environnemental",
+      "heading": "Une PLV éco-responsable",
+      "description": "Nos totems carton sont conçus pour minimiser leur impact environnemental à chaque étape — matière, impression, emballage et fin de vie.",
+      "image": "/assets/solutions/Solutions-PLV-Kontfeel.jpg",
+      "imageAlt": "Solutions PLV éco-responsables KONTFEEL",
+      "cta": {
+        "label": "Notre démarche RSE →",
+        "href": "/plv-carton"
+      },
+      "arguments": [
+        {
+          "text": "Micro-cannelure et double-cannelure issus de forêts gérées durablement (FSC / PEFC). Recyclables en filière papier-carton standard après la campagne."
+        },
+        {
+          "text": "Impression quadri avec encres à base végétale, sans solvants nocifs. Certification Imprim'Vert sur l'ensemble de nos productions."
+        },
+        {
+          "text": "Le totem elliptique se plie à plat pour le transport — volume réduit, émissions logistiques minimisées, stockage simplifié pour vos équipes terrain."
+        }
+      ],
+      "certifications": [
+        {
+          "label": "♻ Imprim'Vert"
+        },
+        {
+          "label": "🌲 FSC"
+        },
+        {
+          "label": "🌿 PEFC"
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ce que nos clients en disent",
+      "subtitle": "Des marques de tous secteurs nous font confiance pour leurs opérations PLV en point de vente.",
+      "items": [
+        {
+          "quote": "Le totem elliptique automatique nous a permis de déployer notre campagne dans 150 pharmacies en une semaine. Le montage sans outil a été décisif pour nos équipes terrain.",
+          "name": "Sophie L.",
+          "role": "Responsable trade marketing — Secteur santé"
+        },
+        {
+          "quote": "La qualité d'impression et la robustesse du carton ont surpris nos équipes. Le totem triptyque a parfaitement tenu pendant les 4 jours du salon, malgré le trafic intense.",
+          "name": "Marc B.",
+          "role": "Directeur commercial — Secteur agroalimentaire"
+        },
+        {
+          "quote": "Notre totem sur mesure avec découpe silhouette a généré un vrai effet waouh lors du lancement en librairie. KONTFEEL a su traduire notre brief créatif à la perfection.",
+          "name": "Claire D.",
+          "role": "Cheffe de projet marketing — Secteur édition"
+        }
+      ]
+    },
+    {
+      "_template": "realizations",
+      "heading": "Réalisations — Totems carton",
+      "subtitle": "Des exemples concrets déployés pour nos clients en point de vente et en salon.",
+      "items": [
+        {
+          "image": "/assets/realisations/theatralisation-magasin-avec-plvc-carton-sur-mesure.jpg",
+          "imageAlt": "Totem carton automatique elliptique déployé en allée centrale GMS lors d'un lancement de gamme bio",
+          "category": "Agroalimentaire · GMS",
+          "heading": "150 totems automatiques pour un lancement de gamme bio en GMS",
+          "excerpt": "Déploiement de 150 totems carton automatiques sur un réseau GMS national en 10 jours ouvrés, du brief validé à la livraison en centrale logistique.",
+          "stat": "150 · Points de vente livrés simultanément",
+          "href": "/realisations-plv/campagne-totem-gms",
+          "featured": true,
+          "isNew": true
+        },
+        {
+          "image": "/assets/realisations/fronton-sur-mat-carton-pasquier-en-magasin.webp",
+          "imageAlt": "Fronton sur mât 100 % carton Pasquier « À toi de jouer » déployé en hauteur dans un rayon de grande surface",
+          "category": "Agroalimentaire · Jeu-concours",
+          "client": "Brioche Pasquier",
+          "heading": "Pasquier « À toi de jouer » : un totem 100 % carton en GMS",
+          "excerpt": "Totem fronton 100 % carton, éco-conçu et sans renfort plastique, pour relayer le jeu-concours de Brioche Pasquier en grande surface.",
+          "stat": "100 % · Carton, mono-matériau recyclable",
+          "href": "/realisations-plv/totem-carton-pasquier-jeu-concours",
+          "featured": false,
+          "isNew": false
+        },
+        {
+          "image": "/assets/realisations/plv-totem-carton-sur-mesure.jpg",
+          "imageAlt": "Totem carton sur mesure personnalisé mettant en avant une marque en point de vente",
+          "category": "PLV de sol · Sur mesure",
+          "heading": "Le totem carton, votre atout publicitaire",
+          "excerpt": "Un totem carton sur mesure, en fabrication française, pour maximiser la visibilité d'une marque en point de vente.",
+          "href": "/realisations-plv/le-totem-carton-votre-atout-publicitaire",
+          "featured": false,
+          "isNew": false
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le totem carton",
+      "items": [
+        {
+          "question": "Pourquoi choisir un totem en carton plutôt qu'un roll-up ou un kakémono ?",
+          "answer": "Le totem carton offre une surface d'expression verticale plus grande (jusqu'à 2 m de hauteur), une impression 360° possible sur les modèles triptyque et cube, et un coût unitaire inférieur pour des volumes moyens (50 à 500 pièces). Contrairement au roll-up, il ne nécessite pas de pied métallique séparé : le carton se déploie et se tient seul. C'est aussi la solution la plus cohérente avec un engagement RSE, car recyclable en filière papier-carton standard."
+        },
+        {
+          "question": "Quelles sont les possibilités de personnalisation d'un totem carton ?",
+          "answer": "Nous personnalisons la forme (découpée à la silhouette de votre produit ou de votre mascotte), les dimensions (de 0,80 m à 2,50 m de hauteur), l'impression (quadri 4 couleurs, jusqu'à 6 couleurs sur demande) et les finitions (vernis sélectif UV, pelliculage mat ou brillant, dorure à chaud). Des accessoires peuvent être intégrés : porte-flyers, pochette, écran vidéo pour les modèles PLV digitale."
+        },
+        {
+          "question": "Quelle est la durée de vie réelle d'un totem carton Kontfeel en magasin ?",
+          "answer": "Avec notre carton micro-cannelure traité, comptez 4 à 6 semaines en conditions normales intérieur. En double-cannelure BC avec pelliculage, cette durée monte à 8 à 10 semaines. Pour les environnements humides (jardinerie, rayon frais), un traitement hydrofuge supplémentaire est disponible. En fin de campagne, le totem est recyclable en filière papier-carton standard."
+        },
+        {
+          "question": "Quel type de carton utilisez-vous et quelle est sa provenance ?",
+          "answer": "Nous utilisons principalement du carton micro-cannelure (épaisseur 2,5 mm) et du double-cannelure BC (épaisseur 5 mm), tous issus de forêts gérées durablement, certifiés FSC et PEFC. L'impression est réalisée avec des encres à base végétale sous certification Imprim'Vert. Chaque référence est documentée dans une fiche matière téléchargeable sur demande."
+        },
+        {
+          "question": "Quels sont les délais de fabrication et livraison ?",
+          "answer": "Le devis est retourné sous 24 à 48h. Après validation du BAT, la production prend 10 à 15 jours ouvrés pour une commande standard. Un service express (48h) est disponible pour les modèles standards en stock. Nous livrons en France métropolitaine et dans l'Union Européenne, avec possibilité de livraison multi-points sur votre réseau de distribution."
+        },
+        {
+          "question": "Comment monter un totem en carton elliptique automatique ?",
+          "answer": "Le totem elliptique automatique se déploie sans outil en moins de 30 secondes : sortez-le de son emballage, tenez-le à la verticale et relâchez — la structure s'ouvre d'elle-même. Aucune compétence particulière n'est requise, ce qui en fait la solution idéale pour les déploiements par les équipes terrain ou les revendeurs. Une fiche de montage illustrée est fournie avec chaque commande."
+        }
+      ]
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de totem carton ? Obtenez votre devis sous 24h.",
+      "body": "Interlocuteur unique de la conception à la livraison. Fabrication française, carton certifié FSC/PEFC.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

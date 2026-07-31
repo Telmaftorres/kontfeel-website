@@ -1,0 +1,195 @@
+{
+  "seoTitle": "Présentoir métal : le mobilier robuste et modulable",
+  "seoDescription": "Développez votre visibilité en magasin avec des présentoirs métalliques personnalisés. Notre mobilier de sol ou de comptoir valorise tous vos produits.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoirs métal et permanents",
+      "subheading": "Le mobilier métal durable qui installe votre marque dans le temps",
+      "intro": "Le présentoir en métal garantit une **présence durable** de votre marque en surface de vente, en PLV de sol comme de comptoir, jusqu'aux tourniquets et têtes de gondole. **Résistant** et pensé pour un usage permanent, il est fabriqué à la demande en France. Un mobilier robuste qui valorise vos produits campagne après campagne.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Presentoir-Metal-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Présentoirs métal et permanents",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Présentoirs métal et permanents",
+      "products": [
+        {
+          "title": "Présentoir ilôt",
+          "image": "/assets/produits/Presentoir%20ilot%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir ilôt",
+          "description": "Le présentoir îlot facilite la mise en avant d'un assortiment de produits sur plusieurs niveaux et sur plusieurs faces. Konfeel conçoit sur mesure tous les plv.",
+          "href": "/display-plv/presentoir-ilot"
+        },
+        {
+          "title": "Présentoir bricolage sur roulettes",
+          "image": "/assets/produits/presentoir-bricolage-metallique.jpg",
+          "imageAlt": "Présentoir bricolage sur roulettes",
+          "description": "Kontfeel, le spécialiste en présentoirs sur roulettes conçus en métal et sur mesure. Réalisés avec soin et créativité à des tarifs très abordables. ",
+          "href": "/display-plv/presentoir-bricolage-sur-roulettes"
+        },
+        {
+          "title": "Présentoir chocolat",
+          "image": "/assets/produits/presentoir-chocolat-metallique.jpg",
+          "imageAlt": "Présentoir chocolat",
+          "description": "Découvrez le présentoir chocolat permanent, un mobilier made in France pour la mise en avant de délicieux chocolats en magasin. Consultez nos équipes de designer pour votre projet de PLV permanente",
+          "href": "/mobilier-commercial/presentoir-chocolat"
+        },
+        {
+          "title": "Présentoir sanitaire",
+          "image": "/assets/produits/presentoir%20sanitaire%20plomberie.jpg",
+          "imageAlt": "Présentoir sanitaire",
+          "description": "Découvrez nos conceptions originales, personnalisées et sur mesure telles que la PLV présentoir sanitaire métallique.Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/mobilier-commercial/presentoir-sanitaire"
+        },
+        {
+          "title": "Présentoir vitrine",
+          "image": "/assets/produits/presentoir-env-vitrine-pour-cosmetique.jpg",
+          "imageAlt": "Présentoir vitrine",
+          "description": "Optez pour notre présentoir vitrine pour affiches grand format, conçu avec une base métallique et un cadre en plexi. Idéal pour les campagnes de communication en institut de beauté, il permet un affichage recto/verso facile à insérer et garantit une visib",
+          "href": "/mobilier-commercial/presentoir-vitrine"
+        },
+        {
+          "title": "Display métal",
+          "image": "/assets/produits/display-metal-automobile.jpg",
+          "imageAlt": "Display métal",
+          "description": "Découvrez le display métal, une PLV made in France pour la mise en avant de produits automobile en concessions. Consultez notre bureau d’étude pour votre projet de présentoir métallique.",
+          "href": "/mobilier-commercial/display-metal"
+        },
+        {
+          "title": "Présentoir inox pour table",
+          "image": "/assets/produits/presentoir-inox-sur-mesure.jpg",
+          "imageAlt": "Présentoir inox pour table",
+          "description": "Conception et fabrication de PLV métallique et présent oir en inox pour table pour restaurant et hôtel. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/mobilier-commercial/presentoir-inox-pour-table"
+        },
+        {
+          "title": "Présentoir métal avec broches",
+          "image": "/assets/produits/presentoir-metal-avec-broches-amovibles.jpg",
+          "imageAlt": "Présentoir métal avec broches",
+          "description": "Découvrez notre présentoir métal avec broches amovibles qui est un support résistant, durable et modulable. Il est idéal pour mettre en valeur vos produits dans les commerces.",
+          "href": "/mobilier-commercial/presentoir-metal-avec-broches"
+        },
+        {
+          "title": "Presentoir métal démontable",
+          "image": "/assets/produits/presentoir%20m%C3%A9tal%20d%C3%A9montable%20sur%20mesure.jpg",
+          "imageAlt": "Presentoir métal démontable",
+          "description": "Vous cherchez des présentoirs de sol en métal démontable, sur mesure et de qualité pour votre magasin de bricolage? Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/mobilier-commercial/presentoir-metal-demontable"
+        },
+        {
+          "title": "Présentoir métal lubrifiants",
+          "image": "/assets/produits/presentoir-metallique-avec-roulettes.jpg",
+          "imageAlt": "Présentoir métal lubrifiants",
+          "description": "Faites votre choix parmi nos  présentoirs en métal lubrifiant et intégrez vos messages pour obtenir un design uniques selon vos spécifications.",
+          "href": "/mobilier-commercial/presentoir-metal-lubrifiants"
+        },
+        {
+          "title": "Présentoir métal sur mesure",
+          "image": "/assets/produits/presentoir-metal-sur-mesure.jpg",
+          "imageAlt": "Présentoir métal sur mesure",
+          "description": "Personnalisez vos présentoirs métal sur mesure avec Kontfeel ! Disponible en tailles et couleurs variées, nous offrons une conception 100% sur mesure et personnalisée. ",
+          "href": "/mobilier-commercial/presentoir-metal-sur-mesure"
+        },
+        {
+          "title": "Présentoir portant métallique",
+          "image": "/assets/produits/presentoir-portant-metallique-pour-jeans.jpg",
+          "imageAlt": "Présentoir portant métallique",
+          "description": "Mettez en avant vos vêtements avec notre présentoir portant métallique. Pratique et mobile, il assure une visibilité optimale grâce à ses deux faces publicitaires.",
+          "href": "/mobilier-commercial/presentoir-portant-metallique"
+        },
+        {
+          "title": "Totem métal",
+          "image": "/assets/produits/totem-metallique.jpg",
+          "imageAlt": "Totem métal",
+          "description": "Découvrez le totem métal, une PLV de sol durable pour valoriser votre marque. Personnalisable, il s'adapte à vos besoins de communication avec élégance.",
+          "href": "/mobilier-commercial/totem-metal"
+        },
+        {
+          "title": "Totem métallique",
+          "image": "/assets/produits/totem-metallique-sur-mesure.jpg",
+          "imageAlt": "Totem métallique",
+          "description": "Découvrez notre totem métallique sur mesure, un outil de présentation polyvalent et élégant pour vos produits. Impression sur support magnétique pour des designs interchangeables.",
+          "href": "/mobilier-commercial/totem-metallique"
+        },
+        {
+          "title": "meuble métallique a roulettes",
+          "image": "/assets/produits/meuble-metallique-a-roulettes%20sur%20mesure.jpg",
+          "imageAlt": "meuble métallique a roulettes",
+          "description": "Kontfeel est spécialisé dans la fabrication et conception de meuble métallique a roulettes et mobilier pour magasin. Du sur mesure et du design.",
+          "href": "/mobilier-commercial/meuble-metallique-a-roulettes"
+        },
+        {
+          "title": "Présentoir métallique à roulettes",
+          "image": "/assets/produits/Presentoir%20metallique%20a%20roulettes%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir métallique à roulettes",
+          "description": "Fabricant de plv, Kontfeel crée sur mesure des présentoirs métalliques à roulettes adapté pour recevoir des charges lourdes.",
+          "href": "/mobilier-commercial/presentoir-metallique-a-roulettes"
+        },
+        {
+          "title": "Présentoir roulettes",
+          "image": "/assets/produits/Presentoir-a-roulettes%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir roulettes",
+          "description": "Kontfeel vous propose un présentoir roulettes, une conception de PLV sur mesure mobile facile à déplacer.Idéal pour positionner vos produits en magasin.",
+          "href": "/mobilier-commercial/presentoir-roulettes"
+        },
+        {
+          "title": "Présentoir colonne en métal",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20colonne%20en%20m%C3%A9tal%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir colonne en métal",
+          "description": "Kontfeel - Conception unique et personnalisée de présentoirs colonne en métal sur mesure selon vos besoins et pour un look parfait!",
+          "href": "/mobilier-commercial/presentoir-colonne-en-metal"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Presentoir-Metal-1170x780-Kontfeel_1.jpg\"></a><h2>Développer votre visibilité magasin avec un présentoir en métal sur-mesure</h2><p>La valorisation de vos produits dans un présentoir en métal, à votre mesure, garantit la <strong>présence de votre marque</strong> en surface de vente. <br><br>Prenant la forme de PLV de sol ou de comptoir, de matériel cross, de tourniquet ou encore de tête de gondole, nos présentoirs métalliques sont <strong>fabriqués à la demande</strong> en France.<br><br>Support résistant, le métal rend la PLV<strong> permanente et évolutive</strong> avec l'installation d’accessoires type broches ou tablettes mais aussi d’habillages modulables pour rendre votre mobilier métallique unique et attractif.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet présentoirs métal et permanents ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

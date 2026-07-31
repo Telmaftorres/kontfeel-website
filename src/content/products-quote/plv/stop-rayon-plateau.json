@@ -1,0 +1,148 @@
+{
+  "title": "Stop rayon plateau",
+  "seoTitle": "Stop-rayon plateau en PVC souple personnalisable et sur mesure",
+  "seoDescription": "Stop rayon avec plateau fabriquée en PVC souple et spersonnalisable par l'impression ou la découpe sur mesure.Pour nous contacter ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/stop-rayon",
+  "parentLabel": "Stop-rayon",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le stop rayon avec plateau permet de délimiter l'emplacement des produits en linéaire de magasin. Avec un élément découpé qui sort du linéaire, le visiteur repère immédiatement le dispositif en point de vente.</p><ul><li>Matière PVC souple 700 microns</li><li>Impression quadri offset</li><li>Découpe à la forme</li><li>Fixation par aimant</li></ul><p>Outil d'aide à la vente incontournable, le stop rayon avec plateau est fabriqué en <strong>PVC souple</strong> et se personnalise par l'impression ou la découpe sur mesure.</p><p>Pour cloisonner deux gammes, pensez aussi au <a href=\"/plv/stop-rayon-separateur\">modèle séparateur de linéaire</a>. Retrouvez l'ensemble de nos <a href=\"/mobilier-commercial/presentoir-plastique\">PLV plastiques</a> pour une implantation longue durée.</p>",
+  "image": "/assets/produits/plateau-stop-rayon-imprime.jpg",
+  "imageAlt": "Stop rayon plateau",
+  "gallery": [
+    "/assets/produits/plateau-stop-rayon-pvc.jpg",
+    "/assets/produits/plateau-stop-rayon-plastique.jpg",
+    "/assets/produits/plateau-stop-rayon-personnalise.jpg",
+    "/assets/produits/plateau-stop-rayon.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Stop rayon avec plateau : comparatif avec les autres stop rayon",
+      "subtitle": "Repères pour choisir le bon balisage de linéaire selon votre besoin. La première colonne décrit le stop rayon avec plateau ; les colonnes voisines situent les autres déclinaisons de la gamme stop rayon Kontfeel.",
+      "columns": [
+        {
+          "label": "Stop rayon avec plateau"
+        },
+        {
+          "label": "Stop rayon aimanté"
+        },
+        {
+          "label": "Stop rayon plastique"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple 700 microns"
+            },
+            {
+              "value": "PVC"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset"
+            },
+            {
+              "value": "Impression sur les deux faces"
+            },
+            {
+              "value": "Impression offset"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Aimant"
+            },
+            {
+              "value": "Aimant (gondoles métalliques)"
+            },
+            {
+              "value": "Patte avec scotch double face"
+            }
+          ]
+        },
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Découpe à la forme, élément découpé qui sort du linéaire"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Forme de découpe originale"
+            }
+          ]
+        },
+        {
+          "criterion": "Particularité",
+          "cells": [
+            {
+              "value": "Partie horizontale fixée sous les produits + partie verticale en avant du linéaire"
+            },
+            {
+              "value": "Partie verticale qui délimite visuellement une offre en rayon"
+            },
+            {
+              "value": "Usage en GMS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stop rayon avec plateau",
+      "items": [
+        {
+          "question": "En quelle matière le stop rayon avec plateau est-il fabriqué ?",
+          "answer": "Il est réalisé en PVC souple 700 microns. La partie horizontale se fixe par aimant sous les produits, tandis que la partie verticale se positionne en avant du linéaire pour repérer le dispositif en un coup d'œil."
+        },
+        {
+          "question": "Comment se personnalise-t-il ?",
+          "answer": "Le stop rayon avec plateau se personnalise par l'impression quadri offset et par la découpe à la forme sur mesure, pour un élément découpé qui sort du linéaire et attire immédiatement le regard en point de vente."
+        },
+        {
+          "question": "À quel usage est-il destiné ?",
+          "answer": "C'est un outil d'aide à la vente qui sert à délimiter l'emplacement des produits en linéaire de magasin. Pour cloisonner deux gammes distinctes, le modèle séparateur de linéaire constitue une alternative complémentaire."
+        },
+        {
+          "question": "Le stop rayon avec plateau est-il éco-conçu ?",
+          "answer": "Kontfeel privilégie une fabrication française et responsable : pour ses supports carton, l'atelier mobilise des cartons certifiés FSC et PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert. La fabrication démarre après validation du bon à tirer (BAT)."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Baliser un linéaire de magasin avec un stop rayon",
+      "content": "<p>Il existe de multiples techniques de merchandising pour réussir le balisage d'un linéaire en magasin : PLV, stop rayon, fronton ou kakémono suspendu. Pour un acteur du retail et de la grande distribution, Kontfeel a assuré la conception, la fabrication et la logistique sur mesure d'un dispositif complet de mise en avant, afin que les consommateurs identifient en un coup d'œil la promotion en tête de gondole ou la nouveauté en linéaire. La production, intégrée et française, illustre le rôle du stop rayon comme outil d'aide à la vente directement posé dans le rayon.</p><p>Découvrez le détail de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">cette opération de mise en avant en rayon</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        },
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ]
+    }
+  ]
+}

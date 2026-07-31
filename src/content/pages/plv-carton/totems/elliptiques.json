@@ -1,0 +1,151 @@
+{
+  "seoTitle": "Totem elliptique en carton",
+  "seoDescription": "Découvrez le totem elliptique en carton, une PLV de sol originale pour promouvoir vos produits et services. Facile à monter en quelques secondes grâce à ses deux galbeurs automatiques, il vous permettra de communiquer efficacement en point de vente",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totems elliptiques",
+      "subheading": "Le totem carton en amande, deux faces pour vos opérations promotionnelles",
+      "intro": "Grâce à sa forme elliptique et à sa verticalité, le totem elliptique s'impose en point de vente avec un **faible encombrement au sol** et **deux faces** de communication. Disponible en version **auto-déployante** (montage en quelques secondes, sans outil), il est fabriqué en France en carton recyclable et imprimé à l'encre végétale, avec une option distributeur de flyers. Un support idéal pour relayer une promotion récurrente en GMS ou en pharmacie.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/totem-elliptique-carton.jpg",
+      "imageAlt": "Totems elliptiques",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/totemen-carton-elliptique.jpg",
+        "/assets/produits/totem-de-forme-elliptique.jpg",
+        "/assets/produits/totem-elliptique-en-carton.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Totems elliptiques",
+      "products": [
+        {
+          "title": "Totem automatique 1540 x 500 mm",
+          "image": "/assets/produits/totem-automatique-carton-1540x500-mm_1.jpg",
+          "imageAlt": "Totem automatique 1540 x 500 mm",
+          "description": "Kontfeel fabrique sur mesure des totems automatiques 1540 x 500 mm. Kontfeel pour un produit de qualité professionnelle. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/totem-automatique-1540-x-500-mm"
+        },
+        {
+          "title": "Totem automatique sur mesure",
+          "image": "/assets/produits/Totem%20automatique%20sur%20mesure.jpg",
+          "imageAlt": "Totem automatique sur mesure",
+          "description": "Kontfeel propose des conceptions de Totems automatiques pour tous vos besoins en signalétique. Découvrez la possibilité de vous démarquer de la concurrence !",
+          "href": "/plv/totem-automatique-sur-mesure"
+        },
+        {
+          "title": "Totem carton automatique",
+          "image": "/assets/produits/Totem-automatique-1900-x-500-cm.jpg",
+          "imageAlt": "Totem carton automatique",
+          "description": "Découvrez notre totem carton automatique et bien d'autres PLV automatique sur le site de votre fabricant de PLV sur mesure : kontfeel.fr",
+          "href": "/plv/totem-carton-automatique"
+        },
+        {
+          "title": "Totem découpe personnalisée",
+          "image": "/assets/produits/totem-decoupe-personnalisee.jpg",
+          "imageAlt": "Totem découpe personnalisée",
+          "description": "Confiez la fabrication de votre totem avec découpe personnalisée à des professionnels de la PLV et du marketing point de vente ",
+          "href": "/plv/totem-decoupe-personnalisee"
+        },
+        {
+          "title": "Totem en carton pliable",
+          "image": "/assets/produits/totem-en-carton-pliable-sur-mesure.jpg",
+          "imageAlt": "Totem en carton pliable",
+          "description": "Découvrez notre totem en carton recyclable et pliable pour une communication efficace sur vos points de vente, évènements grâce à un montage rapide. ",
+          "href": "/plv/totem-en-carton-pliable"
+        },
+        {
+          "title": "Totem magasin",
+          "image": "/assets/produits/totem-magasin-carton.jpg",
+          "imageAlt": "Totem magasin",
+          "description": "Le totem magasin en carton offre une solution facile à déployer pour relayer votre message en magasin. Livrée à plat, le totem est un dispositif phare des points de vente",
+          "href": "/plv/totem-magasin"
+        },
+        {
+          "title": "Totem PLV carton",
+          "image": "/assets/produits/totem-plv-carton-en-gms.jpg",
+          "imageAlt": "Totem PLV carton",
+          "description": "Découvrez le totem PLV carton, un support publicitaire à installer au sol en magasin. Personnalisable et facile à installer, il s'adapte à vos besoin de communication et d'animation en GMS.",
+          "href": "/plv/totem-plv-carton"
+        },
+        {
+          "title": "Totem pour salon professionnel",
+          "image": "/assets/produits/totem-carton-pour-salon-professionnel.jpg",
+          "imageAlt": "Totem pour salon professionnel",
+          "description": "Découvrez notre totem d'exposition pour salon professionnel ou événement publicitaire pour accentuer votre visibilité lors de manifestations commerciales en France. ",
+          "href": "/plv/totem-pour-salon-professionnel"
+        },
+        {
+          "title": "Totem publicitaire automatique",
+          "image": "/assets/produits/totem-publicitaire-automatique-carton.jpg",
+          "imageAlt": "Totem publicitaire automatique",
+          "description": " Découvrez le totem publicitaire automatique en carton, facile à monter et à transporter. Personnalisable et idéal pour événements, points de vente et expositions. Impression haute définition pour une visibilité optimale.",
+          "href": "/plv/totem-publicitaire-automatique"
+        },
+        {
+          "title": "Totem carton elliptique",
+          "image": "/assets/produits/totem-en-carton-de-forme-elliptique.jpg",
+          "imageAlt": "Totem carton elliptique",
+          "description": "Le totem carton elliptique est un incontournable de la PLV. Nous proposons des solutions sur mesure et économique pour communiquer sur votre marque. ",
+          "href": "/plv/totem-carton-elliptique"
+        },
+        {
+          "title": "Totem elliptique pliable",
+          "image": "/assets/produits/Totem%20carton%20elliptique%20plv%20auto.jpg",
+          "imageAlt": "Totem elliptique pliable",
+          "description": "Créez vos totems elliptiques pliables sur-mesure pour promouvoir votre marque. Des couleurs et des géométries uniques qui sauront donner vie à votre message.",
+          "href": "/plv/totem-elliptique-pliable"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/totem-elliptique-carton.jpg\"></a><a href=\"/assets/produits/totem-elliptique-carton.jpg\"></a><a href=\"/assets/produits/totemen-carton-elliptique.jpg\"></a><a href=\"/assets/produits/totem-de-forme-elliptique.jpg\"></a><a href=\"/assets/produits/totem-elliptique-en-carton.jpg\"></a><p>Totem elliptique en carton</p><p>Le totem elliptique en carton est une PLV de sol qui s’implante en point de vente pour communiquer sur vos produits et services. Sa <strong>conception elliptique</strong> lui offre une perception originale et vous permet de communiquer très largement. Le totem est composé de <strong>deux galbeurs automatiques</strong> qui vous permettront de le déployer en quelques secondes. </p><ul><li>Matière carton micro cannelure</li><li>Format 60 x 180 cm </li><li>Impression numérique HD</li><li>Pied support en option</li></ul><p><strong>Astuce : </strong>Le totem elliptique en carton peut être complété d’un <strong>porte-flyers</strong> en carton pour permettre à vos clients de repartir avec des informations sur vos services.</p><p>Découvrez l’ensemble de nos solutions de <a href=\"/plv-magasin\">PLV magasin</a> pour rendre votre opération un succès </p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet totems elliptiques ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

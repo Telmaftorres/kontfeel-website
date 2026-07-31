@@ -1,0 +1,160 @@
+{
+  "title": "Valisette carton",
+  "seoTitle": "Valisette carton personnalisée, packaging éco-conçu et recyclable | KONTFEEL",
+  "seoDescription": "Découvrez la valisette carton personnalisé pour fournir un support de vente indispensable à la représentation commerciale de votre force de vente. Ce packaging fabriqué à la demande est un allié indispensable pour communiquer auprès d'influenceurs par exe",
+  "parentHref": "/impression/valise-demonstration-commerciale",
+  "parentLabel": "Valises de présentation",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<p>La valisette carton est une PLV utilisée pour assurer la <strong>représentation commerciale</strong> ou la démonstration de produits regroupés dans un coffret. La valisette est éco conçue et<strong> 100% recyclable</strong> en fin de vie. Ce coffret sur mesure nécessite peu de montage pour recevoir des produits ou de la documentation commerciale pour effectuer des démos aux couleurs de l'entreprise.</p><ul><li>Matière : carton double cannelure</li><li>Dimensions : sur mesure</li><li>Impression quadri R° seul</li><li>Option : poignée de transport</li></ul><p><strong>Astuce :</strong> Fourni avec ou sans calage spécifique, ce type de <strong>valisette professionnelle en carton </strong>s'utilise également pour les opérations de fin d'année sous forme de cadeaux clients ou pour toutes opérations promotionnelles via des influenceurs. Pour un format plus robuste destiné aux tournées terrain, optez pour notre <a href=\"/impression/valise-commerciale\">mallette de démonstration sur mesure</a>.</p><p>Découvrez nos autres supports<a href=\"/plv-packaging\"> PLV packaging</a> pour équiper votre force de vente.</p>",
+  "image": "/assets/produits/valise-demonstration-commerciale-carton.jpg",
+  "imageAlt": "Valisette carton",
+  "gallery": [
+    "/assets/produits/valisette-carton-bricolage.jpg",
+    "/assets/produits/valisette-carton-sur-mesure.jpg",
+    "/assets/produits/valisette-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Valisette carton : comment la situer parmi nos supports d'aide à la vente",
+      "subtitle": "Repères pour choisir entre la valisette carton et d'autres outils de démonstration et de présentation fabriqués sur mesure par Kontfeel.",
+      "columns": [
+        {
+          "label": "Valisette carton"
+        },
+        {
+          "label": "Valise commerciale"
+        },
+        {
+          "label": "Coffret présentation"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton double cannelure"
+            },
+            {
+              "value": "Carton, bois ou plastique"
+            },
+            {
+              "value": "Boîte en carton ou valisette en plastique"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Représentation commerciale et démonstration de produits regroupés en coffret"
+            },
+            {
+              "value": "Outil d'aide à la vente pour la présentation de gammes ou d'échantillons"
+            },
+            {
+              "value": "Démonstration et rangement de produit sur le terrain"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri recto seul"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Options",
+          "cells": [
+            {
+              "value": "Poignée de transport ; fourni avec ou sans calage spécifique"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Fermeture intégrée, poignée de manutention, calage carton ou mousse"
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-conception",
+          "cells": [
+            {
+              "value": "Éco-conçue et 100 % recyclable en fin de vie"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "Sur mesure"
+            },
+            {
+              "value": "Du prototype à la fabrication en série, sur mesure"
+            },
+            {
+              "value": "Étudiées à la demande"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Valisette carton",
+      "items": [
+        {
+          "question": "En quelle matière la valisette carton est-elle fabriquée et est-elle recyclable ?",
+          "answer": "La valisette est réalisée en carton double cannelure. Elle est éco-conçue et 100 % recyclable en fin de vie. Chez Kontfeel, le carton est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression est réalisée à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Quelles options de personnalisation sont disponibles ?",
+          "answer": "Les dimensions sont sur mesure et l'impression se fait en quadri recto seul. Une poignée de transport est proposée en option, et la valisette peut être fournie avec ou sans calage spécifique selon les produits ou la documentation à présenter."
+        },
+        {
+          "question": "Pour quels usages la valisette carton est-elle adaptée ?",
+          "answer": "Elle sert à la représentation commerciale et à la démonstration de produits regroupés dans un coffret, avec peu de montage. Elle s'utilise aussi pour les opérations de fin d'année sous forme de cadeaux clients, ainsi que pour les opérations promotionnelles relayées par des influenceurs."
+        },
+        {
+          "question": "Comment se déroule la commande et la fabrication ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h, puis le bureau d'études et le studio PAO préparent le projet. La fabrication, française, démarre après validation du bon à tirer (BAT), avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        },
+        {
+          "name": "PATRICIA REMY LEGRAND",
+          "quote": "Laetitia a été à l'écoute de mon projet et m'a fait une offre commerciale intéressante. Mon magasin a pu profiter de caisses en carton à l'effigie de notre logo pour réaliser un podium commerçant et attractif. Objectif atteint ! Merci KONTFEEL, vous êtes au top !"
+        },
+        {
+          "name": "Audrey VETILLARD",
+          "quote": "Projet de silhouettes pour un évènement. Rien à redire. Service commerciale irréprochable et à votre disposition quand vous n'y connaissez rien sur le sujet."
+        }
+      ]
+    }
+  ]
+}

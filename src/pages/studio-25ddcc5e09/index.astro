@@ -1,0 +1,88 @@
+---
+/**
+ * Admin (Sveltia CMS) — route obscurcie + garde d'accès.
+ *
+ *  - Session valide (ou dev local) → charge l'interface Sveltia.
+ *  - Sinon → formulaire de connexion (login + mot de passe), qui poste vers
+ *    `<ADMIN_BASE>/auth` (verrouillage 3 essais / 15 min côté serveur).
+ *
+ * En développement (`import.meta.env.DEV`), la garde est court-circuitée pour
+ * conserver l'édition locale (« Work with Local Repository ») sans configurer
+ * les variables d'env.
+ */
+export const prerender = false
+
+import { ADMIN_BASE, SESSION_COOKIE, isConfigured, verifySessionToken } from '../../lib/admin-auth'
+
+const authed = import.meta.env.DEV || verifySessionToken(Astro.cookies.get(SESSION_COOKIE)?.value)
+
+const params = Astro.url.searchParams
+const err = params.get('e')          // 'bad' | 'locked' | 'slow' | 'config'
+const retryMin = params.get('r') || '15'
+
+// Jamais d'indexation, jamais en cache partagé.
+Astro.response.headers.set('X-Robots-Tag', 'noindex, nofollow')
+Astro.response.headers.set('Cache-Control', 'no-store')
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{authed ? 'Sveltia CMS — Kontfeel' : 'Connexion — Kontfeel'}</title>
+    {authed && <link href={`${ADMIN_BASE}/config.yml`} type="text/yaml" rel="cms-config-url" />}
+  </head>
+  <body>
+    {authed ? (
+      <script is:inline src="https://unpkg.com/@sveltia/cms@0.158.1/dist/sveltia-cms.js" integrity="sha384-f6B8ZEIijAwLpP+bKP0y0BG6Llc/faM2soiixXBiCu9CO2i+uXClS1OPJEwhCsRQ" crossorigin="anonymous"></script>
+    ) : (
+      <main class="login">
+        <form class="login-card" method="POST" action={`${ADMIN_BASE}/auth`} autocomplete="on">
+          <h1>Espace d'administration</h1>
+          <p class="sub">Accès réservé — KONTFEEL</p>
+
+          {err === 'bad' && <p class="msg msg--err">Identifiant ou mot de passe incorrect.</p>}
+          {err === 'locked' && <p class="msg msg--err">Trop de tentatives. Réessayez dans {retryMin} min.</p>}
+          {err === 'slow' && <p class="msg msg--err">Trop de requêtes. Patientez quelques instants puis réessayez.</p>}
+          {err === 'config' && <p class="msg msg--err">Authentification non configurée côté serveur.</p>}
+          {!isConfigured() && (
+            <p class="msg msg--warn">⚠️ Variables d'environnement manquantes (ADMIN_USERNAME / ADMIN_PASSWORD_HASH / SESSION_SECRET).</p>
+          )}
+
+          <label>
+            <span>Identifiant</span>
+            <input name="username" type="text" autocomplete="username" required autofocus />
+          </label>
+          <label>
+            <span>Mot de passe</span>
+            <input name="password" type="password" autocomplete="current-password" required />
+          </label>
+
+          <button type="submit">Se connecter</button>
+        </form>
+      </main>
+    )}
+
+    {!authed && (
+      <style is:inline>
+        :root { --rose:#E8467C; --rose-dark:#C73968; --dark:#1A1A2E; --gray-500:#7A7A8C; --gray-300:#B8B8C8; --gray-100:#F0F0F5; }
+        * { box-sizing:border-box; }
+        body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:#F8F8FB; color:var(--dark); }
+        .login { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; }
+        .login-card { width:100%; max-width:380px; background:#fff; border:1px solid var(--gray-100); border-radius:14px; padding:36px 32px; box-shadow:0 10px 40px rgba(26,26,46,.10); display:flex; flex-direction:column; gap:14px; }
+        .login-card h1 { font-size:22px; margin:0; }
+        .sub { margin:0 0 6px; font-size:13px; color:var(--gray-500); }
+        label { display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--dark); }
+        input { font-size:15px; padding:11px 13px; border:1px solid var(--gray-300); border-radius:9px; outline:none; transition:border-color .15s; }
+        input:focus { border-color:var(--rose); }
+        button { margin-top:6px; font-size:15px; font-weight:700; color:#fff; background:var(--rose); border:none; border-radius:9px; padding:12px; cursor:pointer; transition:background .15s; }
+        button:hover { background:var(--rose-dark); }
+        .msg { margin:0; font-size:13px; padding:10px 12px; border-radius:9px; line-height:1.45; }
+        .msg--err { background:#FDECEF; color:#B0204A; }
+        .msg--warn { background:#FFF6E6; color:#8A5A00; }
+      </style>
+    )}
+  </body>
+</html>

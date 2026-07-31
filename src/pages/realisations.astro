@@ -1,0 +1,71 @@
+---
+import { getCollection } from 'astro:content'
+import BaseLayout from '../layouts/BaseLayout.astro'
+import RealisationsNav from '../components/RealisationsNav.astro'
+import RealisationsGrid from '../components/RealisationsGrid.astro'
+import JsonLd from '../components/JsonLd.astro'
+import { collectionSchema } from '../lib/seo'
+
+const allRealisations = await getCollection('realisations', r => r.data.active !== false)
+// Tri par `order` ascendant (ordre éditorial repris du site d'origine) ;
+// les fiches sans `order` (ou order=9999) tombent en fin de liste.
+const realisations = allRealisations.sort((a, b) =>
+  (a.data.order ?? 9999) - (b.data.order ?? 9999)
+)
+
+const schema = collectionSchema(Astro.site, {
+  name: 'Réalisations',
+  url: '/realisations',
+  description: 'Études de cas et projets PLV réalisés par KONTFEEL.',
+  crumbs: [
+    { name: 'Accueil', item: '/' },
+    { name: 'Réalisations', item: '/realisations' },
+  ],
+})
+---
+
+<BaseLayout
+  title="Réalisations de PLV sur-mesure | KONTFEEL"
+  description="Études de cas et projets PLV réalisés par KONTFEEL : déploiements réseau, lancements produit, signalétique et mobilier commercial sur mesure."
+>
+  <JsonLd schema={schema} />
+  <section class="real-list">
+    <div class="real-container">
+
+      <header class="real-header">
+        <h1 class="real-title">Réalisations de PLV sur-mesure</h1>
+        <p class="real-intro">Retours terrain sur nos projets les plus marquants : contexte client, solution retenue, résultats mesurés. Explorez par catégorie ou parcourez l'ensemble de nos réalisations.</p>
+      </header>
+
+      <RealisationsNav active="all" />
+      <RealisationsGrid realisations={realisations} emptyLabel="Réalisations à venir." />
+
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .real-list {
+    padding: 64px 0 96px;
+  }
+  .real-container {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  .real-header {
+    margin-bottom: 32px;
+  }
+  .real-title {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 12px;
+  }
+  .real-intro {
+    font-size: 17px;
+    color: var(--gray-600);
+    line-height: 1.6;
+    max-width: 760px;
+  }
+</style>

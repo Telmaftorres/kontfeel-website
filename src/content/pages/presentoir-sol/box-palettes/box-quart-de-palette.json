@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Box quart de palette en carton — Format 60×40 cm GMS | KONTFEEL",
+  "seoDescription": "Box quart de palette format 60×40 cm : présentoir compact pour opérations promo, lancement produit, animation point de vente. Standard logistique GMS, fabrication française.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Box quart de palette (60 × 40 cm)",
+      "subheading": "Le présentoir compact qui se cale sur un quart de palette Europe — 60 × 40 cm au sol, hauteur 1,40 m. Le format idéal pour les opérations promo qui veulent rester visibles sans occuper trop d'espace dans le magasin.",
+      "image": "/assets/produits/Box-1-4-Palette-1170x780px-Kontfeel-1_1.jpg",
+      "imageAlt": "Box quart de palette en carton 60 x 40 cm",
+      "badges": [
+        { "text": "Format 60 × 40 cm", "green": false },
+        { "text": "Carton 100 % recyclable", "green": true },
+        { "text": "Fabrication française", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quand choisir le quart de palette ?",
+      "content": "<p>Le <strong>box quart de palette</strong> est le format intermédiaire — plus visible qu'un présentoir de comptoir, moins encombrant qu'une palette pleine. Calé sur les <strong>standards logistiques GMS (60 × 40 cm)</strong>, il s'intègre dans 4 emplacements par palette pour la livraison.</p><p>Trois cas où ce format s'impose :</p><ul><li><strong>Lancement produit en GMS</strong> : présence visible en tête de rayon ou en allée centrale sans monopoliser l'espace promo.</li><li><strong>Opération test avant déploiement national</strong> : faible engagement logistique, mise en place rapide, retrait facile.</li><li><strong>Animation courte (2 à 4 semaines)</strong> : magasins moyenne surface, parapharmacies, jardineries — emplacement adapté au format.</li></ul><p>Notre box quart de palette se monte en <strong>moins de 30 secondes</strong> (pli pré-rainuré), supporte jusqu'à <strong>30 kg de charge</strong> selon la configuration, et accueille 2 à 4 étagères selon la hauteur de vos produits.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un box quart de palette à concevoir ?",
+      "body": "Donnez-nous le poids et le format de vos produits, le nombre d'étagères souhaitées et votre visuel — on cale la structure et la quantité adaptées.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

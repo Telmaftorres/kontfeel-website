@@ -1,0 +1,188 @@
+{
+  "seoTitle": "Nez de tablette et plateau | KONTFEEL",
+  "seoDescription": "Nez de tablette et plateau sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Nez de tablette et plateau",
+      "subheading": "Le repère à l'avant du rayon qui clarifie l'offre sans masquer les produits",
+      "intro": "Le nez de tablette et le plateau se positionnent **sous vos produits ou à l'avant du rayon** pour mettre en avant vos gammes et clarifier l'offre. Ils facilitent le **repérage des articles** sans empiéter sur la visibilité des produits exposés. Installés en libre-service, ils conviennent à la GMS comme aux environnements les plus exigeants.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/habillage-de-tablette-sur-mesure.jpg",
+      "imageAlt": "Nez de tablette et réglettes de balisage personnalisés Kontfeel installés sur un linéaire de magasin"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Nez de tablette et plateau",
+      "products": [
+        {
+          "title": "Barquette de linéaire",
+          "image": "/assets/produits/plv-barquette-de-lineaire.jpg",
+          "imageAlt": "Barquette de linéaire",
+          "description": "Kontfeel fabrique des PLV barquette de linéaire en injection plastique recyclé pour présenter les produits alimentaires, de beautés...",
+          "href": "/mobilier-commercial/barquette-de-lineaire"
+        },
+        {
+          "title": "Habillage de tablette",
+          "image": "/assets/produits/habillage-de-tablette-sur-mesure.jpg",
+          "imageAlt": "Habillage de tablette",
+          "description": "Valorisez vos produits en rayon avec l’habillage et nez de tablette. Supports de communication longue durée personnalisables : habillages, stop-rayons, plateaux séparateurs.",
+          "href": "/plv/habillage-de-tablette"
+        },
+        {
+          "title": "Habillage tablette avec séparateur",
+          "image": "/assets/produits/nez-de-tablette-avec-stop-rayon.jpg",
+          "imageAlt": "Habillage tablette avec séparateur",
+          "description": "Optimisez vos linéaires grâce au habillage de tablette avec séparateur de rayon. PLV sur mesure en PVC, idéale pour structurer, séparer et valoriser vos produits en rayon.",
+          "href": "/plv/habillage-de-tablette-avec-separateur-de-rayon"
+        },
+        {
+          "title": "Habillage devant de linéaire",
+          "image": "/assets/produits/habillage-devant-de-lineaire-en-carton.jpg",
+          "imageAlt": "Habillage devant de linéaire",
+          "description": "Faites imprimer votre PLV de linéaire comme votre habillage devant de linéaire avec des professionnels du marketing point de vente",
+          "href": "/impression/habillage-devant-de-lineaire"
+        },
+        {
+          "title": "Plateau merchandising",
+          "image": "/assets/produits/plateau-merchandising-plv.jpg",
+          "imageAlt": "Plateau merchandising",
+          "description": "Découvrez notre plateau merchandising en PVC, conçu pour mettre en valeur vos produits en linéaire. Robuste et durable, il offre une visibilité totale grâce à son pli à chaud orienté vers le bas.",
+          "href": "/impression/plateau-merchandising"
+        },
+        {
+          "title": "PLV barquette injectée",
+          "image": "/assets/produits/PLV%20barquette%20inject%C3%A9e.jpg",
+          "imageAlt": "PLV barquette injectée",
+          "description": "Fabrication de présentoir et PLV barquette injectée pour équiper le comptoir ou le linéaire du magasin.Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/mobilier-commercial/plv-barquette-injectee"
+        },
+        {
+          "title": "PLV plateau avec réglette",
+          "image": "/assets/produits/plv-plateau-avec-reglette.jpg",
+          "imageAlt": "PLV plateau avec réglette",
+          "description": "Kontfeel conçoit l'impression en HD de votre PLV plateau avec réglette de linéaire sécable. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/plv-plateau-avec-reglette"
+        },
+        {
+          "title": "Nez de tablette en PVC",
+          "image": "/assets/produits/nez-tablette-en-pvc.jpg",
+          "imageAlt": "Nez de tablette en PVC",
+          "description": "Découvrez nos nez de tablette en PVC personnalisables pour mettre en valeur vos produits en rayon. Finition mate ou brillante, installation facile avec fixation magnétique.",
+          "href": "/impression/nez-de-tablette-en-pvc"
+        },
+        {
+          "title": "Nez de tablette magnétique",
+          "image": "/assets/produits/nez-de-tablette-magnetique-pour-lineaire.jpg",
+          "imageAlt": "Nez de tablette magnétique",
+          "description": "Découvrez le nez de tablette magnétique, un support publicitaire pratique pour les étagères. Personnalisez-le avec votre message ou logo et profitez de sa fixation magnétique facile à repositionner.",
+          "href": "/plv/nez-de-tablette-magnetique"
+        },
+        {
+          "title": "Nez de tablette personnalisé",
+          "image": "/assets/produits/nez-de-tablette-personnalise-plateau-pvc-souple.jpg",
+          "imageAlt": "Nez de tablette personnalisé",
+          "description": "Boostez la visibilité de vos produits en rayon avec un nez de tablette sur mesure. Fabriqué en PVC souple, personnalisable, et livré à plat, il s’intègre parfaitement à vos linéaires pour une mise en avant impactante.",
+          "href": "/plv/nez-de-tablette-personnalise"
+        },
+        {
+          "title": "Nez de tablette pour linéaire",
+          "image": "/assets/produits/nez-de-tablette-pour-lineaire-sur-mesure.jpg",
+          "imageAlt": "Nez de tablette pour linéaire",
+          "description": "Pour un balisage linéaire en magasin efficace, Kontfeel imprime sur mesure des PLV nez de tablette en haute qualité. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/nez-de-tablette-pour-lineaire"
+        },
+        {
+          "title": "Nez de tablette sur mesure",
+          "image": "/assets/produits/nez-de-tablette-sur-mesure-pvc.jpg",
+          "imageAlt": "Nez de tablette sur mesure",
+          "description": "Découvrez le nez de tablette sur mesure en PVC pour une mise en valeur optimale de vos produits en linéaire. Design court et épuré pour une visibilité maximale !",
+          "href": "/impression/nez-de-tablette-sur-mesure"
+        },
+        {
+          "title": "Plateau de linéaire",
+          "image": "/assets/produits/plateau-de-lineaire-magasin-secable.jpg",
+          "imageAlt": "Plateau de linéaire",
+          "description": "Plateau de linéaire sur mesure en PVC pour organiser et valoriser vos produits en rayon. Solution PLV personnalisée pour optimiser le facing en magasin.",
+          "href": "/impression/plateau-de-lineaire"
+        },
+        {
+          "title": "Plateau de linéaire en PVC",
+          "image": "/assets/produits/plateau-de-lineaire-en-pvc.jpg",
+          "imageAlt": "Plateau de linéaire en PVC",
+          "description": "Kontfeel fabrique des plateaux de linéaire Plv sur mesure et en PVC idélement disposés sur le comptoir de magasin. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/plateau-de-lineaire-en-pvc"
+        },
+        {
+          "title": "Plateau PLV rayonnage",
+          "image": "/assets/produits/plateau-plv-rayonnage-personnalise.jpg",
+          "imageAlt": "Plateau PLV rayonnage",
+          "description": "Découvrez le plateau PLV rayonnage en PVC avec un pli à chaud pour optimiser votre facing produit en linéaire. Une solution durable pour communiquer efficacement en GMS.",
+          "href": "/plv/plateau-plv-rayonnage"
+        },
+        {
+          "title": "PLV nez de tablette",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20nez%20de%20tablette.jpg",
+          "imageAlt": "PLV nez de tablette",
+          "description": "En fournissant des conceptions de qualité professionnelle et un service personnalisé, nous sommes certains decréer des PLV nez de tablette uniques et personnalisés.",
+          "href": "/plv/plv-nez-de-tablette"
+        },
+        {
+          "title": "Tablette de linéaire",
+          "image": "/assets/produits/tablette-de-lineaire-pour-rayon-de-magasin.jpg",
+          "imageAlt": "Tablette de linéaire",
+          "description": "Découvrez la tablette de linéaire en PVC avec 2 plis à chaud pour mettre en forme son nez. Positionnez-la sous vos produits en linéaire pour une communication efficace.",
+          "href": "/plv/tablette-de-lineaire"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>Les nez de tablette et plateaux de linéaire sont des supports de PLV qui se positionnent directement sous vos produits ou à l'avant des rayons. Leur rôle : mettre en avant vos gammes, clarifier votre offre et faciliter le repérage des articles en magasin, sans empiéter sur la visibilité des produits exposés. Ils s'installent en libre-service, en GMS comme dans des environnements plus exigeants tels que les bacs frais, et se fixent indifféremment par bande magnétique repositionnable ou par double-face.</p><p>Fabriquée le plus souvent en <strong>PVC souple</strong> (du 300 micron au millimètre) ou en plastique recyclé, cette famille se décline selon le besoin de communication et la durée d'implantation :</p><ul><li>nez de tablette et habillages personnalisés, à pli à chaud simple ou double, finition mate ou brillante ;</li><li>versions avec stop-rayon ou séparateur intégré pour structurer le linéaire ;</li><li>plateaux merchandising, plateaux de rayonnage et barquettes pour exposer et organiser les produits ;</li><li>formats sécables, ajustables à la largeur de vos étagères.</li></ul><p>Chaque support est imprimé à vos couleurs et découpé à la forme, pour une mise en avant cohérente et durable au point de vente.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet nez de tablette et plateau ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

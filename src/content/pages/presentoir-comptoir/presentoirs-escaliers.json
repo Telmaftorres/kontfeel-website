@@ -1,0 +1,230 @@
+{
+  "seoTitle": "Présentoir PLV à escalier personnalisé pour magasin - Kontfeel",
+  "seoDescription": "Offrez à vos clients un accès pratique à vos produits avec notre présentoir escalier en carton personnalisé. Compact, efficace et adapté à vos besoins.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoirs escaliers",
+      "subheading": "Les niveaux en gradins qui multiplient vos facings sur un comptoir",
+      "intro": "Le présentoir escalier étage vos produits en **gradins** pour **multiplier les facings** tout en maîtrisant l'encombrement sur le comptoir. Cette disposition en hauteur favorise la visibilité et l'accès à chaque référence. Fabriqué en carton ou en multi-matériaux et livré à plat, il se déploie en quelques gestes au point de vente.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Presentoir-Escalier-1170x780px-Kontfeel_2.jpg",
+      "imageAlt": "Présentoirs escaliers",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Présentoirs escaliers",
+      "products": [
+        {
+          "title": "Présentoir caisse carton",
+          "image": "/assets/produits/presentoir-de-caisse-carton-sur-mesure.jpg",
+          "imageAlt": "Présentoir caisse carton",
+          "description": "Découvrez notre présentoir caisse carton, idéal pour mettre en avant vos produits. Pratique, léger et 100% recyclable, il optimise votre espace de vente.",
+          "href": "/display-plv/presentoir-caisse-carton"
+        },
+        {
+          "title": "PLV comptoir gummies",
+          "image": "/assets/produits/plv-comptoir-gummies-avec-escalier.jpg",
+          "imageAlt": "PLV comptoir gummies",
+          "description": "Mettez en avant vos gummies avec une PLV comptoir en carton sur mesure ! Économique et personnalisable, elle garantit une visibilité optimale en magasin grâce à une impression haute définition et une découpe à la forme. Découvrez nos solutions de PLV pour",
+          "href": "/display-plv/plv-comptoir-gummies"
+        },
+        {
+          "title": "PLV de comptoir en carton",
+          "image": "/assets/produits/PLV%20de%20comptoir%20en%20carton%20imprim%C3%A9.jpg",
+          "imageAlt": "PLV de comptoir en carton",
+          "description": "Créez des PLV de comptoir en carton sur mesure en utilisant les meilleurs services personnalisés de Kontfeel. Profitez de nos conceptions uniques!",
+          "href": "/display-plv/plv-de-comptoir-en-carton"
+        },
+        {
+          "title": "Présentoir à escalier carton",
+          "image": "/assets/produits/PLV%20escalier%20carton.jpg",
+          "imageAlt": "Présentoir à escalier carton",
+          "description": "Confiez-nous la fabrication de PLV sous forme présentoir à escalier carton pour assurer votre visibilité en magasin. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-a-escalier-carton"
+        },
+        {
+          "title": "Présentoir carton ecologique",
+          "image": "/assets/produits/presentoir-escalier-en-carton-ecologique.jpg",
+          "imageAlt": "Présentoir carton ecologique",
+          "description": "Découvrez nos présentoirs cartons écologiques sur mesure conçus par Kontfeel : une solution personnalisée pour sublimer votre communication visuelle. ",
+          "href": "/display-plv/presentoir-carton-ecologique"
+        },
+        {
+          "title": "Présentoir carton personnalisé",
+          "image": "/assets/produits/presentoir-carton-personnalisable-avec-escalier.jpg",
+          "imageAlt": "Présentoir carton personnalisé",
+          "description": "Kontfeel propose des conceptions de présentoirs carton personnalisables de qualité supérieure, conçues sur mesure pour votre entreprise. ",
+          "href": "/display-plv/presentoir-carton-personnalisable"
+        },
+        {
+          "title": "Présentoir compléments alimentaires",
+          "image": "/assets/produits/presentoir-produit-comptoir-complements-alimentaires.png",
+          "imageAlt": "Présentoir compléments alimentaires",
+          "description": "Confiez-nous la fabrication de votre PLV et comptoir pour compléments alimentaires que nous adapterons à l'univers de votre marque",
+          "href": "/plv/presentoir-complements-alimentaires"
+        },
+        {
+          "title": "Présentoir comptoir anniversaire",
+          "image": "/assets/produits/presentoir-comptoir-anniversaire_1.jpg",
+          "imageAlt": "Présentoir comptoir anniversaire",
+          "description": "Découvrez notre présentoir comptoir anniversaire, une solution en carton livrée à plat. Optimisez votre espace en librairie avec un montage facile et un design élégant.",
+          "href": "/display-plv/presentoir-comptoir-anniversaire"
+        },
+        {
+          "title": "Présentoir comptoir livres",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20comptoir%20livres.jpg",
+          "imageAlt": "Présentoir comptoir livres",
+          "description": "Kontfeel créé sur mesure des présentoirs comptoir en carton pour livres pour enfants à disposer en librairie. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-comptoir-livres"
+        },
+        {
+          "title": "Présentoir de caisse en carton",
+          "image": "/assets/produits/Presentoir%20de%20caisse%20en%20carton%20pour%20pharmacie.jpg",
+          "imageAlt": "Présentoir de caisse en carton",
+          "description": "Kontfeel, spécialiste en conception de PLV sur mesure propose des présentoirs de caisse en carton entièrement personnalisés. ",
+          "href": "/display-plv/presentoir-de-caisse-en-carton"
+        },
+        {
+          "title": "Présentoir de comptoir auto",
+          "image": "/assets/produits/presentoir-comptoir-automobile.jpg",
+          "imageAlt": "Présentoir de comptoir auto",
+          "description": "Découvrez notre présentoir de comptoir auto pour mettre en valeur vos produits en concession ou en garage automobile. Personnalisable selon vos besoins, il offre une visibilité accrue de vos produits sur différents niveaux.",
+          "href": "/display-plv/presentoir-de-comptoir-auto"
+        },
+        {
+          "title": "Présentoir de table en carton",
+          "image": "/assets/produits/presentoir-de-table-en-carton-avec-escalier.jpg",
+          "imageAlt": "Présentoir de table en carton",
+          "description": "Découvrez notre présentoir de table en carton, une solution PLV pratique et économique pour mettre en avant vos produits en point de vente. Léger, facile à transporter et respectueux de l'environnement, il est idéal pour les campagnes promotionnelles.",
+          "href": "/display-plv/presentoir-de-table-en-carton"
+        },
+        {
+          "title": "Présentoir édition",
+          "image": "/assets/produits/Presentoir-Edition-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir édition",
+          "description": "Nos conceptions de présentoirs pour vos ouvrages sont pensées et adaptées à la demande des libraires pour assurer votre présence en librairie.",
+          "href": "/display-plv/presentoir-edition"
+        },
+        {
+          "title": "Présentoir livre carton",
+          "image": "/assets/produits/presentoir-livre-carton-sur-mesurejpg.jpg",
+          "imageAlt": "Présentoir livre carton",
+          "description": "Découvrez notre présentoir livre carton en escalier, idéal pour exposer vos livres de façon organisée et visible sur un comptoir. Optez pour une présentation optimale de vos ouvrages !",
+          "href": "/display-plv/presentoir-livre-carton"
+        },
+        {
+          "title": "Présentoir officine",
+          "image": "/assets/produits/presentoir-officine-en-carton-sur-mesure.png",
+          "imageAlt": "Présentoir officine",
+          "description": "Kontfeel crée des présentoirs d'officine uniques (PLV à escalier en carton) pour promouvoir des produits sur un comptoir ou près d'une caisse.",
+          "href": "/plv/presentoir-officine"
+        },
+        {
+          "title": "Présentoir Paris",
+          "image": "/assets/produits/presentoir-paris-a-escalier.jpg",
+          "imageAlt": "Présentoir Paris",
+          "description": "Kontfeel a créé des présentoirs pour brosse à dents de la marque Parismile conçus en carton à escalier. Conception sur mesure.",
+          "href": "/display-plv/presentoir-paris"
+        },
+        {
+          "title": "PLV comptoir à deux étages",
+          "image": "/assets/produits/plv-comptoir-en-carton-sur-deux-etages.jpg",
+          "imageAlt": "PLV comptoir à deux étages",
+          "description": "Découvrez notre PLV comptoir à deux étages en carton sur mesure : une solution compacte, écologique et personnalisable pour mettre en valeur vos produits en point de vente. ",
+          "href": "/display-plv/plv-comptoir-a-deux-etages"
+        },
+        {
+          "title": "PLV comptoir avec étages",
+          "image": "/assets/produits/PLV%20comptoir%20a%20%C3%A9tages.jpg",
+          "imageAlt": "PLV comptoir avec étages",
+          "description": "Confiez-nous la fabrication de présentoir personnalisable et PLV comptoir avec étages pour l'édition.Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/plv-comptoir-avec-etages"
+        },
+        {
+          "title": "Présentoir comptoir escalier 3 étages",
+          "image": "/assets/produits/presentoir-comptoir-escalier-3-etages.jpg",
+          "imageAlt": "Présentoir comptoir escalier 3 étages",
+          "description": "Contactez votre fabricant de PLV sur mesure pour la fabrication de Présentoir comptoir escalier 3 étages pour optimiser l'espace en magasin",
+          "href": "/display-plv/presentoir-comptoir-escalier-3-etages"
+        },
+        {
+          "title": "Présentoir de comptoir 2 niveaux",
+          "image": "/assets/produits/presentoir-comptoir-2-niveaux.jpg",
+          "imageAlt": "Présentoir de comptoir 2 niveaux",
+          "description": "Optimisez la présentation de vos articles avec notre présentoir de comptoir 2 niveaux Sa conception robuste assure une visibilité accrue et un impact maximal.",
+          "href": "/display-plv/presentoir-de-comptoir-2-niveaux"
+        },
+        {
+          "title": "Présentoir de comptoir 3 niveaux",
+          "image": "/assets/produits/presentoir-carton-escalier-sur-3-niveaux.jpg",
+          "imageAlt": "Présentoir de comptoir 3 niveaux",
+          "description": "Découvrez notre présentoir de comptoir à 3 niveaux en carton pour une présentation organisée et hiérarchisée de vos produits. Personnalisé selon vos besoins, il garantit une visibilité optimale.",
+          "href": "/display-plv/presentoir-de-comptoir-3-niveaux"
+        },
+        {
+          "title": "Présentoir escalier beauté",
+          "image": "/assets/produits/plv-escalier-cosmetique-personnalise.jpg",
+          "imageAlt": "Présentoir escalier beauté",
+          "description": "Présentoir escalier beauté en carton ou PVC personnalisé, idéal pour vos gammes cosmétiques. Support PLV sur mesure, élégant, pratique et recyclable pour dynamiser vos ventes.",
+          "href": "/display-plv/presentoir-escalier-beaute"
+        },
+        {
+          "title": "Présentoir escalier pharmacie",
+          "image": "/assets/produits/presentoir-escaliers-pharmacie.jpg",
+          "imageAlt": "Présentoir escalier pharmacie",
+          "description": "Kontfeel propose des conceptions de PLV sur mesure et personnalisées pour les présentoirs pharmacie: présentoir escalier en carton solide et recyclable.",
+          "href": "/display-plv/presentoir-escalier-pharmacie"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Presentoir-Escalier-1170x780px-Kontfeel_2.jpg\"></a><h2>PLV à escalier pour une mise en avant de produit optimisé.</h2><p>La conception d'une PLV sous forme de <strong>présentoir à escalier</strong> permet de multiplier le nombre de facings. Cette disposition favorise la visibilité de vos produits en magasin.</p><p>La multiplication des niveaux permet de <strong>maîtriser l'encombrement </strong>et d'obtenir une PLV facile à disposer sur un comptoir de vente. Nos fabrications de présentoir à escalier en carton et multi matériaux sont fournies à plat avec une notice de montage ou livrées montées avec pour seule manipulation l'installation d'un fronton personnalisé.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet présentoirs escaliers ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

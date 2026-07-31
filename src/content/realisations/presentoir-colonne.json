@@ -1,0 +1,85 @@
+{
+  "title": "Fabricant de présentoir colonne",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "PLV de sol",
+  "order": 27,
+  "description": "Déclinable sur la forme et dans ses dimensions le présentoir colonne est une alternative au box palette ou au présentoir de sol de GMS",
+  "challenge": "Déclinable sur la forme et dans ses dimensions le présentoir colonne est une alternative au box palette ou au présentoir de sol de GMS",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/PLV-colonne-carton_1.jpg",
+  "imageAlt": "Fabricant de présentoir colonne",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Présentoir colonne personnalisé en carton à disposer au sol\n\nLe présentoir colonne est une publicité sur le lieu de vente avec un encombrement au sol optimisé. Généralement équipés de plusieurs niveaux superposés, la colonne assure une bonne visibilité des produits installés à l’intérieur. Ce présentoir carton offre une excellente résistante à la charge avec des conceptions maîtrisées comme le FSDU ou le [box automatique](https://www.kontfeel.fr/display-plv/box-automatique). Avec plusieurs étages selon le nombre de produits à présenter, il est possible d’ajouter d’un fronton ou des éléments de communication comme un porte flyer ou un bloc coupon pour distribuer des ODR (Offre De Remboursement). Vous avez un projet de PLV colonne ? [Contactez-nous](https://www.kontfeel.fr/contact) pour l’étude de votre brief créatif.\n\n## Une PLV prenant la forme d’une tour de présentation\n\nDéclinable sur la forme et les dimensions, le présentoir sous forme de colonne est une alternative au box palette ou au présentoir de sol de GMS. Fabriqués à la demande, nos modèles de tour en carton sur mesure sont faciles à monter et fournis avec des instructions de montage pour installer cette PLV rapidement. Comme pour le [totem carton,](https://www.kontfeel.fr/plv/totem-carton) le présentoir colonne est un meuble de promotion vertical adapté pour la présentation de livres, de produits culturels mais aussi des produits alimentaires comme des bouteilles ou des paquets de chips. Vous recherchez un fabricant de PLV carton ? [Contactez-nous](https://www.kontfeel.fr/contact)."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment ce présentoir colonne a été conçu",
+      "subtitle": "La méthode Kontfeel appliquée à ce projet : du brief créatif à la livraison de la colonne carton, avec un interlocuteur unique.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief créatif & étude technique",
+          "description": "Tout démarre par votre brief : produits à présenter, encombrement au sol disponible et contexte d'implantation en GMS. Notre bureau d'études définit la forme, les dimensions et le nombre de niveaux superposés de la colonne, en dimensionnant la résistance à la charge selon le poids des références. Le devis est établi sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & maquette",
+          "description": "Le studio design (PAO, modélisation) décline la colonne aux codes graphiques de la marque et intègre les éléments de communication retenus — fronton, porte-flyer ou bloc coupon pour distribuer des ODR. La structure carton est étudiée pour rester déclinable sur la forme et les dimensions, alternative directe au box palette ou au présentoir de sol classique."
+        },
+        {
+          "number": "03",
+          "heading": "Validation du BAT",
+          "description": "Avant toute mise en fabrication, un bon à tirer est soumis à votre validation : visuels, finitions et conception technique (type FSDU ou box automatique) sont contrôlés. La production ne démarre qu'une fois ce BAT approuvé, ce qui sécurise le rendu final."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "La colonne est produite à la demande dans notre atelier français certifié Imprim'Vert (impression quadri + vernis offset, découpe à la forme). Conditionnée à plat sous carton, elle est livrée avec ses instructions de montage pour une installation rapide en magasin par les forces de vente, puis acheminée selon votre plan logistique."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir colonne sur mesure",
+      "items": [
+        {
+          "question": "Pourquoi choisir une colonne carton plutôt qu'un box palette en GMS ?",
+          "answer": "Le présentoir colonne est pensé pour un encombrement au sol optimisé : tout en hauteur, il assure une bonne visibilité des produits sur plusieurs niveaux superposés tout en occupant peu de place. C'est une alternative au box palette ou au présentoir de sol de GMS lorsque l'allée est étroite ou que l'on cherche un format vertical plus distinctif, sans renoncer à la résistance à la charge."
+        },
+        {
+          "question": "Combien de produits ou de niveaux peut accueillir la colonne ?",
+          "answer": "La colonne est déclinable sur la forme et les dimensions, et équipée de plusieurs étages selon le nombre de produits à présenter. Elle s'adapte aussi bien aux livres et produits culturels qu'aux références alimentaires comme des bouteilles ou des paquets de chips. Le nombre de niveaux et la résistance des étagères sont définis lors de l'étude technique, en fonction de vos produits."
+        },
+        {
+          "question": "Peut-on ajouter un fronton ou de la distribution d'offres ?",
+          "answer": "Oui. Selon le dispositif souhaité, la colonne peut recevoir un fronton pour porter le message de marque, ainsi que des éléments de communication comme un porte-flyer ou un bloc coupon destiné à distribuer des ODR (offres de remboursement). Ces options sont intégrées dès la conception."
+        },
+        {
+          "question": "L'installation en magasin est-elle simple et le délai connu d'avance ?",
+          "answer": "Fabriquées à la demande, nos colonnes en carton sont faciles à monter et fournies avec des instructions de montage pour un déploiement rapide par les équipes en point de vente. Le devis est établi sous 24 à 48h ; le planning de fabrication et de livraison est précisé au cas par cas selon la complexité du projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux marqueurs constants du savoir-faire Kontfeel : une conception <strong>sur mesure</strong>, de l'étude du brief créatif jusqu'à la définition de la forme, des dimensions et du nombre de niveaux, et une <strong>fabrication française</strong> à production intégrée, dans un atelier certifié Imprim'Vert.</p><p>L'enseignement clé tient à la maîtrise du compromis entre visibilité et encombrement : en répondant au besoin d'une PLV de sol à faible emprise mais à forte présence verticale, la colonne carton démontre qu'un format déclinable et éco-conçu peut se substituer au box palette tout en préservant la résistance à la charge. Pensée à plat pour le transport et livrée avec ses instructions de montage, elle reste simple à déployer par les forces de vente — un atout décisif pour les opérations en grande distribution.</p>"
+    }
+  ]
+}

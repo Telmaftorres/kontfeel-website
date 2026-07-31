@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Théâtralisation magasin — Décor saisonnier Noël, soldes, événement | KONTFEEL",
+  "seoDescription": "Théâtralisation magasin : décors saisonniers complets (Noël, Pâques, soldes), arches, podiums, fresques murales coordonnés. Transformez votre point de vente en univers immersif.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Théâtralisation magasin",
+      "subheading": "Quand vous voulez transformer un magasin en univers complet — Noël, Pâques, soldes, lancement de collection, événement de marque. La théâtralisation, c'est un ensemble cohérent : arches, fresques, podiums, vitrines et signalétique pensés ensemble.",
+      "image": "/assets/produits/arche-en-carton-grand-format-pour-magasin.jpg",
+      "imageAlt": "Arche en carton grand format pour théâtralisation magasin",
+      "badges": [
+        { "text": "Concept clé en main", "green": false },
+        { "text": "Fabrication française", "green": false },
+        { "text": "Sur mesure", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pourquoi théâtraliser un magasin ?",
+      "content": "<p>La <strong>théâtralisation magasin</strong> dépasse la simple PLV pièce par pièce — elle <strong>orchestre un décor complet</strong> qui plonge le client dans un univers. C'est l'outil de la marque qui veut <strong>générer de l'émotion</strong>, pas seulement de la vente.</p><p>Quatre temps forts où elle s'impose :</p><ul><li><strong>Noël et fêtes de fin d'année</strong> : décor immersif sur 6 à 8 semaines — arches d'entrée, fresques murales, podiums centraux, vitrines coordonnées.</li><li><strong>Pâques, Saint-Valentin, Halloween</strong> : opérations saisonnières plus courtes (2 à 3 semaines), kit complet à déployer rapidement.</li><li><strong>Soldes, anniversaire boutique, événement de marque</strong> : kit promo unifié pour donner une cohérence visuelle à toute l'opération.</li><li><strong>Lancement de gamme ou de collection</strong> : décor monothématique qui transforme le rayon en stand de marque temporaire.</li></ul><p>Nous concevons le décor en <strong>carton ondulé recyclable ou PVC selon la durée</strong>, livrons un kit complet à plat (avec instructions de montage par zone) et pouvons inclure le démontage et l'évacuation post-opération.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une opération à théâtraliser ?",
+      "body": "Donnez-nous le thème, la date, le plan magasin et votre budget — on conçoit un concept de décor et un kit de déploiement adapté à votre réseau.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

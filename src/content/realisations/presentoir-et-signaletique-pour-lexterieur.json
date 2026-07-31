@@ -1,0 +1,85 @@
+{
+  "title": "Présentoir et signalétique pour l’extérieur",
+  "client": "Client confidentiel",
+  "sector": "Bricolage & Maison",
+  "category": "PLV de sol",
+  "order": 74,
+  "description": "Découvrez une PLV sur mesure composée de présentoir extérieur en bois traité autoclave et de signalétique imprimé sur PVC expansé",
+  "challenge": "Découvrez une PLV sur mesure composée de présentoir extérieur en bois traité autoclave et de signalétique imprimé sur PVC expansé",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Expo-penez.jpg",
+  "imageAlt": "Présentoir et signalétique pour l’extérieur",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## PLV extérieure et signalétique en magasin\n\nPour notre client spécialiste de l'aménagement extérieur, nous avons développé un [présentoir bois](https://www.kontfeel.fr/mobilier-commercial/presentoir-bois) à installer à l'extérieur en magasin. Disposés en surfaces de bricolage et jardineries, ces dispositifs de présentation sur palette permettent la mise en avant de produits de décoration et présentent les possibilités d’aménagement de jardin, balcon et terrasse.\n\nAvec une signalétique imprimée et installée sur le fond du présentoir bois, cette PLV outdoor s’adapte à l’implantation produits réalisée par la force de vente ou par le magasin et permet d’intégrer dans un environnement similaire : pavés, roches, paillages, graviers, galets, pierres, bordures ou encore pas japonais. Découvrez en photos différentes implantations en magasin de ces espaces de marque dédiés aux produits d’aménagement et de décoration du jardin.\n\n## Présentoir extérieur avec traitement autoclave pour une PLV outdoor\n\nLivré en kit prêt à être installé, le dispositif fabriqué en bois a reçu un traitement autoclave spécifique pour garantir la pérennité de la PLV dans le temps. L’installation se fait en quelques minutes et permet d’assembler plusieurs modules pour réaliser un corner de marque évolutif et personnalisable à souhait. Vous souhaitez en savoir plus sur la fabrication de présentoir extérieur de magasin ? [Contactez-nous](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous avons conçu ce présentoir extérieur et sa signalétique",
+      "subtitle": "De l'étude du besoin à la livraison du kit prêt à poser : la méthode KONTFEEL appliquée à ce dispositif outdoor.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Après réception du brief, notre bureau d'études analyse les contraintes d'un usage extérieur en surface de bricolage et jardinerie : tenue dans le temps, format au sol et intégration dans une implantation produits (pavés, graviers, bordures, pas japonais). Le devis est établi sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & maquette",
+          "description": "Le studio PAO conçoit le présentoir bois aux dimensions retenues (1000 x 1200 x 150 mm) et la signalétique sur cadre à monter (format 120 x 120 cm). Le décor est préparé pour une impression numérique HD au recto sur PVC expansé, installé en fond de présentoir."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "Avant toute mise en fabrication, le client valide visuels, formats et calage sur le bon à tirer. Cette étape garantit la conformité du décor et des dimensions du module au cahier des charges."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Le présentoir est fabriqué en France et reçoit un traitement autoclave spécifique pour assurer la pérennité de la PLV en extérieur ; l'assemblage est réalisé par vis inox. Livré en kit prêt à installer, le dispositif se monte en quelques minutes et permet d'assembler plusieurs modules pour un corner de marque évolutif."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir extérieur en bois & signalétique PVC",
+      "items": [
+        {
+          "question": "Pourquoi un présentoir en bois traité autoclave pour l'extérieur ?",
+          "answer": "Le bois confère au dispositif une présence qualitative en surface de bricolage et jardinerie, en cohérence avec des produits d'aménagement de jardin, balcon et terrasse. Le traitement autoclave est appliqué spécifiquement pour garantir la pérennité de la PLV dans le temps face à un usage en extérieur."
+        },
+        {
+          "question": "Pourquoi imprimer la signalétique sur PVC expansé ?",
+          "answer": "La signalétique est imprimée en numérique HD au recto sur PVC expansé, puis installée sur le fond du présentoir bois. Ce support rigide se prête à l'impression grand format et à une installation en fond de dispositif, pour habiller l'espace de marque dédié aux produits de décoration du jardin."
+        },
+        {
+          "question": "Le dispositif est-il modulable et facile à installer ?",
+          "answer": "Oui. Livré en kit prêt à être installé, le présentoir se monte en quelques minutes. Sa conception par modules assemblés (vis inox) permet de réaliser un corner de marque évolutif et personnalisable, qui s'adapte à l'implantation produits réalisée par la force de vente ou par le magasin."
+        },
+        {
+          "question": "Ce type de présentoir extérieur est-il transposable à d'autres produits ?",
+          "answer": "Le dispositif a été conçu sur mesure pour un spécialiste de l'aménagement extérieur, afin de présenter sur palette des produits de décoration et de mettre en scène des possibilités d'aménagement (jardin, balcon, terrasse) au sein d'un environnement de matériaux. La même approche — étude, conception, BAT, fabrication française — s'applique à tout projet de PLV outdoor sur mesure que vous nous confiez."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux apports concrets : une <strong>conception et une fabrication sur mesure</strong> — présentoir bois aux dimensions 1000 x 1200 x 150 mm associé à une signalétique sur cadre 120 x 120 cm imprimée en HD sur PVC expansé — et une <strong>production française intégrée</strong>, du bureau d'études jusqu'à la livraison du kit.</p><p>L'enseignement clé tient au choix du matériau et du traitement : le bois traité autoclave répond à l'exigence d'un usage en extérieur, là où la pérennité du dispositif dans le temps est déterminante. Livré prêt à installer et assemblé par vis inox, le présentoir se déploie en quelques minutes et autorise, par juxtaposition de modules, un corner de marque évolutif qui épouse l'implantation produits du magasin (pavés, graviers, bordures, pas japonais).</p><p>Cette réalisation montre qu'une PLV outdoor peut conjuguer robustesse, esthétique et flexibilité d'installation, au service d'espaces de marque dédiés aux produits d'aménagement et de décoration du jardin.</p>"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "title": "PLV plateau avec réglette",
+  "seoTitle": "PLV plateau avec réglette de linéaire sécable pour habillage tablette de magasin",
+  "seoDescription": "Kontfeel conçoit l'impression en HD de votre PLV plateau avec réglette de linéaire sécable. Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/signaletique-et-lineaire/nez-de-tablette-et-plateau",
+  "parentLabel": "Nez de tablette et plateau",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>La PLV plateau avec réglette sécable est une solution idéale pour habiller les tablettes de linéaire en magasin. Fabriqué en PVC souple, nous réalisons un nez de tablette pour retenir les produits et offrir un espace de communication.</p><ul><li>Matière : PVC blanc 700 microns</li><li>Format fini : 30.00 x 17.50 cm</li><li>Impression numérique : Quadri recto/verso</li><li>Découpe en forme Simple + pli à chaud</li></ul><p>La PLV est fabriqué avec un filet pour rendre le dispositif sécable et ainsi adapter le support au nombre de façing produit à présenter en point de vente. Pour une fixation sans adhésif, préférez notre <a href=\"/plv/nez-de-tablette-magnetique\">plateau aimanté repositionnable</a>, ou complétez l'affichage des prix avec un <a href=\"/impression/kit-de-reglettes-publicitaires\">jeu de réglettes publicitaires</a>.</p>",
+  "image": "/assets/produits/plv-plateau-avec-reglette.jpg",
+  "imageAlt": "PLV plateau avec réglette",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV plateau avec réglette : comparatif des supports de linéaire",
+      "subtitle": "Positionnement de la PLV plateau avec réglette face aux autres supports d'habillage de tablette de la gamme impression.",
+      "columns": [
+        {
+          "label": "PLV plateau avec réglette"
+        },
+        {
+          "label": "Bande de rive"
+        },
+        {
+          "label": "Cartonnette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple, PVC blanc 700 microns"
+            },
+            {
+              "value": "Papier (usage éphémère) ou PVC souple (durée de vie plus longue)"
+            },
+            {
+              "value": "Carton compact ou carton kraft"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Habillage de tablette de linéaire avec nez de tablette pour retenir les produits et offrir un espace de communication"
+            },
+            {
+              "value": "Balisage du rebord des étagères, face aux clients, là où sont affichées les étiquettes de prix"
+            },
+            {
+              "value": "Packaging à l'arrière du produit ou en cavalier, accrochage en linéaire par trou européen"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Format fini 30,00 × 17,50 cm"
+            },
+            {
+              "value": "Livrée en bobines/rouleaux ou découpée à la longueur du linéaire"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique quadri recto/verso, découpe en forme, pli à chaud"
+            },
+            {
+              "value": "Impression sur mesure recto (option recto/verso)"
+            },
+            {
+              "value": "Impression quadri offset ou numérique"
+            }
+          ]
+        },
+        {
+          "criterion": "Modularité",
+          "cells": [
+            {
+              "value": "Filet de découpe rendant le dispositif sécable pour l'adapter au nombre de facings à présenter"
+            },
+            {
+              "value": "Se renouvelle facilement selon les planogrammes et les contraintes de merchandising"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV plateau avec réglette",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la PLV plateau avec réglette ?",
+          "answer": "Elle est fabriquée en PVC souple, plus précisément en PVC blanc 700 microns. Un nez de tablette est réalisé pour retenir les produits et offrir un espace de communication sur la tablette de linéaire."
+        },
+        {
+          "question": "Comment l'adapter au nombre de produits à présenter ?",
+          "answer": "La PLV est fabriquée avec un filet qui rend le dispositif sécable : vous pouvez ainsi adapter le support au nombre de facings produits à présenter en point de vente."
+        },
+        {
+          "question": "Quel format et quelle impression pour ce support ?",
+          "answer": "Le format fini est de 30,00 × 17,50 cm. L'impression est numérique quadri recto/verso, avec une découpe en forme et un pli à chaud."
+        },
+        {
+          "question": "Comment fonctionne la commande chez Kontfeel ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h, avec l'appui de son bureau d'études et de son studio PAO. La fabrication, française, démarre après validation du bon à tirer (BAT), et un interlocuteur unique suit le projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ]
+    }
+  ]
+}

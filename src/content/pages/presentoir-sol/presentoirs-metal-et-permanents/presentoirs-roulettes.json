@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Présentoir métal sur roulettes — Mobilier permanent déplaçable | KONTFEEL",
+  "seoDescription": "Présentoir métallique sur roulettes : mobilier PLV permanent et déplaçable. Bricolage, jardinerie, GSS — pour réorganiser le magasin en quelques secondes. Fabrication sur mesure.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoir métal sur roulettes",
+      "subheading": "Le mobilier permanent qui se déplace — structure métallique tubulaire ou tôle, équipée de 4 roulettes (dont 2 freinées). Pour les magasins qui veulent pouvoir réorganiser leur espace selon les saisons, les opérations ou les flux de clientèle.",
+      "image": "/assets/produits/Presentoir-metallique-avec-roulette.jpg",
+      "imageAlt": "Présentoir métallique avec roulettes",
+      "badges": [
+        { "text": "Mobilier permanent", "green": false },
+        { "text": "Roulettes freinées", "green": false },
+        { "text": "Fabrication sur mesure", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quand opter pour un présentoir à roulettes ?",
+      "content": "<p>Un <strong>présentoir métal sur roulettes</strong>, c'est le compromis entre <strong>la solidité du mobilier permanent et la flexibilité du présentoir promo</strong> — il reste plusieurs années en magasin, accueille des produits lourds ou volumineux, et peut être déplacé en quelques secondes par un seul collaborateur.</p><p>Trois usages typiques :</p><ul><li><strong>Bricolage et jardinerie</strong> : présentoirs lourds (visserie, accessoires, plantes) qu'on déplace selon la saison ou pour libérer une allée.</li><li><strong>GSS électroménager, sport, jouet</strong> : reconfigurer la surface de vente lors des soldes, événements ou réassorts massifs.</li><li><strong>Magasin de proximité ou de centre-ville</strong> : sortir des produits sur le trottoir le matin, rentrer le soir — la souplesse logistique au quotidien.</li></ul><p>Nos présentoirs sont en <strong>tube acier époxy ou tôle perforée</strong>, équipés de 4 roulettes industrielles (2 freinées, charge admissible 100 à 200 kg selon modèle). Structure 100 % sur mesure : hauteur, largeur, nombre d'étagères, accroches blister selon vos produits.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un présentoir mobile à concevoir ?",
+      "body": "Donnez-nous le poids et l'encombrement de vos produits, le nombre d'étagères et la charte de votre magasin — on dessine la structure et l'habillage adaptés.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

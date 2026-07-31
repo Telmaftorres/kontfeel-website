@@ -1,0 +1,239 @@
+{
+  "label": "Présentoirs & displays",
+  "seoTitle": "Présentoirs & displays sur mesure — Comptoir, sol, FSDU & PLV par secteur | KONTFEEL",
+  "seoDescription": "Présentoirs et displays produits fabriqués à la demande : comptoir, sol, FSDU, box palette et PLV spécialisées par secteur (pharmacie, cosmétique, édition, vin, animalerie). Carton, plexi, bois — conception et production sur mesure.",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoirs produits sur mesure pour mettre votre offre en valeur",
+      "subheading": "Dans un point de vente, la présentation des produits est essentielle pour attirer l'attention et optimiser les ventes. Du support carton double imprimé quadri aux displays multi-matériaux (box canadien, FSDU, présentoir de comptoir, présentoir escalier), nous fabriquons à la demande une gamme complète de mobilier personnalisé. Une prise de hauteur optimale et une esthétique incomparable, au service de votre image de marque.",
+      "image": "/assets/produits/categories/PLV_20display.jpg",
+      "imageAlt": "Présentoir de magasin sur mesure pour mettre en valeur les produits",
+      "badges": [
+        { "text": "Fabrication sur mesure", "green": false },
+        { "text": "Carton éco-conçu", "green": true },
+        { "text": "Devis sous 24h", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demander un devis →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir la sélection →", "href": "#comptoir", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "anchor": "comprendre",
+      "nav_label": "Comprendre",
+      "heading": "Communiquer et agencer efficacement en point de vente",
+      "content": "<p>Présentoirs en bois, cubes carton, présentoir cosmétique : il existe une multitude de façons de mettre en valeur l'offre. Nos displays sont des <strong>supports marketing à part entière</strong>, qui reflètent l'image de marque pour tout type d'activité — personnalisables et sur mesure, avec un impact consequent sur la visibilité.</p><p>Pour <strong>communiquer efficacement</strong>, nous mobilisons mobilier mural, comptoirs, vitrines et supports de sol. Des matériaux de qualité (carton, plexi, bois) pour un design esthétique qui met en valeur le catalogue, et des présentoirs imprimés qui affichent clairement les produits. Différents formats, couleurs et finitions, avec une prise en charge de la conception à la production.</p><p>Pour <strong>agencer efficacement</strong>, le panel s'étend du présentoir de sol aux présentoirs sur palette en passant par les chevalets de comptoir : des possibilités de disposition et de rangement quasi illimitées.</p><ul><li><strong>Carton ondulé, compact ou recyclé</strong> — grande flexibilité de personnalisation, découpes et formats variés.</li><li><strong>Robustesse</strong> — suffisamment solide pour accueillir des produits lourds (bouteilles, livres) le temps d'une promotion.</li><li><strong>PVC ou plexiglas</strong> — transparence, brillance et découpes précises pour un rendu haut de gamme, fréquent en vitrine ou sur comptoir de caisse.</li></ul>"
+    },
+    {
+      "_template": "text_editorial",
+      "anchor": "reussir",
+      "nav_label": "Conseils",
+      "heading": "Réussir son présentoir : nos conseils",
+      "content": "<p>Un présentoir performant commence par un <strong>design en accord avec l'identité</strong> de la marque et des <strong>matériaux de qualité</strong>. Quelques principes guident nos études :</p><ul><li><strong>Mettre en lumière les produits phares</strong> et hiérarchiser les niveaux de lecture.</li><li><strong>Fabrication modulaire</strong> et dimensions adaptées à l'espace de vente.</li><li><strong>Agencements variés</strong> — mural, sol, pied — pour s'adapter aux flux de circulation.</li><li><strong>Ergonomie et visuels publicitaires</strong> attractifs, conçus par notre bureau d'étude en impression numérique HD.</li></ul><p>Agence spécialisée, nous proposons une large gamme pour les grandes surfaces, les librairies, la pharmacie ou le magasin de jouets : à disposer au sol, sur comptoir ou table, sous forme d'étagères, de box palette, de floor display ou de colonne distributrice.</p>"
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "comptoir",
+      "nav_label": "Comptoir",
+      "heading": "Présentoirs de comptoir",
+      "subtitle": "Posés près de la caisse ou sur le comptoir conseil, ces displays compacts captent le regard au moment décisif et déclenchent l'achat d'impulsion. Empreinte réduite, prise en main facile, multi-références : la solution idéale pour la vente additionnelle.",
+      "products": [
+        {
+          "title": "Présentoir de comptoir carton",
+          "image": "/assets/produits/presentoir-de-comptoir-carton.jpg",
+          "imageAlt": "Présentoir de comptoir carton sur mesure",
+          "tag": "Best-seller",
+          "description": "Présentoir compact à poser sur le comptoir — empreinte réduite, mise en avant directe d'une gamme près de la caisse.",
+          "href": "/display-plv/presentoir-de-comptoir-carton",
+          "specs": [
+            { "text": "Carton recyclable" },
+            { "text": "Format compact" }
+          ]
+        },
+        {
+          "title": "PLV de comptoir sur mesure",
+          "image": "/assets/produits/plv-de-comptoir-sur-mesure.jpg",
+          "imageAlt": "PLV de comptoir sur mesure personnalisée",
+          "description": "Display de comptoir entièrement personnalisable à votre univers de marque — forme, format et finitions adaptés au produit.",
+          "href": "/display-plv/plv-de-comptoir-sur-mesure",
+          "specs": [
+            { "text": "100 % personnalisable" }
+          ]
+        },
+        {
+          "title": "Présentoir comptoir escalier 3 étages",
+          "image": "/assets/produits/presentoir-comptoir-escalier-3-etages.jpg",
+          "imageAlt": "Présentoir comptoir escalier 3 étages en carton",
+          "tag": "Multi-références",
+          "description": "Structure en escalier à 3 niveaux : chaque référence reste visible d'un coup d'œil, idéale pour une gamme à plusieurs formats.",
+          "href": "/display-plv/presentoir-comptoir-escalier-3-etages",
+          "specs": [
+            { "text": "3 niveaux gradués" }
+          ]
+        },
+        {
+          "title": "Display de comptoir carton",
+          "image": "/assets/produits/display-de-comptoir-carton-sur-mesure.jpg",
+          "imageAlt": "Display de comptoir carton sur mesure",
+          "description": "Display de caisse carton imprimé quadri pour relayer une promotion ou une nouveauté au plus près de l'encaissement.",
+          "href": "/display-plv/display-de-comptoir-carton"
+        },
+        {
+          "title": "Présentoir de comptoir à broches",
+          "image": "/assets/produits/presentoir-de-comptoir-broches.jpg",
+          "imageAlt": "Présentoir de comptoir à broches pour produits suspendus",
+          "description": "Présentoir à broches pour produits suspendus (sachets, blisters) — prélèvement facile et réassort visible en un coup d'œil.",
+          "href": "/display-plv/presentoir-de-comptoir-a-broches",
+          "specs": [
+            { "text": "Produits suspendus" }
+          ]
+        },
+        {
+          "title": "Sabot de comptoir",
+          "image": "/assets/produits/PLV-Boite-Sabot-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Sabot de comptoir en carton prêt à vendre",
+          "description": "Boîte sabot prête à vendre, livrée garnie ou à monter — pose immédiate sur le comptoir pour une opération éclair.",
+          "href": "/display-plv/sabot-de-comptoir",
+          "specs": [
+            { "text": "Prêt à vendre" }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "sol",
+      "nav_label": "Sol & FSDU",
+      "heading": "Présentoirs de sol & FSDU",
+      "subtitle": "Autoportants et visibles de loin, les présentoirs de sol et FSDU s'installent dans les zones de passage pour porter une campagne sur plusieurs semaines. Fronton imprimé, étages multiples, montage rapide : volume produit et ancrage de marque maximisés.",
+      "products": [
+        {
+          "title": "Présentoir de sol en carton",
+          "image": "/assets/produits/Box%20de%20sol%20en%20carton.jpg",
+          "imageAlt": "Présentoir de sol en carton autoportant",
+          "tag": "Autoportant",
+          "description": "Box de sol carton autoportant pour une mise en avant grande visibilité dans les allées de passage et abords de caisse.",
+          "href": "/display-plv/presentoir-de-sol-en-carton",
+          "specs": [
+            { "text": "Montage rapide" }
+          ]
+        },
+        {
+          "title": "Colonne FSDU en carton",
+          "image": "/assets/produits/Colonne%20FSDU%20en%20carton.jpg",
+          "imageAlt": "Colonne FSDU en carton avec fronton imprimé",
+          "tag": "FSDU",
+          "description": "Colonne FSDU verticale à fronton imprimé — un format élancé qui maximise la visibilité de la marque sur une faible emprise au sol.",
+          "href": "/display-plv/colonne-fsdu-en-carton",
+          "specs": [
+            { "text": "Fronton imprimé" }
+          ]
+        },
+        {
+          "title": "Display de sol compact",
+          "image": "/assets/produits/display-de-sol-compact.jpg",
+          "imageAlt": "Display de sol compact en carton",
+          "description": "Display de sol au format réduit, pensé pour les surfaces de vente denses où chaque mètre carré compte.",
+          "href": "/display-plv/display-de-sol-compact"
+        },
+        {
+          "title": "PLV display de sol",
+          "image": "/assets/produits/plv-display-de-sol-magasin.jpg",
+          "imageAlt": "PLV display de sol pour magasin",
+          "description": "Display de sol polyvalent pour le retail — structure étagée et habillage quadri adaptés à toute gamme produit.",
+          "href": "/display-plv/plv-display-de-sol"
+        },
+        {
+          "title": "Présentoir à escalier carton",
+          "image": "/assets/produits/PLV%20escalier%20carton.jpg",
+          "imageAlt": "Présentoir à escalier en carton multi-niveaux",
+          "description": "Présentoir escalier de sol : la graduation des niveaux optimise la lisibilité d'une gamme multi-références ou multi-formats.",
+          "href": "/display-plv/presentoir-a-escalier-carton",
+          "specs": [
+            { "text": "Niveaux gradués" }
+          ]
+        },
+        {
+          "title": "Box palette personnalisé",
+          "image": "/assets/produits/box-palette-avec-fronton.jpg",
+          "imageAlt": "Box palette personnalisé avec fronton carton",
+          "tag": "Gros volume",
+          "description": "Box palette à fronton pour présenter de gros volumes en grande surface — robuste, prêt à poser sur palette pour une promotion massive.",
+          "href": "/display-plv/box-palette-personnalise",
+          "specs": [
+            { "text": "Présentation sur palette" }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "secteurs",
+      "nav_label": "Par secteur",
+      "heading": "Présentoirs spécialisés par secteur",
+      "subtitle": "Chaque univers a ses codes et ses contraintes produit. Du flacon cosmétique au livre, de la bouteille de vin aux croquettes, nous concevons des PLV adaptées au calage, au poids et à l'image de marque de chaque secteur.",
+      "products": [
+        {
+          "title": "Présentoir comptoir pharmacie",
+          "image": "/assets/produits/Presentoir%20comptoir%20pharmacie%20en%20carton.jpg",
+          "imageAlt": "Présentoir comptoir pharmacie en carton sur mesure",
+          "tag": "Pharmacie",
+          "description": "PLV comptoir aux codes du secteur santé — compacte, stable, à hauteur des yeux pour la zone conseil de l'officine.",
+          "href": "/display-plv/presentoir-comptoir-pharmacie"
+        },
+        {
+          "title": "Présentoir cosmétique",
+          "image": "/assets/produits/Presentoir-Cosmetique-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Présentoir cosmétique en carton sur mesure",
+          "tag": "Cosmétique",
+          "description": "Présentoir soigné pour la mise en valeur de gammes cosmétiques — calage des flacons et finitions premium fidèles à la marque.",
+          "href": "/display-plv/presentoir-cosmetique"
+        },
+        {
+          "title": "Présentoir comptoir livres",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20comptoir%20livres.jpg",
+          "imageAlt": "Présentoir comptoir livres en carton pour librairie",
+          "tag": "Édition",
+          "description": "Présentoir de comptoir pour librairie et point presse — face avant des ouvrages visible, structure robuste pour le poids des livres.",
+          "href": "/display-plv/presentoir-comptoir-livres"
+        },
+        {
+          "title": "Display pour bouteilles de vins",
+          "image": "/assets/produits/Display%20plv%20pour%20bouteilles%20de%20vins.jpg",
+          "imageAlt": "Display PLV pour bouteilles de vins en carton",
+          "tag": "Vin",
+          "description": "Display renforcé pour la présentation de bouteilles de vin — calage sécurisé et structure capable de supporter la charge en verre.",
+          "href": "/display-plv/display-pour-bouteilles-de-vins",
+          "specs": [
+            { "text": "Calage bouteilles" }
+          ]
+        },
+        {
+          "title": "PLV spiritueux",
+          "image": "/assets/produits/plv-spiritueux.jpg",
+          "imageAlt": "PLV spiritueux en carton pour bouteilles premium",
+          "tag": "Spiritueux",
+          "description": "PLV premium pour spiritueux — mise en scène valorisante d'une bouteille emblématique avec un calage adapté aux formats lourds.",
+          "href": "/display-plv/plv-spiritueux"
+        },
+        {
+          "title": "Présentoir Pet Food",
+          "image": "/assets/produits/plv-presentoir-pet-food.jpg",
+          "imageAlt": "Présentoir Pet Food en carton pour animalerie",
+          "tag": "Animalerie",
+          "description": "Présentoir dédié à l'alimentation et aux friandises pour animaux — multi-références accessibles, robuste pour les sachets et boîtes.",
+          "href": "/display-plv/presentoir-pet-food"
+        }
+      ]
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de présentoir ou de display ?",
+      "body": "Décrivez-nous votre produit, votre réseau de distribution et vos volumes : notre bureau d'étude vous propose la solution la mieux adaptée, de la conception à la production, sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "seoTitle": "Promotion et organisation rayon : stop-rayon, nez de tablette, prix | KONTFEEL",
+  "seoDescription": "Outils de promotion en linéaire : stop-rayon, wobbler, nez de tablette, tour de prix, réglette. Pour animer un rayon et organiser l'information prix.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Promotion et organisation",
+      "subheading": "Animer un rayon, attirer l'œil sur un produit, organiser l'information prix. Quatre familles de supports pensés pour rythmer le linéaire au quotidien — souvent renouvelés, parfois permanents.",
+      "image": "/assets/produits/Stop-Rayon-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Stop-rayon en linéaire magasin",
+      "gallery": [
+        "/assets/produits/Stop-Rayon-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/nez-de-tablette-avec-separateur-de-rayon.jpg",
+        "/assets/produits/contour-de-prix-pvc.jpg",
+        "/assets/produits/bandeau-de-lineaire.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Animation rayon",
+          "green": false
+        },
+        {
+          "text": "Renouvellement rapide",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 outils de promotion et d'organisation",
+      "subtitle": "Du stop-rayon éphémère à la réglette permanente — choisissez selon la durée d'usage.",
+      "products": [
+        {
+          "title": "Stop-rayon et wobbler",
+          "image": "/assets/produits/Stop-Rayon-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Stop-rayon carton aimanté",
+          "tag": "Animation flash",
+          "description": "Le cartonnet qui dépasse du rayon — visible de loin, changé chaque semaine. Plat (stop-rayon) ou oscillant (wobbler). Le réflexe des opérations promo.",
+          "href": "/plv/stop-rayon",
+          "specs": [
+            {
+              "text": "Aimanté ou clipsé"
+            },
+            {
+              "text": "Carton, PVC ou papier"
+            },
+            {
+              "text": "Renouvellement fréquent"
+            },
+            {
+              "text": "Effet flash promo"
+            }
+          ]
+        },
+        {
+          "title": "Nez de tablette et plateau",
+          "image": "/assets/produits/nez-de-tablette-avec-separateur-de-rayon.jpg",
+          "imageAlt": "Nez de tablette avec séparateur",
+          "tag": "Balisage frontal",
+          "description": "Le marquage du devant de l'étagère — souvent avec séparateurs de rayon ou plateau présentoir intégré. Structurant, semi-permanent, visible à hauteur des yeux.",
+          "href": "/signaletique-et-lineaire/nez-de-tablette-et-plateau",
+          "specs": [
+            {
+              "text": "PVC, carton, magnétique"
+            },
+            {
+              "text": "Avec séparateur possible"
+            },
+            {
+              "text": "Semi-permanent"
+            },
+            {
+              "text": "Hauteur des yeux"
+            }
+          ]
+        },
+        {
+          "title": "Tour de prix et contour étiquette",
+          "image": "/assets/produits/contour-de-prix-pvc.jpg",
+          "imageAlt": "Tour de prix PVC en linéaire",
+          "tag": "Mise en valeur prix",
+          "description": "L'encadrement du prix : tour de prix, contour étiquette, encadrement promo. Attire l'œil sur le tarif et gère le passage promo → prix normal sans réimprimer le linéaire.",
+          "href": "/plv/tour-de-prix",
+          "specs": [
+            {
+              "text": "Encadre l'étiquette prix"
+            },
+            {
+              "text": "PVC souple ou rigide"
+            },
+            {
+              "text": "Avec ou sans fenêtre"
+            },
+            {
+              "text": "Adaptable aux étiqueteuses"
+            }
+          ]
+        },
+        {
+          "title": "Réglette de linéaire",
+          "image": "/assets/produits/bandeau-de-lineaire.jpg",
+          "imageAlt": "Réglette de linéaire en magasin",
+          "tag": "Marquage permanent",
+          "description": "Le bandeau bas-de-rayon — signale la marque ou la catégorie sur toute la longueur du linéaire. Durable, discret, parfait pour pharmacie, parapharmacie, GMS.",
+          "href": "/impression/reglette-de-lineaire",
+          "specs": [
+            {
+              "text": "Bandeau toute longueur"
+            },
+            {
+              "text": "PVC ou carton"
+            },
+            {
+              "text": "Durable (mois)"
+            },
+            {
+              "text": "Marque ou catégorie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Animer ou organiser : deux logiques distinctes",
+      "content": "<p>Les outils de cette famille répondent à deux objectifs très différents :</p><ul><li><strong>Animer</strong> = créer un point d'attention ponctuel (promo, nouveauté, prix choc). C'est rapide, renouvelable, on en change toutes les semaines.</li><li><strong>Organiser</strong> = structurer durablement l'information du linéaire (prix, séparateurs, balisage permanent). C'est posé, stable, ça change rarement.</li></ul><p>Quatre supports à reconnaître :</p><ul><li><strong>Stop-rayon / wobbler</strong> — l'animation par excellence : un cartonnet qui dépasse du rayon, on le voit de loin, on le change facilement.</li><li><strong>Nez de tablette et plateau</strong> — le balisage avant du linéaire, souvent avec séparateurs ou plateau présentoir. Plus structurant qu'un stop-rayon, plus visible qu'une réglette.</li><li><strong>Tour de prix et contour étiquette</strong> — l'encadrement de l'information prix : attire l'œil sur le tarif, gère les promos et les bons plans.</li><li><strong>Réglette de linéaire</strong> — le bandeau bas-de-rayon qui signale la marque ou la catégorie sur toute la longueur du linéaire. Durable, discret, structurant.</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Promo flash ou organisation durable ?",
+      "subtitle": "Le bon support dépend surtout de la fréquence de renouvellement souhaitée.",
+      "columns": [
+        {
+          "label": "Stop-rayon"
+        },
+        {
+          "label": "Nez tablette"
+        },
+        {
+          "label": "Tour de prix"
+        },
+        {
+          "label": "Réglette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Fréquence changement",
+          "cells": [
+            {
+              "value": "Hebdo"
+            },
+            {
+              "value": "Mensuel"
+            },
+            {
+              "value": "Hebdo/mensuel"
+            },
+            {
+              "value": "Trimestriel+"
+            }
+          ]
+        },
+        {
+          "criterion": "Visibilité de loin",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Information prix",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Identité de marque",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Coût par opération",
+          "cells": [
+            {
+              "value": "Faible"
+            },
+            {
+              "value": "Moyen"
+            },
+            {
+              "value": "Faible"
+            },
+            {
+              "value": "Moyen"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une opération à animer en rayon ?",
+      "body": "Donnez-nous votre calendrier promo (fréquence, durée, format) — on cale la combinaison de supports qui équilibre flash et structure.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

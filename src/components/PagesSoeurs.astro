@@ -1,0 +1,79 @@
+---
+/**
+ * PagesSoeurs — bloc « Dans le même univers » (maillage interne de cocon).
+ *
+ * Rendu EN FIN DE CORPS, à l'intérieur de <main> → ses liens comptent comme
+ * liens in-content (et non boilerplate sidebar/footer) pour My Ranking Metrics.
+ *
+ * Le conteneur porte `data-maillage` : ces liens sont CONSTRUITS (jamais
+ * cross-cocon), distincts des liens éditoriaux hérités.
+ *
+ * Données : `src/data/maillage-plan.json` (précalcul déterministe). Si la page
+ * n'est pas un membre de cocon, aucune entrée → le composant ne rend rien.
+ */
+import plan from '../data/maillage-plan.json';
+
+interface Props {
+  /** Chemin de la page courante, ex. Astro.url.pathname */
+  url: string;
+}
+const { url } = Astro.props;
+const norm = (u: string) => (u.replace(/\/+$/, '') || '/');
+const entry = (plan as { membres: Record<string, any> }).membres[norm(url)];
+---
+{entry && (
+  <nav class="pages-soeurs" data-maillage aria-label="Dans le même univers">
+    <p class="pages-soeurs__title">Dans le même univers</p>
+    <ul class="pages-soeurs__list">
+      {entry.soeurs.map((s: { url: string; anchor: string }) => (
+        <li><a href={s.url}>{s.anchor}</a></li>
+      ))}
+    </ul>
+    <p class="pages-soeurs__up">
+      <a href={entry.tete.url}>{entry.tete.anchor}</a>
+    </p>
+  </nav>
+)}
+
+<style>
+  .pages-soeurs {
+    margin: 2.5rem 0 0;
+    padding: 1.5rem 1.75rem;
+    border: 1px solid var(--gray-200, #e5e7eb);
+    border-radius: var(--radius, 12px);
+    background: var(--gray-50, #f9fafb);
+  }
+  .pages-soeurs__title {
+    font-weight: 700;
+    font-size: .95rem;
+    margin: 0 0 .85rem;
+    color: var(--gray-900, #111827);
+  }
+  .pages-soeurs__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: .45rem 1.5rem;
+  }
+  .pages-soeurs__list a {
+    color: var(--rose-dark, #C73968);
+    text-decoration: none;
+    font-size: .92rem;
+    line-height: 1.4;
+  }
+  .pages-soeurs__list a:hover { text-decoration: underline; }
+  .pages-soeurs__up {
+    margin: 1.1rem 0 0;
+    padding-top: .9rem;
+    border-top: 1px solid var(--gray-200, #e5e7eb);
+    font-size: .92rem;
+  }
+  .pages-soeurs__up a {
+    font-weight: 600;
+    color: var(--gray-900, #111827);
+    text-decoration: none;
+  }
+  .pages-soeurs__up a:hover { text-decoration: underline; }
+</style>

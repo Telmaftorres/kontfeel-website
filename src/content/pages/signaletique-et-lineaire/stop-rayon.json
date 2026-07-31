@@ -1,0 +1,188 @@
+{
+  "seoTitle": "Stop rayon : un incontournable pour la visibilité en linéaire",
+  "seoDescription": "Mettez en avant vos nouveautés, promotions et opérations spéciales avec le stop rayon, un support PLV qui accroche le regard en linéaire. ",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Stop-rayon",
+      "subheading": "Le balisage de linéaire qui accroche le regard et signale votre offre",
+      "intro": "Le stop rayon, fabriqué en papier ou en PVC, est disposé comme signalétique en linéaire pour relayer votre message publicitaire. Utilisé comme balisage de rayon, il **souligne visuellement** une nouveauté produit, une promotion ou une opération spéciale.\n\n**Entièrement personnalisé** à l’image de votre marque, le stop rayon prend la forme que vous souhaitez pour accrocher le regard et attirer vos clients en magasin. Il se décline avec de multiples solutions d'accroche : le twister, l'adhésif ou encore le magnet pour être positionné sur les gondoles métalliques du point de vente.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Stop-Rayon-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Stop-rayon",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Stop-rayon",
+      "products": [
+        {
+          "title": "PLV pastille de rayon",
+          "image": "/assets/produits/plv-pastille-de-rayon-en-magasin.jpg",
+          "imageAlt": "PLV pastille de rayon",
+          "description": "Kontfeel - Spécialiste de conceptions PLV sur mesure pour votre marketing de rayon crée des PLV pastille de rayon conçues de manière originale .",
+          "href": "/impression/plv-pastille-de-rayon"
+        },
+        {
+          "title": "Stop rayon aimanté",
+          "image": "/assets/produits/stop-rayon-avec-aimant.jpg",
+          "imageAlt": "Stop rayon aimanté",
+          "description": "Offrez à vos produits une visibilité performante avec nos stop rayons magnétiques entièrement personnalisables. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/stop-rayon-aimante"
+        },
+        {
+          "title": "Stop rayon avec support magnétique",
+          "image": "/assets/produits/plv-stop-rayon-support-magnetique.jpg",
+          "imageAlt": "Stop rayon avec support magnétique",
+          "description": "Stop rayon avec support magnétique personnalisé pour vos promotions en linéaire. Facile à installer, réutilisable, robuste et imprimé en quadri HD pour maximiser l’impact visuel en magasin.",
+          "href": "/plv/stop-rayon-avec-support-magnetique"
+        },
+        {
+          "title": "Stop rayon avec twister alu",
+          "image": "/assets/produits/stop-rayon-twister-magasin.jpg",
+          "imageAlt": "Stop rayon avec twister alu",
+          "description": "Kontfeel crée des conceptions uniques de PLV personnalisées sur mesure à base de matériau de qualité supérieure, comme le stop rayon Twister Alu.",
+          "href": "/plv/stop-rayon-avec-twister-alu"
+        },
+        {
+          "title": "Stop rayon magnétique",
+          "image": "/assets/produits/stop-rayon-magnetique-en-plastique.jpg",
+          "imageAlt": "Stop rayon magnétique",
+          "description": "Optez pour le stop rayon PVC magnétique pour mettre en avant vos produits ou offres spéciales. Fixez-le aisément sur les rayonnages métalliques grâce à ses bandes magnétiques ou adhésives. Personnalisez-le avec votre message imprimé sur une plaque de PVC ",
+          "href": "/plv/stop-rayon-magnetique"
+        },
+        {
+          "title": "Stop rayon merchandising",
+          "image": "/assets/produits/stop-rayon-merchandising-contour-de-prix.png",
+          "imageAlt": "Stop rayon merchandising",
+          "description": "Nous créons des designs exceptionnels de Stop rayon merchandising qui reflètent l’image de vos produits. Contactez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/stop-rayon-merchandising"
+        },
+        {
+          "title": "Stop rayon papier",
+          "image": "/assets/produits/stop%20rayon%20papier%20sur%20mesure.jpg",
+          "imageAlt": "Stop rayon papier",
+          "description": "Stop Rayon Papier : concevez des PLV sur mesure et personnalisées pour linéaire de magasins. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/stop-rayon-papier"
+        },
+        {
+          "title": "Stop rayon personnalisé",
+          "image": "/assets/produits/Stop%20rayon%20personnalise%20pvc.jpg",
+          "imageAlt": "Stop rayon personnalisé",
+          "description": "Kontfeel vous propose des conceptions de PLV. Créez un design original pour votre Stop rayon personnalisé en plastique : qualité professionnelle et durable.",
+          "href": "/plv/stop-rayon-personnalise"
+        },
+        {
+          "title": "Stop rayon pharmacie",
+          "image": "/assets/produits/plv-stop-rayon-pharmacie.jpg",
+          "imageAlt": "Stop rayon pharmacie",
+          "description": "Créez des designs de PLV exclusifs et sur mesure avec Kontfeel: des signalétique de linéaire en  pharmacie engageantes.",
+          "href": "/plv/stop-rayon-pharmacie"
+        },
+        {
+          "title": "Stop rayon plastique",
+          "image": "/assets/produits/stop-rayon-plastique-personnalise.jpg",
+          "imageAlt": "Stop rayon plastique",
+          "description": "Attirez l’attention sur vos produits avec notre stop rayon plastique. Facile à installer avec sa patte de fixation intégrée, il assure une visibilité en magasins",
+          "href": "/plv/stop-rayon-plastique"
+        },
+        {
+          "title": "Stop rayon plateau",
+          "image": "/assets/produits/plateau-stop-rayon-imprime.jpg",
+          "imageAlt": "Stop rayon plateau",
+          "description": "Stop rayon avec plateau fabriquée en PVC souple et spersonnalisable par l'impression ou la découpe sur mesure.Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/stop-rayon-plateau"
+        },
+        {
+          "title": "Stop rayon PVC souple",
+          "image": "/assets/produits/stop-rayon-pvc-imprime-sur-mesure.jpg",
+          "imageAlt": "Stop rayon PVC souple",
+          "description": "Boostez vos opérations publicitaires grâce à la conception sur mesure de stop rayon en PVC souple chez Kontfeel. Nous créons des PLV uniques.",
+          "href": "/plv/stop-rayon-pvc-souple"
+        },
+        {
+          "title": "Stop rayon rond",
+          "image": "/assets/produits/Stop%20rayon%20rond%20pvc.jpg",
+          "imageAlt": "Stop rayon rond",
+          "description": "PLV indispensable et originale pour les gondoles de magasins, le stop rayon rond se fixe de différentes manières pour être visible par le plus grand nombre.",
+          "href": "/plv/stop-rayon-rond"
+        },
+        {
+          "title": "Stop rayon séparateur",
+          "image": "/assets/produits/stop-rayon-separateur-en-magasin.jpg",
+          "imageAlt": "Stop rayon séparateur",
+          "description": "Boostez l'impact de votre linéaire avec nos stops rayon séparateurs en PVC rigide. Personnalisables et équipés d'une base magnétique ou adhésive, ils structurent et dynamisent votre espace de vente. Découvrez nos solutions sur mesure pour un merchandising",
+          "href": "/plv/stop-rayon-separateur"
+        },
+        {
+          "title": "Wobbler",
+          "image": "/assets/produits/Wobbler-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Wobbler",
+          "description": "Découvrez le wobbler personnalisé en papier ou plastique souple. Idéal pour promouvoir vos offres temporaires et dynamiser votre point de vente.",
+          "href": "/plv/wobbler"
+        },
+        {
+          "title": "Wobbler papier",
+          "image": "/assets/produits/wobbler%20papier.jpg",
+          "imageAlt": "Wobbler papier",
+          "description": "Optez pour l'impression de Wobbler papier découpé sur mesure, et démarquez-vous  dans votre communication. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/wobbler-papier-decoupe-sur-mesure"
+        },
+        {
+          "title": "Wobbler PVC",
+          "image": "/assets/produits/Wobbler-PVC.jpg",
+          "imageAlt": "Wobbler PVC",
+          "description": "Découvrez les wobbler PVC découpés sur mesure créés par notre équipe, et profitez de solutions sur mesure pour votre entreprise !",
+          "href": "/plv/wobbler-pvc-avec-decoupe-specifique"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>Avec ses visuels accrocheurs, la <strong>PLV stop rayon</strong> attire l'œil en offrant une <strong>visibilité immédiate</strong> à vos produits en linéaire. En créant un point focal visuel, elle aide à capter l'intérêt des clients, à déclencher l’acte d’achat mais également à améliorer l'expérience globale en magasin.</p><p>Adaptable et évolutive, elle se complète facilement avec des <a href=\"/plv/habillage-de-tablette\">habillages de tablettes</a>, des <a href=\"/signaletique-et-lineaire/nez-de-tablette-et-plateau\">plateaux avec nez de marche</a> et des <a href=\"/signaletique-et-lineaire/print-management/bloc-coupons\">porte coupons</a>. Bénéficiez d’un <strong>kit merchandising complet</strong> qui vous assurera une présence remarquée en rayon de supermarché.</p><p>Entièrement personnalisable, cette PLV de linéaire s’ajuste dans sa forme, ses dimensions et ses découpes pour valoriser efficacement vos produits en linéaire.</p><h2>Pourquoi le stop rayon influence-t-il le consommateur ?</h2><p>Les stop rayons ont une capacité à <strong>attirer l'attention</strong> sur des produits spécifiques dans un environnement concurrentiel. Ils interrompent le flux visuel habituel en poussant les clients à marquer un temps d’arrêt.</p><p>Certains stop rayons sont conçus pour créer un <strong>sentiment d'urgence</strong>, par exemple avec une offre limitée dans le temps, ce qui peut déclencher l’acte d’achat.</p><h2>Comment concevoir un stop rayon efficace ?</h2><p>Pour maximiser l'impact d’un stop rayon, votre message doit être <strong>simple, clair et facilement compréhensible</strong> en un coup d'œil. Les couleurs doivent être vives et/ou contrastées pour capter le regard et se démarquer des autres éléments en linéaire.</p><p>Au niveau du contenu, il doit mettre en avant des arguments visant à séduire, qu’il s’agisse de bénéfices pour le consommateur, d’une réduction sur un produit ou d’une mention de nouveauté.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet stop-rayon ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

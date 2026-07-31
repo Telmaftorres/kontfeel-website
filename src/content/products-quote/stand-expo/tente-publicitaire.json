@@ -1,0 +1,138 @@
+{
+  "title": "Tente publicitaire",
+  "seoTitle": "Tente publicitaire pliante pop up ou barnum pliant pour expo ou salon",
+  "seoDescription": "Nos structures de tente publicitaire sont pliantes adaptées aux besoins des professionnels pour une utilisation en salon ou exposition.",
+  "parentHref": "/stand-evenementiel/tentes-publicitaires",
+  "parentLabel": "Tentes publicitaires",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>Imprimez votre tente publicitaire ou barnum pliant</h2><p>Nos structures de tente publicitaire sont adaptées aux besoins des professionnels pour une utilisation régulière en intérieur et en extérieur. Facile et rapide à installer, notre gamme de barnum pliant permet d'abriter votre espace de marque avec l'impression personnalisée du toit et en option la fourniture de murs à installer sur les côtés.</p><p>Idéals pour les événements sportifs ou culturels, nos matériels de tente publicitaire sont fournis avec une bâche ultra résistante en polyester préalablement montée sur le toit et interchangeable au fil de vos manifestations.</p>",
+  "image": "/assets/produits/Barnum-1170x780px-Kontfeel_1.jpg",
+  "imageAlt": "Tente publicitaire",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Tente publicitaire vs autres supports d'extérieur",
+      "subtitle": "Comparatif factuel des solutions Kontfeel pour aménager et signaler un espace de marque en extérieur ou sur salon.",
+      "columns": [
+        {
+          "label": "Tente publicitaire"
+        },
+        {
+          "label": "Stand parapluie PVC"
+        },
+        {
+          "label": "Drapeau (oriflamme)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Fonction principale",
+          "cells": [
+            {
+              "value": "Abriter produits et prospects sous un toit imprimé (barnum pliant)"
+            },
+            {
+              "value": "Aménager un fond de stand / mur d'image pour le salon"
+            },
+            {
+              "value": "Signaler et capter l'attention en hauteur, visibilité 360°"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage intérieur / extérieur",
+          "cells": [
+            {
+              "value": "Intérieur et extérieur, utilisation régulière"
+            },
+            {
+              "value": "Salons professionnels (intérieur principalement)"
+            },
+            {
+              "value": "Intérieur et extérieur, adapté aux intempéries"
+            }
+          ]
+        },
+        {
+          "criterion": "Toile / matière imprimée",
+          "cells": [
+            {
+              "value": "Bâche polyester ultra résistante montée sur le toit, interchangeable"
+            },
+            {
+              "value": "Lés plastifiés imprimés en quadri numérique HD, renouvelables"
+            },
+            {
+              "value": "Voile imprimée par sublimation, coutures de finition"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats disponibles",
+          "cells": [
+            {
+              "value": "3x3, 3x4, 4x4, 4x2"
+            },
+            {
+              "value": "2x3, 3x3, 4x3"
+            },
+            {
+              "value": "Plusieurs dimensions, recto seul ou recto-verso"
+            }
+          ]
+        },
+        {
+          "criterion": "Options / accessoires",
+          "cells": [
+            {
+              "value": "Murs latéraux à installer sur les côtés"
+            },
+            {
+              "value": "Trolley de transport à roulettes"
+            },
+            {
+              "value": "Platine, bouée de lestage, pied en croix"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Tente publicitaire",
+      "items": [
+        {
+          "question": "Pour quels événements la tente publicitaire est-elle adaptée ?",
+          "answer": "Le barnum pliant convient à une utilisation régulière en intérieur comme en extérieur. Il est particulièrement idéal pour les événements sportifs ou culturels : la tente pliante pop up abrite à la fois les produits et les prospects lors des rencontres commerciales."
+        },
+        {
+          "question": "Quels formats et options sont disponibles ?",
+          "answer": "La tente publicitaire existe en formats 3x3, 3x4, 4x4 et 4x2. Le toit est fourni avec une bâche ultra résistante en polyester, préalablement montée et interchangeable au fil des manifestations. En option, des murs latéraux peuvent être installés sur les côtés pour fermer l'espace."
+        },
+        {
+          "question": "Comment personnaliser ma tente publicitaire ?",
+          "answer": "L'impression personnalisée porte sur le toit du barnum, à votre image. La bâche en polyester est interchangeable, ce qui permet de renouveler le visuel d'un événement à l'autre tout en conservant la même structure. Notre bureau d'études et notre studio PAO contrôlent chaque visuel avant lancement, et la fabrication démarre après validation du BAT (bon à tirer)."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un devis ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24h à 48h. Fabricant français basé en Normandie, nous vous accompagnons avec un interlocuteur unique de l'étude technique à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Mila GROUPE EMILE",
+          "quote": "Impressions au top pour un stand de salon : impeccable ! Hyper réactifs, service rapide et efficace. Un grand merci à Julie pour ses précieux conseils et sa bonne humeur 😊 Je recommande vivement !"
+        }
+      ]
+    }
+  ]
+}

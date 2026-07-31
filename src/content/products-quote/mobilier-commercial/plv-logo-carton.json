@@ -1,0 +1,137 @@
+{
+  "title": "PLV logo carton",
+  "seoTitle": "PLV logo carton et rappel de marque pour comptoir ou linéaire",
+  "seoDescription": "Kontfeel fabrique sur mesure des PLV logo en carton et rappel de marque à placer sur comptoir ou linéaire en magasin. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/rappel-de-marque",
+  "parentLabel": "Rappel de marque",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>La PLV logo carton sous forme de rappel de marque se personnalise avec le logo ou l'image de la marque. Cette PLV est généralement placée sur un comptoir de magasin, sur une étagère ou en linéaire pour attirer l'attention des clients sur les produits proposés. Pour une signalétique de rayon plus marquante, elle se complète idéalement avec un <a href=\"/mobilier-commercial/fronton-de-lineaire-en-pvc\">habillage de tête de gondole</a>. Les formes et les tailles de la PLV peuvent être adaptées en fonction de la dimension des produits à promouvoir. En raison de sa fabrication en carton, la PLV logo cartonné est légère, facile à transporter et à installer en boutique.</p><ul><li>Matière carte graphique 300 gr</li><li>Dimensions 170 x 80 x 45 mm environ</li><li>Impression numérique HD + découpe à la forme</li><li>Système de croisillons à l'intérieur</li></ul><p>La PLV logo carton est fabriquée à partir de carton ondulé ou de carton plat et peut être imprimée en couleur avec des graphismes personnalisés. Ce support publicitaire 100% recyclable est une alternative intéressante aux modèles de PLV en plastique, comme le <a href=\"/plv/bloc-de-marque-plexi\">logo encapsulé en plexi</a>, mais aussi une option économique pour les marques qui cherchent à promouvoir leur image de manière efficace dans un budget maîtrisé.</p>",
+  "image": "/assets/produits/PLV%20logo%20carton%20en%20carton.jpg",
+  "imageAlt": "PLV logo carton",
+  "gallery": [
+    "/assets/produits/PLV%20logo%20carton%20sur%20mesure.jpg",
+    "/assets/produits/PLV%20logo%20cartonne.jpg",
+    "/assets/produits/PLV%20logo%20carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV logo carton, rappel de marque plexi ou habillage TG : quel support de rappel de marque ?",
+      "subtitle": "Comparatif des supports de rappel de marque en point de vente, d'après leurs caractéristiques de fabrication et leur usage.",
+      "columns": [
+        {
+          "label": "PLV logo carton"
+        },
+        {
+          "label": "Rappel de marque plexi"
+        },
+        {
+          "label": "Habillage TG"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton ondulé ou carton plat (carte graphique 300 gr)"
+            },
+            {
+              "value": "Plastique / plexiglass cristal transparent laissant passer la lumière, matières opaques blanches, noires ou teintées"
+            },
+            {
+              "value": "Habillage en carton et PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression numérique HD + découpe à la forme, graphismes personnalisés en couleur"
+            },
+            {
+              "value": "Impression quadri en vitrophanie, impression de blanc de soutien, gravure laser, polissage des chants"
+            },
+            {
+              "value": "Fronton et joues de linéaires personnalisés ; supports complémentaires (stop rayon, bande de rive, nez de tablette…)"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir de magasin, étagère ou linéaire"
+            },
+            {
+              "value": "Comptoir ou vitrine de magasin"
+            },
+            {
+              "value": "Tête de gondole, en tête de linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Recyclabilité",
+          "cells": [
+            {
+              "value": "Support 100 % recyclable"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la PLV logo carton",
+      "items": [
+        {
+          "question": "Où installer une PLV logo carton en magasin ?",
+          "answer": "Sous forme de rappel de marque, la PLV logo carton se place généralement sur un comptoir de magasin, sur une étagère ou en linéaire pour attirer l'attention des clients sur les produits proposés. Pour une signalétique de rayon plus marquante, elle se complète idéalement avec un habillage de tête de gondole."
+        },
+        {
+          "question": "Quelles sont les caractéristiques techniques de la PLV logo carton ?",
+          "answer": "La PLV logo carton est réalisée en carte graphique 300 gr, pour des dimensions d'environ 170 x 80 x 45 mm. Elle est fabriquée à partir de carton ondulé ou de carton plat, avec une impression numérique HD et une découpe à la forme, et intègre un système de croisillons à l'intérieur. Les formes et les tailles peuvent être adaptées en fonction de la dimension des produits à promouvoir."
+        },
+        {
+          "question": "La PLV logo carton est-elle une solution éco-responsable ?",
+          "answer": "Oui : ce support publicitaire est 100 % recyclable et constitue une alternative aux modèles de PLV en plastique. Chez Kontfeel, le carton utilisé est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression est réalisée à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Pourquoi choisir le carton plutôt que le plastique pour un rappel de marque ?",
+          "answer": "En raison de sa fabrication en carton, la PLV logo cartonné est légère, facile à transporter et à installer en boutique. C'est aussi une option économique pour les marques qui cherchent à promouvoir leur image de manière efficace dans un budget maîtrisé, en alternative à des supports plastique comme le logo encapsulé en plexi."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — baliser le linéaire avec des supports sur mesure",
+      "content": "<p>La PLV logo carton s'inscrit dans une logique de balisage de linéaire : il existe de multiples techniques de merchandising pour mettre en avant l'offre en magasin (PLV, stop rayon, fronton, habillage de tablettes…) et permettre aux consommateurs d'identifier plus rapidement la nouveauté en linéaire ou la promotion en tête de gondole. Découvrez comment Kontfeel a conçu et fabriqué sur mesure un dispositif de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">mise en avant produit en rayon</a>, de la conception à la fabrication française.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Alexandra Balouka",
+          "quote": "J’ai commandé des présentoirs de sol et de comptoir pour présenter ma marque de produits cosmétiques en magasin et je suis très satisfaite non seulement du résultat très professionnel mais également du service que l’on m’a proposé. Merci"
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        }
+      ]
+    }
+  ]
+}

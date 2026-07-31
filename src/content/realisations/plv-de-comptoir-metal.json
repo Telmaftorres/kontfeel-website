@@ -1,0 +1,85 @@
+{
+  "title": "PLV de comptoir en métal",
+  "client": "Client confidentiel",
+  "sector": "Bricolage & Maison",
+  "category": "PLV de comptoir",
+  "order": 32,
+  "description": "Sous la forme de socle métallique surmonté d'un fronton en PVC nos modèles de PLV de comptoir en métal permettent l'installation des produits",
+  "challenge": "Sous la forme de socle métallique surmonté d'un fronton en PVC nos modèles de PLV de comptoir en métal permettent l'installation des produits",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Presentoir-comptoir-metallique.jpg",
+  "imageAlt": "PLV de comptoir en métal",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## PLV comptoir métal sur mesure pour la démonstration de produit sanitaire\n\nDe grandes marques font appel au savoir-faire de l’Agence de Marketing Opérationnel Kontfeel pour la fabrication de PLV comptoir métal. Avec la production de présentoir de table au design épuré, nous garantissons une mise en valeur des produits comme des accessoires sanitaires mais aussi de l’électronique ou des articles de fitness. Sous la forme de socle métallique surmonté d’un fronton en PVC imprimé, nos modèles de PLV de comptoir permettent l’installation de produits techniques comme des robinets à l’aide d’empreinte, de découpe ou de visserie spécifique. Vous avez un projet de [PLV de comptoir](https://www.kontfeel.fr/realisations/plv-de-comptoir) en métal ? [Contactez-nous](https://www.kontfeel.fr/contact).\n\n## PLV glorifier made in France\n\nInstaller dans un show room ou en concession, à poser sur une table ou en rayonnage nos fabrications de PLV glorifier assurent une excellente visibilité des produits en point de vente. Selon votre cahier des charges et les contraintes techniques nous proposons une PLV 100% métallique ou mixant les matériaux pour offrir un [mobilier commercial](https://www.kontfeel.fr/mobilier-commercial) adapté aux contraintes des distributeurs et des revendeurs. Parfois équipée d’un écran, d’une tablette tactile ou d’électronique, notre gamme de PLV digitale est fabriquée en France dans des délais courts. Matériel cross merchandising, PLV cravate, ou présentoir avec broches nous imaginons les supports avec en simulation 3d pour glorifier votre offre en magasin. Vous souhaitez développer une PLV métallique pour mettre en avant vos produits durablement ? [Contactez-nous](https://www.kontfeel.fr/contact)."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment ce présentoir comptoir métal a été conçu",
+      "subtitle": "La méthodologie suivie par Kontfeel pour ce projet de PLV de comptoir sur mesure, du brief à la livraison conditionnée.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Le projet démarre par l'analyse du cahier des charges : produit sanitaire à démontrer (type robinet), contraintes d'intégration et nombre de références à décliner. Le bureau d'études définit le format du socle métallique et le mode de maintien du produit (empreinte, découpe ou visserie spécifique). Devis sur mesure remis sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception, design & maquette 3D",
+          "description": "Le studio PAO compose le fronton imprimé en quadri recto et décline les 5 références. La modélisation 3D permet de valider le design épuré du présentoir de table, l'ergonomie du socle et le positionnement du produit client avant toute fabrication."
+        },
+        {
+          "number": "03",
+          "heading": "Validation du BAT",
+          "description": "Le bon à tirer (BAT) est soumis au client pour contrôle des visuels et des dimensions. La mise en fabrication ne démarre qu'après cette validation, garantissant un rendu conforme aux attentes et à la charte de la marque."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & conditionnement",
+          "description": "Le socle métal (épaisseur 1,5 mm) et le fronton en PMMA sont produits en France au sein de l'atelier intégré (travail du fil, du tube et de la tôle). Kontfeel assure le montage du produit client, puis le conditionnement en étui carton unitaire avec code-barre, prêt pour la logistique et l'installation en point de vente."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV de comptoir en métal sur mesure",
+      "items": [
+        {
+          "question": "Pourquoi avoir choisi le métal plutôt que le carton pour ce présentoir ?",
+          "answer": "Le métal a été retenu pour sa pérennité : ce présentoir glorifie un produit technique (sanitaire) destiné à rester durablement en show-room, en concession ou en rayonnage. Le socle métallique épaisseur 1,5 mm offre la stabilité et la résistance nécessaires pour accueillir des produits techniques comme des robinets, là où un support carton viserait plutôt une opération temporaire."
+        },
+        {
+          "question": "Comment le produit client est-il fixé sur le présentoir ?",
+          "answer": "Le maintien est étudié au cas par cas selon les contraintes techniques du produit : empreinte, découpe sur mesure ou visserie spécifique. Pour ce projet, Kontfeel a également assuré le montage du produit client sur le socle avant expédition, pour une PLV livrée prête à l'emploi en magasin."
+        },
+        {
+          "question": "Ce type de présentoir est-il transposable à d'autres produits que le sanitaire ?",
+          "answer": "Oui. Le même principe — socle métallique surmonté d'un fronton imprimé — convient à la mise en valeur d'accessoires sanitaires, d'électronique ou d'articles de fitness. Selon le cahier des charges, le dispositif peut être 100 % métallique ou mixer les matériaux, et accueillir un écran ou une tablette tactile pour une version digitale."
+        },
+        {
+          "question": "Combien de temps faut-il pour un projet comparable ?",
+          "answer": "Le délai dépend du nombre de références, des finitions et du mode de fixation. Le métal étant travaillé en interne (fil, tube, tôle, peinture, assemblage), Kontfeel maîtrise le planning de bout en bout. Le devis est remis sous 24 à 48h ; le calendrier précis de production est établi à l'étude, puis confirmé à la validation du BAT."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux apports concrets pour le client : une <strong>conception 100 % sur mesure</strong>, du socle métal de 1,5 mm au fronton en PMMA imprimé en quadri, et une <strong>fabrication française intégrée</strong> couvrant le travail du métal, l'impression, le montage du produit et le conditionnement unitaire en étui carton avec code-barre.</p><p>L'enseignement clé tient dans la capacité à transformer une contrainte technique en présentoir vendeur : la démonstration d'un produit sanitaire (robinet) supposait un maintien fiable — résolu ici par empreinte, découpe ou visserie spécifique — sans sacrifier le design épuré attendu en show-room ou en concession. La déclinaison en 5 références montre par ailleurs que le dispositif est pensé pour s'industrialiser à l'échelle d'une gamme.</p><p>Au-delà du secteur Bricolage & Maison, ce savoir-faire de PLV glorifier métallique se prête à l'électronique, aux articles de fitness ou à toute marque souhaitant pérenniser sa présence en point de vente, avec l'option d'y intégrer écran ou tablette tactile.</p>"
+    }
+  ]
+}

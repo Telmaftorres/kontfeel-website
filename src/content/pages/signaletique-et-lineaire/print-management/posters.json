@@ -1,0 +1,188 @@
+{
+  "seoTitle": "Posters publicitaires grand format sur mesure — fabricant français KONTFEEL",
+  "seoDescription": "Posters sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Posters",
+      "subheading": "L'affiche imprimée qui relaie votre offre, du grand format au comptoir",
+      "intro": "La gamme Posters rassemble les **supports papier imprimés** qui relaient une offre, une promotion ou un argumentaire produit directement en point de vente. Du grand format mural au document remis en main propre, ils couvrent tous les besoins d'affichage du magasin. Imprimés en haute définition, recto ou recto-verso, et personnalisés à votre image.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/affiche-A1_1.jpg",
+      "imageAlt": "Affiche publicitaire A1 grand format imprimée sur mesure par Kontfeel, fabricant français de PLV"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Posters",
+      "products": [
+        {
+          "title": "Affiche A1",
+          "image": "/assets/produits/affiche-A1_1.jpg",
+          "imageAlt": "Affiche A1",
+          "description": "L'affiche A1 est un poster imprimé offrant une zone d'expression libre et importante pour relayer une offre en point de vente",
+          "href": "/impression/affiche-a1"
+        },
+        {
+          "title": "Fiche produit marketing",
+          "image": "/assets/produits/Fiches-produits%20marketing.jpg",
+          "imageAlt": "Fiche produit marketing",
+          "description": "Confiez nous l'impression de votre fiche produit marketing pour présenter plus en détail votre produit. Garantie qualité et rapidité.",
+          "href": "/impression/fiche-produit-marketing"
+        },
+        {
+          "title": "Flyers avec coupon détachable",
+          "image": "/assets/produits/impression-flyers-15-x-21-cm.jpg",
+          "imageAlt": "Flyers avec coupon détachable",
+          "description": "Kontfeel crée sur mesure des Flyers avec coupon détachable personnalisé pour votre magasin: une qualité haut de gamme. ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/flyers-avec-coupon-detachable"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La gamme <strong>Posters</strong> rassemble les supports imprimés papier qui relaient une offre, une promotion ou un argumentaire produit directement en point de vente. Personnalisables à votre image, ces visuels couvrent les différents besoins de communication d'un magasin, de l'affichage grand format au document remis en main propre, avec une impression haute définition recto ou recto/verso selon le support.</p><p>Chaque format répond à un usage précis :</p><ul><li><strong>Affiche A1</strong> : poster imprimé en haute définition sur papier couché brillant 170 g, offrant une large zone d'expression pour relayer une offre en rayon.</li><li><strong>Fiche produit marketing</strong> : support couché satiné 300 g qui présente un produit ou un service en détail et répond aux questions du consommateur.</li><li><strong>Flyers avec coupon détachable</strong> : feuillet économique sur couché satiné 115 g certifié PEFC, idéal pour diffuser une promotion ou une offre de remboursement.</li></ul><p>Réalisés sur mesure, ces posters s'intègrent à votre dispositif en magasin et peuvent être associés à de la signalétique ou à un balisage de rayon pour renforcer la mise en avant d'une opération commerciale.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparatif des supports Posters",
+      "subtitle": "Affiche A1, fiche produit marketing et flyers avec coupon détachable : trois formats imprimés pour relayer une offre en point de vente.",
+      "columns": [
+        {
+          "label": "Affiche A1"
+        },
+        {
+          "label": "Fiche produit marketing"
+        },
+        {
+          "label": "Flyers avec coupon détachable"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Support",
+          "cells": [
+            {
+              "value": "Papier couché brillant 170 g"
+            },
+            {
+              "value": "Papier couché satiné 300 g"
+            },
+            {
+              "value": "Papier couché satiné 115 g, certifié PEFC"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Haute définition"
+            },
+            {
+              "value": "Haute définition"
+            },
+            {
+              "value": "Haute définition"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Relayer une offre en rayon sur une large zone d'expression"
+            },
+            {
+              "value": "Présenter un produit ou un service en détail et répondre aux questions du consommateur"
+            },
+            {
+              "value": "Diffuser une promotion ou une offre de remboursement"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Sur mesure, à votre image"
+            },
+            {
+              "value": "Sur mesure, à votre image"
+            },
+            {
+              "value": "Sur mesure, à votre image, avec coupon détachable"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Posters",
+      "items": [
+        {
+          "question": "Quel format de poster choisir selon mon besoin ?",
+          "answer": "Le bon support dépend de votre objectif et du lieu d'affichage. L'affiche A1 sur couché brillant 170 g offre une large zone d'expression pour relayer une offre en rayon. La fiche produit marketing, sur couché satiné 300 g, présente un produit ou un service en détail et répond aux questions du consommateur. Les flyers avec coupon détachable, sur couché satiné 115 g certifié PEFC, sont un feuillet économique pour diffuser une promotion ou une offre de remboursement."
+        },
+        {
+          "question": "Les posters sont-ils personnalisables ?",
+          "answer": "Oui. Chaque support est réalisé sur mesure et à votre image, avec une impression haute définition recto ou recto/verso selon le format. Nos posters s'intègrent à votre dispositif en magasin et peuvent être associés à de la signalétique ou à un balisage de rayon pour renforcer la mise en avant d'une opération commerciale."
+        },
+        {
+          "question": "Comment se déroule la commande d'un tirage de posters ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h. Notre studio assure la création graphique et la PAO, avec un contrôle avant impression. La fabrication ne démarre qu'après validation du bon à tirer (BAT), et vous bénéficiez d'un interlocuteur unique tout au long du projet."
+        },
+        {
+          "question": "Vos supports imprimés sont-ils éco-responsables ?",
+          "answer": "Kontfeel privilégie une production maîtrisée : les flyers avec coupon détachable sont imprimés sur papier couché satiné certifié PEFC, issu de forêts gérées durablement. Plus largement, l'entreprise imprime à l'encre végétale, sans solvants nocifs, dans un atelier certifié Imprim'Vert, et privilégie une fabrication française."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet posters ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

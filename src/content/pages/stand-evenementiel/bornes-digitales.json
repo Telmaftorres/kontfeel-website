@@ -1,0 +1,180 @@
+{
+  "seoTitle": "Bornes digitales — Borne tactile, borne de jeu interactive | KONTFEEL",
+  "seoDescription": "Bornes digitales pour animation point de vente, salon ou événement : borne tactile d'information, borne de jeu concours interactive. Habillage personnalisé, conception sur mesure.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Bornes digitales",
+      "subheading": "La borne interactive qui capte l'attention et engage le visiteur",
+      "intro": "Deux logiques complémentaires : la **borne d'information** (consultative, l'utilisateur cherche) ou la **borne de jeu-concours** (ludique, vous attirez). Habillage entièrement personnalisé à votre image, écran tactile intégré et contenu géré simplement. De quoi transformer un simple passage en interaction mémorable.",
+      "image": "/assets/produits/Borne-Tactile-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Borne tactile digitale pour animation point de vente",
+      "gallery": [
+        "/assets/produits/Borne-Tactile-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Borne-de-Jeu-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Borne-tablette-Kontfeel-1170x780-1_1.jpg",
+        "/assets/produits/PLV-jeux-concours.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Écran tactile HD",
+          "green": false
+        },
+        {
+          "text": "Habillage personnalisé",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les deux familles de bornes",
+      "subtitle": "Choisissez le dispositif selon l'objectif : informer ou animer.",
+      "products": [
+        {
+          "title": "Borne tablette",
+          "image": "/assets/produits/Borne-tablette-Kontfeel-1170x780-1_1.jpg",
+          "imageAlt": "Borne tablette",
+          "description": "Optez pour nos bornes sécurisées et compatibles avec toutes les marques de tablettes tactiles pour une installation dans vos lieux de ventes. ",
+          "href": "/plv-digitale/borne-tablette"
+        },
+        {
+          "title": "Borne tactile",
+          "image": "/assets/produits/Borne-Tactile-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Borne tactile",
+          "description": "Exposée sur votre stand durant un salon, installée dans un magasin ou dans votre hall d'accueil, la borne tactile éveille la curiosité d'un large public.",
+          "href": "/plv-digitale/borne-tactile"
+        },
+        {
+          "title": "Borne arcade personnalisée",
+          "image": "/assets/produits/borne%20arcade%20personnalisee.jpg",
+          "imageAlt": "Borne arcade personnalisée",
+          "description": "La borne d'arcade personnalisée est un outil de communication formidable pour marquer les esprits des clients ou des collaborateurs",
+          "href": "/plv-digitale/borne-arcade-personnalisee"
+        },
+        {
+          "title": "Borne de jeu",
+          "image": "/assets/produits/Borne-de-Jeu-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Borne de jeu",
+          "description": "Nos dispositifs borne de jeux sont spécialement conçues pour faire vivre au grand public de véritables expériences de jeu en point de vente.",
+          "href": "/plv-digitale/borne-de-jeu"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Borne d'information ou borne de jeu — laquelle vous sert ?",
+      "content": "<p>Une borne digitale, c'est bien plus qu'un écran posé : c'est un dispositif qui <strong>change le rapport visiteur / marque</strong>. Mais deux logiques très différentes coexistent, et l'erreur classique est de prendre la mauvaise.</p><p>Deux questions pour trancher :</p><ul><li><strong>Votre visiteur sait ce qu'il cherche</strong> (catalogue, plan du magasin, infos produit, formulaire de demande) ? → <strong>borne tablette ou borne tactile d'information</strong> — l'utilisateur initie l'interaction, la borne répond. Idéale en accueil de salon, en magasin grande surface, en showroom.</li><li><strong>Vous voulez attirer un visiteur passif</strong>, créer du flux et collecter des leads ? → <a href=\"/stand-evenementiel/bornes-digitales/bornes-de-jeu\">borne de jeu concours</a> — animation ludique (roue, quiz, photo booth) qui transforme un curieux en participant, puis en contact qualifié.</li></ul><p>Dans les deux cas, l'habillage de la borne est <strong>entièrement personnalisé à votre image</strong> : impression UV directe sur les panneaux, fronton avec votre logo, écran tactile capacitif intégré. Le contenu (HTML, vidéo, application) tourne sur un mini-PC interne ou via lecture USB.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Information ou animation — quel choix ?",
+      "subtitle": "Les deux types de bornes répondent à des objectifs différents.",
+      "columns": [
+        {
+          "label": "Borne information"
+        },
+        {
+          "label": "Borne de jeu"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Initiateur",
+          "cells": [
+            {
+              "value": "Utilisateur"
+            },
+            {
+              "value": "Marque"
+            }
+          ]
+        },
+        {
+          "criterion": "Objectif",
+          "cells": [
+            {
+              "value": "Renseigner"
+            },
+            {
+              "value": "Engager"
+            }
+          ]
+        },
+        {
+          "criterion": "Captation leads",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Animation flux",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "Accueil, showroom"
+            },
+            {
+              "value": "Salon, lancement"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de borne digitale ? Parlons-en.",
+      "body": "Conception, fabrication, intégration tactile et habillage personnalisé de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

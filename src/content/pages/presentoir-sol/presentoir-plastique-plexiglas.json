@@ -1,0 +1,221 @@
+{
+  "seoTitle": "Présentoir plexi personnalisé au design sur mesure pour magasin",
+  "seoDescription": "Nos réalistions de PLV sous forme de présentoir plexi sont fabriqués à la demande et personnalisés à vos couleurs",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoir plastique / plexiglas",
+      "subheading": "Le plexi transparent, léger et résistant, pour une PLV premium sur mesure",
+      "intro": "Le présentoir en plexiglas mise sur un matériau **léger et transparent**, excellent substitut au verre et bien moins fragile pour un usage durable en magasin. Facile à transformer, imprimer ou plier, il permet une **PLV sur mesure** au rendu premium. Fabriqué à la demande et personnalisé à vos couleurs, il assure une visibilité nette de vos produits.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Presentoir-Plastique-de-Sol-Kontfeel-1170x780-1_1.jpg",
+      "imageAlt": "Présentoir plastique / plexiglas",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Présentoir plastique / plexiglas",
+      "products": [
+        {
+          "title": "Présentoir maquillage",
+          "image": "/assets/produits/presentoir-maquillage-et-cosmetique.jpg",
+          "imageAlt": "Présentoir maquillage",
+          "description": "Découvrez notre présentoir à maquillage et accessoires qui assure la présence de la gamme en point de vente de manière permanente. Fabriquez à la demande le box de sol en plastique possèdent des niveaux avec des calages spécifiques pour les maquillage et ",
+          "href": "/mobilier-commercial/presentoir-maquillage"
+        },
+        {
+          "title": "PLV modulable",
+          "image": "/assets/produits/Meuble-Modulable_1.jpg",
+          "imageAlt": "PLV modulable",
+          "description": "Fabriqués en série, la PLV modulable en plastique est un display stockeur particulièrement adapté à la GSB ou au magasins type jardineries et animaleries.",
+          "href": "/mobilier-commercial/plv-modulable"
+        },
+        {
+          "title": "Présentoir support produit",
+          "image": "/assets/produits/Presentoir%20support%20pour%20magasin.jpg",
+          "imageAlt": "Présentoir support produit",
+          "description": "Conception de présentoirs support produits sur mesure pour des produits en magasin: des Solutions créatives et personnalisables.",
+          "href": "/mobilier-commercial/presentoir-support-produit"
+        },
+        {
+          "title": "Présentoir plastique bouteilles",
+          "image": "/assets/produits/presentoir-plastique-bouteilles-gms.jpg",
+          "imageAlt": "Présentoir plastique bouteilles",
+          "description": "Confiez la conception de présentoir plastique pour bouteilles à des professionnels de la communication sur le point de vente. Nous avons des modèles comme le display ¼ palette adapté aux exigences de la GMS",
+          "href": "/mobilier-commercial/presentoir-plastique-bouteilles"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Presentoir-Plastique-de-Sol-Kontfeel-1170x780-1_1.jpg\"></a><h2>La PLV en plexiglas, un gage de visibilité en point de vente</h2><p>La publicité sur lieu de vente en plexi compte parmi celle qui offre le plus d'atouts. Ce matériau dit thermoplastique est léger et se trouve être un excellent substrat au verre. Très facile à transformer, à imprimer, ou à plier, le plexiglass est idéal pour fabriquer une PLV plastique totalement sur mesure.</p><p>Également moins fragile pour une utilisation en point de vente, le plexiglas est jusqu’à 30 fois plus résistant aux chocs que le verre. Laissant passer la lumière, nos présentoirs plexi transparents sont à la fois efficaces pour assurer la visibilité de vos messages et durables pour garantir la mise en avant des produits en magasin.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "L'expertise d'un fabricant de présentoir plexi sur mesure",
+      "content": "<p>Un atout non négligeable du présentoir plexi tient à la simplicité de sa mise en place et de son positionnement en surface de vente : la plupart des présentoirs en plexiglas demandent des efforts d'installation minimes. Support PVC résistant dans le temps, il attire durablement l'œil des clients et des prospects sans nécessiter de renouvellement fréquent.</p><p>Grâce à l'impression numérique sur plexi, chaque présentoir plastique pour magasin se personnalise entièrement. Nos équipes fabriquent à la demande et imaginent le design 3D de la PLV plastique : display plexi sur pieds, présentoir plexiglas en escalier ou présentoir de comptoir avec pont plexi pour la présentation de produits alimentaires. Tous ces supports sont également adaptés à la distribution de flyers, dépliants ou plaquettes. Nous disposons par ailleurs d'un large choix de présentoirs en plexi standardisés, prêts à être personnalisés par marquage sérigraphie ou pose de stickers.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir plexiglas : repères matière et fabrication",
+      "subtitle": "Caractéristiques du support plexi / PVC selon les éléments décrits sur nos présentoirs plastique.",
+      "columns": [
+        {
+          "label": "Présentoir plastique / plexiglas"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matériau",
+          "cells": [
+            {
+              "value": "Plexiglas (thermoplastique), PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Transparence",
+          "cells": [
+            {
+              "value": "Transparent, laisse passer la lumière"
+            }
+          ]
+        },
+        {
+          "criterion": "Résistance aux chocs",
+          "cells": [
+            {
+              "value": "Jusqu'à 30 fois plus résistant que le verre"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en forme",
+          "cells": [
+            {
+              "value": "Facile à transformer, imprimer ou plier"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression numérique, marquage sérigraphie, pose de stickers"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats possibles",
+          "cells": [
+            {
+              "value": "Display sur pieds, escalier, comptoir avec pont plexi"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Sur mesure, à la demande, design 3D par notre bureau d'études"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Présentoir plastique / plexiglas",
+      "items": [
+        {
+          "question": "Pourquoi choisir un présentoir en plexiglas plutôt qu'en verre ?",
+          "answer": "Le plexiglas est un thermoplastique léger qui constitue un excellent substrat au verre. Jusqu'à 30 fois plus résistant aux chocs que ce dernier, il se révèle moins fragile pour une utilisation en point de vente tout en laissant passer la lumière, ce qui assure la visibilité de vos messages et la mise en avant des produits."
+        },
+        {
+          "question": "Peut-on personnaliser un présentoir plexi à l'image de la marque ?",
+          "answer": "Oui. Grâce à l'impression numérique sur plexi, le présentoir plastique se personnalise totalement sur mesure. Nous proposons aussi un large choix de présentoirs en plexi standardisés, prêts à être personnalisés par marquage sérigraphie ou pose de stickers."
+        },
+        {
+          "question": "Quelles formes de présentoirs plexi proposez-vous ?",
+          "answer": "Nos équipes imaginent le design 3D de la PLV plastique sous différentes formes : display plexi sur pieds, présentoir plexiglas en escalier ou présentoir de comptoir avec pont plexi pour présenter des produits alimentaires. Ces supports sont également adaptés à la distribution de flyers, dépliants ou plaquettes."
+        },
+        {
+          "question": "Le plexiglas est-il le seul matériau possible pour un présentoir ?",
+          "answer": "Non. En complément du plexi et du PVC, nous concevons et fabriquons des présentoirs multi-matériaux (carton, bois, métal). Notre bureau d'études vous oriente vers le support adapté à votre objectif, vos produits et votre point de vente, et établit un devis sur mesure sous 24 à 48 h."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Un support de présentation pour le vélo électrique",
+      "content": "<p>Pour donner de la visibilité à une marque de cycles, nos experts ont conçu sur mesure une estrade de présentation. Le projet illustre notre capacité à fabriquer des PLV sur différents supports — carton, métal, bois ou plastique — selon le besoin et l'environnement de mise en avant. Découvrez <a href=\"/realisations-plv/linstallation-de-podium-pour-velo-electrique\">comment nous avons mis en scène ce vélo électrique en magasin</a>.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "company": "Acti'Form",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet présentoir plastique / plexiglas ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

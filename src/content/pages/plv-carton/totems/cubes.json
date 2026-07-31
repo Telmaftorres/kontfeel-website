@@ -1,0 +1,188 @@
+{
+  "seoTitle": "Totem cubes de sol ou comptoir : démultipliez vos visuels publicitaires",
+  "seoDescription": "Maximisez votre impact visuel avec le totem cubes à 360°, une PLV modulable, facile à monter et entièrement personnalisable grâce à ses faces imprimables.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totems cubes",
+      "subheading": "La PLV modulable à 360°, jusqu'à 16 visuels sur une seule colonne",
+      "intro": "Le totem cubes superpose plusieurs éléments cubiques assemblés par simple **encliquetage** : en empilant 4 cubes aux visuels différents, vous obtenez jusqu'à **16 messages** sur une seule PLV. Livré en **kit à plat**, il conjugue effet 3D, **lisibilité à 360°** et montage rapide. Un format idéal pour segmenter vos messages en magasin, en vitrine ou sur un salon professionnel.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Totem-Cube-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Totems cubes",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Totems cubes",
+      "products": [
+        {
+          "title": "Totem cube carton",
+          "image": "/assets/produits/totem-cube-en-carton.jpg",
+          "imageAlt": "Totem cube carton",
+          "description": "Découvrez le totem cube en carton, un support de communication original et personnalisable pour mettre en avant vos opérations et attirer l'attention de vos clients. Facile à monter et à transporter, il s'adapte à tous vos besoins !",
+          "href": "/plv/totem-cube-carton"
+        },
+        {
+          "title": "Totem cubes comptoir carton",
+          "image": "/assets/produits/totem-cubes-empilables-carton.jpg",
+          "imageAlt": "Totem cubes comptoir carton",
+          "description": "Mettez en avant vos promotions avec un totem cube comptoir en carton ! Personnalisable, facile à installer et offrant une communication à 360°, il attire l’attention sur vos offres en magasin. Découvrez nos solutions PLV en carton sur mesure !",
+          "href": "/plv/totem-cubes-comptoir-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Totem-Cube-1170x780-Kontfeel_1.jpg\"></a><h2>L'art de démultiplier le nombre de visuels par PLV</h2><p>À la différence du totem elliptique, le totem cubes consiste à superposer à la verticale plusieurs éléments cubiques assemblés par encliquetage. Matériel publicitaire livré en kit à plat, le totem cubes est intéressant pour dispenser un maximum d'informations, par exemple pour l'affichage promotionnel ou la présentation de produits.<br><br>En empilant 4 cubes en carton, avec un visuel différent sur les 4 faces, vous obtenez jusqu'à 16 messages différents par PLV. Le totem cubes offre une forme originale et attire l'œil de vos clients grâce à un effet 3D et à une lisibilité à 360 degrés. <br> </p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Une PLV à plusieurs niveaux pour théâtraliser vos produits",
+      "content": "<p>Les totems cubes sont très appréciés pour l'impact visuel qu'ils offrent en magasin, en vitrine et sur les salons professionnels. Leur forme atypique permet de créer une communication originale et entièrement personnalisable selon vos besoins. Utilisez les différentes faces de vos cubes pour afficher des visuels haute-définition et segmenter efficacement vos messages.</p><p>En variant les dimensions, les couleurs, les motifs et les visuels, vous obtenez un rendu sur plusieurs niveaux qui capte l'attention sur le lieu de vente. Superposez des cubes de différentes tailles pour former un podium ou un corner de marque : un même support concentre une variété de visuels conçus pour créer une harmonie visuelle, idéale lors d'un lancement de produit ou en période de soldes. Les podiums en carton robuste peuvent accueillir des articles pesant jusqu'à 15 kg, ce qui permet de combiner publicité et mise en valeur de vos produits.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Les totems cubes en un coup d'œil",
+      "subtitle": "Les caractéristiques clés de cette gamme de PLV.",
+      "columns": [
+        {
+          "label": "Totems cubes"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Principe",
+          "cells": [
+            {
+              "value": "Plusieurs éléments cubiques superposés à la verticale, assemblés par encliquetage."
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure (ou PVC), 100% recyclable en fin de vie."
+            }
+          ]
+        },
+        {
+          "criterion": "Surface de communication",
+          "cells": [
+            {
+              "value": "Jusqu'à 16 messages différents pour 4 cubes (un visuel par face), lisibilité à 360°."
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri haute-définition, visuels haut en couleurs sur chaque face."
+            }
+          ]
+        },
+        {
+          "criterion": "Charge supportée",
+          "cells": [
+            {
+              "value": "Plusieurs kilos par cube ; jusqu'à 15 kg en version podium robuste."
+            }
+          ]
+        },
+        {
+          "criterion": "Usages",
+          "cells": [
+            {
+              "value": "Affichage promotionnel, présentation produits, podium et théâtralisation en magasin, vitrine ou salon professionnel."
+            }
+          ]
+        },
+        {
+          "criterion": "Logistique",
+          "cells": [
+            {
+              "value": "Livré en kit à plat ; déploiement et installation en autonomie par les équipes terrain."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totems cubes",
+      "items": [
+        {
+          "question": "Comment construire une vitrine avec des totems cubes ?",
+          "answer": "Les cubes cartons offrent de nombreuses possibilités en matière de mise en scène. Sur une thématique donnée, créez un agencement unique qui sublimera vos produits en vitrine. En les empilant sur différents niveaux, variez les volumes et donnez à votre vitrine un caractère unique. Légers et faciles à monter, les cubes cartons offrent également de belles surfaces d'impression pour communiquer sur votre marque et vos produits."
+        },
+        {
+          "question": "Comment créer une animation en magasin ?",
+          "answer": "Élaborez une structure personnalisée en superposant différents niveaux de façon simple, économique et originale. À l'entrée de votre magasin, en rayon ou sur votre comptoir de caisse, ces supports sur-mesure s'adaptent à votre espace de vente."
+        },
+        {
+          "question": "Comment installer vos podiums et cubes cartons ?",
+          "answer": "Livrés à plat, les totems cubes se déploient en un tour de main et se referment comme une boîte en carton. Ces PLV sont également très pratiques à transporter grâce à leur structure légère et peu encombrante. Fabriqués en PVC ou en carton micro cannelure, ils sont capables de supporter une charge de plusieurs kilos sans se déformer. Le carton offre également l'avantage d'être 100% recyclable en fin de vie."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet totems cubes ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

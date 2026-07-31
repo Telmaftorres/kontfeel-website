@@ -1,0 +1,153 @@
+{
+  "title": "Kit de cubes en carton",
+  "seoTitle": "Plv Kit de cubes en carton pour salon professionnel",
+  "seoDescription": "Besoin d'un kit de cubes en carton pour salon professionnel facile à installer?  Démarquez-vous  ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/cube-carton",
+  "parentLabel": "Cubes carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le kit de cubes en carton est un dispositif idéale pour animer le point de vente. Grâce à ses 6 faces imprimés, la PLV cube est un support efficace pour diffuser un message et dupliquer si nécessaire l'impact en magasin. Pour une présentation unitaire, découvrez aussi le <a href=\"/plv/cube-vitrine-de-pharmacie\">cube micro-cannelure d'officine</a>, ou misez sur un <a href=\"/plv/totem-cube-carton\">empilement de cubes en hauteur</a> pour gagner en visibilité</p><ul><li>Cube en carton micro cannelure</li><li>Impression recto seul</li><li>Dimensions personnalisées</li><li>Remis sous étui carton par X exemplaires</li></ul>",
+  "image": "/assets/produits/cube%20carton%20pour%20salon%20profesionnel.jpg",
+  "imageAlt": "Kit de cubes en carton",
+  "gallery": [
+    "/assets/produits/cube%20carton%20pour%20salon%20sur%20mesure.jpg",
+    "/assets/produits/cube%20carton%20pour%20salon.jpg",
+    "/assets/produits/kit%20cube%20carton%20pour%20salon%20pro.jpg",
+    "/assets/produits/Kit%20cube%20carton%20pour%20salon_1.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Kit de cubes en carton : repères de choix",
+      "subtitle": "Le kit de cubes carton replacé parmi les autres déclinaisons de cube PLV en carton du catalogue Kontfeel.",
+      "columns": [
+        {
+          "label": "Kit de cubes en carton"
+        },
+        {
+          "label": "Cube carton renforcé à 6 faces"
+        },
+        {
+          "label": "Cube vitrine de pharmacie"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Carton 100% recyclable"
+            },
+            {
+              "value": "Carton micro-cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression recto seul"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "6 faces imprimées"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "Dimensions personnalisées"
+            },
+            {
+              "value": "Plusieurs formats"
+            },
+            {
+              "value": "Format 300 x 300 x 300 mm"
+            }
+          ]
+        },
+        {
+          "criterion": "Maintien / assemblage",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Verrouillage par encliquetage"
+            },
+            {
+              "value": "Fond semi-automatique"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement",
+          "cells": [
+            {
+              "value": "Remis sous étui carton par lot"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Animation du point de vente, empilement en hauteur"
+            },
+            {
+              "value": "Supporte des charges importantes"
+            },
+            {
+              "value": "Vitrine de pharmacie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Kit de cubes en carton",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le kit de cubes en carton ?",
+          "answer": "Le kit de cubes est réalisé en carton micro-cannelure. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, pour une fabrication française et éco-conçue."
+        },
+        {
+          "question": "Le kit de cubes est-il personnalisable ?",
+          "answer": "Oui. Les cubes sont fournis en dimensions personnalisées avec une impression recto seul sur les faces, afin de diffuser votre message et de le dupliquer en magasin. Le bureau d'études adapte le support à votre objectif et à vos cibles."
+        },
+        {
+          "question": "Comment le kit de cubes est-il livré ?",
+          "answer": "Le kit est remis sous étui carton, par lot d'exemplaires. Ce conditionnement à plat facilite le transport et la mise en place en point de vente."
+        },
+        {
+          "question": "Quels sont les délais de fabrication ?",
+          "answer": "Kontfeel établit un devis sous 24 à 48h. La fabrication démarre après validation du BAT (bon à tirer), avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

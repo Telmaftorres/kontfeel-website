@@ -1,0 +1,182 @@
+{
+  "seoTitle": "Valises de démonstration commerciales personnalisées",
+  "seoDescription": "Kontfeel développe des valises démonstration commerciales sur mesure pour faciliter le marketing et les ventes pour les entreprises.",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Valises de présentation",
+      "subheading": "La valise carton qui transporte votre démo produit partout",
+      "intro": "La valise de présentation en carton emporte votre **démo produit** en clientèle, sur un salon ou en formation. **Légère et robuste**, elle protège vos articles grâce à un **calage intérieur sur mesure** et s'imprime à votre image. L'outil idéal pour présenter votre gamme avec soin, où que se déroule le rendez-vous.",
+      "image": "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Valise de présentation commerciale en carton personnalisé",
+      "badges": [
+        {
+          "text": "Calage sur mesure",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/Valise%20d%C3%A9monstration%20commerciale.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Valises de présentation",
+      "products": [
+        {
+          "title": "Valise commerciale",
+          "image": "/assets/produits/Valise-Commerciale-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Valise commerciale",
+          "description": "En carton, bois ou plastique, nous fabriquons sur mesure vos valises de démonstration commerciale pour stocker vos produits de présentation.",
+          "href": "/impression/valise-commerciale"
+        },
+        {
+          "title": "Valisette carton",
+          "image": "/assets/produits/valise-demonstration-commerciale-carton.jpg",
+          "imageAlt": "Valisette carton",
+          "description": "Découvrez la valisette carton personnalisé pour fournir un support de vente indispensable à la représentation commerciale de votre force de vente. Ce packaging fabriqué à la demande est un allié indispensable pour communiquer auprès d'influenceurs par exe",
+          "href": "/impression/valisette-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Une valise commerciale, pour quoi faire ?",
+      "content": "<a href=\"/assets/produits/Valise%20d%C3%A9monstration%20commerciale_1.jpg\"></a><a href=\"/assets/produits/Valise%20d%C3%A9monstration%20commerciale_1.jpg\"></a><a href=\"/assets/produits/Valise%20d%C3%A9monstration%20commerciale.jpg\"></a><p>Valise démonstration commerciale</p><p>La valise de démonstration commerciale est l'<strong>outil</strong> indispensable pour des présentations commerciales percutantes. Cette valise <strong>sur mesure</strong> vous permettra de transporter et de mettre en valeur vos produits de manière élégante et professionnelle. Personnalisez son intérieur pour une <strong>présentation</strong> organisée et attrayante. </p><ul><li>Coffret 441x310x130 mm</li><li>Calage intérieur en mousse</li><li>Marquage sérigraphie 2 couleurs</li><li>Disponible en plusieurs formats et coloris</li></ul><p>La valise de démonstration commerciale est en plastique injecté. <strong>Ultra résistante</strong> aux manipulations, elle s'ouvre à l'aide de 2 fermoirs de couleur et protège les produits grâce à un calage sur mesure. Organisez soigneusement <strong>vos produits</strong> à l'intérieur pour des démonstrations fluides et captivantes. Utilisez-la également pour <strong>présenter des échantillons</strong>, des brochures ou des vidéos pour renforcer votre argumentaire de vente. Adoptez ce type d'outil de présentation pour faire de chaque démonstration une opportunité de convaincre et de séduire des nouveaux prospects, des journalistes ou des influenceurs.</p><p>Découvre en plus sur cette <a href=\"/realisations-plv/valise-de-presentation-commerciale\">valise de présentation commerciale</a> sur mesure.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "La valise de présentation en bref",
+      "subtitle": "Les caractéristiques de cette gamme d'outils de démonstration commerciale.",
+      "columns": [
+        {
+          "label": "Valises de présentation"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Outil d'aide à la vente pour transporter et mettre en valeur produits, échantillons ou brochures lors de présentations commerciales."
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Plastique injecté ultra résistant aux manipulations ; fabrication également possible en carton ou en bois selon le projet."
+            }
+          ]
+        },
+        {
+          "criterion": "Calage intérieur",
+          "cells": [
+            {
+              "value": "Calage sur mesure en mousse pour organiser et protéger les produits durant le transport."
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Coffret type 441 × 310 × 130 mm, disponible en plusieurs formats et coloris."
+            }
+          ]
+        },
+        {
+          "criterion": "Fermeture",
+          "cells": [
+            {
+              "value": "Ouverture par 2 fermoirs de couleur."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Marquage sérigraphie 2 couleurs ; intérieur personnalisable pour une présentation organisée."
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Fabrication sur mesure à la demande, du prototype à la production en série."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Valises de présentation",
+      "items": [
+        {
+          "question": "À quoi sert une valise de démonstration commerciale ?",
+          "answer": "C'est un outil d'aide à la vente confié aux forces de vente : elle permet de transporter et de présenter de manière organisée des gammes de produits, des échantillons ou des brochures lors de rendez-vous, démonstrations terrain ou rencontres avec des prospects, journalistes ou influenceurs."
+        },
+        {
+          "question": "Dans quels matériaux peut-on fabriquer une valise de présentation ?",
+          "answer": "La valise de démonstration commerciale est en plastique injecté, ultra résistante aux manipulations. Selon le projet, elle peut aussi prendre la forme d'une valise en carton ou en bois, sous différents formats : kit de démonstration, valise technique, mallette de rangement, coffret ou valisette."
+        },
+        {
+          "question": "Comment l'intérieur protège-t-il les produits ?",
+          "answer": "Un calage intérieur en mousse réalisé sur mesure maintient et protège chaque produit durant le transport. L'intérieur se personnalise pour organiser soigneusement les produits et fluidifier les démonstrations."
+        },
+        {
+          "question": "Comment se déroule la fabrication chez Kontfeel ?",
+          "answer": "Kontfeel conçoit la valise à la demande, du prototype à la fabrication en série, pour répondre aux besoins spécifiques du terrain. La production démarre après validation du bon à tirer, avec un interlocuteur unique dédié au projet et un devis sur mesure établi sous 24 à 48h."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une valise commerciale à concevoir ?",
+      "body": "Donnez-nous le contenu (nombre et type d'échantillons), votre rythme de tournée et votre charte — on revient avec un prototype 3D sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

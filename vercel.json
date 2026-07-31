@@ -1,0 +1,150 @@
+{
+  "rewrites": [
+    { "source": "/sitemap.xml", "destination": "/sitemap-0.xml" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://js.stripe.com https://unpkg.com https://challenges.cloudflare.com https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https: blob:; connect-src 'self' https://api.stripe.com https://api.github.com https://*.githubusercontent.com https://vercel.com https://*.vercel-storage.com https://challenges.cloudflare.com https://www.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://stats.g.doubleclick.net https://www.google.com https://ad.doubleclick.net https://googleads.g.doubleclick.net https://www.googleadservices.com; frame-src https://js.stripe.com https://hooks.stripe.com https://checkout.stripe.com https://www.youtube.com https://www.youtube-nocookie.com https://challenges.cloudflare.com https://www.googletagmanager.com https://td.doubleclick.net; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://checkout.stripe.com; object-src 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/_astro/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(jpg|jpeg|png|gif|webp|avif|svg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
+      "source": "/studio-25ddcc5e09/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/success/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/cancel/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/test-stripe/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/stand-expo/nappe-publicitaire-personnalisée",
+      "destination": "/stand-expo/nappe-publicitaire-personnalisée",
+      "permanent": true
+    },
+    {
+      "source": "/stand-expo/nappe-publicitaire-personnalise%CC%81e",
+      "destination": "/stand-expo/nappe-publicitaire-personnalisée",
+      "permanent": true
+    },
+    {
+      "source": "/plv/stand-dégustation-automatique",
+      "destination": "/plv/stand-dégustation-automatique",
+      "permanent": true
+    },
+    {
+      "source": "/plv/stand-de%CC%81gustation-automatique",
+      "destination": "/plv/stand-dégustation-automatique",
+      "permanent": true
+    },
+    {
+      "source": "/display-plv/display-⅛-de-palette",
+      "destination": "/display-plv/display-18-de-palette",
+      "permanent": true
+    },
+    {
+      "source": "/display-plv/display-%E2%85%9B-de-palette",
+      "destination": "/display-plv/display-18-de-palette",
+      "permanent": true
+    },
+    {
+      "source": "/realisations-plv/le-box-¼-palette-pour-une-belle-mise-en-avant-de-vos-produits",
+      "destination": "/realisations-plv/le-box-quart-palette-pour-une-belle-mise-en-avant-de-vos-produits",
+      "permanent": true
+    },
+    {
+      "source": "/realisations-plv/le-box-%C2%BC-palette-pour-une-belle-mise-en-avant-de-vos-produits",
+      "destination": "/realisations-plv/le-box-quart-palette-pour-une-belle-mise-en-avant-de-vos-produits",
+      "permanent": true
+    }
+  ]
+}

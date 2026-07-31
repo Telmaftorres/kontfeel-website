@@ -1,0 +1,113 @@
+{
+  "title": "BRI Bon de Réduction immédiate",
+  "seoTitle": "BRI Bon de Réduction immédiate fixé sur chevalet en carton",
+  "seoDescription": "Imprimez votre BRI Bon de Réduction immédiate auprès d'un fabricant spécialiste du marketing point de vente sur mesure. Contactez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/signaletique-et-lineaire/print-management/bloc-coupons",
+  "parentLabel": "Bloc coupons",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le Bon de Réduction immédiate est un <strong>support de communication impactant</strong> qui permet de mettre en valeur vos offres spéciales en magasin. Astucieusement fixé sur un <a href=\"/plv/panneau-chevalet-en-carton\">chevalet carton</a>, le client consulte facilement le <strong>BRI dans le linéaire</strong>. Cette PLV se personnalise avec des visuels attrayants pour créer une expérience d'achat incitative et encourager les clients à profiter pleinement des avantages de la promotion.</p><ul><li>Papier couché satiné 130 gr</li><li>Format fini 11 x 16 cm</li><li>Impression quadri offset recto/verso</li><li>Montage sur chevalet carton</li></ul><p><strong>Astuce</strong> : Fixez une date limite claire sur vos coupons pour encourager vos clients à agir rapidement, cela permet de renforcer l'interaction avec l'offre, de <strong>stimuler les ventes</strong> et la conversion ! Pour une distribution libre-service, le <a href=\"/impression/blocs-a-coupons-detachables\">bloc à feuillets arrachables</a> reste la solution la plus simple à déployer.</p>",
+  "image": "/assets/produits/bri-coupons.png",
+  "imageAlt": "BRI Bon de Réduction immédiate",
+  "gallery": [
+    "/assets/produits/bri-coupon.png",
+    "/assets/produits/bri-bon-de-reduction-immediate.png"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "BRI Bon de Réduction immédiate : le bon support promo en magasin",
+      "subtitle": "Comparez le BRI avec d'autres supports imprimés Kontfeel pour relayer une offre en point de vente.",
+      "columns": [
+        {
+          "label": "BRI Bon de Réduction immédiate"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        },
+        {
+          "label": "Cartonnette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Mettre en valeur les offres spéciales et promotions en magasin"
+            },
+            {
+              "value": "Présenter le menu ou les nouveautés sur table ou au comptoir"
+            },
+            {
+              "value": "Mettre en valeur le produit en packaging, à l'arrière ou en cavalier"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière / support",
+          "cells": [
+            {
+              "value": "Papier couché satiné 130 gr"
+            },
+            {
+              "value": "Support carton"
+            },
+            {
+              "value": "Carton compact ou carton kraft recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset recto/verso"
+            },
+            {
+              "value": "Impression recto verso"
+            },
+            {
+              "value": "Impression quadri offset"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation en point de vente",
+          "cells": [
+            {
+              "value": "Fixé sur chevalet carton, consultable dans le linéaire"
+            },
+            {
+              "value": "Livré à plat, posé sur les tables ou au comptoir"
+            },
+            {
+              "value": "À l'arrière du produit ou suspendu sur broche dans le linéaire (trou européen)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — BRI Bon de Réduction immédiate",
+      "items": [
+        {
+          "question": "En quoi consiste le BRI Bon de Réduction immédiate ?",
+          "answer": "C'est un support de communication imprimé qui met en valeur vos offres spéciales en magasin. Astucieusement fixé sur un chevalet carton, il permet au client de consulter facilement le bon de réduction dans le linéaire et d'être incité à profiter de la promotion."
+        },
+        {
+          "question": "Quelles sont les caractéristiques techniques du BRI ?",
+          "answer": "Le BRI est imprimé sur papier couché satiné 130 gr, au format fini 11 x 16 cm, en impression quadri offset recto/verso, puis monté sur chevalet carton."
+        },
+        {
+          "question": "Peut-on personnaliser le BRI à l'image de notre offre ?",
+          "answer": "Oui. Le support se personnalise avec des visuels attrayants pour créer une expérience d'achat incitative. Notre studio de création (PAO, design) prépare vos fichiers et un bon à tirer (BAT) est validé avant lancement de la fabrication."
+        },
+        {
+          "question": "Comment rendre le BRI plus efficace en magasin ?",
+          "answer": "Fixez une date limite claire sur vos coupons pour encourager vos clients à agir rapidement : cela renforce l'interaction avec l'offre et stimule les ventes et la conversion. Pour une distribution libre-service, le bloc à feuillets arrachables reste la solution la plus simple à déployer."
+        }
+      ]
+    }
+  ]
+}

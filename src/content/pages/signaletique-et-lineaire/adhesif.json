@@ -1,0 +1,221 @@
+{
+  "seoTitle": "Adhésif personnalisé — Sticker vitrine, sticker de sol, vitrophanie | KONTFEEL",
+  "seoDescription": "Adhésifs imprimés sur mesure : sticker vitrine (intérieur/extérieur baie), sticker de sol antidérapant, vitrophanie devanture. Découpe à la forme, pose temporaire ou longue durée.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Adhésif personnalisé",
+      "subheading": "L'adhésif est le couteau suisse de la signalétique magasin — il habille une baie vitrée, balise un parcours au sol ou transforme une devanture en panneau publicitaire. Trois familles selon la surface visée et la durée d'exposition souhaitée.",
+      "image": "/assets/produits/Sticker-Sol-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Sticker de sol personnalisé en magasin",
+      "gallery": [
+        "/assets/produits/Sticker-Sol-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/vitrophanie-personnalisee-magasin.jpg",
+        "/assets/produits/stickers-de-sol-antiderapant-en-magasin.jpg",
+        "/assets/produits/vitrophanie-avec-decoupe.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 3 familles d'adhésifs",
+      "subtitle": "Selon la surface (vitrine, sol, devanture), le format change — sens de lecture, grammage et durée d'exposition.",
+      "products": [
+        {
+          "title": "Sticker vitrine",
+          "image": "/assets/produits/vitrophanie-avec-decoupe.jpg",
+          "imageAlt": "Sticker vitrine avec découpe",
+          "tag": "Baie intérieure",
+          "description": "L'adhésif imprimé pour vitrines de boutique, hall ou cloison vitrée. Pose intérieur ou extérieur baie selon le sens de lecture. Encres opaques ou translucides.",
+          "href": "/signaletique-et-lineaire/adhesif/sticker-vitrine",
+          "specs": [
+            {
+              "text": "Intérieur ou extérieur baie"
+            },
+            {
+              "text": "Encres opaques ou translucides"
+            },
+            {
+              "text": "Découpe à la forme"
+            },
+            {
+              "text": "Pose facile (transfert)"
+            }
+          ]
+        },
+        {
+          "title": "Sticker de sol",
+          "image": "/assets/produits/stickers-de-sol-antiderapant-en-magasin.jpg",
+          "imageAlt": "Sticker de sol antidérapant en magasin",
+          "tag": "Balisage au sol",
+          "description": "Antidérapant certifié R10/R11, supporte le passage piéton continu. Pour balisage file d'attente, parcours promo, signalétique sécurité ou direction.",
+          "href": "/impression/sticker-de-sol",
+          "specs": [
+            {
+              "text": "Antidérapant R10/R11"
+            },
+            {
+              "text": "Résiste au passage"
+            },
+            {
+              "text": "Pose temporaire ou longue"
+            },
+            {
+              "text": "Découpe à la forme"
+            }
+          ]
+        },
+        {
+          "title": "Vitrophanie",
+          "image": "/assets/produits/vitrophanie-personnalisee-magasin.jpg",
+          "imageAlt": "Vitrophanie personnalisée pour devanture magasin",
+          "tag": "Devanture extérieure",
+          "description": "Film résistant UV pour la devanture et l'enseigne extérieure. Exposition plusieurs mois sans virage colorimétrique. Pose dépoli, microperforé ou opaque.",
+          "href": "/signaletique-et-lineaire/adhesif/vitrophanie",
+          "specs": [
+            {
+              "text": "Résistant UV longue durée"
+            },
+            {
+              "text": "Dépoli, microperforé ou opaque"
+            },
+            {
+              "text": "Pose extérieure"
+            },
+            {
+              "text": "Format jusqu'à 1.5 m de large"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quelle surface voulez-vous habiller ?",
+      "content": "<p>Tous les adhésifs partagent le même principe — un film imprimé qu'on colle sur une surface lisse — mais le <strong>support, l'orientation du visuel et le grammage du film</strong> changent tout.</p><p>Trois questions pour cibler le bon adhésif :</p><ul><li><strong>Vous habillez une baie vitrée intérieure</strong> (vitrine de boutique, hall) — visuel lu de l'extérieur ? → le <strong>sticker vitrine</strong>, encres orientées selon le sens de lecture, pose au choix.</li><li><strong>Vous voulez marquer un parcours au sol</strong> (file d'attente, distanciation, balisage promo) ? → le <strong>sticker de sol antidérapant</strong>, certifié R10/R11 résistant au passage.</li><li><strong>Vous habillez la devanture extérieure</strong> (façade, enseigne, vitrine commerciale) avec une opération longue ? → la <strong>vitrophanie</strong>, film résistant UV pour une exposition de plusieurs mois.</li></ul><p>Tous nos adhésifs sont <strong>imprimés en haute définition</strong>, prédécoupés à la forme si nécessaire, et livrés avec un transfert de pose pour une application sans bulle.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel adhésif pour quelle pose ?",
+      "subtitle": "Croisez la surface et la durée d'exposition pour cibler le bon film.",
+      "columns": [
+        {
+          "label": "Sticker vitrine"
+        },
+        {
+          "label": "Sticker de sol"
+        },
+        {
+          "label": "Vitrophanie"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Surface vitrée intérieure",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Sol piétiné",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Devanture extérieure",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Exposition > 3 mois",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe à la forme",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un adhésif à imprimer ?",
+      "body": "Donnez-nous la surface (mesures, vitre/sol/devanture), la durée prévue et votre visuel — on cale le bon film, la bonne découpe et le bon grammage.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

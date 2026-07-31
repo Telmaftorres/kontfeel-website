@@ -1,0 +1,124 @@
+{
+  "title": "Borne tablette",
+  "seoTitle": "Borne tablette PLV dynamique pour une communication impactante",
+  "seoDescription": "Optez pour nos bornes sécurisées et compatibles avec toutes les marques de tablettes tactiles pour une installation dans vos lieux de ventes. ",
+  "parentHref": "/stand-evenementiel/bornes-digitales",
+  "parentLabel": "Bornes digitales",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>Tablette tactile intégrée à un support PLV de magasin</h2><p>Équiper le point de vente de borne recevant une tablette tactile est judicieux car le retour sur investissement sur ce type de PLV digitale est rapidement intéressant. Sur stock ou fabriqués à la demande, nos bornes reçoivent toutes les dimensions de tablettes tactiles. Compatibles avec de nombreuses marques grâce à un support universel et à un système de passage de câbles , nos matériels sont sécurisés pour une installation dans les espaces publics.</p><p>Nous proposons la fabrication sur mesure de borne pour tablette Samsung, Apple, Acer et autres marques mais aussi la location de borner Ipad, ou borne pour Galaxy Tab avec la possibilité d'ajouter un décor PLV.</p>",
+  "image": "/assets/produits/Borne-tablette-Kontfeel-1170x780-1_1.jpg",
+  "imageAlt": "Borne tablette",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Borne tablette : comment la situer parmi nos supports PLV digitale",
+      "subtitle": "Repères factuels pour choisir le bon support selon votre besoin en point de vente, salon ou showroom.",
+      "columns": [
+        {
+          "label": "Borne tablette"
+        },
+        {
+          "label": "Borne tactile"
+        },
+        {
+          "label": "Totem écran"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Écran / affichage",
+          "cells": [
+            {
+              "value": "Tablette tactile intégrée (iPad, Samsung Galaxy Tab, Acer et autres marques)"
+            },
+            {
+              "value": "Borne à écran tactile"
+            },
+            {
+              "value": "Écran, parfois tactile"
+            }
+          ]
+        },
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Borne sur pied en acier ou aluminium, ou borne pour comptoir de magasin"
+            },
+            {
+              "value": "Borne sur mesure, fabrication sur mesure"
+            },
+            {
+              "value": "Châssis personnalisable, nombreuses dimensions"
+            }
+          ]
+        },
+        {
+          "criterion": "Compatibilité tablette",
+          "cells": [
+            {
+              "value": "Support universel et passage de câbles ; reçoit toutes les dimensions de tablettes"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Disponibilité",
+          "cells": [
+            {
+              "value": "Sur stock ou fabriquée à la demande ; location de bornes iPad / Galaxy Tab possible"
+            },
+            {
+              "value": "Fabrication sur mesure"
+            },
+            {
+              "value": "Réalisé sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Magasin, showroom, salon professionnel ; diffusion de vidéo et applications"
+            },
+            {
+              "value": "Magasin, stand de salon, hall d'accueil ; contenus interactifs"
+            },
+            {
+              "value": "Point de vente, salon, hall d'accueil ; information enrichie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la borne tablette",
+      "items": [
+        {
+          "question": "Quelles tablettes la borne peut-elle recevoir ?",
+          "answer": "La borne accepte toutes les dimensions de tablettes tactiles grâce à un support universel et à un système de passage de câbles. Elle est compatible avec de nombreuses marques : iPad (Apple), Samsung Galaxy Tab, Acer et autres marques. La fabrication sur mesure permet d'adapter le support à votre matériel."
+        },
+        {
+          "question": "Peut-on louer la borne plutôt que l'acheter ?",
+          "answer": "Oui. En plus de la fabrication sur mesure, nous proposons la location de bornes iPad ou de bornes pour Galaxy Tab, avec la possibilité d'ajouter un décor PLV pour personnaliser le support à l'image de votre marque."
+        },
+        {
+          "question": "La borne est-elle adaptée à une installation en espace public ?",
+          "answer": "Oui. Le matériel est sécurisé pour une installation dans les espaces publics. Sous forme de présentoir en acier ou aluminium à la finition moderne, la borne sur pied est robuste et résiste aux contraintes des points de vente. Un dispositif verrouillant le bouton « home » ou bloquant la rotation de la tablette peut être intégré."
+        },
+        {
+          "question": "Comment obtenir un projet de borne tablette personnalisée ?",
+          "answer": "Notre bureau d'études conçoit le support selon votre besoin et votre image de marque, avec un interlocuteur unique dédié au projet. Un devis sur mesure est établi sous 24 à 48h, et la fabrication française démarre après validation du BAT (bon à tirer)."
+        }
+      ]
+    }
+  ]
+}

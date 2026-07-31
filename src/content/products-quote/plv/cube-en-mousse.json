@@ -1,0 +1,142 @@
+{
+  "title": "Cube en mousse",
+  "seoTitle": "Cube en mousse 50 cm : un module d'assise pour l'essayage en magasin",
+  "seoDescription": "Kontfeel vous propose des cubes en mousse de 50 CM sur mesure et personnalisés. Pouf publicitaire de haute qualité et durable.",
+  "parentHref": "/plv/cube-carton",
+  "parentLabel": "Cubes carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le cube en mousse offre un module d'assise confortable pour l'essayage en magasin. Pouf publicitaire de haute qualité, la mousse est résistante à l'usure et la housse est lavable en machine pour offrir une PLV durable. Dans le même esprit éco-responsable, pensez aussi à notre <a href=\"/mobilier-commercial/pouf-publicitaire-recycle\">assise gonflable recyclée</a> pour vos animations.</p><ul><li>Dispose de 6 surfaces pour accueillir votre design, à l'image de notre <a href=\"/plv/kit-de-cubes-en-carton\">lot de cubes imprimés</a></li><li>Impression numérique ou sérigraphie sur maille polyester</li><li>Noyau en mousse de haute qualité 28 Kg/M3</li><li>Housse cousue de surpiqûres double</li></ul><p>Dimensions disponibles (L x H x P) :</p><p>30 x 30 x 30 cm,<br>40 x 40 x 40 cm,<br>45 x 45 x 45 cm,<br>50 x 50 x 50 cm.</p>",
+  "image": "/assets/produits/PLV-CUBE-MOUSSE.jpg",
+  "imageAlt": "Cube en mousse",
+  "gallery": [
+    "/assets/produits/PLV-CUBE-MOUSSE-EN-MAGASIN.jpg",
+    "/assets/produits/CUBE-EN-MOUSSE-EN-MAGASIN.jpg",
+    "/assets/produits/CUBE-MOUSSE.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Cube en mousse face aux autres cubes PLV",
+      "subtitle": "Repère les usages de chaque support cubique de la gamme PLV Kontfeel pour choisir selon ton besoin en point de vente.",
+      "columns": [
+        {
+          "label": "Cube en mousse"
+        },
+        {
+          "label": "Cube carton"
+        },
+        {
+          "label": "Totem cubes"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Module d'assise confortable pour l'essayage en magasin (pouf publicitaire)"
+            },
+            {
+              "value": "Support pratique et rapide à installer en point de vente, kit PLV pour théâtraliser en vitrine"
+            },
+            {
+              "value": "Dispenser un maximum d'informations (affichage promotionnel, présentation de produits)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matériau / structure",
+          "cells": [
+            {
+              "value": "Noyau en mousse haute qualité 28 Kg/M3, housse cousue de surpiqûres double"
+            },
+            {
+              "value": "Carte, micro, ou textiles robustes résistants à l'usure et certifiés M1"
+            },
+            {
+              "value": "Éléments cubiques assemblés par encliquetage, PVC ou carton micro-cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Surfaces de communication",
+          "cells": [
+            {
+              "value": "6 surfaces pour accueillir votre design"
+            },
+            {
+              "value": "6 faces"
+            },
+            {
+              "value": "Jusqu'à 16 messages différents (4 cubes × 4 faces), lisibilité à 360°"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique ou sérigraphie sur maille polyester"
+            },
+            {
+              "value": "Impression HD, finitions type vernis ou pelliculage"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Entretien",
+          "cells": [
+            {
+              "value": "Housse lavable en machine, mousse résistante à l'usure"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "30×30×30, 40×40×40, 45×45×45 et 50×50×50 cm (L×H×P)"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Cube en mousse",
+      "items": [
+        {
+          "question": "À quoi sert le cube en mousse en magasin ?",
+          "answer": "Le cube en mousse offre un module d'assise confortable pour l'essayage en magasin. C'est un pouf publicitaire de haute qualité qui dispose de 6 surfaces pour accueillir votre design."
+        },
+        {
+          "question": "Comment le cube en mousse est-il personnalisé ?",
+          "answer": "La personnalisation se fait par impression numérique ou sérigraphie sur maille polyester. Les 6 surfaces peuvent accueillir votre design pour communiquer en point de vente."
+        },
+        {
+          "question": "Le cube en mousse est-il durable et facile à entretenir ?",
+          "answer": "Oui. La mousse, d'un noyau de haute qualité de 28 Kg/M3, est résistante à l'usure et la housse, cousue de surpiqûres double, est lavable en machine — pour offrir une PLV durable."
+        },
+        {
+          "question": "Quelles dimensions sont disponibles ?",
+          "answer": "Le cube en mousse existe en quatre formats (L × H × P) : 30 × 30 × 30 cm, 40 × 40 × 40 cm, 45 × 45 × 45 cm et 50 × 50 × 50 cm."
+        }
+      ]
+    }
+  ]
+}

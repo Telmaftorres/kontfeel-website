@@ -1,0 +1,169 @@
+{
+  "title": "Box à cases",
+  "seoTitle": "Plv display de sol Box à cases pour jardinerie, pharmacie, salon professionnel",
+  "seoDescription": "Imprimez votre Box à cases sur mesure pour mettre en avant vos produits dans une jardinerie, pharmacie, salon professionnel. ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/display-plv/box-canadien",
+  "parentLabel": "Box canadiens",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le box à cases est un moyen efficace et esthétique de présenter et de mettre en valeur des objets en surface de vente. Facile à installer et robuste ce type de présentoir de sol trouvera aisément sa place dans divers environnements commerciaux : jardineries, librairies et espaces culturels, salon professionnel ou encore pharmacie. Sa polyvalence, sa modularité et son design attrayant en font un choix populaire pour tous ceux qui cherchent à exposer leurs produits de manière professionnelle et élégante. Pour un agencement dédié aux ouvrages, découvrez aussi notre <a href=\"/display-plv/box-de-sol-canadien\">meuble carton à cases pour livres</a> ou un <a href=\"/display-plv/presentoir-livre-carton\">support de présentation d'ouvrages</a> adapté aux espaces culturels.</p><ul><li>Matière micro double cannelure</li><li>Impression numérique HD</li><li>Dimensions : 456 x 434 x 1575 mm</li><li>Conditionnement unitaire, à plat sous étuis carton</li></ul>",
+  "image": "/assets/produits/PLV%20Box%20%C3%A0%20cases.jpg",
+  "imageAlt": "Box à cases",
+  "gallery": [
+    "/assets/produits/Box%20%C3%A0%20cases%20pour%20magasin.jpg",
+    "/assets/produits/Box%20%C3%A0%20cases%20en%20carton.jpg",
+    "/assets/produits/Box%20%C3%A0%20cases.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Box à cases : situer le bon display de sol carton",
+      "subtitle": "Le box à cases face aux autres displays de sol carton de la gamme Kontfeel, pour choisir selon vos produits et votre point de vente.",
+      "columns": [
+        {
+          "label": "Box à cases"
+        },
+        {
+          "label": "Box canadien"
+        },
+        {
+          "label": "Box barquettes"
+        },
+        {
+          "label": "Box automatique (FSDU)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro double cannelure"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Principe de présentation",
+          "cells": [
+            {
+              "value": "Cases pour exposer des objets en surface de vente"
+            },
+            {
+              "value": "Casiers : un facing produit par case"
+            },
+            {
+              "value": "Niveaux de barquettes amovibles à assembler"
+            },
+            {
+              "value": "Déploiement instantané des étagères"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Polyvalence et modularité, design soigné"
+            },
+            {
+              "value": "Mise en avant de produits culturels (livres, CD, jeux)"
+            },
+            {
+              "value": "Multiplie le facing hors linéaire"
+            },
+            {
+              "value": "Installation rapide, allié de la force de vente"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation type",
+          "cells": [
+            {
+              "value": "Jardineries, librairies, espaces culturels, salons, pharmacie"
+            },
+            {
+              "value": "Grande distribution, espaces culturels"
+            },
+            {
+              "value": "Tête de gondole, pharmacie, parapharmacie"
+            },
+            {
+              "value": "GMS, tête de gondole, opérations promotionnelles"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement",
+          "cells": [
+            {
+              "value": "Unitaire, à plat sous étui carton"
+            },
+            {
+              "value": "À plat ou monté, sur socle"
+            },
+            {
+              "value": "À plat, montage en quelques minutes"
+            },
+            {
+              "value": "À plat sous étui, sans palette"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box à cases",
+      "items": [
+        {
+          "question": "En quelle matière le box à cases est-il fabriqué ?",
+          "answer": "Le box à cases est réalisé en carton micro double cannelure, ce qui lui permet d'accueillir des produits plus ou moins lourds tout en restant robuste. Le carton utilisé est recyclable et issu de forêts gérées durablement (certifications FSC et PEFC), avec une impression à l'encre végétale réalisée dans notre atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Le box à cases est-il personnalisable ?",
+          "answer": "Oui. Il est fabriqué sur mesure et personnalisé par impression numérique HD aux dimensions standard de 456 x 434 x 1575 mm, ou adapté à votre besoin. Notre bureau d'études et notre studio PAO conçoivent le support en fonction de votre objectif et de vos produits, avec un contrôle avant impression."
+        },
+        {
+          "question": "Quels sont les délais et comment se passe la fabrication ?",
+          "answer": "Nous établissons un devis sur mesure sous 24 à 48 h. La fabrication ne démarre qu'après validation du bon à tirer (BAT). Vous bénéficiez d'un interlocuteur unique qui suit votre projet de la conception à la livraison, en fabrication française."
+        },
+        {
+          "question": "Dans quels points de vente installer un box à cases ?",
+          "answer": "Facile à installer et robuste, le box à cases trouve sa place dans des environnements commerciaux variés : jardineries, librairies et espaces culturels, salons professionnels ou encore pharmacie. Sa polyvalence et sa modularité en font un support adapté à de nombreux assortiments."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un box présentoir de sol pour la pharmacie",
+      "content": "<p>Pour mettre en avant son produit phare, le stimulateur circulatoire Revitive Medic, la marque Revitive avait besoin d'un dispositif pratique et suffisamment solide pour assurer la visibilité de l'appareil en pharmacie, parapharmacie et grande enseigne spécialisée. Kontfeel a conçu et fabriqué pour cela un box présentoir de sol en carton sur mesure, de la conception à la logistique, en fabrication française intégrée.</p><p>Découvrez le détail de ce <a href=\"/realisations-plv/le-box-presentoir-de-sol-carton-une-plv-dediee-a-la-sante\">projet PLV en pharmacie</a> et la manière dont le box présentoir de sol en carton a servi la mise en avant produit.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

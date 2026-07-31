@@ -1,0 +1,163 @@
+{
+  "title": "Sac de course recyclé",
+  "seoTitle": "Sac de course recyclé avec de la bâche de kakémono",
+  "seoDescription": "Notre sac de course recyclé est fabriqué à partir de bâches publicitaires PVC obsolètes.  Retrouvez nos autres modèles de sac, cabas et bagagerie éco-friendly sur kontfeel.fr",
+  "parentHref": "/stand-evenementiel/objets-publicitaires",
+  "parentLabel": "Objets publicitaires",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Le sac de courses recyclé ou “sac shopper” est conçu à partir de <strong>bâches publicitaires recyclées</strong>. Fabriquées à partir de visuels imprimés sur une matière PVC ou polyester, ce format de cabas est idéal pour faire du shopping. Profitez de ce service pour donner une <strong>seconde vie</strong> à votre roll up et obtenir une création unique et originale de sac personnalisé.</p><ul><li>Matière bâche PVC imprimé</li><li>Dimensions personnalisables</li><li>Confectionné dans un ESAT en Normandie. </li><li>Personnalisation sur demande</li></ul><p>La <a href=\"/stand-expo/bache-publicitaire\">bâche publicitaire PVC</a> permet au sac de course d’être étanche et d’avoir une longue durée de vie. Équipés de poignées résistantes pour pouvoir le porter à la main ou à l’épaule. </p><p>Retrouvez d'autres produits issue de l'upcyling de PLV : <a href=\"/mobilier-commercial/trousse-publicitaire-recyclee\">trousse publicitaire,</a> <a href=\"/mobilier-commercial/pouf-publicitaire-recycle\">pouf publicitaire</a>, <a href=\"/plv/pochette-publicitaire-recyclee\">étui publicitaire éco-recyclé</a>…</p>",
+  "image": "/assets/produits/sac-de-course-recycle-en-pvc.jpg",
+  "imageAlt": "Sac de course recyclé",
+  "gallery": [
+    "/assets/produits/sac-de-course-en-bache-recycle.jpg",
+    "/assets/produits/sac-de-courses-recycle.jpg",
+    "/assets/produits/sac-de-course-recycle.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Sac de course recyclé et autres objets issus de l'upcycling de bâches",
+      "subtitle": "Tous ces objets sont confectionnés à partir d'anciennes bâches publicitaires PVC valorisées, dans un atelier de réinsertion en Normandie.",
+      "columns": [
+        {
+          "label": "Sac de course recyclé"
+        },
+        {
+          "label": "Trousse publicitaire recyclée"
+        },
+        {
+          "label": "Pouf publicitaire recyclé"
+        },
+        {
+          "label": "Pochette / étui recyclé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Bâche PVC imprimé recyclée"
+            },
+            {
+              "value": "Bâche PVC recyclée"
+            },
+            {
+              "value": "Bâche PVC recyclée"
+            },
+            {
+              "value": "Bâche PVC recyclée"
+            }
+          ]
+        },
+        {
+          "criterion": "Origine de la matière",
+          "cells": [
+            {
+              "value": "Seconde vie d'un roll-up ou d'une bâche obsolète"
+            },
+            {
+              "value": "Anciennes bâches publicitaires"
+            },
+            {
+              "value": "Anciennes bâches publicitaires"
+            },
+            {
+              "value": "Anciennes bâches publicitaires"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Shopping, cabas porté à la main ou à l'épaule"
+            },
+            {
+              "value": "Rangement et accessoire promotionnel"
+            },
+            {
+              "value": "Assise / mobilier d'animation"
+            },
+            {
+              "value": "Protection et transport de petits objets"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout",
+          "cells": [
+            {
+              "value": "Étanche et longue durée de vie grâce à la bâche PVC, poignées résistantes"
+            },
+            {
+              "value": "Objet utile et durable issu de l'upcycling"
+            },
+            {
+              "value": "Objet d'animation réutilisable"
+            },
+            {
+              "value": "Format compact réutilisable"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dimensions personnalisables, personnalisation sur demande"
+            },
+            {
+              "value": "Sur demande"
+            },
+            {
+              "value": "Sur demande"
+            },
+            {
+              "value": "Sur demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Confection",
+          "cells": [
+            {
+              "value": "Atelier ESAT de réinsertion en Normandie"
+            },
+            {
+              "value": "Atelier de réinsertion (Normandie)"
+            },
+            {
+              "value": "Atelier de réinsertion (Normandie)"
+            },
+            {
+              "value": "Atelier de réinsertion (Normandie)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Sac de course recyclé",
+      "items": [
+        {
+          "question": "À partir de quoi le sac de course recyclé est-il fabriqué ?",
+          "answer": "Il est confectionné à partir de bâches publicitaires recyclées, imprimées sur PVC ou polyester. Ce sac « shopper » donne une seconde vie à vos anciens roll-up et bâches obsolètes, pour une création unique et originale. La bâche PVC rend le sac étanche et lui assure une longue durée de vie ; il est équipé de poignées résistantes pour être porté à la main ou à l'épaule."
+        },
+        {
+          "question": "Le sac est-il personnalisable ?",
+          "answer": "Oui. Les dimensions sont personnalisables et la personnalisation se fait sur demande. Le sac réutilisant directement vos anciens visuels imprimés, chaque pièce est unique. Notre bureau d'études et notre studio PAO peuvent vous accompagner pour adapter le format à votre besoin."
+        },
+        {
+          "question": "Où le sac de course recyclé est-il confectionné ?",
+          "answer": "Il est confectionné en France, dans un ESAT (atelier de réinsertion professionnelle) en Normandie. Cette démarche s'inscrit dans notre service de recyclage et de valorisation des bâches publicitaires : collecte partout en France, évaluation de chaque bâche, puis transformation en objets publicitaires comme le sac cabas, la trousse, le pouf ou la pochette."
+        },
+        {
+          "question": "Quels autres objets peut-on fabriquer à partir de bâches usagées ?",
+          "answer": "En plus du sac de course, l'upcycling de vos PLV permet de réaliser des trousses publicitaires, des poufs publicitaires et des étuis ou pochettes éco-recyclés. C'est une façon de prolonger l'usage de vos supports de communication tout en réduisant les déchets, dans une logique d'éco-conception."
+        }
+      ]
+    }
+  ]
+}

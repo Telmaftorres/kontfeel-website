@@ -1,0 +1,173 @@
+{
+  "seoTitle": "PLV mobile suspendue 2 faces pour magasin ou salon professionnel",
+  "seoDescription": "Notre PLV mobile suspendue incontournable offre une excellente visibilité en magasin ou sur un salon professionnel. ➤ ✆ 02 78 77 53 93",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "PLV mobile et suspendue",
+      "subheading": "La PLV suspendue 2 faces qui capte le regard par en haut",
+      "intro": "La PLV mobile et suspendue joue la **visibilité en hauteur** : accrochée au plafond, en vitrine ou au cœur du point de vente, elle attire le regard là où les autres supports ne vont pas. Imprimée **sur ses deux faces** et découpée à la forme, elle se monte en quelques instants. Un format léger et efficace, en magasin comme sur un salon professionnel.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/PLV-mobile-suspendue-en-magasin.png",
+      "imageAlt": "PLV mobile et suspendue",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/PLV-mobile-a-suspendre.png",
+        "/assets/produits/PLV-mobile-pour-magasin.png",
+        "/assets/produits/PLV-a-suspendre-en-magasin.png",
+        "/assets/produits/PLV%20mobile%20suspendue_2.png"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — PLV mobile et suspendue",
+      "products": [
+        {
+          "title": "Mobile carton suspendu",
+          "image": "/assets/produits/mobile-carton-personnalise.jpg",
+          "imageAlt": "Mobile carton suspendu",
+          "description": "Découvrez le Mobile carton suspendu en carton, c’est la PLV à suspendre économique et facile à installer en librairie, en pharmacie ou en vitrine pour créer de la visibilité à 360 degrés et pour assurer d’être visible de loin.",
+          "href": "/plv/mobile-carton-suspendu"
+        },
+        {
+          "title": "PLV mobile suspendue akylux",
+          "image": "/assets/produits/plv-mobile-a-suspendre-akylux.jpg",
+          "imageAlt": "PLV mobile suspendue akylux",
+          "description": "Découvrez le mobile 2 faces pour une visibilité optimale en extérieur ou en milieu humide. Facile à monter et entièrement personnalisable, il est idéal pour une communication efficace !",
+          "href": "/impression/plv-mobile-suspendue-akylux"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/PLV-mobile-suspendue-en-magasin.png\"></a><a href=\"/assets/produits/PLV-mobile-suspendue-en-magasin.png\"></a><a href=\"/assets/produits/PLV-mobile-a-suspendre.png\"></a><a href=\"/assets/produits/PLV-mobile-pour-magasin.png\"></a><a href=\"/assets/produits/PLV-a-suspendre-en-magasin.png\"></a><a href=\"/assets/produits/PLV%20mobile%20suspendue_2.png\"></a><p>PLV mobile suspendue</p><p>Le mobile 2 faces offre une visibilité en hauteur. Il peut être suspendu au plafond, en vitrine et au cœur du point de vente. <strong>Imprimé à la demande</strong> sur ses 2 côtés, la PLV mobile suspendue se monte en quelques instants et offre une excellente visibilité en magasin ou sur un salon professionnel. </p><ul><li>Matière Carton ou Dispa</li><li>Impression quadri numérique</li><li>Découpe à la forme</li><li>Fourni avec suspension type crochet ressort</li></ul><p><strong>Astuce :</strong> La PLV mobile suspendue peut être <strong>découpée au format et à la forme</strong> de votre choix. Cette PLV est 100% recyclable. </p><p>Retrouvez nos solutions de <a href=\"/plv-magasin\">PLV magasin</a> pour un point de vente réussi. </p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "La PLV mobile et suspendue en bref",
+      "subtitle": "Les caractéristiques clés de cette famille de supports suspendus, à confirmer selon votre projet lors du devis.",
+      "columns": [
+        {
+          "label": "PLV mobile et suspendue"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton ou Dispa, 100% recyclable."
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique imprimée à la demande sur les 2 faces du mobile."
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Découpe au format et à la forme de votre choix."
+            }
+          ]
+        },
+        {
+          "criterion": "Suspension",
+          "cells": [
+            {
+              "value": "Fourni avec suspension type crochet ressort, pour une installation au plafond, en vitrine ou au cœur du point de vente."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Visibilité en hauteur en magasin ou sur un salon professionnel, montage en quelques instants."
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-responsabilité",
+          "cells": [
+            {
+              "value": "Support 100% recyclable ; Kontfeel privilégie une fabrication française et des matériaux éco-conçus."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV mobile et suspendue",
+      "items": [
+        {
+          "question": "Où installer une PLV mobile suspendue ?",
+          "answer": "Elle se suspend au plafond, en vitrine ou au cœur du point de vente. Sa visibilité en hauteur la rend idéale pour signaler une offre en magasin comme sur un salon professionnel, en captant le regard dans l'axe de circulation."
+        },
+        {
+          "question": "Sur combien de faces peut-on communiquer ?",
+          "answer": "Le mobile est imprimé en quadri numérique sur ses 2 faces, ce qui assure une visibilité dans les deux sens du parcours client. Il peut être découpé au format et à la forme de votre choix pour renforcer l'impact visuel."
+        },
+        {
+          "question": "Cette PLV est-elle éco-responsable ?",
+          "answer": "Oui. Réalisée en carton ou en Dispa, elle est 100% recyclable. Kontfeel conçoit ses PLV de façon éco-responsable : matériaux recyclables, encres végétales et fabrication française, dans une logique de production maîtrisée."
+        },
+        {
+          "question": "Comment se passe la commande et quels sont les délais ?",
+          "answer": "Chaque support est fabriqué à la demande à partir de votre demande de devis, établie sous 24 à 48h. La production démarre après validation du bon à tirer (BAT), avec un interlocuteur unique qui suit votre projet de la conception à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet plv mobile et suspendue ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "title": "Stop trottoir carton",
+  "seoTitle": "Créez des PLV Stop Trottoirs en Carton personnalisés et recyclables",
+  "seoDescription": "Découvrez les conceptions de PLV sur mesure et recyclables de Kontfeel! telles que le Stop Trottoir Carton  Obtenez le meilleur résultat pour votre campagne publicitaire.",
+  "parentHref": "/plv/panneau-de-sol-carton",
+  "parentLabel": "Panneaux de sol",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le stop trottoir en carton est 100 % recyclable, plus économique qu'un support en bois, il offre une solution alternative à la communication en grande distribution. Pour communiquer sur une offre spécifique ou un temps fort en magasin, cette PLV s'adapte dans la forme et se personnalise aux dimensions souhaitées. Pour un message à hauteur du linéaire, complétez le dispositif avec un <a href=\"/plv/stop-rayon-personnalise\">balisage de rayon sur mesure</a> ou un <a href=\"/plv/fronton-publicitaire-en-carton\">habillage de tête de gondole</a>.</p><ul><li>Matière carton micro bis</li><li>Impression en quadri + vernis</li><li>Découpe à la forme</li><li>Remis à plat sous étui carton</li></ul>",
+  "image": "/assets/produits/stop%20trottoir%20carton.jpg",
+  "imageAlt": "Stop trottoir carton",
+  "gallery": [
+    "/assets/produits/stop-trottoir-en-carton-pour-magasin.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Stop trottoir carton : comment le situer",
+      "subtitle": "Repères factuels pour choisir entre le stop trottoir carton et les supports d'animation linéaire complémentaires, selon la matière et l'usage.",
+      "columns": [
+        {
+          "label": "Stop trottoir carton"
+        },
+        {
+          "label": "Stop trottoir / chevalet de rue"
+        },
+        {
+          "label": "Habillage tête de gondole"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure, recyclable"
+            },
+            {
+              "value": "Structure bois ou métal"
+            },
+            {
+              "value": "Carton et PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Communication d'une offre ou d'un temps fort en magasin"
+            },
+            {
+              "value": "Communication extérieure recto-verso devant un commerce"
+            },
+            {
+              "value": "Mise en avant de produits en tête de linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "En magasin, en grande distribution"
+            },
+            {
+              "value": "Outdoor, sur trottoir et street marketing"
+            },
+            {
+              "value": "En tête de gondole, en rayon"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Recyclable et plus économique qu'un support en bois ; remis à plat sous étui carton"
+            },
+            {
+              "value": "Résistant aux intempéries avec un lestage adapté"
+            },
+            {
+              "value": "Forte visibilité de l'offre sur une période déterminée"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Découpe à la forme, impression quadri + vernis, dimensions sur mesure"
+            },
+            {
+              "value": "Logo et informations, ardoise ou porte-affiche"
+            },
+            {
+              "value": "Fronton et joues de linéaire personnalisés"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stop trottoir carton",
+      "items": [
+        {
+          "question": "Le stop trottoir carton est-il recyclable ?",
+          "answer": "Oui. Il est fabriqué en carton micro-cannelure 100 % recyclable, une matière issue de forêts gérées durablement (certifications FSC et PEFC) et imprimée à l'encre végétale dans notre atelier certifié Imprim'Vert. C'est une alternative recyclable et plus économique qu'un support en bois."
+        },
+        {
+          "question": "Peut-on l'adapter à nos dimensions et à notre visuel ?",
+          "answer": "Oui. Le stop trottoir carton se personnalise dans la forme comme aux dimensions souhaitées, avec une découpe à la forme et une impression quadri suivie d'un vernis. Notre bureau d'études et notre studio PAO conçoivent le support à l'image de votre marque et contrôlent le fichier avant impression."
+        },
+        {
+          "question": "Pour quel usage est-il conçu ?",
+          "answer": "Il sert à communiquer sur une offre spécifique ou un temps fort en magasin, notamment en grande distribution. Pour relayer le message à hauteur du linéaire, il peut être complété par un balisage de rayon sur mesure ou un habillage de tête de gondole."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un devis et la fabrication ?",
+          "answer": "Le devis sur mesure est établi sous 24 à 48 h. La fabrication, française, démarre après validation du bon à tirer (BAT). Le produit est remis à plat sous étui carton, ce qui facilite le transport et le stockage."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — se démarquer en grande distribution",
+      "content": "<p>La marque Happy Bio, dont la gamme couvre sept familles de produits (graines, flocons, céréales, riz, farine…), souhaitait une présentation efficace et colorée pour mettre en avant son offre en grande distribution. KONTFEEL a conçu et fabriqué sur mesure un box ¼ palette en carton, pensé pour capter l'attention en rayon. Conception, fabrication et logistique ont été assurées en interne, en fabrication française. Le même savoir-faire carton — découpe à la forme, impression personnalisée, recyclabilité — porte le stop trottoir carton. <a href=\"/realisations-plv/le-box-quart-palette-pour-une-belle-mise-en-avant-de-vos-produits\">Voir la mise en avant carton réalisée pour Happy Bio</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "L J (“Lj”)",
+          "quote": "Une équipe à l'écoute et extrêmement professionnelle. Kontfeel nous a accompagnés avec une grande pertinence sur notre stratégie, en proposant des solutions innovantes et adaptées à nos besoins réels. On sent une vraie expertise et une passion pour leur métier. Je recommande vivement !"
+        },
+        {
+          "name": "Rebecca Cioffi",
+          "quote": "Super contact avec une grande réactivité , rapide efficace je vous recommande vivement cette entreprise !!"
+        },
+        {
+          "name": "Veedol France Dlbc",
+          "quote": "Grande réactivité et qualité des produits."
+        }
+      ]
+    }
+  ]
+}

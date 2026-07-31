@@ -1,0 +1,145 @@
+{
+  "title": "Prêt à vendre en carton",
+  "seoTitle": "Boîte distributrice en carton prêt à vendre ou PAV sur mesure",
+  "seoDescription": "À disposer en linéaire ou sur un comptoir de magasin, choisissez l'efficacité avec la boîte distributrice en carton prêt à vendre ou PAV sur mesure",
+  "parentHref": "/display-plv/pret-a-vendre",
+  "parentLabel": "Prêts à vendre",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le prêt à vendre ou <strong>PAV</strong> est une boîte distributrice en carton livré monté et rempli de produits. Elle est à disposer en <strong>linéaire</strong> ou sur un <strong>comptoir de magasin</strong>, elle fait office de PLV économique et pratique.</p><ul><li>Matière : carton micro simple cannelure</li><li>Impression numérique quadri recto</li><li>Découpe et rainage numérique</li><li>Collage de la patte d'assemblage</li></ul><p>Astuce : Emballage primaire ou secondaire, nous fabriquons cette PLV à la demande et <strong>sur mesure</strong>. Nous adaptons le format aux dimensions de vos produits, à la capacité totale ainsi qu'au nombre de façing souhaité. Découvrez aussi la <a href=\"/display-plv/presentoir-boite-livreuse\">boîte livreuse pré-remplie</a>, idéale pour les petits conditionnements en officine.</p><p>Retrouvez l'ensemble de nos solutions de <a href=\"/plv-packaging\">packaging</a> pour une mise en avant réussie. </p>",
+  "image": "/assets/produits/PAV-carton.jpg",
+  "imageAlt": "Prêt à vendre en carton",
+  "gallery": [
+    "/assets/produits/PAV.jpg",
+    "/assets/produits/PRET-A-VENDRE-CARTON.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Prêt à vendre en carton : où se situe-t-il dans nos PLV de mise en rayon ?",
+      "subtitle": "Comparatif factuel du prêt à vendre (PAV) en carton avec d'autres supports carton de la même famille, pour choisir selon votre conditionnement et votre implantation.",
+      "columns": [
+        {
+          "label": "Prêt à vendre en carton (PAV)"
+        },
+        {
+          "label": "Sabot de comptoir"
+        },
+        {
+          "label": "Boîte livreuse pré-remplie"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro simple cannelure, recyclable"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Principe",
+          "cells": [
+            {
+              "value": "Boîte distributrice livrée montée et remplie d'un lot de produits"
+            },
+            {
+              "value": "Présentoir peu encombrant à un ou plusieurs facings"
+            },
+            {
+              "value": "PAV pré-rempli, prêt à poser"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Linéaire ou comptoir de magasin"
+            },
+            {
+              "value": "Caisse, comptoir ou table"
+            },
+            {
+              "value": "Comptoir, notamment en officine"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Limite les manipulations en rayon, PLV économique et pratique"
+            },
+            {
+              "value": "Facilite la distribution des produits en caisse"
+            },
+            {
+              "value": "Adaptée aux petits conditionnements"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Format sur mesure selon dimensions, capacité et nombre de facings"
+            },
+            {
+              "value": "Impression numérique, fronton imprimé"
+            },
+            {
+              "value": "Impression et calage adaptés aux produits"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Prêt à vendre en carton",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un prêt à vendre (PAV) en carton ?",
+          "answer": "Le prêt à vendre, ou PAV, est une boîte distributrice en carton livrée montée et déjà remplie de vos produits. Elle se dispose en linéaire ou sur un comptoir de magasin et fait office de PLV économique et pratique, qui limite les manipulations lors de la mise en rayon."
+        },
+        {
+          "question": "Le prêt à vendre est-il un support éco-conçu ?",
+          "answer": "Oui. Il est fabriqué en carton micro simple cannelure recyclable, issu de forêts gérées durablement (certifications FSC et PEFC). L'impression est réalisée à l'encre végétale dans notre atelier certifié Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Peut-on adapter le prêt à vendre à nos produits ?",
+          "answer": "Cette PLV est fabriquée à la demande et sur mesure. Nous adaptons le format aux dimensions de vos produits, à la capacité totale ainsi qu'au nombre de facings souhaité, avec une impression numérique quadri recto et une découpe et un rainage numériques. Pour les petits conditionnements en officine, nous proposons aussi la boîte livreuse pré-remplie."
+        },
+        {
+          "question": "Comment se passe la commande et quels sont les délais ?",
+          "answer": "Nous établissons un devis sur mesure sous 24 à 48 h. Après validation de votre bon à tirer (BAT) par notre bureau d'études et notre PAO, la fabrication démarre. Un interlocuteur unique suit votre projet de la conception à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

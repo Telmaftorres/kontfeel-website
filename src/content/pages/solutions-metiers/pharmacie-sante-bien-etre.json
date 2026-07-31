@@ -1,0 +1,413 @@
+{
+  "seoTitle": "PLV pharmacie et santé — présentoirs officine et parapharmacie | KONTFEEL",
+  "seoDescription": "Présentoirs, vitrines et packagings pour pharmacie, parapharmacie et compléments alimentaires. Codes du secteur santé, ergonomie comptoir conseil, fabrication française Imprim'Vert.",
+  "siloSlug": "solutions-metiers",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Pharmacie, Santé & Bien-être",
+      "subheading": "La PLV qui respecte les codes de l'officine et de la parapharmacie",
+      "intro": "Présentoirs comptoir, présentoirs de sol, vitrines et packagings pensés pour l'**officine**, la parapharmacie et le marché des compléments alimentaires. Respect des codes du secteur santé, **ergonomie de la zone conseil** et conformité Imprim'Vert. Des supports crédibles qui valorisent vos gammes sans trahir l'exigence du milieu médical.",
+      "image": "/assets/produits/Presentoir-Pharmacie-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Présentoir carton pharmacie produits santé",
+      "badges": [
+        {
+          "text": "Imprim'Vert",
+          "green": true
+        },
+        {
+          "text": "Codes secteur santé",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#comptoir",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "comptoir",
+      "nav_label": "Comptoir conseil",
+      "heading": "Comptoir conseil et vente additionnelle",
+      "subtitle": "Le comptoir est la zone la plus stratégique de l'officine : le client y passe un certain temps et c'est là que se déclenche l'achat d'impulsion. Le pharmacien prend le produit en main pour l'expliquer au patient — la PLV doit donc être compacte, stable, à hauteur des yeux et facile à manipuler. Idéale pour les ventes additionnelles (gummies, hydrolats, compléments) portées par le conseil officinal.",
+      "products": [
+        {
+          "title": "Présentoir comptoir pharmacie",
+          "image": "/assets/produits/Presentoir%20comptoir%20pharmacie%20en%20carton.jpg",
+          "imageAlt": "Présentoir comptoir pharmacie en carton sur mesure",
+          "tag": "Best-seller",
+          "description": "PLV comptoir compacte conçue pour la zone conseil officinale — empreinte réduite, prise en main facile pour le pharmacien, mise en avant des produits dermo-cosmétiques et compléments.",
+          "href": "/display-plv/presentoir-comptoir-pharmacie",
+          "specs": [
+            {
+              "text": "Zone caisse / conseil"
+            },
+            {
+              "text": "Format compact"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "PLV comptoir gummies",
+          "image": "/assets/produits/plv-comptoir-gummies-avec-escalier.jpg",
+          "imageAlt": "PLV comptoir gummies avec escalier en carton",
+          "tag": "Tendance",
+          "description": "Présentoir escalier dédié aux gummies — la catégorie qui a doublé en officine ces deux dernières années. Plusieurs références visibles d'un coup, prise en main directe.",
+          "href": "/display-plv/plv-comptoir-gummies",
+          "specs": [
+            {
+              "text": "Marché compléments en croissance"
+            },
+            {
+              "text": "Escalier multi-références"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir compléments alimentaires",
+          "image": "/assets/produits/presentoir-produit-comptoir-complements-alimentaires.png",
+          "imageAlt": "Présentoir compléments alimentaires comptoir pharmacie",
+          "description": "PLV adaptée à l'univers de la marque pour la mise en avant de gammes compléments alimentaires sur comptoir — vitamines, immunité, sommeil, beauté inside.",
+          "href": "/plv/presentoir-complements-alimentaires",
+          "specs": [
+            {
+              "text": "Sur mesure à l'univers marque"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir de comptoir hydrolats",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20de%20comptoir%20carton%20pour%20hydrolats.jpg",
+          "imageAlt": "Présentoir de comptoir pour hydrolats en carton",
+          "description": "Présentoir compact pour la gamme aromathérapie / hydrolats — produits petit format, multi-références, qui se vendent par l'explication du pharmacien.",
+          "href": "/plv/presentoir-de-comptoir-hydrolats"
+        },
+        {
+          "title": "Présentoir officine",
+          "image": "/assets/produits/presentoir-officine-en-carton-sur-mesure.png",
+          "imageAlt": "Présentoir officine en carton sur mesure type escalier",
+          "description": "PLV escalier carton sur mesure pour officine — promotion de produits près de la caisse ou sur comptoir, hauteur graduée pour la lisibilité du patient en attente.",
+          "href": "/plv/presentoir-officine"
+        },
+        {
+          "title": "Distributeur carton pilulier parapharmacie",
+          "image": "/assets/produits/plv-distributeur-carton-pilulier-parapharmacie.jpg",
+          "imageAlt": "Distributeur carton pour piluliers en parapharmacie",
+          "description": "Distributeur 100 % carton recyclable pour piluliers et formats unitaires de compléments — solution rapide à mettre en place pour une opération promotionnelle.",
+          "href": "/display-plv/distributeur-carton-pilulier-parapharmacie",
+          "specs": [
+            {
+              "text": "100 % recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "vitrine",
+      "nav_label": "Vitrine officine",
+      "heading": "Vitrine officine et campagnes saisonnières",
+      "subtitle": "Hiver / immunité, solaire, rentrée scolaire, ménopause, sommeil… L'officine vit au rythme de campagnes laboratoires successives. Vitrine carton ou plexi, décor saisonnier visible depuis la rue : la PLV vitrine est le premier point de contact du patient avec la marque avant même d'entrer. Pour donner du relief et de l'harmonie à l'ensemble, on associe volontiers cubes carton, vitrophanie et panneau de vitrine.",
+      "products": [
+        {
+          "title": "Cube vitrine de pharmacie",
+          "image": "/assets/produits/cube-vitrine-pharmacie_1.jpg",
+          "imageAlt": "Cube vitrine de pharmacie carton personnalisé",
+          "description": "Module cube en vitrine officine pour assurer la visibilité d'une campagne saisonnière depuis la rue — installation simple, plusieurs cubes empilables pour un décor d'ampleur.",
+          "href": "/plv/cube-vitrine-de-pharmacie",
+          "specs": [
+            {
+              "text": "Empilable"
+            },
+            {
+              "text": "Décor saisonnier"
+            }
+          ]
+        },
+        {
+          "title": "Panneau de vitrine pharmacie",
+          "image": "/assets/produits/Panneau%20de%20vitrine%20pharmacie%20en%20carton.jpg",
+          "imageAlt": "Panneau de vitrine pharmacie en carton",
+          "description": "Panneau chevalet carton à disposer en vitrine ou à proximité du comptoir conseil — complément économique d'une vitrine ou d'un présentoir, message ciblé sur une campagne.",
+          "href": "/plv/panneau-de-vitrine-pharmacie"
+        },
+        {
+          "title": "Présentoir crèmes solaires",
+          "image": "/assets/produits/presentoir-carton-creme-solaire-pharmacie.jpg",
+          "imageAlt": "Présentoir carton crèmes solaires en pharmacie",
+          "tag": "Opé été",
+          "description": "Présentoir à empreintes pour la campagne solaire — un rendez-vous incontournable de l'officine d'avril à août. Calage produit fiable, identité laboratoire forte.",
+          "href": "/display-plv/presentoir-carton-cremes-solaires",
+          "specs": [
+            {
+              "text": "Empreintes calage produit"
+            }
+          ]
+        },
+        {
+          "title": "PLV porte-visuel pharmacie",
+          "image": "/assets/produits/porte-visuel-cosmetique.jpg",
+          "imageAlt": "PLV porte-visuel pour pharmacie",
+          "description": "Support porte-visuel sur mesure pour relayer une campagne laboratoire en vitrine ou en linéaire — affichage clair du message produit, fond de PLV plein format.",
+          "href": "/plv/plv-porte-visuel-pharmacie"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "parapharmacie",
+      "nav_label": "Sol & parapharmacie",
+      "heading": "Présentoirs de sol et parapharmacie",
+      "subtitle": "Le présentoir de sol se place partout dans l'officine — on privilégie les emplacements les plus fréquentés (entrée, abords de caisse, allées de passage), où sa structure verticale en étages et son fronton imprimé maximisent la visibilité de la marque. Pour les espaces parapharmacie en mass-market (GMS, grandes parapharmacies indépendantes) ou les opérations en chaîne d'officines : FSDU multi-références au sol, présentoirs bois en mobilier permanent au rendu haut de gamme, displays d'allée. Volume produit, ancrage marque, durée d'exposition longue.",
+      "products": [
+        {
+          "title": "Display de sol pharmacie",
+          "image": "/assets/produits/display-de-sol-pharmacie.png",
+          "imageAlt": "Display de sol pharmacie carton sur mesure",
+          "tag": "Mass market",
+          "description": "FSDU autoportant pour une mise en avant grande visibilité au sol — campagne marque sur 4 à 8 semaines, montage rapide, retour merchandiseur réduit.",
+          "href": "/display-plv/display-de-sol-pharmacie",
+          "specs": [
+            {
+              "text": "Autoportant"
+            },
+            {
+              "text": "Montage rapide"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir carton pharmacie",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20carton%20pharmacie%20PLV%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir carton pharmacie sur mesure pour cosmétique",
+          "description": "Présentoir étagère carton recyclable conçu spécifiquement pour la cosmétique en officine — finitions soignées et respect des codes secteur santé.",
+          "href": "/display-plv/presentoir-carton-pharmacie"
+        },
+        {
+          "title": "Présentoir escalier pharmacie",
+          "image": "/assets/produits/presentoir-escaliers-pharmacie.jpg",
+          "imageAlt": "Présentoir escalier carton pharmacie",
+          "description": "Présentoir escalier de sol carton — graduation des niveaux pour optimiser la visibilité d'une gamme multi-références ou multi-formats.",
+          "href": "/display-plv/presentoir-escalier-pharmacie"
+        },
+        {
+          "title": "Présentoir bois pharmacie",
+          "image": "/assets/produits/presentoir-bois-pour-univers-pharmacie.jpg",
+          "imageAlt": "Présentoir bois pharmacie parapharmacie magasin bio",
+          "tag": "Permanent",
+          "description": "Mobilier bois sur mesure pour parapharmacie et magasin bio — durable, fabriqué en France, codes naturalité, ancrage marque sur 12 à 36 mois.",
+          "href": "/mobilier-commercial/presentoir-bois-pharmacie",
+          "specs": [
+            {
+              "text": "Mobilier durable"
+            },
+            {
+              "text": "Codes naturalité"
+            }
+          ]
+        },
+        {
+          "title": "Distributeur en carton pharmacie",
+          "image": "/assets/produits/distributeur-en-carton-pour-pharmacie.jpg",
+          "imageAlt": "Distributeur carton pharmacie pour produits unitaires",
+          "description": "Distributeur de sol carton haute qualité pour stocker et présenter des unités vendues à la prise (sachets, échantillons, formats nomades).",
+          "href": "/display-plv/distributeur-en-carton-pharmacie"
+        },
+        {
+          "title": "Boîte présentoir pharmacie",
+          "image": "/assets/produits/boite-presentoir-pharmacie-en-carton.jpg",
+          "imageAlt": "Boîte présentoir pharmacie carton montage rapide",
+          "description": "Boîte présentoir tout-en-un — livrée à plat, montage rapide en officine, large surface de communication. Idéale pour les opérations de lancement marque.",
+          "href": "/display-plv/boite-presentoir-pharmacie",
+          "specs": [
+            {
+              "text": "Livré à plat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "gammes-bien-etre",
+      "nav_label": "Gammes santé",
+      "heading": "Compléments alimentaires, gummies et santé naturelle",
+      "subtitle": "Le segment qui structure aujourd'hui la croissance de l'officine : compléments alimentaires, gummies, aromathérapie, herboristerie, bio. Catégories à fort taux de conseil, où une PLV dédiée à une gamme génère un rappel mémoire fort et soutient la prescription officinale.",
+      "products": [
+        {
+          "title": "Présentoir gummies",
+          "image": "/assets/produits/presentoir-gummies-en-carton.jpg",
+          "imageAlt": "Présentoir gummies en carton pharmacie",
+          "tag": "Tendance",
+          "description": "Présentoir dédié aux gummies — multi-formules visibles d'un coup, identité graphique forte, format calibré pour les codas comportementales (immunité, beauté, sommeil).",
+          "href": "/display-plv/presentoir-gummies"
+        },
+        {
+          "title": "Présentoir huiles essentielles",
+          "image": "/assets/produits/presentoir-huiles-essentielles-sur-mesure.jpg",
+          "imageAlt": "Présentoir huiles essentielles en carton pour pharmacie",
+          "description": "Présentoir spécifique aromathérapie — petites références multipliées, calage produit pour préserver les flacons en verre, lisibilité de chaque indication.",
+          "href": "/display-plv/presentoir-huiles-essentielles",
+          "specs": [
+            {
+              "text": "Calage flacons verre"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir infusions et thés",
+          "image": "/assets/produits/presentoir-carton-pour-infusions-et-thes.jpg",
+          "imageAlt": "Présentoir carton pour infusions et thés en pharmacie",
+          "description": "Présentoir carton pour la gamme tisanes / infusions santé — herboristerie moderne, sommeil, digestion, immunité. Format vertical optimisé pour les boîtes carton.",
+          "href": "/display-plv/presentoir-infusions-et-thes"
+        },
+        {
+          "title": "Présentoir bien-être",
+          "image": "/assets/produits/presentoir-pour-produits-de-bien-etre.jpg",
+          "imageAlt": "Présentoir produits de bien-être pour pharmacie",
+          "description": "PLV premium pour produits de bien-être — cosmétiques naturels, soins, accessoires. Design soigné et originalité graphique pour les marques positionnement haut.",
+          "href": "/plv/presentoir-bien-etre"
+        },
+        {
+          "title": "Présentoir bio",
+          "image": "/assets/produits/presentoir-bio-carton.png",
+          "imageAlt": "Présentoir bio carton personnalisable",
+          "description": "Présentoir carton aux codes naturalité (kraft, vert, brut) pour les gammes bio en pharmacie ou en magasin spécialisé — entièrement personnalisable à votre marque.",
+          "href": "/display-plv/presentoir-bio",
+          "specs": [
+            {
+              "text": "Codes naturalité"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir produits de santé",
+          "image": "/assets/produits/presentoir-produit-de-sante-carton.jpg",
+          "imageAlt": "Présentoir produits de santé compact carton",
+          "description": "PLV compacte polyvalente pour booster les ventes d'une référence santé en magasin — dispositif médical, complément, produit de soin. Adaptation sur mesure.",
+          "href": "/display-plv/presentoir-produits-de-sante"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "lineaire-pharma",
+      "nav_label": "Linéaire santé",
+      "heading": "Balisage rayon et ILV en officine",
+      "subtitle": "Quand le patient passe du conseil au libre-choix, c'est le balisage qui prend le relais. Les linéaires de parapharmacie demandent d'ailleurs encore plus de théâtralisation qu'ailleurs : réglettes pour segmenter les gammes, stop-rayon — simple mais redoutablement efficace — pour interrompre la marche, fronton de linéaire installé en hauteur pour marquer l'emplacement de la marque, languettes et porte-visuels pour expliquer une indication. L'ILV santé doit rester claire et lisible, hors discount agressif.",
+      "products": [
+        {
+          "title": "Réglette de linéaire pharmacie",
+          "image": "/assets/produits/reglette-de-lineaire-en-pharmacie.png",
+          "imageAlt": "Réglette de linéaire en pharmacie sur mesure",
+          "tag": "Best-seller",
+          "description": "Réglette PVC rigide pour structurer les rayons d'officine — segmentation visuelle des gammes, code couleur catégoriel, lisibilité sur tout le linéaire.",
+          "href": "/impression/reglette-de-lineaire-pharmacie"
+        },
+        {
+          "title": "Réglette de linéaire parapharmacie",
+          "image": "/assets/produits/impressions-reglette-de-lineaire-parapharmacie.jpg",
+          "imageAlt": "Réglette de linéaire parapharmacie en PVC rigide",
+          "description": "Réglette PVC sur mesure pour parapharmacie — organisation et valorisation des gammes dermo, soins, hygiène. Découpe à la dimension exacte des rayonnages.",
+          "href": "/plv/reglette-de-lineaire-parapharmacie",
+          "specs": [
+            {
+              "text": "PVC rigide"
+            }
+          ]
+        },
+        {
+          "title": "Stop-rayon pharmacie",
+          "image": "/assets/produits/plv-stop-rayon-pharmacie.jpg",
+          "imageAlt": "Stop rayon pharmacie signalétique linéaire",
+          "description": "Stop-rayon décliné aux codes du secteur santé — relais d'une promotion laboratoire ou d'une nouveauté gamme, perpendiculaire au linéaire pour stopper le patient.",
+          "href": "/plv/stop-rayon-pharmacie"
+        },
+        {
+          "title": "Languette de linéaire",
+          "image": "/assets/produits/ilv-languette-de-lineaire.jpg",
+          "imageAlt": "Languette de linéaire pour signalétique pharmacie",
+          "description": "Languette signalétique en bord de rayon — mise en avant produit ou indication thérapeutique sans encombrement, format discret adapté au registre officinal.",
+          "href": "/plv/languette-de-lineaire"
+        },
+        {
+          "title": "Présentoir barquette pharmacie",
+          "image": "/assets/produits/barquette-presentation-produits-sante.jpg",
+          "imageAlt": "Présentoir barquette pharmacie pour produits santé",
+          "description": "Barquette carton sur mesure à poser en rayon ou comptoir — calage des produits santé, compléments et dispositifs médicaux, présentation rangée et stable.",
+          "href": "/display-plv/presentoir-barquette-pharmacie"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "laboratoire",
+      "nav_label": "Labo & salons",
+      "heading": "Communication laboratoire et salons B2B",
+      "subtitle": "Côté laboratoire : présentations comptoir pour le visiteur médical lors du démarchage officine, supports salon pour Pharmagora, PharmacieXpo ou les congrès de spécialité. La PLV B2B labo doit refléter la rigueur scientifique de la marque — sobre, traçable, conforme aux exigences éthiques pharma.",
+      "products": [
+        {
+          "title": "Présentoir comptoir laboratoire",
+          "image": "/assets/produits/presentoir-comptoir-laboratoire.jpg",
+          "imageAlt": "Présentoir comptoir laboratoire pharmaceutique",
+          "description": "Présentoir comptoir sur mesure pour la mise en valeur d'une gamme laboratoire en officine — outil du visiteur médical à laisser sur place après le rendez-vous pharmacien.",
+          "href": "/display-plv/presentoir-comptoir-laboratoire",
+          "specs": [
+            {
+              "text": "Outil visiteur médical"
+            }
+          ]
+        },
+        {
+          "title": "Display de sol laboratoire",
+          "image": "/assets/produits/display-de-sol-laboratoire-plv-carton.jpg",
+          "imageAlt": "Display de sol laboratoire pour pharmacies et parapharmacies",
+          "description": "Display de sol carton sur mesure pour campagne laboratoire dans le réseau officines/parapharmacies — autoportant, impression quadri HD, montage rapide.",
+          "href": "/display-plv/display-de-sol-laboratoire"
+        },
+        {
+          "title": "Roll-up salon pharmacie",
+          "image": "/assets/produits/roll-up-salon-pharmacies.jpg",
+          "imageAlt": "Roll up salon pharmacie pour laboratoire",
+          "tag": "Salons B2B",
+          "description": "Roll-up sur mesure pour les salons pharmaciens (Pharmagora, PharmacieXpo, congrès spécialité) — équipement de stand laboratoire, message campagne ou présentation gamme.",
+          "href": "/stand-expo/roll-up-salon-pharmacie",
+          "specs": [
+            {
+              "text": "Pharmagora / PharmacieXpo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pharmacie et parapharmacie : la PLV de conseil",
+      "content": "<p>L'officine et la parapharmacie sont des <strong>univers de conseil et de confiance</strong> — la PLV qui y fonctionne respecte des codes très précis. <strong>Neutralité visuelle</strong> (pas de discount agressif), <strong>codes couleur</strong> du secteur (blanc, vert clinique, bleu cyan), <strong>ergonomie de comptoir</strong> qui permet au pharmacien de prendre le produit pour l'expliquer au patient, <strong>traçabilité</strong> et <strong>certification Imprim'Vert</strong> souvent exigées dans les appels d'offres laboratoires.</p><p>C'est aussi un <strong>espace de vente dense</strong> : une grande variété de produits sur une surface souvent restreinte, et une concurrence accrue entre marques. Pour exister, mieux vaut être présent sur chaque zone — le <strong>comptoir de caisse</strong>, point stratégique où le patient passe un certain temps et où se déclenche l'achat d'impulsion, mais aussi les <strong>linéaires et têtes de gondole</strong> pour les produits en libre-service (dermo-cosmétique, hygiène, soins bébé).</p><p>Les enjeux merchandising du secteur :</p><ul><li><strong>Mise en avant comptoir conseil</strong> — présentoir compact, à hauteur des yeux du patient, permettant la prise en main par le pharmacien (gamme dermo-cosmétique, compléments alimentaires).</li><li><strong>Vitrine officine et campagne saisonnière</strong> — décor de vitrine carton ou plexi pour les opérations « rentrée scolaire », « hiver / immunité », « solaire », visible depuis la rue.</li><li><strong>Présentoir de sol parapharmacie</strong> pour les marques en mass-market dermo-cosmétique, multi-références sur un même présentoir.</li><li><strong>Packaging produit primaire</strong> (cartonnette dermo, étui complément alimentaire) conforme à la réglementation pharma et aux exigences laboratoire.</li></ul><p>Nous travaillons avec des laboratoires pharmaceutiques, des marques de compléments alimentaires et des chaînes de parapharmacie nationales — codes du secteur internalisés. Notre approche : des PLV <strong>hiérarchisées en plusieurs niveaux de lecture</strong> pour valoriser votre offre en officine, en combinant les supports — ou en choisissant le bon selon le produit — afin d'optimiser un espace de vente compté. Les maîtres-mots restent <strong>efficacité, esthétisme et originalité</strong>.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV pharmacie ou parapharmacie ?",
+      "body": "Brief produit, réseau ciblé (officines indépendantes, parapharmacies, GMS), volume — on cale la solution adaptée au secteur santé sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

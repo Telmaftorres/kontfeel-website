@@ -1,0 +1,146 @@
+{
+  "title": "Etui carton packaging",
+  "seoTitle": "Etui carton packaging sur-mesure",
+  "seoDescription": "Découvrez notre étui carton packaging personnalisable, fabriqué à partir de matériaux recyclables en carte. Créez un emballage unique qui mettra en valeur vos produits!",
+  "parentHref": "/packaging-et-coffrets/etuis-et-fourreaux-personnalises",
+  "parentLabel": "Étuis et fourreaux personnalisés",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<p>L’étui carton packaging est une solution élégante et durable pour présenter vos produits. Fabriqué à partir de <strong>matériaux recyclables</strong> en carte, cet emballage personnalisable s’adapte parfaitement à la forme et à la taille de vos articles. Choisissez parmi une variété de <strong>finitions </strong>et de textures pour créer un packaging qui capte l’attention et reflète l’identité de votre marque.</p><ul><li>Dimensions : 140 x 127 x 48 mm </li><li>Carte graphique 320gr</li><li>Impression offset quadri recto seul</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : l’étui carton packaging est idéal pour <strong>protéger vos produits</strong> durant le transport et l’implantation en linéaire. Pour un habillage qui se glisse par-dessus l’emballage primaire, découvrez aussi notre <a href=\"/plv/fourreau-emballage\">fourreau en carte graphique</a>. Transformez votre étui carton en un objet utile après usage. Avec des découpes simples, il peut devenir un élément décoratif. C’est une manière astucieuse de réduire les déchets et de surprendre vos clients avec un emballage qui a une seconde vie. Pour de petites quantités, pensez également à la <a href=\"/impression/cartonnette-imprime-en-petite-serie\">cartonnette imprimée en petite série</a>.</p><p>Retrouvez d'autres solutions de <a href=\"/plv-packaging\">PLV packaging</a> pour animer vos points de vente en quelques instants</p>",
+  "image": "/assets/produits/etui-plv-carton-packaging.jpg",
+  "imageAlt": "Etui carton packaging",
+  "gallery": [
+    "/assets/produits/etui-carton-packaging-fourreau-en-carton-sur-mesure.jpg",
+    "/assets/produits/etui-carton-packaging-fourreau-en-carton.jpg",
+    "/assets/produits/etui-carton-packaging.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Étui carton packaging : repères techniques",
+      "subtitle": "Caractéristiques documentées de l'étui et solutions d'habillage complémentaires.",
+      "columns": [
+        {
+          "label": "Étui carton packaging"
+        },
+        {
+          "label": "Fourreau en carte graphique"
+        },
+        {
+          "label": "Cartonnette petite série"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matériau",
+          "cells": [
+            {
+              "value": "Carte graphique 320 gr, matériaux recyclables"
+            },
+            {
+              "value": "Carte graphique"
+            },
+            {
+              "value": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Offset quadri, recto seul"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Impression numérique quadri"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en forme",
+          "cells": [
+            {
+              "value": "Découpe à la forme"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Découpe numérique sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "140 x 127 x 48 mm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Présenter et protéger le produit en transport et en linéaire"
+            },
+            {
+              "value": "Habillage qui se glisse par-dessus l'emballage primaire"
+            },
+            {
+              "value": "Produits textiles ou articles à suspendre, en petite série"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur l'étui carton packaging",
+      "items": [
+        {
+          "question": "Quelles sont les caractéristiques de l'étui carton packaging ?",
+          "answer": "L'étui est fabriqué en carte graphique 320 gr à partir de matériaux recyclables, au format 140 x 127 x 48 mm. Il est imprimé en offset quadri recto seul et découpé à la forme pour s'adapter à vos produits."
+        },
+        {
+          "question": "À quels usages l'étui carton packaging est-il adapté ?",
+          "answer": "Il sert à présenter vos produits tout en les protégeant durant le transport et l'implantation en linéaire. Après usage, des découpes simples permettent d'en faire un élément décoratif et de lui donner une seconde vie."
+        },
+        {
+          "question": "Quelles solutions complètent l'étui pour l'emballage produit ?",
+          "answer": "Pour un habillage qui se glisse par-dessus l'emballage primaire, Kontfeel propose le fourreau en carte graphique. Pour de petites quantités, la cartonnette imprimée en petite série constitue une alternative."
+        },
+        {
+          "question": "Kontfeel propose-t-il une fabrication éco-responsable ?",
+          "answer": "Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier certifié Imprim'Vert, dans le cadre de son engagement général pour une PLV éco-conçue et recyclable, en fabrication française."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

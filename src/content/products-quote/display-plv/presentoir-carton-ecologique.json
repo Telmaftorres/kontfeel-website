@@ -1,0 +1,63 @@
+{
+  "title": "Présentoir carton ecologique",
+  "seoTitle": "Présentoirs en carton écologiques sur mesure, originaux pour magasins",
+  "seoDescription": "Découvrez nos présentoirs cartons écologiques sur mesure conçus par Kontfeel : une solution personnalisée pour sublimer votre communication visuelle. ",
+  "parentHref": "/display-plv/presentoir-escalier",
+  "parentLabel": "Présentoirs escaliers",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir carton écologique est réalisé sur un carton kraft et imprimé en numérique. La découpe est réalisée à table traçante sur demande à partir de 50 ex. La PLV accueille un escalier sur mesure pour présenter les produits de la marque. Dans le même esprit éco-conçu, découvrez notre <a href=\"/display-plv/presentoir-a-escalier-carton\">présentoir à marches en carton</a> et notre <a href=\"/display-plv/presentoir-de-table-en-carton\">display de table à trois niveaux</a>.</p><ul><li>Matière micro cannelure</li><li>Impression numérique HD</li><li>Dimensions 300 x 190 x 180 / 240 mm</li><li>Remis à plat sous étui carton</li></ul>",
+  "image": "/assets/produits/presentoir-escalier-en-carton-ecologique.jpg",
+  "imageAlt": "Présentoir carton ecologique",
+  "gallery": [
+    "/assets/produits/presentoir-de-comptoir-carton-ecologique.jpg",
+    "/assets/produits/presentoir-carton-ecologique-sur-mesure.jpg",
+    "/assets/produits/plv-presentoir-carton-ecologique.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le présentoir carton écologique ?",
+          "answer": "Il est réalisé en carton kraft micro-cannelure, un carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC). L'impression est numérique et la découpe se fait à table traçante."
+        },
+        {
+          "question": "À partir de quelle quantité peut-on commander ?",
+          "answer": "La découpe à table traçante est réalisée sur demande à partir de 50 exemplaires. Chaque présentoir est fabriqué à la demande, en France."
+        },
+        {
+          "question": "Comment est-il livré ?",
+          "answer": "Le présentoir est remis à plat sous étui carton, ce qui réduit le volume de transport. L'escalier de présentation est conçu sur mesure pour accueillir vos produits."
+        },
+        {
+          "question": "Quelles sont les dimensions du présentoir ?",
+          "answer": "Le format standard est de 300 x 190 x 180 / 240 mm. Le bureau d'études peut adapter les dimensions et l'escalier à vos produits ; un devis sur mesure vous est adressé sous 24 à 48 h, après validation du BAT."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir escalier décliné en comptoir",
+      "content": "<p>Expert du marketing point de vente, Kontfeel décline le box escalier en version comptoir en concevant un présentoir escalier pliable, fabriqué en France. Comme le présentoir carton écologique, cette PLV de sol en carton mise sur une présentation des produits sur plusieurs niveaux et un fronton bien visible. Découvrez le détail de cette <a href=\"/realisations-plv/box-escalier-en-carton\">PLV de sol multi-niveaux en carton</a> et la manière dont nous l'avons adaptée aux produits à présenter.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

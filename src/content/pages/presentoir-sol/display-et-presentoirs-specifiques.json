@@ -1,0 +1,261 @@
+{
+  "seoTitle": "Display et présentoirs spécifiques — Bouteilles, FSDU, vrac, stèle | KONTFEEL",
+  "seoDescription": "Présentoirs de sol pensés pour un type de produit : bouteilles, étagères FSDU, bac à fouille pour vrac, stèles d'exposition. Fabrication française sur mesure.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Display et présentoirs spécifiques",
+      "subheading": "Quand votre produit a des exigences propres : bouteilles à caler, gamme à étager, vrac à fouiller, ou pièce unique à présenter façon musée. Quatre familles taillées pour des usages précis — pas du générique.",
+      "image": "/assets/produits/Presentoir-Bouteille-sur mesure.jpg",
+      "imageAlt": "Présentoir bouteilles en carton sur mesure",
+      "gallery": [
+        "/assets/produits/Presentoir-Bouteille-sur mesure.jpg",
+        "/assets/produits/FSDU-Box-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Bac-A-Fouille-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Stele-1170x780-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Conception sur mesure",
+          "green": false
+        },
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Calage produit dédié",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 familles de présentoirs spécifiques",
+      "subtitle": "À choisir selon la nature du produit présenté plutôt que selon l'opération ou le canal.",
+      "products": [
+        {
+          "title": "Présentoir bouteilles",
+          "image": "/assets/produits/Presentoir-Bouteille-sur mesure.jpg",
+          "imageAlt": "Présentoir bouteilles personnalisé",
+          "tag": "Calage par alvéole",
+          "description": "Pour bouteilles de vin, spiritueux, huile, cosmétique liquide. Alvéoles dimensionnées au format de la bouteille, renforts pour le poids, mise en valeur premium.",
+          "href": "/mobilier-commercial/presentoir-bouteilles",
+          "specs": [
+            {
+              "text": "Calage par alvéole"
+            },
+            {
+              "text": "Renforts pour produits lourds"
+            },
+            {
+              "text": "Carton, bois ou métal"
+            },
+            {
+              "text": "GMS, caviste, épicerie fine"
+            }
+          ]
+        },
+        {
+          "title": "Présentoirs étagères et FSDU",
+          "image": "/assets/produits/FSDU-Box-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "FSDU étagères en carton",
+          "tag": "Multi-niveaux",
+          "description": "Free-Standing Display Unit — la solution étagères modulable pour exposer une gamme entière sur 3 à 5 niveaux. Cosmétique, pharma, pet food, GMS.",
+          "href": "/display-plv/fsdu",
+          "specs": [
+            {
+              "text": "3 à 5 niveaux"
+            },
+            {
+              "text": "Modulable en hauteur"
+            },
+            {
+              "text": "Capacité gamme complète"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Bac à fouille",
+          "image": "/assets/produits/Bac-A-Fouille-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Bac à fouille carton pour vrac",
+          "tag": "Vrac & déstockage",
+          "description": "Le format bas et large, ouvert sur le dessus, pour que le client fouille librement. Imbattable pour vinyles, livres, déstockage et achat d'opportunité.",
+          "href": "/display-plv/bac-a-fouille",
+          "specs": [
+            {
+              "text": "Format bas et large"
+            },
+            {
+              "text": "Accès libre"
+            },
+            {
+              "text": "Achat d'impulsion"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Stèle d'exposition",
+          "image": "/assets/produits/Stele-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Stèle d'exposition pour produit unique",
+          "tag": "Pièce unique",
+          "description": "Format colonne haute pour présenter une pièce unique comme un objet de musée. Lancement, édition limitée, prestige — la scénographie au service du produit.",
+          "href": "/mobilier-commercial/stele",
+          "specs": [
+            {
+              "text": "Format colonne haut"
+            },
+            {
+              "text": "Un produit hero"
+            },
+            {
+              "text": "Lancement / luxe"
+            },
+            {
+              "text": "Carton, bois ou métal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Présentoir générique ou présentoir spécifique ?",
+      "content": "<p>Un <strong>présentoir spécifique</strong>, c'est un présentoir dont la <strong>structure</strong> est dictée par le produit qu'il accueille — pas par un standard de mobilier. Bouteille, sachet, paquet, gélule, objet de luxe : chacun appelle une mécanique différente.</p><p>Quatre profils types à reconnaître :</p><ul><li><strong>Votre produit est fragile, lourd ou cylindrique</strong> (bouteilles de vin, spiritueux, flacons cosmétiques) ? → un <strong>présentoir bouteilles</strong> avec calage par alvéole ou par étage.</li><li><strong>Vous avez une gamme à étager sur plusieurs niveaux</strong> (cosmétique, pharmacie, pet food, GMS) ? → un <strong>FSDU / présentoir étagères</strong>, modulable en hauteur et largeur.</li><li><strong>Vos produits se prennent en vrac</strong> (vinyles, livres, déstockage, accessoires) ? → un <strong>bac à fouille</strong>, format bas et large à fouiller librement.</li><li><strong>Vous voulez présenter une pièce unique comme un objet de musée</strong> (lancement, édition limitée, prestige) ? → une <strong>stèle d'exposition</strong>, format colonne haute.</li></ul><p>Le « sur mesure » n'est pas une option — c'est la règle pour cette famille. Les dimensions, le calage et les renforts sont calculés en fonction du <strong>produit final</strong>.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel présentoir pour quel produit ?",
+      "subtitle": "Repérez la famille adaptée à la nature de votre produit.",
+      "columns": [
+        {
+          "label": "Bouteilles"
+        },
+        {
+          "label": "FSDU étagères"
+        },
+        {
+          "label": "Bac à fouille"
+        },
+        {
+          "label": "Stèle"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Produit lourd / cylindrique",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Gamme complète à étager",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Vrac / produit en quantité",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Pièce unique / prestige",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Accès libre du client",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Votre produit a des contraintes particulières ?",
+      "body": "Envoyez-nous ses dimensions et son contexte d'usage — on conçoit la mécanique de calage et le format qui le mettent en valeur.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

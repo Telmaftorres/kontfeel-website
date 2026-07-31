@@ -1,0 +1,162 @@
+{
+  "title": "Totem magasin",
+  "seoTitle": "Totem magasin en carton",
+  "seoDescription": "Le totem magasin en carton offre une solution facile à déployer pour relayer votre message en magasin. Livrée à plat, le totem est un dispositif phare des points de vente",
+  "parentHref": "/plv/totem-elliptique-en-carton",
+  "parentLabel": "Totems elliptiques",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le totem magasin est un dispositif phare des points de vente. Il existe en plusieurs formats au gré de vos besoins et de vos envies. Il s’agit d’un <strong>support imprimé</strong> en recto seul puis façonné à la forme qui lui permet d’avoir une<strong> forme elliptique</strong>. Il agrémente facilement l’espace en point de vente, celui-ci peut-être rainé afin d’en faciliter le transport.</p><ul><li>Matière carton micro cannelure</li><li>Format monté 600 x 1680 mm</li><li>Impression quadri numérique</li><li>Fourni avec une notice de montage</li></ul><p><strong>Astuce :</strong> Le totem magasin peut-être agrémenté de <strong>blocs coupons ou BRI</strong> pour accompagner votre jeu concours ou vos opérations promotionnel en magasin. Pour une installation express, découvrez aussi notre <a href=\"/plv/totem-publicitaire-automatique\">colonne à montage automatique sous étui</a>.</p><p>Retrouvez des modèles de <a href=\"/plv-carton\">PLV magasin</a> pour assurer votre visibilité en GMS</p>",
+  "image": "/assets/produits/totem-magasin-carton.jpg",
+  "imageAlt": "Totem magasin",
+  "gallery": [
+    "/assets/produits/totem-magasin-sur-mesure.jpg",
+    "/assets/produits/totem-magasin-en-carton.jpg",
+    "/assets/produits/totem-magasin-gms.jpg",
+    "/assets/produits/totem-magasin.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Le totem magasin en un coup d'œil",
+      "subtitle": "Les caractéristiques techniques de ce totem PLV vertical, telles que fabriquées par Kontfeel.",
+      "columns": [
+        {
+          "label": "Caractéristique"
+        },
+        {
+          "label": "Totem magasin"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Forme"
+            },
+            {
+              "value": "Elliptique (support façonné à la forme)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Matière"
+            },
+            {
+              "value": "Carton micro-cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression"
+            },
+            {
+              "value": "Quadri numérique, recto seul"
+            }
+          ]
+        },
+        {
+          "criterion": "Format monté",
+          "cells": [
+            {
+              "value": "Format monté"
+            },
+            {
+              "value": "600 x 1680 mm"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Montage"
+            },
+            {
+              "value": "Fourni avec une notice de montage"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "Transport"
+            },
+            {
+              "value": "Peut être rainé pour faciliter le transport"
+            }
+          ]
+        },
+        {
+          "criterion": "Options",
+          "cells": [
+            {
+              "value": "Options"
+            },
+            {
+              "value": "Blocs coupons ou BRI pour jeux concours et opérations promotionnelles"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Usage type"
+            },
+            {
+              "value": "Visibilité en point de vente et en GMS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totem magasin",
+      "items": [
+        {
+          "question": "Quelle est la matière et le format du totem magasin ?",
+          "answer": "Le totem magasin est fabriqué en carton micro-cannelure, imprimé en quadri numérique en recto seul puis façonné pour obtenir sa forme elliptique. Le format monté est de 600 x 1680 mm. Côté éco-responsabilité, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Comment se monte et se transporte le totem magasin ?",
+          "answer": "Le totem est fourni avec une notice de montage pour une mise en place en autonomie en point de vente. Il peut être rainé afin d'en faciliter le transport."
+        },
+        {
+          "question": "Peut-on l'adapter à une opération promotionnelle ?",
+          "answer": "Oui. Le totem magasin existe en plusieurs formats selon vos besoins et peut être agrémenté de blocs coupons ou BRI pour accompagner un jeu concours ou une opération promotionnelle en magasin."
+        },
+        {
+          "question": "Quels sont les délais pour obtenir un totem magasin ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h. La fabrication démarre après validation du bon à tirer (BAT), avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "Peter N",
+          "quote": "Stand livré en parfait etat. Et en 7 jours ouvrés aprés validation du bon à tirer."
+        },
+        {
+          "name": "Cynthia Cohen",
+          "quote": "J’ai eu une expérience agréable avec Kontfeel. Julie en particulier a été très professionnelle, a répondu rapidement et a livré d’excellents résultats."
+        }
+      ]
+    }
+  ]
+}

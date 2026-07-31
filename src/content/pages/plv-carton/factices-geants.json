@@ -1,0 +1,189 @@
+{
+  "seoTitle": "Factice Géant de Packaging en Carton | PLV Pharmacie XXL",
+  "seoDescription": "Boostez votre visibilité en pharmacie avec un factice géant de packaging en carton. Reproduction fidèle de boîte de médicament, imprimée à la demande et fabriquée sur mesure pour vos opérations de communication.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Factices géants",
+      "subheading": "La réplique XXL de votre packaging pour dominer le point de vente",
+      "intro": "Le factice géant reproduit fidèlement votre **packaging à l'échelle XXL** : une boîte de produit surdimensionnée qui capte immédiatement le regard en pharmacie ou en magasin. Fabriqué sur mesure en **carton double cannelure**, imprimé en quadri et découpé à la forme, il donne une présence spectaculaire à votre marque lors d'un lancement produit ou d'une opération de communication.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/factice-geant-de-packaging.jpg",
+      "imageAlt": "Factices géants",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/factice-geant-de-packaging-laboratoire.jpg",
+        "/assets/produits/factice-geant-pour-packaging-carton.jpg",
+        "/assets/produits/plv-factice-geant-de-packaging.jpg",
+        "/assets/produits/factice-geant-de-packaging-pharmacie.jpg",
+        "/assets/produits/factice-geant-packaging.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Factices géants",
+      "products": [
+        {
+          "title": "PLV factice",
+          "image": "/assets/produits/Boite-Factice-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "PLV factice",
+          "description": "Fabriquée à la demande, la PLV factice est une reproduction à l'échelle 1 de vos produits et disponible en tout format et sur mesure.",
+          "href": "/impression/plv-factice"
+        },
+        {
+          "title": "Boite factice en carton",
+          "image": "/assets/produits/boite-factice-en-carton-sur-mesure.jpg",
+          "imageAlt": "Boite factice en carton",
+          "description": "Découvrez la boite factice en carton sur mesure pour assurer la présence de la marque sur un salon professionnel. Il s'agit d'un support éco responsable qui se pose sur une table ou un comptoir 100% recyclable en fin de vie",
+          "href": "/plv/boite-factice-en-carton"
+        },
+        {
+          "title": "Factice produit en carton",
+          "image": "/assets/produits/factice-produit-en-carton-totem.jpg",
+          "imageAlt": "Factice produit en carton",
+          "description": "Mettez vos lancements en avant avec un factice produit en carton sur mesure ! Reproduction fidèle de votre packaging, ce totem éco-conçu attire l’attention en pharmacie ou GMS. Idéal pour signaler une opération commerciale ou une période promotionnelle.",
+          "href": "/plv/factice-produit-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/factice-geant-de-packaging.jpg\"></a><a href=\"/assets/produits/factice-geant-de-packaging.jpg\"></a><a href=\"/assets/produits/factice-geant-de-packaging-laboratoire.jpg\"></a><a href=\"/assets/produits/factice-geant-pour-packaging-carton.jpg\"></a><a href=\"/assets/produits/plv-factice-geant-de-packaging.jpg\"></a><a href=\"/assets/produits/factice-geant-de-packaging-pharmacie.jpg\"></a><a href=\"/assets/produits/factice-geant-packaging.jpg\"></a><p>Factice géant de packaging</p><p>Le factice géant de packaging en carton représente une boîte de médicament. Cette <strong>réplique de packaging </strong>offre la possibilité de mettre en avant le produit en pharmacie durant une opération de communication du laboratoire. Imprimé à la demande, nous assurons la mise à l'échelle pour obtenir une <strong>PLV originale de taille XXL </strong>pour assurer la visibilité de la marque </p><ul><li>Matière carton double cannelure</li><li>Dimensions : sur mesure</li><li>Impression quadri numérique</li><li>Découpe à la forme</li></ul><p>Astuce : Fidèle reproduction de l'emballage d’origine, la production de factice géant est un véritable défi pour nos équipes techniques. Confiez la réalisation de votre factice à notre<strong> bureau d'étude PLV </strong>pour des versions surdimensionnées de vos produits pour maximiser votre visibilité en point de vente</p><p>Retrouvez d'autres productions de<a href=\"/plv-packaging\"> </a><a href=\"/plv-pharmacie\">PLV pharmacie </a>pour équiper votre réseau de distribution.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques du factice géant de packaging",
+      "subtitle": "Les spécifications techniques de cette PLV carton surdimensionnée, fabriquée à la demande par notre bureau d'études.",
+      "columns": [
+        {
+          "label": "Factice géant de packaging"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton double cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Sur mesure, mise à l'échelle XXL de l'emballage d'origine"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique, imprimée à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Découpe à la forme"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Mise en avant produit en pharmacie lors d'une opération de communication laboratoire"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Reproduction fidèle du packaging d'origine, étude technique par notre bureau d'étude PLV"
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-conception",
+          "cells": [
+            {
+              "value": "Carton recyclable certifié FSC / PEFC, encres végétales, fabrication française (atelier Imprim'Vert)"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Factices géants",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué un factice géant de packaging ?",
+          "answer": "Le factice géant est réalisé en carton double cannelure, un support rigide adapté aux grands formats. Il est imprimé en quadri numérique et découpé à la forme pour reproduire fidèlement l'emballage d'origine à une échelle XXL."
+        },
+        {
+          "question": "Le factice géant est-il personnalisable à mon produit ?",
+          "answer": "Oui. Chaque factice est imprimé à la demande et conçu sur mesure : notre bureau d'étude PLV assure la mise à l'échelle pour obtenir une reproduction fidèle de votre packaging, dimensions adaptées à votre opération en point de vente."
+        },
+        {
+          "question": "À quoi sert un factice géant en point de vente ?",
+          "answer": "Réplique surdimensionnée d'un emballage, le factice géant met en avant le produit, par exemple une boîte de médicament en pharmacie, durant une opération de communication d'un laboratoire. Sa taille XXL maximise la visibilité de la marque sur le lieu de vente."
+        },
+        {
+          "question": "Le factice géant est-il éco-conçu ?",
+          "answer": "Oui. Kontfeel privilégie un carton recyclable certifié FSC / PEFC, une impression à l'encre végétale sans solvants nocifs et une fabrication française. Le devis est établi sous 24 à 48h, la fabrication démarrant après validation du bon à tirer (BAT)."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet factices géants ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

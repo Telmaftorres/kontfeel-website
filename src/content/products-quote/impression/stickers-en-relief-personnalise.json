@@ -1,0 +1,173 @@
+{
+  "title": "Stickers en relief personnalisé",
+  "seoTitle": "Stickers en relief doming personnalisés",
+  "seoDescription": "Kontfeel crée sur mesure des Stickers autocollants en relief (doming impression) à usages professionnels et promotionnels. ",
+  "parentHref": "/signaletique-et-lineaire/stickers-et-etiquettes",
+  "parentLabel": "Stickers et étiquettes",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le sticker en relief personnalisé, aussi appelée<strong> sticker doming,</strong> est un autocollant sur lequel nous appliquons une résine. Le relief du sticker offre un <strong>effet 3d</strong> et permet d'encapsuler l'impression dans la matière. Personnalisés et imprimés à la demande, nos stickers en relief sont fabriqués en France. Pour un marquage au sol résistant, découvrez aussi nos <a href=\"/impression/stickers-de-sol-antiderapant\">autocollants de sol antidérapants</a>.</p><ul><li>Matière vinyle blanc</li><li>Impression quadri numérique</li><li>Colle renforcée au dos</li><li>Dépose de résine</li></ul><p>Astuce : Le sticker en relief personnalisé peut être réalisé <strong>sur mesure</strong> aux dimensions de votre choix pour s'adapter au mieux à votre besoin. Pour habiller vos surfaces vitrées, complétez votre signalétique avec une <a href=\"/impression/vitrophanie-avec-decoupe\">déco vitrine découpée</a>.</p>",
+  "image": "/assets/produits/Stickers%20doming%20personnalis%C3%A9.png",
+  "imageAlt": "Stickers en relief personnalisé",
+  "gallery": [
+    "/assets/produits/autocollant%20doming.png",
+    "/assets/produits/Stickers%20en%20relief%20personnalis%C3%A9.png"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Sticker en relief : comment le situer parmi nos supports adhésifs imprimés",
+      "subtitle": "Repères pour choisir entre le sticker doming et d'autres supports imprimés de la gamme.",
+      "columns": [
+        {
+          "label": "Sticker en relief personnalisé"
+        },
+        {
+          "label": "Étiquette / sticker en rouleau"
+        },
+        {
+          "label": "Bande de rive"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Vinyle blanc avec dépose de résine"
+            },
+            {
+              "value": "Papier FSC, synthétique ou biodégradable"
+            },
+            {
+              "value": "Papier épais ou PVC souple"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique"
+            },
+            {
+              "value": "Haute définition, finitions mat / brillant / métallisé"
+            },
+            {
+              "value": "Impression sur mesure, recto (option recto/verso)"
+            }
+          ]
+        },
+        {
+          "criterion": "Effet / particularité",
+          "cells": [
+            {
+              "value": "Effet 3D : la résine encapsule l'impression dans la matière"
+            },
+            {
+              "value": "Finitions soignées (vernis sélectif, dorures, découpes spéciales)"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Colle renforcée au dos"
+            },
+            {
+              "value": "Application manuelle ou automatisée"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Habillage de surfaces, marquage personnalisé en relief"
+            },
+            {
+              "value": "Bouteilles, bocaux et contenants divers"
+            },
+            {
+              "value": "Balisage en rayon, sur le rebord des étagères"
+            }
+          ]
+        },
+        {
+          "criterion": "Sur mesure",
+          "cells": [
+            {
+              "value": "Dimensions au choix, personnalisé et imprimé à la demande"
+            },
+            {
+              "value": "Centaines de matériaux et finitions, toutes quantités"
+            },
+            {
+              "value": "Plusieurs hauteurs, découpe à la longueur du linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Fabriqué en France"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Sticker en relief personnalisé",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un sticker en relief et comment obtient-on l'effet 3D ?",
+          "answer": "Le sticker en relief, aussi appelé sticker doming, est un autocollant sur lequel nous appliquons une résine. Cette dépose de résine crée un effet 3D et encapsule l'impression dans la matière. Il est réalisé en vinyle blanc, avec une impression quadri numérique et une colle renforcée au dos."
+        },
+        {
+          "question": "Le sticker en relief peut-il être réalisé sur mesure ?",
+          "answer": "Oui. Nos stickers en relief sont personnalisés et imprimés à la demande. Ils peuvent être réalisés sur mesure aux dimensions de votre choix pour s'adapter au mieux à votre besoin."
+        },
+        {
+          "question": "Où sont fabriqués vos stickers en relief ?",
+          "answer": "Nos stickers en relief sont fabriqués en France. Comme l'ensemble de nos supports imprimés, la fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Comment lancer une demande et sous quel délai obtenir un devis ?",
+          "answer": "Vous pouvez nous transmettre votre projet via le formulaire de devis. Nous établissons un devis sur mesure sous 24 à 48h, avec un interlocuteur unique pour suivre votre commande de la création à la production."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "title": "Box escalier en carton",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "PLV de sol",
+  "order": 31,
+  "description": "Expert en marketing point de vente, nous déclinons le box escalier en comptoir en réalisant un présentoir escalier pliable",
+  "challenge": "Expert en marketing point de vente, nous déclinons le box escalier en comptoir en réalisant un présentoir escalier pliable",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Presentoir-mangas.jpg",
+  "imageAlt": "Box escalier en carton",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Display de sol sous forme de box escalier\n\nLe box escalier est une PLV incontournable en magasin comme en librairie.Display de sol fabriqué généralement en carton, cette PLV écologique permet une bonne visibilité de l’offre grâce au fronton positionné en haut et une excellente mise en avant des produits sur plusieurs niveaux. Publicité sur le lieu de vente résistante, elle s’installe directement au sol en magasin ou sur une palette bois. Nous adaptons nos box escalier en carton aux produits à présenter avec l’installation de renfort ou de croisillons positionnés sous les marches. Vous recherchez un fabricant de [présentoir escalier](https://www.kontfeel.fr/display-plv/presentoir-escalier) 3 marches ? [Contactez-nous](https://www.kontfeel.fr/contact).\n\n## Fabricant de présentoirs à escaliers pour l’édition\n\nExpert en marketing point de vente, nous déclinons le box escalier en comptoir en réalisant un présentoir escalier pliable. La PLV de comptoir est toujours facile à installer, l’escalier permet de maîtriser l’encombrement disponible sur une table ou dans le linéaire tout en offrant une bonne visibilité des produits en façings. Complémentaire au [box palette](https://www.kontfeel.fr/display-plv/box-palette), le présentoir de comptoir est adapté au plus petite surface de vente comme les librairies. Vous avez un projet de présentoir produits avec des dimensions spécifiques ? Faites votre [demande de devis](https://www.kontfeel.fr/devis) en ligne auprès d’un fabricant de PLV sur mesure."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment ce box escalier a été conçu et fabriqué",
+      "subtitle": "La méthodologie appliquée à ce projet de display de sol, de l'étude du brief jusqu'à la livraison en France.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Tout démarre par l'analyse des produits à présenter et de leur contexte d'implantation (magasin ou linéaire). Le bureau d'études définit le nombre de marches, l'encombrement au sol et la résistance attendue. Devis sur mesure transmis sous 24 à 48h, avec un interlocuteur unique pour piloter le projet."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & maquette PLV",
+          "description": "Le studio design et PAO décline la charte graphique sur le fronton et les faces visibles. La structure carton est dessinée pour intégrer les renforts ou croisillons positionnés sous les marches, afin d'adapter le box au format et au poids des produits à exposer sur plusieurs niveaux."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "Le bon à tirer (BAT) est soumis au client avant tout lancement : il valide le visuel, les dimensions et les finitions. La fabrication ne démarre qu'après cette validation, ce qui sécurise la conformité du présentoir avant production."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Production intégrée dans notre atelier Imprim'Vert en carton recyclable : impression, découpe à la forme, montage. Le box est ensuite conditionné et expédié, prêt à être installé directement au sol ou sur une palette bois en point de vente."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — box escalier en carton",
+      "items": [
+        {
+          "question": "Pourquoi un box escalier plutôt qu'un présentoir classique ?",
+          "answer": "L'escalier expose les produits sur plusieurs niveaux : chaque marche dégage un façing visible et le fronton en partie haute porte le message de marque. C'est un format incontournable en magasin comme en librairie, qui maximise la visibilité de l'offre tout en restant facile à installer au sol."
+        },
+        {
+          "question": "Le format peut-il être adapté à mes produits ?",
+          "answer": "Oui, le box est conçu sur mesure. Nous adaptons les marches au format et au poids des produits, avec l'installation de renforts ou de croisillons sous les marches pour garantir la tenue à la charge. Le présentoir peut aussi se décliner en version comptoir, pliable, pour les plus petites surfaces de vente comme les librairies."
+        },
+        {
+          "question": "Combien de temps pour un projet de présentoir similaire ?",
+          "answer": "Le planning dépend des dimensions, des finitions et des quantités. Après réception de votre brief, le devis est transmis sous 24 à 48h ; le calendrier précis de conception, validation du BAT et fabrication est ensuite calé sur le projet, avec un interlocuteur unique tout au long."
+        },
+        {
+          "question": "Le dispositif est-il écologique ?",
+          "answer": "Le box escalier est un display de sol en carton, matériau recyclable et éco-conçu, fabriqué en France dans notre atelier certifié Imprim'Vert. Il se livre à plat pour optimiser le transport et s'installe directement au sol ou sur une palette bois, sans surcoût d'encombrement."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux apports concrets de la méthode Kontfeel. D'abord le <strong>sur mesure</strong> : la conception et la fabrication ont été menées en interne, de l'étude du brief jusqu'à l'adaptation de la structure (renforts et croisillons sous les marches) aux produits à présenter. Ensuite la <strong>fabrication française</strong> en production intégrée, dans notre atelier Imprim'Vert, qui garantit la maîtrise de la qualité et des délais.</p><p>L'enseignement clé : un même principe — le box escalier — se décline aussi bien en <strong>display de sol</strong>, avec fronton et mise en avant sur plusieurs niveaux, qu'en <strong>présentoir de comptoir pliable</strong> pour maîtriser l'encombrement sur une table ou dans le linéaire. Cette modularité, pensée dès la conception, rend le dispositif transposable à de nombreux contextes de vente, du magasin à la librairie.</p>"
+    }
+  ]
+}

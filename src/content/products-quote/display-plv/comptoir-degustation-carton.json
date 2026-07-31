@@ -1,0 +1,164 @@
+{
+  "title": "Comptoir dégustation carton",
+  "seoTitle": "Comptoir dégustation carton pour réaliser des animations en magasin",
+  "seoDescription": "Conception sur mesure de comptoir de dégustation en carton créée spécifiquement pour répondre à vos exigences.",
+  "parentHref": "/stand-expo/stand-de-degustation",
+  "parentLabel": "Stands de dégustation",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le comptoir dégustation carton automatique permet de réaliser facilement une animation en magasin. Imprimée à la demande sur un carton résistant, la PLV sous forme de comptoir de dégustation offre aussi la possibilité de stocker des produits sur plusieurs niveaux et sur 2 faces.</p><ul><li>Matière : carton micro double</li><li>Dimensions : 460 x 450 x 955 mm</li><li>Impression quadri HD</li><li>Plateau en micro double redoublé</li></ul><p>En savoir + : La conception de ce présentoir à montage automatique permet d'offrir une PLV très rapide à installer en point de vente. Le choix de la matière carton permet aussi de faire résister le présentoir à des charges lourdes pour la mise en avant de plusieurs bouteilles. Pour un déploiement encore plus rapide en GMS, découvrez aussi notre <a href=\"/plv/stand-dégustation-automatique\">comptoir à montage instantané</a>, ou complétez votre opération avec un <a href=\"/display-plv/display-pour-bouteilles-de-vins\">présentoir dédié aux flacons</a>.</p>",
+  "image": "/assets/produits/Comptoir%20d%C3%A9gustation%20carton%20sur%20mesure.jpg",
+  "imageAlt": "Comptoir dégustation carton",
+  "gallery": [
+    "/assets/produits/PLV%20Comptoir%20d%C3%A9gustation%20carton.jpg",
+    "/assets/produits/Comptoir%20d%C3%A9gustation%20carton%20pour%20bouteilles.jpg",
+    "/assets/produits/Comptoir%20d%C3%A9gustation%20carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comptoir dégustation carton : quelle solution pour votre animation ?",
+      "subtitle": "Repères pour situer le comptoir de dégustation carton parmi les supports d'animation en point de vente.",
+      "columns": [
+        {
+          "label": "Comptoir dégustation carton"
+        },
+        {
+          "label": "Box automatique (display pop)"
+        },
+        {
+          "label": "Présentoir comptoir"
+        },
+        {
+          "label": "Présentoir distributeur"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro double, plateau redoublé"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Carton ; aussi métal, plexi, PVC"
+            },
+            {
+              "value": "Métal, plexi ou autres matériaux"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Montage automatique, installation rapide"
+            },
+            {
+              "value": "Déploiement instantané"
+            },
+            {
+              "value": "Livré à plat ou monté"
+            },
+            {
+              "value": "Sur mesure selon le mécanisme"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Animation et dégustation en magasin"
+            },
+            {
+              "value": "Opération promotionnelle, force de vente"
+            },
+            {
+              "value": "Mise en avant sur comptoir ou table"
+            },
+            {
+              "value": "Distribution de produits par gravité"
+            }
+          ]
+        },
+        {
+          "criterion": "Présentation produits",
+          "cells": [
+            {
+              "value": "Plusieurs niveaux, 2 faces, charges lourdes"
+            },
+            {
+              "value": "Étagères en niveaux"
+            },
+            {
+              "value": "Peu encombrant, fronton personnalisé"
+            },
+            {
+              "value": "Réapprovisionnement automatique en façade"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Sol, en zone d'animation magasin"
+            },
+            {
+              "value": "Tête de gondole, linéaire, GMS"
+            },
+            {
+              "value": "Comptoir, table, caisse"
+            },
+            {
+              "value": "Entrée magasin, tête de gondole, caisses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Comptoir dégustation carton",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le comptoir de dégustation ?",
+          "answer": "Il est réalisé en carton micro double avec un plateau redoublé, ce qui lui permet de résister à des charges lourdes comme la mise en avant de plusieurs bouteilles. Le carton utilisé par Kontfeel est recyclable et issu de forêts gérées durablement (certifications FSC et PEFC), imprimé à l'encre végétale dans un atelier certifié Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Le comptoir est-il personnalisable ?",
+          "answer": "Oui. Le comptoir est imprimé à la demande en quadri et se personnalise à l'image de votre marque. Notre bureau d'études et notre studio PAO conçoivent le support selon votre objectif et votre cible, avec un interlocuteur unique pour suivre le projet de la conception à la livraison."
+        },
+        {
+          "question": "Est-il facile et rapide à installer en point de vente ?",
+          "answer": "Oui. La conception à montage automatique offre une PLV très rapide à installer en magasin, idéale pour une animation. Pour un déploiement encore plus rapide en GMS, un comptoir à montage instantané existe également."
+        },
+        {
+          "question": "Sous quel délai puis-je obtenir un comptoir de dégustation ?",
+          "answer": "Le devis est établi sous 24 à 48h. La fabrication démarre après validation du bon à tirer (BAT) ; n'hésitez pas à demander une étude personnalisée pour connaître le délai adapté à votre projet et à vos quantités."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        }
+      ]
+    }
+  ]
+}

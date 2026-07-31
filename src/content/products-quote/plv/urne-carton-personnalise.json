@@ -1,0 +1,150 @@
+{
+  "title": "Urne carton personnalisée",
+  "seoTitle": "Urne Carton Personnalisée sur mesure pour jeux concours ou collecte de documents",
+  "seoDescription": "Créez vos urnes carton personnalisées sur mesure grâce aux conceptions originales de Kontfeel pour des jeux concours ou collecte de documents.",
+  "parentHref": "/plv/urne-en-carton",
+  "parentLabel": "Urnes de jeux-concours",
+  "siloSlug": "plv-carton",
+  "body": "<p>L'urne carton personnalisée permet de présenter des jeux concours ou toutes autres type d'opération de communication. La PLV carton est installé sur un comptoir pour collecter des bulletins ou des documents comme des CV. Pour une mise en avant plus haute en allée centrale, le <a href=\"/plv/totem-urne\">support collecteur sur pied</a> constitue une alternative complémentaire.</p><ul><li>Matière carton micro cannelure</li><li>Format : 300 x 300 x 150 mm</li><li>Impression numérique</li><li>Fourni avec un fronton</li></ul><p>Conditionnée à plat sous kit carton avec une notice de montage, la PLV urne se monte ne quelques secondes et se verrouille par encliquetage du fond. PLV fabriquée en carton 100 % recyclable, nous disposons de plusieurs formats optimisés pour être visible en point de vente. Associez-la à un <a href=\"/display-plv/presentoir-de-comptoir-carton\">meuble de caisse en carton</a> pour structurer votre opération promotionnelle.</p>",
+  "image": "/assets/produits/Urne%20carton.jpg",
+  "imageAlt": "Urne carton personnalisée",
+  "gallery": [
+    "/assets/produits/Urne%20carton%20personnalis%C3%A9.jpg",
+    "/assets/produits/Urne%20carton%20de%20comptoir.jpg",
+    "/assets/produits/PLV%20urne%20carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Urne de comptoir ou collecteur sur pied : quel format choisir ?",
+      "subtitle": "L'urne carton personnalisée se pose sur un comptoir ; pour une mise en avant plus haute en allée centrale, le support collecteur sur pied constitue une alternative complémentaire.",
+      "columns": [
+        {
+          "label": "Urne carton personnalisée"
+        },
+        {
+          "label": "Support collecteur sur pied"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Sur un comptoir"
+            },
+            {
+              "value": "En allée centrale (mise en avant plus haute)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "300 x 300 x 150 mm (plusieurs formats optimisés)"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fronton",
+          "cells": [
+            {
+              "value": "Fourni avec un fronton"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Conditionnée à plat sous kit carton avec notice ; se monte en quelques secondes, verrouillage par encliquetage du fond"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Recyclabilité",
+          "cells": [
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur l'urne carton personnalisée",
+      "items": [
+        {
+          "question": "À quoi sert l'urne carton personnalisée ?",
+          "answer": "Elle permet de présenter des jeux concours ou tout autre type d'opération de communication. Installée sur un comptoir, elle collecte des bulletins ou des documents comme des CV."
+        },
+        {
+          "question": "Comment se monte l'urne carton ?",
+          "answer": "Elle est conditionnée à plat sous kit carton avec une notice de montage. La PLV urne se monte en quelques secondes et se verrouille par encliquetage du fond."
+        },
+        {
+          "question": "Quel est le format de l'urne et son matériau ?",
+          "answer": "L'urne est fabriquée en carton micro-cannelure, au format 300 x 300 x 150 mm, avec impression numérique et un fronton fourni. Nous disposons de plusieurs formats optimisés pour être visibles en point de vente."
+        },
+        {
+          "question": "L'urne carton est-elle recyclable ?",
+          "answer": "Oui, la PLV urne est fabriquée en carton 100 % recyclable. Plus largement, Kontfeel privilégie une fabrication éco-conçue : carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), impression à l'encre végétale et atelier certifié Imprim'Vert."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+User-agent: *
+
+# Transactionnels Stripe sans valeur SEO (alignés avec SITEMAP_EXCLUDE dans
+# astro.config.mjs). NB : /display, /stand, /mobilier, /digital sont désormais
+# des redirects 301 (donc volontairement crawlables pour transmettre l'équité).
+Disallow: /success/
+Disallow: /cancel/
+
+Sitemap: https://www.kontfeel.fr/sitemap.xml
+
+# Index du site pour les assistants et crawlers IA (convention llmstxt.org).
+# Pas une directive robots : simple pointeur documentaire, ignoré des parseurs.
+# https://www.kontfeel.fr/llms.txt

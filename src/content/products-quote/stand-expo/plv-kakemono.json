@@ -1,0 +1,155 @@
+{
+  "title": "PLV kakémono",
+  "seoTitle": "PLV Kakémono personnalisé et impression HD",
+  "seoDescription": "Kontfeel est le spécialiste de PLV kakémono sur mesure et personnalisé. Support publicitaire composé d'une bâche enroulée, roll up: idéal pour magasin, brasserie.",
+  "parentHref": "/stand-expo/roll-up",
+  "parentLabel": "Roll-up et kakémonos",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>L'impression de PLV kakémono offre un outil de communication pratique et facile d'utilisation. Support publicitaire composé d'une bâche enroulée, le roll up ou enrouleur permet de promouvoir une brasserie locale en magasin ou diffuser des messages différents sur un salon par exemple. Selon votre budget, comparez ce modèle à notre <a href=\"/stand-expo/roll-up-publicitaire\">enrouleur économique</a> ; pour un affichage suspendu en hauteur, le <a href=\"/impression/kakemono-suspendu\">visuel accroché en plafond</a> reste une alternative efficace.</p><ul><li>Bâche en PVC dos gris occultant</li><li>Impression quadri haute définition</li><li>Dimensions standard : 840 x 2040 mm</li><li>Poids : 2,5 kg</li></ul>",
+  "image": "/assets/produits/PLV%20kak%C3%A9mono%20bi%C3%A8res%20normandie.jpg",
+  "imageAlt": "PLV kakémono",
+  "gallery": [
+    "/assets/produits/PLV%20brasserie%20kak%C3%A9mono.jpg",
+    "/assets/produits/impression%20PLV%20kak%C3%A9mono%20rouen.jpg",
+    "/assets/produits/PLV%20kak%C3%A9mono%20brasserie%20locale.jpg",
+    "/assets/produits/PLV%20kakemono%20sur%20mesure.jpg",
+    "/assets/produits/PLV%20brasserie%20kak%C3%A9mono_1.jpg",
+    "/assets/produits/PLV%20kak%C3%A9mono.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV kakémono : quel support d'affichage choisir ?",
+      "subtitle": "Comparatif de la PLV kakémono (roll up / enrouleur) avec d'autres supports d'affichage vertical de la gamme stand expo, pour orienter votre choix selon l'installation et l'usage.",
+      "columns": [
+        {
+          "label": "PLV kakémono (enrouleur)"
+        },
+        {
+          "label": "Kakémono sur pied"
+        },
+        {
+          "label": "Structure en X (X-banner)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Principe",
+          "cells": [
+            {
+              "value": "Bâche enroulée dans un boîtier que l'on déroule pour l'affichage"
+            },
+            {
+              "value": "Visuel tendu sur un mât télescopique installé sur trépied réglable"
+            },
+            {
+              "value": "Bâche tendue par œillets sur une armature en croix"
+            }
+          ]
+        },
+        {
+          "criterion": "Support imprimé",
+          "cells": [
+            {
+              "value": "Bâche PVC dos gris occultant, impression quadri haute définition"
+            },
+            {
+              "value": "Bâche imprimée maintenue par réglettes clipantes"
+            },
+            {
+              "value": "Bâche imprimée HD certifiée M1"
+            }
+          ]
+        },
+        {
+          "criterion": "Réglage de la hauteur",
+          "cells": [
+            {
+              "value": "Format fixe (dimension standard 840 x 2040 mm)"
+            },
+            {
+              "value": "Hauteur ajustable grâce au mât télescopique"
+            },
+            {
+              "value": "Format fixe selon l'armature"
+            }
+          ]
+        },
+        {
+          "criterion": "Changement de visuel",
+          "cells": [
+            {
+              "value": "Possible en remplaçant la bâche"
+            },
+            {
+              "value": "Changement de visuel facile"
+            },
+            {
+              "value": "Renouvellement du seul visuel sur bâche au fil des campagnes"
+            }
+          ]
+        },
+        {
+          "criterion": "Installation",
+          "cells": [
+            {
+              "value": "Déploiement rapide, peu encombrant une fois enroulé"
+            },
+            {
+              "value": "Installé sur trépied réglable, livré en sac de transport matelassé"
+            },
+            {
+              "value": "Montage et démontage rapides, fourni en sac de transport"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Promotion en magasin et diffusion de messages sur salon"
+            },
+            {
+              "value": "Signalétique intérieur comme extérieur"
+            },
+            {
+              "value": "Représentations commerciales en intérieur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV kakémono",
+      "items": [
+        {
+          "question": "De quel matériau et de quelles dimensions se compose la PLV kakémono ?",
+          "answer": "La PLV kakémono est composée d'une bâche en PVC à dos gris occultant, imprimée en quadrichromie haute définition. La dimension standard est de 840 x 2040 mm pour un poids d'environ 2,5 kg. Le dos occultant évite la transparence et garantit la lisibilité du visuel."
+        },
+        {
+          "question": "Peut-on personnaliser entièrement le visuel ?",
+          "answer": "Oui. Le visuel est imprimé en quadri haute définition à partir de votre charte graphique. Notre bureau d'études et notre studio PAO contrôlent le fichier avant impression ; la fabrication démarre après validation du BAT (bon à tirer), avec un interlocuteur unique tout au long du projet."
+        },
+        {
+          "question": "Pour quels usages la PLV kakémono est-elle adaptée ?",
+          "answer": "Pratique et facile à utiliser, le roll up (ou enrouleur) sert à promouvoir une marque ou un produit en magasin comme à diffuser différents messages sur un salon professionnel. Peu encombrant une fois enroulé, il se transporte et s'installe rapidement."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un devis ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h. La fabrication est française et la production lancée après validation du bon à tirer. Pour les bâches PVC usagées, Kontfeel propose par ailleurs un service de collecte et de valorisation en objets publicitaires."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        }
+      ]
+    }
+  ]
+}

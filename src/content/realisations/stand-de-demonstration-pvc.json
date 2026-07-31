@@ -1,0 +1,85 @@
+{
+  "title": "Stand de démonstration PVC",
+  "client": "Client confidentiel",
+  "sector": "Événementiel",
+  "category": "PLV de sol",
+  "order": 40,
+  "description": "Le montage du stand de démonstration pvc est très simple et nécessite seulement quelques secondes d'installation en magasin.",
+  "challenge": "Le montage du stand de démonstration pvc est très simple et nécessite seulement quelques secondes d'installation en magasin.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Comptoir-de-degustation.jpg",
+  "imageAlt": "Stand de démonstration PVC",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Stand de démonstration PVC pour magasin\n\nLe montage du stand de démonstration PVC est très simple et nécessite seulement quelques secondes d’installation. Comptoirs de promotions pliables mais robuste, nos modèles se déclinent en comptoir plastique avec fronton, en borne d’accueil pliante ou encore en comptoir textile, dit aussi comptoir parapluie. Pour réussir à coup sûr vos animations en point de vente ou sur un salon, découvrez notre large gamme de matériel de [stand expo](https://www.kontfeel.fr/stand-expo) réutilisable.\n\nRésistant aux chocs ou aux traces, notre stand de démonstration PVC sert aussi de stand de dégustation car Il se nettoie avec un simple chiffon et de l’eau. Celui-ci est idéal pour faire découvrir un produit alimentaire sans tacher ou endommager le visuel. Vous souhaitez faire imprimer votre prochain [comptoir publicitaire PVC](https://www.kontfeel.fr/stand-expo/comptoir-publicitaire-pvc) ? [Contactez-nous](https://www.kontfeel.fr/contact)\n\n## L’impression de votre stand de dégustation personnalisé\n\nPLV économique, le comptoir de démonstration ou stand de dégustation est également disponible sous forme de présentoir de sol en carton. Indispensable pour la promotion en grande surface, dans un hall ou une galerie marchande de magasin, le comptoir d’accueil se personnalise également de fronton surélevé et de décors découpés sur mesure.\n\nVous recherchez des modèles de stand de dégustation promotionnel ? Contactez-nous pour imaginer votre prochain stand d’accueil, stand de démonstration ou encore stand carton recyclé."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment ce stand de démonstration PVC a été conçu et fabriqué",
+      "subtitle": "La méthode Kontfeel appliquée à ce comptoir de démonstration personnalisé, du brief à la livraison.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Après la demande, un devis est établi sous 24 à 48h et l'interlocuteur unique cadre l'usage : démonstration et dégustation en point de vente ou sur salon. Le bureau d'études définit le format du comptoir, son fronton et la contrainte de pliage à plat pour un transport et un montage en quelques secondes."
+        },
+        {
+          "number": "02",
+          "heading": "Design & PAO",
+          "description": "Le studio prépare l'impression HD du visuel destiné à être contrecollée sur PVC, en respectant la charte de la marque. Le rendu est contrôlé avant fabrication, le comptoir étant imprimé pour rester lisible et attractif en animation."
+        },
+        {
+          "number": "03",
+          "heading": "Validation du BAT",
+          "description": "Rien ne part en production sans un bon à tirer validé par le client. Cette étape verrouille les visuels, le format et les finitions du stand de démonstration avant le lancement de l'impression et de la découpe."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "La production est intégrée et réalisée en France. Le stand pliable est conditionné sous sac de transport pour une logistique simple, puis livré prêt à être déployé en magasin, en hall ou en galerie marchande."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — stand de démonstration PVC",
+      "items": [
+        {
+          "question": "Pourquoi avoir choisi le PVC plutôt que le carton pour ce stand ?",
+          "answer": "Le PVC a été retenu pour sa robustesse et sa réutilisation : le comptoir résiste aux chocs et aux traces, et se nettoie d'un simple chiffon et d'eau. C'est ce qui le rend adapté à la dégustation, où un produit alimentaire peut être manipulé sans tacher ni endommager le visuel. Le même comptoir de démonstration existe aussi en présentoir de sol carton pour un usage plus économique et ponctuel."
+        },
+        {
+          "question": "Le stand est-il facile à installer et à transporter ?",
+          "answer": "Oui. Le comptoir est pliable mais robuste, son montage ne nécessite que quelques secondes d'installation. Il est conditionné sous sac de transport, ce qui facilite le déplacement d'une animation à l'autre, en magasin comme sur un salon."
+        },
+        {
+          "question": "Ce dispositif est-il réutilisable d'une animation à l'autre ?",
+          "answer": "Oui, c'est l'un de ses atouts. Conçu pour un usage répété, ce comptoir s'inscrit dans la gamme de matériel de stand expo réutilisable de Kontfeel. Sa résistance aux chocs et son nettoyage facile lui permettent d'enchaîner les opérations de démonstration et de dégustation sans s'abîmer."
+        },
+        {
+          "question": "Peut-on l'adapter à un autre secteur ou à un autre besoin ?",
+          "answer": "Oui. Chaque support est conçu sur mesure : le comptoir se décline en version avec fronton, en borne d'accueil pliante ou en comptoir textile (dit comptoir parapluie), et peut recevoir un fronton surélevé ou des décors découpés. Pour un nouveau projet, le devis est établi sous 24 à 48h, le planning étant ensuite ajusté selon la demande."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet a été mené entièrement sur mesure, de la conception à la fabrication, avec une production intégrée et française. Le résultat est un comptoir de démonstration en PVC pliable qui se monte en quelques secondes, se nettoie d'un simple coup de chiffon et résiste aux chocs comme aux traces — autant de qualités qui le rendent aussi pertinent pour la dégustation alimentaire que pour la promotion d'un produit en grande surface, en hall ou en galerie marchande.</p><p>L'enseignement de ce cas est simple : pour une animation en point de vente, le bon matériau dépend de l'usage. Là où le carton offre une PLV économique et ponctuelle, le PVC apporte robustesse, propreté et réutilisation pour des opérations répétées. Savoir arbitrer entre ces options, et concevoir un support pliable et facile à déployer sur le terrain, fait partie du savoir-faire de fabricant sur mesure que Kontfeel met au service de chaque marque.</p>"
+    }
+  ]
+}

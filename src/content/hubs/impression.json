@@ -1,0 +1,244 @@
+{
+  "label": "Impression",
+  "seoTitle": "Impression PLV & supports de communication sur mesure — Grand format, packaging, textile | KONTFEEL",
+  "seoDescription": "Studio de création et réseau d'imprimeurs : impression HD petit et grand format sur carton, PVC, forex, textile et adhésif. Affiches, signalétique de linéaire, packaging, coffrets et objets publicitaires personnalisés.",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Impression de vos supports de communication",
+      "subheading": "Notre studio de création graphique imagine vos supports d'aide à la vente et préconise le bon format selon vos objectifs budgétaires et logistiques. Impression de qualité, reproduction de vos visuels en petit et grand format sur de multiples supports : carton, tissu polyester, PVC, forex, textile ou adhésif. Notre réseau d'imprimeurs offre un large éventail de produits publicitaires, de la création à la mise en production.",
+      "image": "/assets/produits/categories/Impression_20PLV.jpg",
+      "imageAlt": "Impression PLV et supports de communication grand format sur mesure",
+      "badges": [
+        { "text": "Petit & grand format", "green": false },
+        { "text": "Studio de création intégré", "green": false },
+        { "text": "Devis sous 24h", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demander un devis →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir la sélection →", "href": "#supports", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "anchor": "savoir-faire",
+      "nav_label": "Notre savoir-faire",
+      "heading": "L'impression des supports PLV en HD et sur mesure",
+      "content": "<p>Quels que soient vos besoins — <strong>communication d'entreprise</strong> ou <strong>marketing produit</strong> — nous réalisons une belle impression PLV sur n'importe quel support pour optimiser votre visibilité en magasin comme en événement (salons, expositions, séminaires). Fabricant de supports et imprimeur grand format, nous produisons vos impressions à la demande.</p><p>Gestion de projet de bout en bout, de la création à la mise en production : plaquette, pochette, brochure, dossier de presse, poster… Notre maîtrise des procédés <strong>numérique, offset et grand format</strong> nous permet de préconiser le support adapté à chaque message et à chaque budget.</p><ul><li><strong>Supports multiples</strong> — carton, tissu polyester, PVC, forex, textile, adhésif.</li><li><strong>Tous formats</strong> — du flyer A5 à la bâche grand format, en petite ou grande série.</li><li><strong>Réseau d'imprimeurs</strong> — un large éventail de produits publicitaires (sac, parasol, nappe, sérigraphie, broderie…).</li></ul>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Un support imprimé pour chaque besoin",
+      "content": "<p>On ne choisit pas le même support pour promouvoir un produit, mettre en avant une offre ou faire la promotion d'un événement — et le lieu (intérieur ou extérieur) influence le format. Un <strong>cavalier de comptoir</strong> souligne une nouveauté en caisse, un <strong>parasol imprimé</strong> est visible de loin en événement, un <strong>sac publicitaire</strong> sert la notoriété à l'extérieur du point de vente.</p><p>Bien choisir ces supports est essentiel dans votre stratégie de communication : <strong>image professionnelle</strong>, <strong>ciblage efficace</strong> et <strong>différenciation</strong>. L'impression sur support de communication diffuse vos messages de manière efficace et visuelle, des affiches aux accessoires de linéaire en passant par les porte-brochures.</p>"
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "supports",
+      "nav_label": "Supports imprimés",
+      "heading": "Supports imprimés & signalétique",
+      "subtitle": "Affiches, posters, dépliants et brochures pour relayer vos messages, signalétique de linéaire (réglettes, nez de tablette, bandes de rive, stop-rayon) pour théâtraliser le rayon, stickers de sol et cavaliers de comptoir pour capter le regard au plus près de l'achat. Des supports personnalisés adaptés à chaque emplacement du point de vente.",
+      "products": [
+        {
+          "title": "Affiche A1",
+          "image": "/assets/produits/affiche-A1_1.jpg",
+          "imageAlt": "Affiche A1 imprimée grand format",
+          "tag": "Grand format",
+          "description": "Affiche grand format A1 pour annoncer une offre ou un événement avec un impact visuel maximal en vitrine comme en intérieur.",
+          "href": "/impression/affiche-a1"
+        },
+        {
+          "title": "Brochure 4 pages",
+          "image": "/assets/produits/brochure-4-pages-pour-plv.jpg",
+          "imageAlt": "Brochure 4 pages imprimée pour PLV",
+          "description": "Brochure 4 pages pour présenter une gamme, une offre ou votre entreprise — finition soignée, à laisser sur stand ou comptoir.",
+          "href": "/impression/brochure-4-pages"
+        },
+        {
+          "title": "Dépliant 3 volets",
+          "image": "/assets/produits/depliant-3-volets-plv-salon.jpg",
+          "imageAlt": "Dépliant 3 volets imprimé pour salon et PLV",
+          "description": "Dépliant 3 volets format compact et richement informatif, idéal pour les salons et la remise en main propre.",
+          "href": "/impression/depliant-3-volets"
+        },
+        {
+          "title": "Flyer promotionnel A5",
+          "image": "/assets/produits/Flyers%20promo%20A5.jpg",
+          "imageAlt": "Flyer promotionnel A5 imprimé",
+          "tag": "Petite & grande série",
+          "description": "Flyer promotionnel A5 économique pour relayer une offre ou un lancement, en petite comme en grande série.",
+          "href": "/impression/flyer-promotionnel-a5"
+        },
+        {
+          "title": "Réglette de linéaire en PVC",
+          "image": "/assets/produits/impression%20R%C3%A9glette%20lin%C3%A9aire%20en%20pvc.jpg",
+          "imageAlt": "Réglette de linéaire imprimée en PVC rigide",
+          "description": "Réglette PVC rigide pour segmenter et baliser vos rayons — découpe à la dimension exacte des rayonnages.",
+          "href": "/impression/reglette-lineaire-en-pvc",
+          "specs": [
+            { "text": "PVC rigide" }
+          ]
+        },
+        {
+          "title": "Nez de tablette sur mesure",
+          "image": "/assets/produits/nez-de-tablette-sur-mesure-pvc.jpg",
+          "imageAlt": "Nez de tablette sur mesure imprimé en PVC",
+          "description": "Nez de tablette PVC imprimé pour habiller le bord de rayon et marquer un prix ou une promotion en bout de linéaire.",
+          "href": "/impression/nez-de-tablette-sur-mesure"
+        },
+        {
+          "title": "Bande de rive",
+          "image": "/assets/produits/Bande-de-Rive-1170x780px-Kontfeel-1_1.jpg",
+          "imageAlt": "Bande de rive imprimée pour bord de linéaire",
+          "description": "Bande de rive imprimée pour habiller le rebord des étagères et donner une identité forte au linéaire.",
+          "href": "/impression/bande-de-rive"
+        },
+        {
+          "title": "Stop-rayon merchandising",
+          "image": "/assets/produits/stop-rayon-merchandising-contour-de-prix.png",
+          "imageAlt": "Stop-rayon merchandising imprimé avec contour de prix",
+          "description": "Stop-rayon perpendiculaire au linéaire pour interrompre la marche du client et signaler une nouveauté ou une promotion.",
+          "href": "/impression/stop-rayon-merchandising"
+        },
+        {
+          "title": "Stickers de sol antidérapant",
+          "image": "/assets/produits/stickers-de-sol-antiderapant-en-magasin.jpg",
+          "imageAlt": "Stickers de sol antidérapant imprimés en magasin",
+          "description": "Sticker de sol antidérapant pour guider le parcours client et capter le regard au sol du point de vente.",
+          "href": "/impression/stickers-de-sol-antiderapant"
+        },
+        {
+          "title": "Cavalier de comptoir",
+          "image": "/assets/produits/Chevalet-Comptoir-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Cavalier de comptoir imprimé en carton",
+          "description": "Cavalier de comptoir pour souligner une nouveauté en caisse — petit support à fort taux de lecture au moment de l'encaissement.",
+          "href": "/impression/cavalier-de-comptoir"
+        },
+        {
+          "title": "Vitrophanie personnalisée",
+          "image": "/assets/produits/vitrophanie-personnalisee-magasin.jpg",
+          "imageAlt": "Vitrophanie personnalisée imprimée pour vitrine de magasin",
+          "description": "Vitrophanie adhésive personnalisée pour habiller vos vitrines et relayer une campagne visible depuis la rue.",
+          "href": "/impression/vitrophanie-personnalisee"
+        },
+        {
+          "title": "Kakémono suspendu",
+          "image": "/assets/produits/kakemono-suspendu-pour-lineaire.jpg",
+          "imageAlt": "Kakémono suspendu imprimé pour linéaire",
+          "description": "Kakémono suspendu installé en hauteur pour signaler une zone ou une marque et marquer l'emplacement dans le magasin.",
+          "href": "/impression/kakemono-suspendu"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "packaging",
+      "nav_label": "Packaging & coffrets",
+      "heading": "Packaging & coffrets",
+      "subtitle": "Cartonnettes, étuis et fourreaux pour habiller le produit, coffrets écrin et coffrets bouteille pour valoriser une offre cadeau ou premium, valisettes et coffrets de presse pour vos opérations de relations presse. Un packaging imprimé qui prolonge votre identité de marque jusque dans la main du client.",
+      "products": [
+        {
+          "title": "Cartonnette personnalisée",
+          "image": "/assets/produits/cartonnette-personnalisee-produit-magasin.jpg",
+          "imageAlt": "Cartonnette personnalisée imprimée pour produit en magasin",
+          "description": "Cartonnette imprimée sur mesure pour blister ou suspension produit — support de communication directement au contact de l'article.",
+          "href": "/impression/cartonnette-personnalisee"
+        },
+        {
+          "title": "Étui carton packaging",
+          "image": "/assets/produits/etui-plv-carton-packaging.jpg",
+          "imageAlt": "Étui carton packaging imprimé sur mesure",
+          "description": "Étui carton packaging imprimé pour protéger et valoriser le produit tout en relayant votre identité de marque.",
+          "href": "/impression/etui-carton-packaging"
+        },
+        {
+          "title": "Fourreau packaging cosmétiques",
+          "image": "/assets/produits/fourreau-carton-produits-cosmetiques.jpg",
+          "imageAlt": "Fourreau packaging carton pour produits cosmétiques",
+          "description": "Fourreau carton imprimé pour produits cosmétiques — finition soignée qui habille l'emballage et renforce la perception premium.",
+          "href": "/impression/fourreau-packaging-produits-cosmetiques"
+        },
+        {
+          "title": "Coffret écrin",
+          "image": "/assets/produits/Ecrin-1170x780px-Kontfeel-2_1.jpg",
+          "imageAlt": "Coffret écrin imprimé avec finition premium",
+          "tag": "Premium",
+          "description": "Coffret écrin haut de gamme pour sublimer un produit cadeau ou une édition limitée — écrin valorisant à l'ouverture.",
+          "href": "/impression/coffret-ecrin"
+        },
+        {
+          "title": "Coffret bouteille",
+          "image": "/assets/produits/Coffret-Bouteille-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret bouteille personnalisé imprimé",
+          "description": "Coffret bouteille personnalisé pour la mise en valeur de spiritueux, vins ou produits d'épicerie fine en cadeau d'affaires.",
+          "href": "/impression/coffret-bouteille-personnalise"
+        },
+        {
+          "title": "Valisette carton",
+          "image": "/assets/produits/valise-demonstration-commerciale-carton.jpg",
+          "imageAlt": "Valisette carton de démonstration commerciale imprimée",
+          "description": "Valisette carton imprimée pour la démonstration commerciale ou le transport d'échantillons — pratique et personnalisable.",
+          "href": "/impression/valisette-carton"
+        },
+        {
+          "title": "Coffret de presse",
+          "image": "/assets/produits/Dossier-Presse-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Coffret de presse imprimé pour relations presse",
+          "description": "Coffret de presse sur mesure pour vos opérations de relations presse et l'envoi d'échantillons aux journalistes et influenceurs.",
+          "href": "/impression/coffret-presse"
+        },
+        {
+          "title": "PLV factice",
+          "image": "/assets/produits/Boite-Factice-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "PLV factice imprimée pour mise en avant produit",
+          "description": "Boîte factice imprimée reproduisant le produit en grand format ou en volume pour théâtraliser une mise en avant.",
+          "href": "/impression/plv-factice"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "objets",
+      "nav_label": "Textile & objets pub",
+      "heading": "Textile & objets publicitaires",
+      "subtitle": "Sacs, nappes, parasols, bâches : des supports textiles et grand format imprimés en sérigraphie, broderie ou numérique pour exister hors du point de vente, en événement comme à l'extérieur du magasin. Une visibilité durable qui sert la notoriété de la marque.",
+      "products": [
+        {
+          "title": "Sac personnalisé",
+          "image": "/assets/produits/Sac-Papier-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Sac personnalisé imprimé pour magasin",
+          "description": "Sac publicitaire personnalisé qui sert la notoriété à l'extérieur du point de vente — un support mobile vu bien au-delà du magasin.",
+          "href": "/impression/sac-personnalise"
+        },
+        {
+          "title": "Nappe personnalisée avec logo",
+          "image": "/assets/produits/nappe-personnalisee-avec-logo.jpg",
+          "imageAlt": "Nappe personnalisée imprimée avec logo pour événement",
+          "description": "Nappe imprimée à votre logo pour habiller une table de salon, un stand ou un événement aux couleurs de la marque.",
+          "href": "/impression/nappe-personnalisee-avec-logo"
+        },
+        {
+          "title": "Parasol personnalisé",
+          "image": "/assets/produits/parasol-avec-impression-personnalisee-pour-magasin.png",
+          "imageAlt": "Parasol avec impression personnalisée pour magasin et événement",
+          "tag": "Extérieur",
+          "description": "Parasol imprimé visible de loin en événement et en extérieur — un support grand format qui marque la présence de la marque.",
+          "href": "/impression/parasol-avec-impression-personnalisee"
+        },
+        {
+          "title": "Bâche publicitaire personnalisée",
+          "image": "/assets/produits/B%C3%A2che%20publicitaire%20pour%20communication%20d%27entreprise.jpg",
+          "imageAlt": "Bâche publicitaire personnalisée pour communication d'entreprise",
+          "description": "Bâche publicitaire grand format pour la communication d'entreprise en intérieur comme en extérieur — visibilité maximale.",
+          "href": "/impression/bache-publicitaire-personnalisee"
+        }
+      ]
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet d'impression sur mesure ?",
+      "body": "Décrivez-nous votre support, votre format et votre quantité — notre studio préconise la solution adaptée à vos objectifs budgétaires et logistiques, et vous répond sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

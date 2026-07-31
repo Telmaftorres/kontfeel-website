@@ -1,0 +1,195 @@
+{
+  "seoTitle": "L'utilisation de PLV écran offre une communication ultra dynamique",
+  "seoDescription": "L'instaltion de PLV écran en vitrine ou en linéaire de magasin dynamise l'offre et pour un atout majeur pour capter l'attention de futurs clients",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "PLV écrans",
+      "subheading": "Quand l'image statique ne suffit plus",
+      "intro": "Un écran intégré dans une PLV apporte **mouvement, son et interactivité** : pour démontrer un produit, raconter une marque ou faire défiler des promotions. Deux formats selon l'usage : **portable** pour les salons, **permanent** pour le magasin. La vidéo au service de votre point de vente.",
+      "image": "/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg",
+      "imageAlt": "PLV intégrant un écran digital pour point de vente",
+      "gallery": [
+        "/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg",
+        "/assets/produits/Rollup-Luxe-Kakemono-Pied-Ecrans-1170x780-V2_1.jpg",
+        "/assets/produits/Totem-Ecran-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Rollup-Luxe-Ecran-Kontfeel-600x600-1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Écran HD intégré",
+          "green": false
+        },
+        {
+          "text": "Lecture USB / HDMI",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les deux formats PLV écrans",
+      "subtitle": "Choisissez le format selon votre scénario : nomade ou permanent.",
+      "products": [
+        {
+          "title": "Roll up écran",
+          "image": "/assets/produits/Rollup-Luxe-Kakemono-Pied-Ecrans-1170x780-V2_1.jpg",
+          "imageAlt": "Roll up écran",
+          "description": "Le roll up associé à un écran offre un affichage multimédia qui garantit une excellente visibilité de la marque en magasin ou lors de salons professionnels",
+          "href": "/plv-digitale/roll-up-ecran"
+        },
+        {
+          "title": "Totem écran",
+          "image": "/assets/produits/Totem-Ecran-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Totem écran",
+          "description": "Equipé d'un écran parfois tactile, le totem écran permet au public d'accéder à de l’information enrichie et de diffuser du contenu en haute qualité d’image",
+          "href": "/plv-digitale/totem-ecran"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Roll-up écran ou totem écran — quel format ?",
+      "content": "<a href=\"/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg\"></a><h2>Ecran publicitaire pour PLV sur mesure</h2><p>Les technologies du digital sont omniprésentes dans notre vie contemporaine et de nombreuses marques s'équipent de totem vidéo, de borne tactile ou de PLV écran. L'écran LCD ou écran LED offre de multiples possibilités de communication sur le point de vente. Il s'intègre facilement à la PLV sur mesure, au mobilier commercial mais aussi aux linéaires des magasins.</p><p>Support dynamique, l’écran est complémentaire et permettra de faire la démonstration du produit dans un spot publicitaire. Installé dans un présentoir, en vitrine ou en tête de gondole, l’écran est un atout supplémentaire pour capter l’attention des consommateurs sur des marchés concurrentiels ou High Tech.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Roll-up ou totem — quel choix ?",
+      "subtitle": "Croisez votre contexte d'usage avec le format adapté.",
+      "columns": [
+        {
+          "label": "Roll-up écran"
+        },
+        {
+          "label": "Totem écran"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "✓✓ Sac"
+            },
+            {
+              "value": "Flight-case"
+            }
+          ]
+        },
+        {
+          "criterion": "Taille écran",
+          "cells": [
+            {
+              "value": "22\""
+            },
+            {
+              "value": "32 à 55\""
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "< 2 min"
+            },
+            {
+              "value": "10 min"
+            }
+          ]
+        },
+        {
+          "criterion": "Permanent",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "Salon, rdv client"
+            },
+            {
+              "value": "Accueil, showroom"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "L'écran tactile pour une PLV dynamique et interactive",
+      "content": "<p>Associer la publicité sur le lieu de vente à un écran publicitaire, comme une tablette tactile, permet de mener une campagne de marketing point de vente complète et efficace. L'écran peut servir de support pour guider le client dans sa recherche de produits en magasin et le rendre autonome.</p><p>L'usage d'un écran tactile permet aussi d'échanger avec le visiteur du point de vente et de traiter des données précieuses pour adapter sa communication. La PLV écran enrichit l'expérience d'achat avec du contenu ludique, qu'elle soit installée en linéaire, en vitrine ou intégrée directement dans le présentoir.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV écran",
+      "items": [
+        {
+          "question": "Quelle technologie d'écran propose Kontfeel pour la PLV ?",
+          "answer": "La PLV écran s'appuie sur un écran LCD ou un écran LED, qui offre de multiples possibilités de communication sur le point de vente et un support dynamique pour la démonstration produit."
+        },
+        {
+          "question": "Où installer une PLV écran en magasin ?",
+          "answer": "L'écran s'intègre facilement à la PLV sur mesure, au mobilier commercial et aux linéaires. Il peut être installé dans un présentoir, en vitrine ou en tête de gondole pour capter l'attention des consommateurs."
+        },
+        {
+          "question": "La PLV écran peut-elle être tactile ?",
+          "answer": "Oui. L'écran tactile permet de guider le client dans sa recherche de produits, de le rendre autonome, d'échanger avec le visiteur du point de vente et de traiter des données pour adapter la communication."
+        },
+        {
+          "question": "Comment obtenir un projet de PLV écran sur mesure ?",
+          "answer": "Kontfeel conçoit ses PLV digitales sur mesure et accompagne chaque projet via un interlocuteur unique, du conseil à la logistique. Vous pouvez demander un devis sur mesure, généralement transmis sous 24 à 48h."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV écran ? Parlons-en.",
+      "body": "Conception, fabrication, intégration écran et habillage personnalisé. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

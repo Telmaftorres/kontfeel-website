@@ -1,0 +1,85 @@
+{
+  "title": "L’installation de podium pour vélo électrique",
+  "client": "Client confidentiel",
+  "sector": "Bricolage & Maison",
+  "category": "Événementielle",
+  "order": 35,
+  "description": "Nous fabriquons votre podium vélo et assurons la fabrication de vos PLV sur différents supports : présentoir carton, métal, bois ou plastique",
+  "challenge": "Nous fabriquons votre podium vélo et assurons la fabrication de vos PLV sur différents supports : présentoir carton, métal, bois ou plastique",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Podium-1170x780-1.jpg",
+  "imageAlt": "L’installation de podium pour vélo électrique",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## La fabrication de PLV podium vélo\n\nVous cherchez un podium vélo pour assurer la visibilité de votre marque de cycle ? Vous pouvez solliciter nos experts pour assurer une conception sur mesure d’estrade de présentation. Nous assurons la fabrication de PLV sur différents supports : présentoir en carton, [mobilier commercial](https://www.kontfeel.fr/mobilier-commercial) permanent en bois ou en métal. Nous gérons aussi l’impression sur différentes matières comme le PVC forex ou le dibond.\n\nPour une communication en magasin, pour des salons professionnels ou des manifestations sportives, nous étudions votre besoin et proposons le support adapté à vos attentes. Vous souhaitez échanger sur nos solutions de podium vélo ? [Contactez-nous](http://kontfeel.fr/contact).\n\n## Confiez votre brief à un expert en PLV sur mesure\n\nFabrication de [podium carton](https://www.kontfeel.fr/plv/podium-carton) sur mesure, nous accompagnons des marques reconnus dans l’univers du cyclisme mais aussi des jeunes start up spécialiste du vélo électrique.\n\nNous assurons la présence de nos clients en vitrine de magasin ou lors de dispositifs promotionnels avec la réalisation de podium carton, de drapeaux, de kakémono ou de mur d’image pour offrir une visibilité maximale en point de vente pour les vélos ou des accessoires de cycle. Vous recherchez un dispositif pour présenter un vélo ? [Contactez-nous](http://kontfeel.fr/contact) pour la réalisation d’un corner spécifique pour votre marque de vélo électrique par exemple."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous concevons un podium vélo sur mesure",
+      "subtitle": "De l'étude du brief à la livraison, chaque podium d'exposition est conçu et fabriqué en France selon le support adapté à votre marque de cycle.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude du besoin",
+          "description": "Vous nous transmettez votre projet (marque de cycle, vélo ou accessoire à présenter, lieu de communication : magasin, salon professionnel ou manifestation sportive). Notre bureau d'études analyse le besoin et propose le support adapté à vos attentes. Le devis sur mesure est établi sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & choix du support",
+          "description": "Le studio conçoit l'estrade de présentation sur mesure et sélectionne la matière la plus pertinente : présentoir carton, mobilier commercial permanent en bois ou métal, ou impression sur PVC Forex ou dibond. Le design et la PAO sont réalisés en interne, en cohérence avec l'univers de votre marque."
+        },
+        {
+          "number": "03",
+          "heading": "Maquette & validation BAT",
+          "description": "Nous présentons les visuels, formats et le calage graphique pour validation. La fabrication ne démarre qu'après votre bon à tirer : vous validez le rendu avant lancement en production."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Le podium est produit dans nos ateliers (atelier certifié Imprim'Vert), puis conditionné sous carton de protection et livré. Nous pouvons compléter le dispositif par d'autres supports — drapeaux, kakémono, mur d'image — avec un interlocuteur unique pour piloter le projet."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — podium et PLV pour vélo électrique",
+      "items": [
+        {
+          "question": "Pourquoi un habillage PVC plutôt que du carton pour un podium vélo ?",
+          "answer": "Le choix du support dépend de l'usage. Pour ce podium, l'habillage a été réalisé en PVC imprimé Forex, une matière rigide et résistante adaptée à la présentation d'un vélo en magasin ou sur un salon. Selon le besoin, nous proposons aussi le présentoir carton (recyclable, pour des opérations promotionnelles légères) ou du mobilier commercial permanent en bois ou en métal pour une présentation durable. Nous étudions votre besoin pour recommander la matière la plus adaptée."
+        },
+        {
+          "question": "Le dispositif peut-il aller au-delà du podium seul ?",
+          "answer": "Oui. Au-delà de l'estrade de présentation, nous réalisons l'ensemble des supports nécessaires à la visibilité de la marque : podium carton, drapeaux, kakémono ou mur d'image. L'objectif est d'assurer la présence du vélo en vitrine de magasin ou lors de dispositifs promotionnels, jusqu'à la création d'un corner spécifique dédié à votre marque de cycle."
+        },
+        {
+          "question": "Ce type de podium convient-il à d'autres contextes que le magasin ?",
+          "answer": "Oui. Nous concevons ces dispositifs pour la communication en magasin, mais aussi pour les salons professionnels et les manifestations sportives. Le format et la matière sont étudiés en fonction du lieu d'exposition et du produit à mettre en valeur — vélo ou accessoires de cycle."
+        },
+        {
+          "question": "Le podium est-il fabriqué sur mesure et en France ?",
+          "answer": "Oui. La conception et la fabrication sont réalisées sur mesure, en production intégrée et en France. Nous accompagnons aussi bien des marques reconnues de l'univers du cyclisme que de jeunes start-up spécialistes du vélo électrique, avec une étude personnalisée à chaque projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre une réponse <strong>sur mesure</strong> à un besoin de visibilité précis : valoriser un vélo électrique en point de vente sur une estrade de présentation conçue et fabriquée pour la marque. L'habillage en PVC imprimé Forex, conditionné sous carton de protection, a été retenu pour son rendu et sa tenue en magasin comme sur salon.</p><p>L'enseignement clé tient à la logique multi-supports. Plutôt qu'un produit catalogue unique, le podium s'inscrit dans un dispositif complet — présentoir carton, mobilier bois ou métal, drapeaux, kakémono, mur d'image — dont la matière et le format sont choisis selon le lieu (magasin, salon professionnel, manifestation sportive) et le produit à présenter. C'est cette capacité à étudier le besoin puis à recommander le bon support qui permet d'aller jusqu'au corner de marque dédié.</p><p>Avec une <strong>fabrication française</strong> en production intégrée, du devis au montage en passant par la conception et la validation du BAT, chaque dispositif est pensé pour offrir une visibilité maximale au vélo et à ses accessoires en point de vente.</p>"
+    }
+  ]
+}

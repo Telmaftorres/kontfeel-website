@@ -1,0 +1,142 @@
+{
+  "title": "Cavalier de table",
+  "seoTitle": "Impression quadri recto cavalier ou chevalet de table en carton personnalisable",
+  "seoDescription": "Le cavalier de table ou de comptoir offre une excellente visibilité pour la promotion d'une offre en magasin ou dans un restaurant",
+  "parentHref": "/plv/panneau-chevalet",
+  "parentLabel": "Panneaux chevalets et cavaliers de table",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le cavalier de table ou cavalier de comptoir se personnalise avec des messages, des contenus, des couleurs pour un rendu original sur un comptoir de magasin de presse mais aussi sur des tables en bureau de tabac.</p><ul><li>Support papier couché demi mat - 350 gr</li><li>Format : 18 x 20 cm</li><li>Impression quadri recto + pelliculage</li><li>Montage par encoches faciles</li></ul><p>L'impression du cavalier de comptoir est possible sur de la carte mais aussi sur un carton micro cannelure. Disponible sous plusieurs format, la PLV de comptoir est économique et s'adapte en dimensions. Pour annoncer une nouveauté en librairie, découvrez aussi le <a href=\"/impression/cavalier-de-comptoir-en-carton\">modèle en carton micro-cannelure</a>, ou un <a href=\"/display-plv/presentoir-de-table-en-carton\">présentoir de table à étages</a> pour exposer davantage de produits.</p>",
+  "image": "/assets/produits/cavalier%20de%20table_1.jpg",
+  "imageAlt": "Cavalier de table",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Cavalier de table : positionnement face aux autres supports imprimés",
+      "subtitle": "Comparatif indicatif établi à partir des caractéristiques décrites pour chaque support. « Non précisé » signale une information non documentée pour le produit concerné.",
+      "columns": [
+        {
+          "label": "Cavalier de table"
+        },
+        {
+          "label": "Cartonnette"
+        },
+        {
+          "label": "Bande de rive"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matériau",
+          "cells": [
+            {
+              "value": "Papier couché demi mat 350 g, ou carton micro-cannelure"
+            },
+            {
+              "value": "Carton compact ou carton kraft (recyclable, biodégradable)"
+            },
+            {
+              "value": "Papier épais ou PVC souple"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri recto + pelliculage"
+            },
+            {
+              "value": "Impression quadri offset ou numérique"
+            },
+            {
+              "value": "Impression sur mesure recto (option recto/verso)"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir, table d'exposition, bureau de tabac, magasin de presse"
+            },
+            {
+              "value": "À l'arrière du produit ou suspendue en linéaire (trou européen)"
+            },
+            {
+              "value": "Sur le rebord des étagères, en linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "18 x 20 cm, déclinable en dimensions"
+            },
+            {
+              "value": "Dimensions optimisées et personnalisées"
+            },
+            {
+              "value": "Plusieurs hauteurs disponibles"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Montage par encoches"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Livrée en bobines/rouleaux ou découpée à la longueur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Cavalier de table",
+      "items": [
+        {
+          "question": "Sur quel support le cavalier de table est-il imprimé ?",
+          "answer": "Le cavalier de table est réalisé sur papier couché demi mat 350 g, en impression quadri recto avec pelliculage. L'impression est également possible sur carte ainsi que sur carton micro-cannelure selon le rendu et la résistance recherchés."
+        },
+        {
+          "question": "Quel est le format et comment se monte-t-il ?",
+          "answer": "Le format standard est de 18 x 20 cm, mais la PLV de comptoir se décline en plusieurs dimensions et s'adapte selon le besoin. Le montage se fait par encoches faciles, pour une installation simple."
+        },
+        {
+          "question": "Comment personnaliser le cavalier de table ?",
+          "answer": "Le cavalier se personnalise avec vos messages, vos contenus et vos couleurs pour un rendu original. D'autres finitions sont possibles comme la découpe sur mesure, le pelliculage, le vernis ou le pantone."
+        },
+        {
+          "question": "Dans quels lieux ce support est-il utilisé ?",
+          "answer": "Il convient au comptoir d'un magasin de presse comme aux tables d'un bureau de tabac, et plus largement aux comptoirs, tables, stands et salons professionnels pour annoncer une nouveauté ou présenter des contenus."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

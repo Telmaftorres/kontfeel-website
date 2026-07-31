@@ -1,0 +1,194 @@
+{
+  "seoTitle": "Plv Totem carré en carton pour une communication à 360 degrés",
+  "seoDescription": "Imprimé à la demande sur toute la hauteur, la PLV sous forme de totem carré en carton s'installe en quelques manipulations.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totems carrés",
+      "subheading": "Quatre faces imprimées pour une communication à 360° sur toute la hauteur",
+      "intro": "Le totem carré en carton déploie **quatre faces visibles** pour une communication à **360°**, imprimées à la demande sur toute la hauteur. Il s'installe en quelques manipulations et ne passe pas inaperçu, en magasin comme sur une foire ou un salon. Fabriqué en **carton micro-cannelure** et personnalisable à volonté, il allie grande surface d'affichage et faible encombrement au sol.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/plv-totem-carre-en-carton.jpg",
+      "imageAlt": "Totems carrés",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/totem-carre-en-carton-sur-mesure.jpg",
+        "/assets/produits/totem-carre-en-carton.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Totems carrés",
+      "products": [
+        {
+          "title": "Totem 4 faces",
+          "image": "/assets/produits/totem-quatre-faces.jpg",
+          "imageAlt": "Totem 4 faces",
+          "description": "Le totem 4 faces en carton est parfait pour vos campagnes marketing. La conception de cette PLV offre une solution durable qui garantit une visibilité optimale dans vos espaces de vente.",
+          "href": "/plv/totem-4-faces"
+        },
+        {
+          "title": "Totem avec fronton",
+          "image": "/assets/produits/totem-sur-mesure-pour-animation-gms.jpg",
+          "imageAlt": "Totem avec fronton",
+          "description": "Découvrez le totem avec fronton en carton, une solution de PLV de sol originale et efficace. Attirez l'attention des clients avec son fronton personnalisable. Profitez également de ses équipements dédiés aux jeux concours en magasin.",
+          "href": "/plv/totem-avec-fronton"
+        },
+        {
+          "title": "Totem personnalisable",
+          "image": "/assets/produits/totem-personnalisable-en-carton.jpg",
+          "imageAlt": "Totem personnalisable",
+          "description": "Découvrez notre totem personnalisable en carton micro cannelure. Idéal pour promouvoir vos produits en point de vente et accentuer votre visibilité.",
+          "href": "/plv/totem-personnalisable"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/plv-totem-carre-en-carton.jpg\"></a><a href=\"/assets/produits/plv-totem-carre-en-carton.jpg\"></a><a href=\"/assets/produits/totem-carre-en-carton-sur-mesure.jpg\"></a><a href=\"/assets/produits/totem-carre-en-carton.jpg\"></a><p>Totem carré en carton</p><p>Le totem carré en carton offre 4 face visible pour une communication à 360 degrés. Imprimé à la demande sur toute la hauteur, la PLV sous forme de totem en carton s'installe en quelques manipulations et offre une formidable solution pour ne pas passer inaperçu en magasin ou lors d'un événement type foire ou expo. </p><ul><li>Carton micro cannelure</li><li>Impression quadri numérique</li><li>Dimensions 500 x 500 x 1800 MM</li><li>Découpe à la forme</li></ul><p>La conception de totem carton permet de laisser libre à cours à votre imagination, la forme et les dimensions sont personnalisable. Retrouvez de nombreux autres réalisations comme le <a href=\"/plv/totem-carton-automatique\">totem plv</a> automatique, le totem cube, le totem 3 faces, le totem de comptoir, ou l'arche publicitaire que nous imprimons sur demande.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Le totem carré en carton en un coup d'œil",
+      "subtitle": "Les caractéristiques clés de cette PLV verticale à 4 faces.",
+      "columns": [
+        {
+          "label": "Totem carré en carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure, imprimé à la demande."
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadrichromie numérique sur toute la hauteur."
+            }
+          ]
+        },
+        {
+          "criterion": "Faces de communication",
+          "cells": [
+            {
+              "value": "4 faces visibles pour une communication à 360°."
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions de référence",
+          "cells": [
+            {
+              "value": "500 x 500 x 1800 mm ; forme et dimensions personnalisables."
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Découpe à la forme possible selon le visuel."
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en place",
+          "cells": [
+            {
+              "value": "Installation en quelques manipulations, en autonomie."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Magasin et événements de type foire ou exposition."
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-responsabilité",
+          "cells": [
+            {
+              "value": "Kontfeel privilégie un carton recyclable (filières FSC / PEFC), une impression à l'encre végétale en atelier Imprim'Vert et une fabrication française."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — totems carrés en carton",
+      "items": [
+        {
+          "question": "Le totem carré peut-il être personnalisé à nos dimensions et à notre forme ?",
+          "answer": "Oui. La conception du totem carré en carton laisse libre cours à votre imagination : la forme comme les dimensions sont personnalisables, avec une découpe à la forme possible. Le format de référence est 500 x 500 x 1800 mm, mais il s'adapte à votre projet."
+        },
+        {
+          "question": "Combien de faces de communication offre un totem carré ?",
+          "answer": "Le totem carré offre 4 faces visibles, pour une communication à 360° en point de vente comme lors d'un événement (foire ou exposition). Le visuel est imprimé en quadrichromie numérique sur toute la hauteur."
+        },
+        {
+          "question": "Quels sont les engagements éco-responsables de Kontfeel ?",
+          "answer": "Kontfeel privilégie un carton recyclable issu de filières gérées durablement (certifications FSC et PEFC), une impression à l'encre végétale sans solvants nocifs en atelier certifié Imprim'Vert, ainsi qu'une fabrication française avec un transport optimisé."
+        },
+        {
+          "question": "Quels sont les délais et le processus de commande ?",
+          "answer": "Le devis est établi sous 24 à 48 h. La fabrication démarre après validation du bon à tirer (BAT) et un interlocuteur unique suit votre projet de la conception à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet totems carrés ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

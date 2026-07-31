@@ -1,0 +1,258 @@
+{
+  "seoTitle": "Fronton et ILV | KONTFEEL",
+  "seoDescription": "Fronton et ILV sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Fronton et ILV",
+      "subheading": "La signalétique en hauteur qui segmente le rayon et guide le client",
+      "intro": "La gamme Fronton et ILV rassemble les supports d'**information sur le lieu de vente** qui habillent le linéaire et **guident le consommateur** en rayon. Placés en hauteur, les frontons segmentent l'offre et marquent l'emplacement d'une marque, pendant que panneaux de gondole, languettes et blocs rainurés affichent l'argument au plus près du produit. Autant de repères qui structurent le parcours d'achat.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/fronton-de-lineaire-personnalise.jpg",
+      "imageAlt": "Fronton de linéaire personnalisé pour habillage de rayon et ILV en magasin, fabriqué par Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Fronton et ILV",
+      "products": [
+        {
+          "title": "Panneau de gondole",
+          "image": "/assets/produits/panneau-de-gondole-en-carton.jpg",
+          "imageAlt": "Panneau de gondole",
+          "description": "Découvrez notre gamme de panneaux de gondole en carton, une PLV idéale pour l'aménagement de vos linéaires en magasin. Personnalisable et facile à installer, ce produit allie durabilité et esthétique.",
+          "href": "/plv/panneau-de-gondole"
+        },
+        {
+          "title": "Présentoir fond de vitrine",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20fond%20de%20vitrine%20de%20bijouterie.jpg",
+          "imageAlt": "Présentoir fond de vitrine",
+          "description": "Vous avez une bijouterie et cherchez à présenter une marque de produits. Confiez-nous la fabrication de vos présentoirs fond de vitrine!",
+          "href": "/mobilier-commercial/presentoir-fond-de-vitrine"
+        },
+        {
+          "title": "Présentoir nuancier",
+          "image": "/assets/produits/presentoir-nuancier-dibond.jpg",
+          "imageAlt": "Présentoir nuancier",
+          "description": "Découvrez notre présentoir nuancier en dibond alliant durabilité et esthétique. Personnalisable, il facilite la visualisation des teintes ou des finitions",
+          "href": "/mobilier-commercial/presentoir-nuancier"
+        },
+        {
+          "title": "Fronton de linéaire en PVC",
+          "image": "/assets/produits/fronton-de-lineaire-personnalise.jpg",
+          "imageAlt": "Fronton de linéaire en PVC",
+          "description": "Installez un habillage de gondole avec le fronton de linéaire en PVC imprimé pour garantir la visibilité d'une marque. Contactez Kontfeel.",
+          "href": "/mobilier-commercial/fronton-de-lineaire-en-pvc"
+        },
+        {
+          "title": "Fronton de magasin en plastique",
+          "image": "/assets/produits/fronton-de-magasin-en-plastique.jpg",
+          "imageAlt": "Fronton de magasin en plastique",
+          "description": "Chez Kontfeel, concevez votre fronton de magasin unique ! Personnalisez votre habillage mobilier GMS sur mesure et design!",
+          "href": "/mobilier-commercial/fronton-de-magasin-en-plastique"
+        },
+        {
+          "title": "Fronton linéaire",
+          "image": "/assets/produits/fronton-lineaire-pour-magasin.jpg",
+          "imageAlt": "Fronton linéaire",
+          "description": "Mettez en valeur vos produits avec notre fronton publicitaire magnétique. Facile à positionner et à déplacer, il attire l'attention des clients et stimule les ventes. Découvrez notre solution d'ILV parfaite pour les linéaires de magasin.",
+          "href": "/plv/fronton-lineaire"
+        },
+        {
+          "title": "PLV bloc avec rainure",
+          "image": "/assets/produits/plv-bloc-avec-rainure-pour-pharmacie.jpg",
+          "imageAlt": "PLV bloc avec rainure",
+          "description": "Améliorez la visibilité de vos produits cosmétiques en pharmacie avec notre PLV bloc avec rainure et socle en PVC.",
+          "href": "/plv/plv-bloc-avec-rainure"
+        },
+        {
+          "title": "Languette de linéaire",
+          "image": "/assets/produits/ilv-languette-de-lineaire.jpg",
+          "imageAlt": "Languette de linéaire",
+          "description": "Présentez des informations claires à vos clients grâce à notre ILV : languette de linéaire : une signalétique robuste et facile à installer",
+          "href": "/plv/languette-de-lineaire"
+        },
+        {
+          "title": "PLV imprimé sur PVC",
+          "image": "/assets/produits/presentoir-sous-forme-de-plv-plastique.jpg",
+          "imageAlt": "PLV imprimé sur PVC",
+          "description": "Kontfeel fabrique des PLV imprimées sur du PVC sur mesure. Vous pouvez obtenir votre PLV exactement comme vous l'aviez imaginée.",
+          "href": "/mobilier-commercial/plv-imprime-sur-pvc"
+        },
+        {
+          "title": "PLV Nuancier de couleurs",
+          "image": "/assets/produits/PLV%20nuancier%20de%20couleurs.jpg",
+          "imageAlt": "PLV Nuancier de couleurs",
+          "description": "Kontfeel: conceptions innovantes et sur mesure de PLV nuancier de couleurs. Laissez-vous inspirer par l’expertise de Kontfeel.",
+          "href": "/mobilier-commercial/plv-nuancier-de-couleurs"
+        },
+        {
+          "title": "Fronton haut tête de gondole",
+          "image": "/assets/produits/fronton-carton-haut-tete-de-gondole.png",
+          "imageAlt": "Fronton haut tête de gondole",
+          "description": "Equiper le magasin de fronton haut à positionner en tête de gondole pour afficher votre marque au cœur des linéaires des magasins",
+          "href": "/mobilier-commercial/fronton-haut-tete-de-gondole"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La gamme <strong>Fronton et ILV</strong> rassemble les supports d'information sur le lieu de vente destinés à habiller le linéaire et à guider le consommateur en rayon. Frontons de linéaire, de magasin ou de tête de gondole viennent se positionner en hauteur pour segmenter l'offre et marquer l'emplacement d'une marque, tandis que panneaux de gondole, languettes, blocs rainurés et présentoirs nuancier affichent un visuel, un message ou une information produit au plus près de l'article. Chaque support est imprimé à votre image et découpé à la forme selon votre design.</p><p>Selon l'usage, ces PLV se déclinent en carton micro-cannelure ou en plastique (PVC expansé, dibond), avec des modes de fixation pensés pour le point de vente : bande magnétique, adhésif double-face ou patte de fixation, afin de repositionner le support au fil de vos opérations promotionnelles. La gamme couvre notamment :</p><ul><li><strong>Frontons</strong> de linéaire, de magasin et de tête de gondole pour habiller le haut de rayon ;</li><li><strong>Panneaux de gondole</strong> et languettes de linéaire pour signaler une offre ou une gamme ;</li><li><strong>Blocs rainurés</strong> et présentoirs nuancier pour le rappel de marque et la visualisation des teintes ;</li><li><strong>PLV imprimées sur PVC</strong> et présentoirs de vitrine pour théâtraliser l'espace de vente.</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Frontons et supports ILV : quel format pour quel emplacement ?",
+      "subtitle": "Repères entre les principaux supports de signalétique de linéaire décrits dans notre gamme. Les caractéristiques non documentées pour un support donné sont indiquées « Non précisé ».",
+      "columns": [
+        {
+          "label": "Fronton de linéaire en PVC"
+        },
+        {
+          "label": "Fronton carton"
+        },
+        {
+          "label": "Fronton tête de gondole"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Emplacement",
+          "cells": [
+            {
+              "value": "En hauteur, ajusté à la largeur du mobilier ou de la tête de gondole"
+            },
+            {
+              "value": "Sur îlot de palette en allée centrale ou en linéaire de magasin"
+            },
+            {
+              "value": "Sur les têtes de gondole, en haut de rayon"
+            }
+          ]
+        },
+        {
+          "criterion": "Faces d'impression",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "1 ou 2 faces"
+            },
+            {
+              "value": "3 faces (face avant + deux rabats latéraux), visibilité à 180°"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Bande adhésive pour l'installation"
+            },
+            {
+              "value": "Système d'emboîtement ; magnets ou adhésifs"
+            },
+            {
+              "value": "Bandes magnétiques avec adhésif, sur gondoles et linéaires métalliques"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression numérique HD, dimensions et découpes personnalisées, pli à chaud"
+            },
+            {
+              "value": "Imprimé à votre image, découpe à la forme, version PVC possible"
+            },
+            {
+              "value": "Imprimé sur mesure, découpe à la forme"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC"
+            },
+            {
+              "value": "Carton (léger et facile à monter), aussi en PVC"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Fronton et ILV",
+      "items": [
+        {
+          "question": "À quoi sert un fronton de linéaire ?",
+          "answer": "Le fronton de linéaire, aussi appelé PLV chapeau ou casquette de linéaire, s'installe en hauteur au sommet des gondoles pour segmenter l'offre et attirer l'attention des clients. Grâce à sa position stratégique et à ses larges surfaces d'impression, il balise efficacement le territoire d'une marque et facilite le parcours d'achat en rayon."
+        },
+        {
+          "question": "Comment se fixe un fronton sur une tête de gondole ?",
+          "answer": "Le fronton de tête de gondole est imprimé sur mesure sur trois faces (face avant et deux rabats latéraux), ce qui offre une visibilité à 180 degrés. Il se fixe par bandes magnétiques avec adhésif et s'adapte à toutes les gondoles et linéaires métalliques. Le fronton carton, lui, se pose par magnets ou adhésifs et reste très léger à manipuler."
+        },
+        {
+          "question": "Quels matériaux pour mes supports ILV ?",
+          "answer": "Selon l'usage, ces PLV se déclinent en carton micro-cannelure ou en plastique (PVC expansé, dibond). Le carton, léger et facile à monter, convient aux opérations promotionnelles ; le PVC est privilégié pour les supports de linéaire amenés à durer. Kontfeel privilégie un carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC) et une impression à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Quel est le délai pour produire une gamme de frontons et d'ILV ?",
+          "answer": "Le devis est établi sous 24 à 48h. La fabrication, française, démarre après validation du bon à tirer (BAT). Vous bénéficiez de l'accompagnement de notre bureau d'études et de notre studio PAO, ainsi que d'un interlocuteur unique pour suivre votre projet de bout en bout."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet fronton et ilv ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

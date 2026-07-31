@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Box demi-palette en carton — Format 80×60 cm GMS | KONTFEEL",
+  "seoDescription": "Box demi-palette format 80×60 cm : présentoir promo grande capacité, calé sur la demi-palette Europe. Forte rotation, opérations multi-références, fabrication française.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Box demi-palette (80 × 60 cm)",
+      "subheading": "Le format intermédiaire grande capacité — 80 × 60 cm au sol, hauteur 1,50 à 1,80 m. Deux box par palette Europe pour la livraison, capacité produits 2× supérieure au quart de palette. Pour les opérations promo à fort potentiel.",
+      "image": "/assets/produits/box-palette-en-carton.jpg",
+      "imageAlt": "Box demi-palette en carton 80 x 60 cm",
+      "badges": [
+        { "text": "Format 80 × 60 cm", "green": false },
+        { "text": "Forte capacité", "green": false },
+        { "text": "Fabrication française", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pourquoi la demi-palette ?",
+      "content": "<p>Le <strong>box demi-palette</strong> est le format des opérations à <strong>forte rotation produit</strong> — l'encombrement reste raisonnable mais la capacité d'exposition double par rapport au quart de palette. C'est le format favori des marques qui veulent maximiser la visibilité sans monopoliser un emplacement palette complète.</p><p>Trois cas typiques où ce format prend tout son sens :</p><ul><li><strong>Opération promo nationale GMS</strong> : 200 à 1000 magasins équipés en simultané, format palettisable (2 par palette Europe).</li><li><strong>Multi-références sur une même opération</strong> : 2 à 3 étagères qui acceptent 3 à 6 références en parallèle.</li><li><strong>Produits volumineux (boissons, alimentaire familial, soin)</strong> : besoin de capacité unitaire élevée par étagère.</li></ul><p>Notre box demi-palette est <strong>monté en moins d'une minute</strong>, supporte jusqu'à <strong>60 kg de charge</strong> et accueille 2 à 4 étagères modulables. Habillage 4 faces possible pour visibilité 360° en îlot.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un box demi-palette à concevoir ?",
+      "body": "Donnez-nous le nombre de références à exposer, le poids unitaire et votre visuel — on cale la structure et le grammage carton adaptés.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

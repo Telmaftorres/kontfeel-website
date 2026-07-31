@@ -1,0 +1,138 @@
+{
+  "title": "Présentoir de dégustation",
+  "seoTitle": "Présentoir de dégustation en carton avec fronton",
+  "seoDescription": "Créez du lien avec vos clients lors des évènements en GMS grâce à notre présentoir de dégustation personnalisable. Mettez en avant les couleurs de votre marque avec son fronton et sa ceinture personnalisable pour gagner en notoriété rapidement.",
+  "parentHref": "/stand-expo/stand-de-degustation",
+  "parentLabel": "Stands de dégustation",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le présentoir de dégustation est conçu pour créer du lien entre votre marque et vos clients, en vous faisant gagner de la notoriété rapidement lors des <strong>évènements en GMS</strong>. Sa personnalisation vous permet de mettre en avant les couleurs de votre marque, notamment grâce à son fronton et sa ceinture personnalisable. Pour une opération réutilisable d'un événement à l'autre, pensez aussi à notre <a href=\"/stand-expo/stand-degustation-reutilisable\">comptoir d'animation durable</a>.</p><ul><li>Dimensions : 640 x 430 x 2100 mm</li><li>Matière carton cannelure 100% recyclable</li><li>Impression quadri recto numérique</li><li>Livré à plat avec une notice de montage</li></ul><p>Astuce : Le présentoir de dégustation vous est livré à plat, et est conçu de façon à être pratique pour un montage et un transport optimisé lors de vos déplacements.</p><p>Découvrez l’ensemble de nos solutions <a href=\"/plv-carton\">PLV magasin</a> pour une mise en avant réussie.</p>",
+  "image": "/assets/produits/presentoir-degustation-en-magasin.jpg",
+  "imageAlt": "Présentoir de dégustation",
+  "gallery": [
+    "/assets/produits/presentoir-degustation-en-magasin-en-carton.jpg",
+    "/assets/produits/presentoir-degustation-en-gms.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir de dégustation : quelle solution pour vos animations en magasin ?",
+      "subtitle": "Comparez le présentoir de dégustation carton, livré à plat, avec le comptoir d'animation durable pour une opération réutilisable d'un événement à l'autre.",
+      "columns": [
+        {
+          "label": "Présentoir de dégustation"
+        },
+        {
+          "label": "Comptoir d'animation durable"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton cannelure 100% recyclable"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "640 x 430 x 2100 mm"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri recto numérique"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Fronton et ceinture personnalisables aux couleurs de la marque"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison et montage",
+          "cells": [
+            {
+              "value": "Livré à plat avec notice de montage, transport optimisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Événements et notoriété de marque en GMS"
+            },
+            {
+              "value": "Opération réutilisable d'un événement à l'autre"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Présentoir de dégustation",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le présentoir de dégustation ?",
+          "answer": "Le présentoir de dégustation est réalisé en carton cannelure 100% recyclable. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, pour une fabrication française et éco-responsable."
+        },
+        {
+          "question": "Comment personnaliser le présentoir de dégustation aux couleurs de ma marque ?",
+          "answer": "La personnalisation passe par le fronton et la ceinture, qui se déclinent aux couleurs de votre marque pour la mettre en avant. L'impression est réalisée en quadri recto numérique. Le bureau d'études et le studio PAO de Kontfeel accompagnent la création graphique avant fabrication."
+        },
+        {
+          "question": "Comment le présentoir de dégustation est-il livré et monté ?",
+          "answer": "Il est livré à plat, accompagné d'une notice de montage, et conçu pour un montage et un transport optimisés lors de vos déplacements. Ses dimensions sont de 640 x 430 x 2100 mm."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un présentoir de dégustation ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h, avec un interlocuteur unique pour suivre votre projet. La fabrication démarre après validation du bon à tirer (BAT)."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

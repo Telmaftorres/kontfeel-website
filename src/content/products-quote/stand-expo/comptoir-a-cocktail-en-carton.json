@@ -1,0 +1,146 @@
+{
+  "title": "Comptoir à cocktail en carton",
+  "seoTitle": "Comptoir à cocktail en carton sur mesure",
+  "seoDescription": "Découvrez notre comptoir à cocktail en carton sur mesure, 100% personnalisable. Idéal pour promouvoir vos produits en magasin et renforcer votre notoriété.",
+  "parentHref": "/stand-expo/stand-de-degustation",
+  "parentLabel": "Stands de dégustation",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le comptoir à cocktail en carton, entièrement sur mesure est une PLV 100% personnalisable aux couleurs de votre marque. Le comptoir est idéal pour la <strong>dégustation</strong> de vos produits directement <strong>en magasin et en grande surface</strong>, cela permet de créer un lien entre votre marque et vos clients. Pour une présentation plus classique au plateau, découvrez aussi notre <a href=\"/stand-expo/comptoir-de-degustation\">comptoir d'accueil avec trappe de rangement</a>.</p><ul><li>Matière carton micro cannelure</li><li>Dimensions 640 x 430 x 2350 mm</li><li>Impression numérique recto</li><li>Recyclable à 100% en fin de vie</li></ul><p><strong>Astuce :</strong> Le comptoir est<strong> livré à plat</strong> pour faciliter le transport. Une notice de montage est incluse dans ce kit pour vous guider dans l’assemblage du stand en quelques manipulations seulement.</p><p>Retrouvez nos solutions de <a href=\"/plv-carton\">PLV magasin</a> pour mettre en valeur votre marque sur une longue durée.</p>",
+  "image": "/assets/produits/comptoir-a-cocktail-avec-fronton-sur-mats.jpg",
+  "imageAlt": "Comptoir à cocktail en carton",
+  "gallery": [
+    "/assets/produits/comptoir-a-cocktail-sur-mesure.jpg",
+    "/assets/produits/comptoir-a-cocktail-avec-fronton.jpg",
+    "/assets/produits/comptoir-a-cocktail-en-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comptoir à cocktail en carton : comment le situer dans la gamme comptoirs",
+      "subtitle": "Comparatif avec les autres comptoirs d'accueil et de dégustation Kontfeel pour choisir la matière adaptée à votre usage.",
+      "columns": [
+        {
+          "label": "Comptoir à cocktail en carton"
+        },
+        {
+          "label": "Comptoir textile"
+        },
+        {
+          "label": "Comptoir publicitaire PVC"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure recyclable"
+            },
+            {
+              "value": "Structure aluminium + étagère bois + visuel textile"
+            },
+            {
+              "value": "PVC rigide"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "100 % personnalisable, impression numérique recto"
+            },
+            {
+              "value": "Visuel imprimé fixé par velcro, renouvelable"
+            },
+            {
+              "value": "Impression quadri du socle 3 faces + enseigne sur mâts"
+            }
+          ]
+        },
+        {
+          "criterion": "Recyclabilité",
+          "cells": [
+            {
+              "value": "Recyclable à 100 % en fin de vie"
+            },
+            {
+              "value": "Support réutilisable, non spécifié"
+            },
+            {
+              "value": "Support réutilisable, non spécifié"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport / montage",
+          "cells": [
+            {
+              "value": "Livré à plat, notice de montage incluse"
+            },
+            {
+              "value": "Déploiement instantané, sac de transport matelassé"
+            },
+            {
+              "value": "Livré à plat sous sac, notice de montage"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage privilégié",
+          "cells": [
+            {
+              "value": "Dégustation et animation en magasin / grande surface"
+            },
+            {
+              "value": "Accueil commercial sur salon"
+            },
+            {
+              "value": "Promotion en magasin et démonstration sur salon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Comptoir à cocktail en carton",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le comptoir à cocktail et est-il recyclable ?",
+          "answer": "Le comptoir est réalisé en carton micro-cannelure et recyclable à 100 % en fin de vie. Chez Kontfeel, le carton est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression est réalisée à l'encre végétale dans un atelier certifié Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Peut-on personnaliser le comptoir aux couleurs de la marque ?",
+          "answer": "Oui. Le comptoir à cocktail est une PLV 100 % personnalisable aux couleurs de votre marque, avec une impression numérique recto. Notre bureau d'études et notre studio PAO préparent les visuels avant fabrication."
+        },
+        {
+          "question": "Comment est-il livré et assemblé ?",
+          "answer": "Le comptoir est livré à plat pour faciliter le transport, avec une notice de montage incluse dans le kit pour vous guider dans l'assemblage en quelques manipulations. Ses dimensions sont de 640 x 430 x 2350 mm."
+        },
+        {
+          "question": "Pour quels usages ce comptoir est-il adapté ?",
+          "answer": "Il est idéal pour la dégustation de vos produits directement en magasin et en grande surface, afin de créer un lien direct entre votre marque et vos clients. La fabrication démarre après validation du bon à tirer (BAT) ; un devis sur mesure est établi sous 24 à 48 h."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        }
+      ]
+    }
+  ]
+}

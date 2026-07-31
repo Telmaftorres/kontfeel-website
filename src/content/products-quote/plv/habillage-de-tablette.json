@@ -1,0 +1,129 @@
+{
+  "title": "Habillage de tablette",
+  "seoTitle": "PLV tablette de linéaire pour vos produits en rayons",
+  "seoDescription": "Valorisez vos produits en rayon avec l’habillage et nez de tablette. Supports de communication longue durée personnalisables : habillages, stop-rayons, plateaux séparateurs.",
+  "parentHref": "/signaletique-et-lineaire/nez-de-tablette-et-plateau",
+  "parentLabel": "Nez de tablette et plateau",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<h2>Un support de communication longue durée en linéaire</h2><p>L'habillage tablette, ou nez de tablette, est un outil de PLV qui se place directement <strong>sous vos articles en rayon</strong>.</p><p>Il a pour objectif de mettre en avant vos différentes gammes et de <strong>clarifier votre offre</strong>, tout en valorisant vos produits. La <strong>fixation </strong>de l’habillage tablette sur le linéaire peut se faire avec un aimant ou avec un double-face positionné directement sous le plateau.</p><p>Ce support PLV de tablette offre de multiples <strong>options de personnalisation</strong> : pli à chaud simple ou double, hauteur de nez ajustable, plateau sécable, ajout d'un stop rayon…</p>",
+  "image": "/assets/produits/habillage-de-tablette-sur-mesure.jpg",
+  "imageAlt": "Habillage de tablette",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Habillage de tablette et autres supports de balisage linéaire",
+      "subtitle": "Repères pour situer l'habillage de tablette parmi les supports de signalétique de rayon proposés par Kontfeel. Les caractéristiques indiquées sont celles documentées pour chaque support.",
+      "columns": [
+        {
+          "label": "Habillage de tablette"
+        },
+        {
+          "label": "Stop rayon"
+        },
+        {
+          "label": "Joues de linéaire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple (variantes magnétique et magasin) ; PVC rigide pour la version durable"
+            },
+            {
+              "value": "Papier ou PVC"
+            },
+            {
+              "value": "PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Aimant ou double-face sous le plateau"
+            },
+            {
+              "value": "Twister, adhésif ou magnet pour gondoles métalliques"
+            },
+            {
+              "value": "Sur potence ou fixation adhésive"
+            }
+          ]
+        },
+        {
+          "criterion": "Emplacement en rayon",
+          "cells": [
+            {
+              "value": "Directement sous les articles, sur l'avant du linéaire (nez de tablette)"
+            },
+            {
+              "value": "Signalétique disposée en linéaire pour relayer un message"
+            },
+            {
+              "value": "Kakémono vertical fixé sur le linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation / finitions",
+          "cells": [
+            {
+              "value": "Pli à chaud simple ou double, hauteur de nez ajustable, plateau sécable, ajout d'un stop rayon"
+            },
+            {
+              "value": "Découpe à la forme souhaitée, impression personnalisée à l'image de la marque"
+            },
+            {
+              "value": "Découpe à la forme, porte leaflets, impression recto verso"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur l'habillage de tablette",
+      "items": [
+        {
+          "question": "Où se place l'habillage de tablette en rayon ?",
+          "answer": "L'habillage tablette, ou nez de tablette, se place directement sous vos articles en rayon. Son positionnement sur l'avant du linéaire permet de segmenter visuellement l'offre, de mettre en avant vos différentes gammes et de clarifier votre offre tout en valorisant vos produits."
+        },
+        {
+          "question": "Comment se fixe l'habillage de tablette sur le linéaire ?",
+          "answer": "La fixation peut se faire avec un aimant ou avec un double-face positionné directement sous le plateau."
+        },
+        {
+          "question": "Quelles options de personnalisation sont disponibles ?",
+          "answer": "Ce support PLV offre de multiples options : pli à chaud simple ou double, hauteur de nez ajustable, plateau sécable, ou encore l'ajout d'un stop rayon."
+        },
+        {
+          "question": "L'habillage de tablette est-il un support durable ?",
+          "answer": "Oui : il s'agit d'un support de communication longue durée en linéaire. Réalisé en PVC souple ou rigide selon la variante, il est résistant et conçu pour durer dans le temps, avec une bonne qualité d'impression."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — balisage de linéaire en GMS",
+      "content": "<p>Le balisage de linéaire repose sur plusieurs techniques de merchandising complémentaires — stop rayon, fronton, kakémono suspendu, habillage de tablettes — pour aider le consommateur à identifier en un coup d'œil une promotion ou une nouveauté. Découvrez comment nous avons accompagné un projet de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">mise en avant de l'offre en rayon</a>, de la conception à la fabrication française.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        },
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        }
+      ]
+    }
+  ]
+}

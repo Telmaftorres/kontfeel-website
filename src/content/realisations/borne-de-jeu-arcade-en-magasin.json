@@ -1,0 +1,85 @@
+{
+  "title": "Borne de jeu arcade en magasin",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "Événementielle",
+  "order": 77,
+  "description": "Réalisation de publicité sur lieu de vente pour magasin sous forme de borne de jeu conçu pour la sortie du film Transformers",
+  "challenge": "Réalisation de publicité sur lieu de vente pour magasin sous forme de borne de jeu conçu pour la sortie du film Transformers",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/borne-digitale.jpg",
+  "imageAlt": "Borne de jeu arcade en magasin",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Fabricant de PLV et borne interactive sur mesure\n\nA l’occasion de la sortie du premier spin-off de la saga Transformers basé sur l’autobot jaune, Paramount pictures a souhaité développer des bornes d’arcade au style rétro pour la promotion du film Bumblebee dans les cinémas. Pour la partie opérationnelle, les équipes de l’Agence ont travaillé avec des spécialistes et des passionnés afin d’assurer une conception conforme aux modèles rétro de bornes d’arcade des cafés des années 90. [PLV digitale ](https://www.kontfeel.fr/plv-digitale)installées dans les salles de cinéma en France, en Allemagne, au Royaume-Uni, aux Etats-Unis ou encore au Brésil, l’accessibilité et la sécurité de la borne ont été spécialement pensés pour le projet. Vous avez un projet de borne de jeu magasin ? Nos équipes créatives et techniques sont à votre disposition pour étudier votre projet et des contenus numériques spécifique : jeu, application, vidéo, motion design, etc.\n\n## Borne digitale et totem tactile pour magasin\n\nHabituées au développement de PLV digitale type [totem écran](https://www.kontfeel.fr/plv-digitale/totem-ecran) ou [borne tactile](https://www.kontfeel.fr/plv-digitale/borne-tactile), les équipes ont relevé un défi de taille pour fabriquer une PLV sur mesure sous forme de borne d’arcade rétro pour la sortie du film. Toute l’expérience des équipes dans la conception de mobilier commercial et de PLV digitale a permis de développer une structure originale pouvant accueillir de l’informatique : PC, écran, clavier mais surtout intégrant de l’électronique spécifique : panel composé de joysticks et boutons, système lumineux, enceinte, nécessaires à l’utilisateur pour jouer sur une véritable borne d’arcade. Vous souhaitez en savoir plus sur la fabrication de [borne de jeu](https://www.kontfeel.fr/plv-digitale/borne-de-jeu) magasin sur mesure ? [Contactez-nous](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment cette borne d'arcade a été conçue et fabriquée",
+      "subtitle": "La méthodologie suivie par Kontfeel pour transformer un concept de borne rétro intégrant de l'électronique en PLV digitale déployée sur plusieurs marchés.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Le bureau d'études cadre le projet avec le client : reproduire fidèlement l'esthétique des bornes d'arcade rétro des années 90 tout en accueillant de l'informatique (PC, écran, clavier) et de l'électronique spécifique (joysticks, boutons, système lumineux, enceinte). L'accessibilité et la sécurité de la borne sont définies dès cette étape, en lien avec des spécialistes et des passionnés du sujet pour garantir la conformité au modèle attendu."
+        },
+        {
+          "number": "02",
+          "heading": "Conception, modélisation 3D & PAO",
+          "description": "Le studio conçoit la structure originale et son habillage graphique aux couleurs de l'opération. La modélisation 3D et l'exécution PAO permettent de valider l'intégration des composants techniques (logements PC, écran, panel de commandes, éclairage, son) avant fabrication et d'anticiper les contraintes d'usage en lieu public."
+        },
+        {
+          "number": "03",
+          "heading": "Prototype & validation BAT",
+          "description": "Conformément au process Kontfeel, le concept est matérialisé sous forme de prototype puis de maquette pour vérifier l'ergonomie, l'accessibilité et la robustesse de la borne. La fabrication ne démarre qu'après validation du bon à tirer (BAT) par le client."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique multi-pays",
+          "description": "La fabrication est assurée en interne, puis les bornes sont préparées pour un déploiement coordonné dans les salles de cinéma de plusieurs pays (France, Allemagne, Royaume-Uni, États-Unis, Brésil). Un interlocuteur unique pilote l'ensemble, de l'étude à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — borne de jeu sur mesure en magasin",
+      "items": [
+        {
+          "question": "Pourquoi avoir conçu une borne sur mesure plutôt qu'une borne standard ?",
+          "answer": "L'opération exigeait une borne d'arcade au style rétro fidèle aux modèles des cafés des années 90, intégrant à la fois de l'informatique (PC, écran, clavier) et de l'électronique spécifique (joysticks, boutons, système lumineux, enceinte). Aucune borne standard ne répondait à ce cahier des charges : une conception sur mesure était la seule façon de réunir l'esthétique attendue, l'expérience de jeu et les exigences d'accessibilité et de sécurité en lieu public."
+        },
+        {
+          "question": "Un projet de borne interactive peut-il être déployé dans plusieurs pays ?",
+          "answer": "Oui. Sur ce projet, les bornes ont été installées dans des salles de cinéma en France, en Allemagne, au Royaume-Uni, aux États-Unis et au Brésil. Kontfeel pilote la conception, la fabrication française et la logistique avec un interlocuteur unique, ce qui facilite la coordination d'un déploiement multi-pays."
+        },
+        {
+          "question": "Ce type de dispositif est-il transposable à un autre secteur que le cinéma ?",
+          "answer": "Oui. Le savoir-faire mobilisé ici — concevoir une structure originale capable d'accueillir écran, informatique et électronique — est le même que pour une borne de jeu en magasin, un totem écran ou une borne tactile. Le dispositif peut être adapté à une animation retail, un lancement de produit ou un salon, avec des contenus numériques dédiés (jeu, application, vidéo, motion design)."
+        },
+        {
+          "question": "Combien de temps faut-il pour un projet de borne digitale sur mesure ?",
+          "answer": "Le planning dépend de la complexité de l'intégration technique et des contenus numériques associés. Le process reste celui de tout projet sur mesure : devis sous 24 à 48h, puis étude, conception, prototype et validation du BAT avant fabrication. Le calendrier précis est défini après analyse du brief."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre deux apports concrets : une conception et une fabrication entièrement sur mesure, et une production française intégrée. La borne reproduit fidèlement l'esthétique rétro attendue tout en embarquant un environnement informatique et électronique complet (PC, écran, clavier, joysticks, boutons, système lumineux, enceinte), avec une attention particulière portée à l'accessibilité et à la sécurité pour un usage en lieu public.</p><p>L'enseignement principal tient à la capacité à faire converger trois métiers — mobilier commercial, PLV digitale et intégration électronique — au sein d'une même structure originale. Habituées au développement de totems écran et de bornes tactiles, les équipes ont transposé ce savoir-faire à un format inédit, puis l'ont déployé de façon cohérente dans plusieurs pays. C'est cette maîtrise de bout en bout, de l'étude technique à la logistique, qui permet de transformer un brief créatif ambitieux en dispositif fiable sur le terrain.</p>"
+    }
+  ]
+}

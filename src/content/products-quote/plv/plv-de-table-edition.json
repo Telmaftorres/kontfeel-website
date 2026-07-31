@@ -1,0 +1,169 @@
+{
+  "title": "PLV de table édition",
+  "seoTitle": "PLV de table édition: un stop pile comptoir pour librairie",
+  "seoDescription": "Découvrez nos modèles de PLV de table pour l'édition  sous forme de stop pile en carton conçus sur mesure et pesonnalisable.",
+  "parentHref": "/plv/stop-pile",
+  "parentLabel": "Sabots et stop-piles",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>La PLV de table édition est un support incontournable pour mettre en avant une nouveauté en librairie. Adaptée au formats des ouvrages, ce <strong>présentoir carton</strong> s'installe en un instant grâce aux pré-pliage de la matière. Cette <strong>PLV éco conçue</strong> appelé <a href=\"/plv/stop-pile\"><strong>stop pile</strong></a> ou <strong>arrêt de pile</strong> permet d'empiler les ouvrages les uns sur les autres et de laisser apparaitre un fronton au dessus des livres sur le comptoir ou les tables de présentation de votre libraire. Pour les promotions en magasin, découvrez aussi notre <a href=\"/plv/stop-pile-de-comptoir\">arrêt de pile à étagères</a>.</p><ul><li>Matière carton micro cannelure</li><li>Impression offset contrecollé</li><li>Dimensions : 270 x 190 x 257 mm</li><li>Conditionnement unitaire sous gaine plastique</li></ul>",
+  "image": "/assets/produits/PLV%20de%20table%20%C3%A9dition%20de%20mangas.jpg",
+  "imageAlt": "PLV de table édition",
+  "gallery": [
+    "/assets/produits/PLV%20de%20table%20%C3%A9dition%20en%20carton.jpg",
+    "/assets/produits/PLV%20de%20table%20maison%20d%27%C3%A9dition.jpg",
+    "/assets/produits/PLV%20de%20table%20%C3%A9dition.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV de table édition face aux autres supports de comptoir en librairie",
+      "subtitle": "Comparatif des supports carton de comptoir pour l'édition décrits par Kontfeel, pour situer la PLV de table édition.",
+      "columns": [
+        {
+          "label": "PLV de table édition"
+        },
+        {
+          "label": "Stop pile carton"
+        },
+        {
+          "label": "Cavalier de comptoir en carton"
+        },
+        {
+          "label": "Silhouette comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Offset contrecollé"
+            },
+            {
+              "value": "Création graphique incluse"
+            },
+            {
+              "value": "Impression offset, pelliculage brillant ou mat"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fonction principale",
+          "cells": [
+            {
+              "value": "Empiler les ouvrages et faire apparaître un fronton au-dessus des livres"
+            },
+            {
+              "value": "Enrober une ou deux piles d'ouvrages, mise en avant par fronton personnalisé"
+            },
+            {
+              "value": "Annoncer la sortie d'une nouveauté culturelle"
+            },
+            {
+              "value": "Donner un visage à la marque dans l'univers de la librairie"
+            }
+          ]
+        },
+        {
+          "criterion": "Installation",
+          "cells": [
+            {
+              "value": "Montage instantané par pré-pliage de la matière"
+            },
+            {
+              "value": "Simple de montage et rapide à installer par le libraire"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir ou table de présentation du libraire"
+            },
+            {
+              "value": "Comptoir de librairie ou table"
+            },
+            {
+              "value": "Comptoir de vente"
+            },
+            {
+              "value": "Comptoir, univers de la librairie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV de table édition",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la PLV de table édition ?",
+          "answer": "La PLV de table édition est réalisée en carton micro-cannelure, avec une impression offset contrecollé. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Comment s'installe-t-elle sur un comptoir de librairie ?",
+          "answer": "Le montage est instantané grâce aux pré-pliages de la matière. La PLV se positionne sur le comptoir ou sur une table de présentation et permet d'empiler les ouvrages les uns sur les autres, en laissant apparaître un fronton au-dessus des livres (d'où ses autres noms de stop pile ou arrêt de pile)."
+        },
+        {
+          "question": "Peut-on l'adapter au format de mes ouvrages ?",
+          "answer": "Oui. La PLV de table édition est conçue pour s'adapter au format des ouvrages ; ses dimensions sont de 270 x 190 x 257 mm. Comme l'ensemble des PLV Kontfeel, elle est conçue sur mesure par le bureau d'études et la PAO, à partir d'un devis remis sous 24 à 48h."
+        },
+        {
+          "question": "Dans quels lieux est-elle utilisée ?",
+          "answer": "Elle est destinée aux librairies pour mettre en avant une nouveauté, sur un comptoir ou une table de présentation. Pour les promotions en magasin, Kontfeel décline aussi un arrêt de pile à étagères afin de présenter les ouvrages sur plusieurs niveaux."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une maison d'édition sur les comptoirs de librairie",
+      "content": "<p>La maison d'édition Auzou a sollicité Kontfeel pour concevoir un présentoir de comptoir destiné à mettre en avant la collection Activités de son catalogue, avec un double objectif : attirer l'œil des clients et susciter leur intérêt. La réponse a pris la forme d'une PLV de table sur mesure, aux formes et couleurs dynamiques pensées pour ne pas passer inaperçues en librairie. Conception, fabrication et logistique ont été assurées en interne, en fabrication française.</p><p>Découvrez le détail de cette <a href=\"/realisations-plv/osez-la-personnalisation-avec-une-plv-de-comptoir-sur-mesure\">PLV de comptoir haute en couleur</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        }
+      ]
+    }
+  ]
+}

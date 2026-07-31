@@ -1,0 +1,134 @@
+{
+  "title": "Bande de rive",
+  "seoTitle": "Bande de rive en rouleaux sur-mesure pour linéaires",
+  "seoDescription": "Communiquez sur les faces avant des étagères avec la réglette de linéaire, un support PLV réalisé sur-mesure pour augmenter votre visibilité. ",
+  "parentHref": "/impression/reglette-de-lineaire",
+  "parentLabel": "Réglette de linéaire",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<h2>Communiquer sur la tablette de linéaire avec la bande de rive</h2><p>Également appelée <a href=\"/impression/reglette-de-lineaire\">réglette de linéaire</a>, la bande de rive offre un balisage efficace en rayon. Elle <strong>se place face aux clients</strong>, sur le rebord des étagères où sont affichées les étiquettes de prix.<br><br>Elle<strong> souligne votre marque</strong> en linéaire et se renouvelle facilement selon les planogrammes du magasin et vos contraintes de merchandising.<br><br>Imprimée sur papier pour un <strong>usage éphémère</strong>, elle peut aussi être imprimée sur un PVC souple pour garantir une <strong>durée de vie</strong> plus importante. </p>",
+  "image": "/assets/produits/Bande-de-Rive-1170x780px-Kontfeel-1_1.jpg",
+  "imageAlt": "Bande de rive",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Bande de rive : comment se situe-t-elle parmi nos supports imprimés ?",
+      "subtitle": "Repères pour choisir le bon support de communication selon l'emplacement en magasin et la durée d'usage visée.",
+      "columns": [
+        {
+          "label": "Bande de rive"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        },
+        {
+          "label": "Cartonnette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Emplacement en magasin",
+          "cells": [
+            {
+              "value": "Rebord d'étagère / tablette de linéaire, face aux clients"
+            },
+            {
+              "value": "Comptoir ou tables (restaurants, cafés, magasins)"
+            },
+            {
+              "value": "À l'arrière du produit ou suspendue sur broche dans le linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Balisage de rayon, mise en avant de la marque en linéaire"
+            },
+            {
+              "value": "Surface de communication recto verso (menu, nouveautés)"
+            },
+            {
+              "value": "Packaging / mise en valeur du produit (prêt à vendre)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matières disponibles",
+          "cells": [
+            {
+              "value": "Papier (usage éphémère) ou PVC souple (durée de vie accrue)"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton compact, carton kraft"
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-responsabilité (source)",
+          "cells": [
+            {
+              "value": "Version papier entièrement recyclable"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Carton recyclable ; carton kraft biodégradable ; pâte de bois certifiée PEFC et FSC"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement / livraison",
+          "cells": [
+            {
+              "value": "Bobines et rouleaux, ou découpée à la longueur du linéaire"
+            },
+            {
+              "value": "Livré à plat, installation facile"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Bande de rive",
+      "items": [
+        {
+          "question": "Quelle matière choisir pour une bande de rive ?",
+          "answer": "La bande de rive s'imprime sur papier pour un usage éphémère, ou sur PVC souple pour garantir une durée de vie plus importante. Le choix dépend de la durée d'affichage souhaitée et de la fréquence de renouvellement selon vos planogrammes et contraintes de merchandising."
+        },
+        {
+          "question": "La bande de rive est-elle recyclable ?",
+          "answer": "Oui, la version papier est entièrement recyclable. Plus largement, l'atelier Kontfeel est certifié Imprim'Vert et imprime à l'encre végétale, dans une démarche de fabrication française et éco-conçue."
+        },
+        {
+          "question": "Sous quel conditionnement la bande de rive est-elle livrée ?",
+          "answer": "Elle est livrée en bobines et rouleaux, ou découpée à la longueur du linéaire. Elle complète les autres balisages de rayon et s'accorde avec le stop rayon, la joue de linéaire ou le sticker de sol."
+        },
+        {
+          "question": "Comment concevoir une bande de rive efficace en rayon ?",
+          "answer": "Privilégiez des couleurs vives et des contrastes marqués, en cohérence avec votre identité de marque, et veillez à la lisibilité immédiate des textes et visuels. La bande de rive crée ainsi un point focal qui met en avant informations produits et promotions. Côté projet, le studio Kontfeel assure le design et la PAO avec un contrôle avant impression, et la fabrication démarre après validation du BAT."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "céline tacquet",
+          "quote": "J'ai passé commande de bandes de rive; livraison rapide et très satisfaisante. Je recommande!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "seoTitle": "Signalétique d'accueil de comptoir — Totems, chevalets, porte-docs | KONTFEEL",
+  "seoDescription": "Aiguillez, informez et rassurez vos clients dès le comptoir : totems, panneaux chevalets, porte-documents, rappels de marque. Solutions PLV sur mesure, fabrication française.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Signalétique d'accueil de comptoir",
+      "subheading": "Aiguillez, informez et rassurez vos clients dès la zone d'accueil ou la caisse. Quatre familles de supports complémentaires pour signaler votre présence et faire passer la bonne information au bon moment.",
+      "image": "/assets/produits/totem-de-comptoir-personnalise.jpg",
+      "imageAlt": "Totem de comptoir personnalisé en zone d'accueil",
+      "gallery": [
+        "/assets/produits/totem-de-comptoir-personnalise.jpg",
+        "/assets/produits/Porte-Document-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Panneau-Chevalet-1170x780_1.jpg",
+        "/assets/produits/Rappel-de-Marque-1170x780-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Personnalisable",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 familles de signalétique d'accueil",
+      "subtitle": "Du totem vertical à la documentation glissée à portée de main : choisissez en fonction de l'usage et du message à transmettre.",
+      "products": [
+        {
+          "title": "Totem de comptoir",
+          "image": "/assets/produits/totem-de-comptoir-personnalise.jpg",
+          "imageAlt": "Totem carton de comptoir personnalisé",
+          "tag": "Visibilité maximale",
+          "description": "Le format vertical qui capte le regard à hauteur des yeux. Idéal pour signaler une marque, une promo ou une zone d'accueil — sur le comptoir, la caisse ou la table d'animation.",
+          "href": "/presentoir-comptoir/totem-de-comptoir",
+          "specs": [
+            {
+              "text": "Format vertical compact"
+            },
+            {
+              "text": "Hauteur des yeux"
+            },
+            {
+              "text": "Carton ou PVC"
+            },
+            {
+              "text": "Personnalisable à votre image"
+            }
+          ]
+        },
+        {
+          "title": "Porte-document et brochures",
+          "image": "/assets/produits/Porte-Document-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Porte-document carton avec flyers",
+          "description": "Pour que le client reparte avec une information : flyers, brochures, leaflets, cartes de visite. Plusieurs poches possibles, format A5 ou A4.",
+          "href": "/plv/porte-document-en-carton",
+          "specs": [
+            {
+              "text": "Flyers / brochures / leaflets"
+            },
+            {
+              "text": "Format A5 ou A4"
+            },
+            {
+              "text": "Plusieurs poches"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Panneau chevalet et cavalier de table",
+          "image": "/assets/produits/Panneau-Chevalet-1170x780_1.jpg",
+          "imageAlt": "Panneau chevalet de comptoir avec visuel publicitaire",
+          "description": "Communication ponctuelle, recto-verso, posée à plat ou auto-portée. Parfait pour une promo, un message court, un menu ou une information événementielle.",
+          "href": "/plv/panneau-chevalet",
+          "specs": [
+            {
+              "text": "Recto verso"
+            },
+            {
+              "text": "Chevalet ou cavalier"
+            },
+            {
+              "text": "Carton ou PVC"
+            },
+            {
+              "text": "Pose immédiate"
+            }
+          ]
+        },
+        {
+          "title": "Rappel de marque",
+          "image": "/assets/produits/Rappel-de-Marque-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Rappel de marque plexi personnalisé",
+          "description": "Le support permanent qui ancre votre identité visuelle dans le point de vente. Plexi, PVC ou carton selon la durée et l'univers visé.",
+          "href": "/plv/rappel-de-marque",
+          "specs": [
+            {
+              "text": "Plexi, PVC ou carton"
+            },
+            {
+              "text": "Durée longue"
+            },
+            {
+              "text": "Logo en relief possible"
+            },
+            {
+              "text": "Plusieurs formats"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quel support pour quel besoin ?",
+      "content": "<p>La <strong>signalétique d'accueil</strong> regroupe les supports qui transmettent une information ou signalent une présence — par opposition aux présentoirs qui exposent des produits. On les pose au comptoir, à la caisse, à l'entrée d'un rayon ou sur une table d'accueil.</p><p>Quatre questions pour cibler le bon support :</p><ul><li><strong>Vous voulez signaler votre marque ou une zone</strong> de loin, à hauteur des yeux ? → un <strong>totem de comptoir</strong> ou un <strong>rappel de marque</strong>.</li><li><strong>Vous voulez communiquer une information ponctuelle</strong> (promo, horaires, message court) ? → un <strong>panneau chevalet</strong> ou un <strong>cavalier de table</strong>.</li><li><strong>Vous voulez que le client reparte avec une documentation</strong> (flyers, leaflets, cartes de visite) ? → un <strong>porte-document</strong>.</li><li><strong>Vous voulez ancrer votre identité visuelle</strong> dans le point de vente sur la durée ? → un <strong>rappel de marque</strong> en plexi ou carton.</li></ul><p>Tous ces supports sont fabriqués sur mesure dans nos ateliers — dimensions, matériaux et impression adaptés à votre univers de marque et à vos contraintes logistiques.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparer les solutions d'un coup d'œil",
+      "subtitle": "Repérez la famille adaptée selon l'usage et la durée d'exposition.",
+      "columns": [
+        {
+          "label": "Totem"
+        },
+        {
+          "label": "Porte-doc"
+        },
+        {
+          "label": "Chevalet"
+        },
+        {
+          "label": "Rappel marque"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Visibilité de loin",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Distribue une doc",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Message ponctuel",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage permanent",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Encombrement comptoir",
+          "cells": [
+            {
+              "value": "Moyen"
+            },
+            {
+              "value": "Faible"
+            },
+            {
+              "value": "Faible"
+            },
+            {
+              "value": "Variable"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Pas sûr du bon support pour votre point de vente ?",
+      "body": "Décrivez-nous votre contexte (lieu, message, durée) — on vous propose la combinaison la plus pertinente sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

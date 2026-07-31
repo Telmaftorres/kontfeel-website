@@ -1,0 +1,85 @@
+{
+  "title": "Présentoir de livres en bibliothèque",
+  "client": "Client confidentiel",
+  "sector": "Spiritueux & Boissons",
+  "category": "PLV de sol",
+  "order": 75,
+  "description": "Nos équipes ont imaginé un présentoir livres en bois et totalement mesure, pour promouvoir les ouvrages et les boites de jeux",
+  "challenge": "Nos équipes ont imaginé un présentoir livres en bois et totalement mesure, pour promouvoir les ouvrages et les boites de jeux",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/plv-bois.jpg",
+  "imageAlt": "Présentoir de livres en bibliothèque",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Une PLV en bois pour la promotion des livres\n\nDéjà reconnue dans le monde de l’enseignement, la méthode des Alphas offre un nouvel apprentissage de la lecture. Les éditions Récréalire nous ont sollicité pour la création d'un [mobilier commercial ](https://www.kontfeel.fr/mobilier-commercial)solide et durable, adapté aux contraintes des librairies. Nos équipes ont imaginé une PLV sous forme de [présentoir bois](https://www.kontfeel.fr/mobilier-commercial/presentoir-bois) naturel pour recevoir des livres pour enfant à la manière d'une bibliothèque.\n\nPublicité sur le lieu de vente permanente, le bureau d'étude technique a également conçu un présentoir bois de sol avec une faible profondeur pour être implanter facilement en magasin tout en veillant à conserver une bonne stabilité. Vous avez un projet de présentoir livres ? Contactez-nous.\n\n## La fabrication de présentoir carton ou de présentoir tourniquet pour les livres\n\nL'implantation de ce mobilier en bois permet la présentation de la gamme complète des Alphas avec des produits et des jeux éducatifs pour accompagner l’apprentissage de la lecture dès l’âge de 4 ans et jusqu'à 10 ans. Installés en bibliothèque, les livres et titres de l'éditeur sont facilement identifiables comme dans un rayonnage de magasin.\n\nEn habillant les côtés du présentoir bois avec un PVC imprimé avec les différentes lettres aux formes amusantes, le mobilier commercial s'adapte parfaitement à l’univers des enfants et trouve une place particulière en librairie. Vous souhaitez en savoir plus sur la fabrication [présentoir édition](https://www.kontfeel.fr/display-plv/presentoir-edition) ? Nous restons à votre disposition pour étudier votre brief PLV, [contactez-nous.](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Comment nous avons conçu ce présentoir bois sur mesure",
+      "subtitle": "Du brief des éditions Récréalire au mobilier livré en librairie, la méthode KONTFEEL en quatre temps.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique",
+          "description": "Le bureau d'études part du besoin de l'éditeur : présenter la gamme complète des Alphas (livres pour enfants et jeux éducatifs) dans un mobilier solide et durable, adapté aux contraintes des librairies. Le devis sur mesure est établi sous 24 à 48 h, avec un interlocuteur unique pour suivre le projet."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & maquette",
+          "description": "Nos équipes dessinent un présentoir en bois naturel pensé comme une bibliothèque, à faible profondeur pour s'implanter facilement en magasin tout en conservant une bonne stabilité. Le studio PAO prépare l'habillage des côtés avec un PVC imprimé reprenant les lettres aux formes amusantes, pour coller à l'univers des enfants."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "Avant la mise en fabrication, le client valide les visuels, les formats et le calage de l'impression. Cette étape de bon à tirer fige le design du mobilier et de son habillage imprimé."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Le présentoir est produit dans notre atelier en France, dans une démarche d'éco-conception. Il est ensuite livré prêt à être installé en librairie, où les ouvrages restent identifiables comme dans un rayonnage de magasin."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir bois pour livres",
+      "items": [
+        {
+          "question": "Pourquoi avoir choisi le bois plutôt que le carton pour ce présentoir ?",
+          "answer": "L'éditeur recherchait un mobilier commercial solide et durable, adapté aux contraintes des librairies. Le bois naturel apporte cette robustesse pour une présentation permanente des livres et des jeux éducatifs, à la manière d'une bibliothèque. Selon le besoin, nous concevons aussi des présentoirs livres en carton ou des présentoirs tourniquet — le choix du matériau se décide à l'étude, en fonction de l'usage et de la durée d'exposition souhaitée."
+        },
+        {
+          "question": "Comment un présentoir de sol s'intègre-t-il dans une librairie sans gêner ?",
+          "answer": "Le bureau d'études a conçu un présentoir de sol à faible profondeur, précisément pour qu'il s'implante facilement en magasin tout en conservant une bonne stabilité. Les ouvrages y restent visibles et identifiables comme dans un rayonnage, ce qui facilite le repérage par les clients sans encombrer l'espace de vente."
+        },
+        {
+          "question": "Le présentoir peut-il être personnalisé aux couleurs de la marque ?",
+          "answer": "Oui. Ici, les côtés du présentoir bois ont été habillés d'un PVC imprimé reprenant les lettres aux formes amusantes de la méthode des Alphas, pour que le mobilier s'adapte parfaitement à l'univers des enfants. Notre studio PAO décline ainsi chaque mobilier selon la charte et l'univers de la marque."
+        },
+        {
+          "question": "Ce type de mobilier est-il réutilisable ?",
+          "answer": "Le présentoir est conçu pour faciliter son transport et son implantation en librairie. Conçu pour durer et fabriqué en France dans une démarche d'éco-conception, il accompagne la présentation de la gamme sur le long terme en point de vente."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet a abouti à un présentoir entièrement <strong>conçu et fabriqué sur mesure</strong> par nos équipes, et <strong>produit en France</strong> dans notre atelier. Deux résultats qui résument l'approche : un mobilier dessiné spécifiquement pour la gamme des Alphas des éditions Récréalire, et une fabrication intégrée du brief jusqu'à la livraison.</p><p>L'enseignement clé tient dans l'équation résolue par le bureau d'études : offrir un mobilier en bois naturel solide et durable, capable de présenter la gamme complète (livres et jeux éducatifs) à la manière d'une bibliothèque, tout en restant à faible profondeur pour s'implanter facilement en librairie sans sacrifier la stabilité. L'habillage des côtés en PVC imprimé prolonge cette logique en ancrant le mobilier dans l'univers des enfants.</p><p>Pour tout projet de présentation d'ouvrages ou de produits culturels, ce cas illustre comment le choix du matériau, le format et l'habillage se décident ensemble, au plus près des contraintes du point de vente.</p>"
+    }
+  ]
+}

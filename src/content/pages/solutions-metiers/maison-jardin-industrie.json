@@ -1,0 +1,391 @@
+{
+  "seoTitle": "PLV Maison, Jardin & Industrie — Bricolage, auto, jardinerie, B2B | KONTFEEL",
+  "seoDescription": "PLV et mobilier permanent pour GSB (Leroy Merlin, Castorama), centre auto, jardinerie, animalerie et industrie B2B. Broches, métal sur mesure, robustesse magasin réseau.",
+  "siloSlug": "solutions-metiers",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Maison, Jardin & Industrie",
+      "subheading": "La PLV robuste qui tient en GSB, centre auto et réseau spécialisé",
+      "intro": "PLV carton et **mobilier métal permanent** pour la GSB (Leroy Merlin, Castorama, Mr Bricolage), les centres auto (Norauto, Feu Vert), la jardinerie, l'animalerie spécialisée et l'industrie B2B. Broches, **calage produit technique** et robustesse pensée pour les magasins de réseau. Des supports qui encaissent le passage et accrochent le visiteur commercial.",
+      "image": "/assets/produits/plv-carton-leroy-merlin.jpg",
+      "imageAlt": "PLV carton pour grande surface de bricolage",
+      "badges": [
+        {
+          "text": "Robustesse réseau",
+          "green": false
+        },
+        {
+          "text": "Métal & carton",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#bricolage",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "bricolage",
+      "nav_label": "Bricolage & GSB",
+      "heading": "Bricolage et GSB : Leroy Merlin, Castorama, Mr Bricolage",
+      "subtitle": "En grande surface de bricolage, les contraintes sont précises : produits techniques à blister suspendu (vis, embouts, accessoires), outillage à présenter à plat (visseuses, perceuses), broches amovibles pour le réassort, mobilier sur roulettes pour la rotation produit. La PLV doit tenir des dizaines de manipulations clients par jour.",
+      "products": [
+        {
+          "title": "PLV carton Leroy Merlin",
+          "image": "/assets/produits/plv-carton-leroy-merlin.jpg",
+          "imageAlt": "PLV carton dédiée GSB Leroy Merlin",
+          "tag": "Best-seller GSB",
+          "description": "PLV carton calibrée aux standards GSB (Leroy Merlin, Castorama, Mr Bricolage) — dimensions tête de gondole conformes, codes graphiques compatibles, validation cahier des charges enseigne.",
+          "href": "/plv/plv-carton-leroy-merlin",
+          "specs": [
+            {
+              "text": "Cahier des charges enseigne"
+            }
+          ]
+        },
+        {
+          "title": "Podium outillage",
+          "image": "/assets/produits/Podium%20outillage%20en%20carton.jpg",
+          "imageAlt": "Podium outillage en carton pour GSB",
+          "description": "Podium dédié outillage électroportatif — visseuse, perceuse, ponceuse présentées à plat pour démonstration tactile. Lancement nouveau modèle ou opération marque.",
+          "href": "/display-plv/podium-outillage"
+        },
+        {
+          "title": "Présentoir bricolage à roulettes",
+          "image": "/assets/produits/presentoir-bricolage-metallique.jpg",
+          "imageAlt": "Présentoir bricolage métallique sur roulettes",
+          "tag": "Roulant",
+          "description": "Présentoir métallique sur roulettes — robustesse GSB, déplacement rapide pour le réassort ou la rotation en allée principale, ancrage marque sur mois.",
+          "href": "/display-plv/presentoir-bricolage-sur-roulettes",
+          "specs": [
+            {
+              "text": "Métal durable"
+            }
+          ]
+        },
+        {
+          "title": "Display de sol à broches",
+          "image": "/assets/produits/display-de-sol-avec-broches-metallique.jpg",
+          "imageAlt": "Display de sol à broches métallique pour GSB",
+          "tag": "Broches",
+          "description": "Display sol à broches : le format de référence GSB pour les blisters suspendus — vis, chevilles, embouts, accessoires. Réassort à la broche, comptage facile.",
+          "href": "/display-plv/display-de-sol-a-broches"
+        },
+        {
+          "title": "Présentoir colonne à broches",
+          "image": "/assets/produits/presentoir-colonne-avec-broches.jpg",
+          "imageAlt": "Présentoir colonne à broches pour GSB",
+          "description": "Colonne à broches multi-niveaux — densifie un grand nombre de références blisters sur empreinte au sol réduite, allée principale ou bout de rayon GSB.",
+          "href": "/display-plv/presentoir-colonne-a-broches"
+        },
+        {
+          "title": "Présentoir sanitaire & plomberie",
+          "image": "/assets/produits/presentoir%20sanitaire%20plomberie.jpg",
+          "imageAlt": "Présentoir sanitaire plomberie GSB",
+          "description": "Présentoir dédié rayon sanitaire / plomberie — robinetterie, accessoires SDB, tuyauterie. Robustesse face aux produits métalliques lourds, codes techniques.",
+          "href": "/mobilier-commercial/presentoir-sanitaire"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "auto-moto",
+      "nav_label": "Auto & moto",
+      "heading": "Automobile, moto et équipement",
+      "subtitle": "Centres auto (Norauto, Feu Vert, Speedy), équipementiers, distributeurs pièces et accessoires : les références sont nombreuses, souvent techniques, parfois huileuses. Comptoir auto pour additifs et accessoires d'impulsion, mobilier métal lubrifiants pour rayon spécifique, display auto durable pour ancrage marque sur plusieurs années.",
+      "products": [
+        {
+          "title": "PLV de comptoir automobile",
+          "image": "/assets/produits/plv-automobile-de-comptoir.jpg",
+          "imageAlt": "PLV de comptoir automobile pour centre auto",
+          "tag": "Centre auto",
+          "description": "PLV comptoir centre auto — accessoires d'impulsion (lingettes, désodorisants, additifs), vente au moment de la prise de rendez-vous ou de la sortie de l'atelier.",
+          "href": "/display-plv/plv-de-comptoir-automobile"
+        },
+        {
+          "title": "Présentoir de comptoir auto",
+          "image": "/assets/produits/presentoir-comptoir-automobile.jpg",
+          "imageAlt": "Présentoir comptoir automobile compact",
+          "description": "Présentoir compact pour comptoir centre auto ou concession — petites références accessoires (clés, bouchons, ampoules) à hauteur de regard vendeur-client.",
+          "href": "/display-plv/presentoir-de-comptoir-auto"
+        },
+        {
+          "title": "Présentoir produits automobile",
+          "image": "/assets/produits/presentoir-comptoir-auto.jpg",
+          "imageAlt": "Présentoir produits automobile pour magasin auto",
+          "description": "Présentoir polyvalent pour gamme auto en magasin spécialisé — multi-références, calage produit technique, code couleur marque équipementier.",
+          "href": "/display-plv/presentoir-produits-automobile"
+        },
+        {
+          "title": "Display métal automobile",
+          "image": "/assets/produits/display-metal-automobile.jpg",
+          "imageAlt": "Display métal automobile pour réseau",
+          "tag": "Permanent",
+          "description": "Display métal pour ancrage marque automobile sur la durée — résistance aux manipulations clients fréquentes en magasin spécialisé ou concession.",
+          "href": "/mobilier-commercial/display-metal",
+          "specs": [
+            {
+              "text": "Mobilier durable"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir métal lubrifiants",
+          "image": "/assets/produits/presentoir-metallique-avec-roulettes.jpg",
+          "imageAlt": "Présentoir métal pour lubrifiants automobile",
+          "tag": "Lubrifiants",
+          "description": "Mobilier métal spécifique gamme lubrifiants — robustesse face aux contenants lourds et potentiellement gras, finition adaptée à l'environnement atelier ou centre auto.",
+          "href": "/mobilier-commercial/presentoir-metal-lubrifiants"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "jardinerie-animalerie",
+      "nav_label": "Jardin & animalerie",
+      "heading": "Jardinerie, animalerie et pet food",
+      "subtitle": "Jardiland, Truffaut, Botanic en jardinerie ; Maxi Zoo, Animalis en animalerie spécialisée ; rayons jardin et pet food en GMS : ces réseaux demandent des PLV multi-références (croquettes, friandises, accessoires) et des supports techniques (robot tondeuse, motoculture). Cross-merchandising fréquent (laisses + collier + jouet).",
+      "products": [
+        {
+          "title": "Présentoir robot tondeuse",
+          "image": "/assets/produits/presentoir-robot-tondeuse-sur-mesure.jpg",
+          "imageAlt": "Présentoir robot tondeuse sur mesure pour jardinerie",
+          "tag": "Lancement",
+          "description": "Présentoir dédié robot tondeuse — produit technique premium qui demande une mise en scène pédagogique : démonstration, prise en main du contrôle, mise en avant USP.",
+          "href": "/display-plv/presentoir-robot-tondeuse"
+        },
+        {
+          "title": "Présentoir comptoir animalerie",
+          "image": "/assets/produits/presentoir-pour-friandises-pour-chiens.jpg",
+          "imageAlt": "Présentoir comptoir animalerie pour friandises chiens",
+          "description": "Présentoir comptoir animalerie pour friandises et accessoires d'impulsion — vente additionnelle à la caisse en animalerie spécialisée ou GMS pet care.",
+          "href": "/display-plv/presentoir-comptoir-animalerie"
+        },
+        {
+          "title": "Présentoir Pet Food",
+          "image": "/assets/produits/plv-presentoir-pet-food.jpg",
+          "imageAlt": "Présentoir Pet Food carton pour rayon animalerie",
+          "tag": "Pet food",
+          "description": "Présentoir sol pet food — gamme croquettes, pâtées, snacks pour chiens et chats. Capacité produit forte, identification gamme premium/standard immédiate.",
+          "href": "/display-plv/presentoir-pet-food"
+        },
+        {
+          "title": "Présentoir cross-merchandising",
+          "image": "/assets/produits/presentoir-cross-merchandising-en-metal.jpg",
+          "imageAlt": "Présentoir cross merchandising métal pour animalerie",
+          "tag": "Cross-sell",
+          "description": "Présentoir métal cross-merchandising — combine plusieurs catégories pertinentes (laisse + collier + jouet, croquette + complément) pour le panier moyen animalerie.",
+          "href": "/mobilier-commercial/presentoir-cross-merchandising"
+        },
+        {
+          "title": "Présentoir îlot",
+          "image": "/assets/produits/Presentoir%20ilot%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir îlot sur mesure pour jardinerie",
+          "description": "Îlot 360° au centre d'une allée jardinerie — visibilité quadri-frontale, idéal pour les opérations saisonnières (semis, plantation, équipement extérieur).",
+          "href": "/display-plv/presentoir-ilot"
+        },
+        {
+          "title": "Kit tête de gondole",
+          "image": "/assets/produits/kit-tg.jpg",
+          "imageAlt": "Kit tête de gondole pour jardinerie et GSB",
+          "description": "Kit complet pour habiller une tête de gondole — fronton, joues latérales, plateau supérieur. S'adapte à la fois aux opérations jardinerie et GMS spécialisée.",
+          "href": "/mobilier-commercial/kit-tete-de-gondole"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "peinture-deco",
+      "nav_label": "Peinture & déco",
+      "heading": "Peinture, nuancier et décoration",
+      "subtitle": "Univers peinture en GSB et magasin spécialisé déco : le nuancier est la pièce centrale du parcours client. Présentoir nuancier dibond ou PLV nuancier carton, mobilier modulable pour adapter l'offre saisonnière, étagères carton pour gamme déco accessoires. Lecture immédiate de la couleur ou du motif.",
+      "products": [
+        {
+          "title": "PLV nuancier de couleurs",
+          "image": "/assets/produits/PLV%20nuancier%20de%20couleurs.jpg",
+          "imageAlt": "PLV nuancier de couleurs pour peinture",
+          "tag": "Best-seller",
+          "description": "PLV nuancier de couleurs — pièce centrale du parcours peinture en magasin. Calibrage colorimétrique fidèle, lecture immédiate, prise en main des cartes échantillons.",
+          "href": "/mobilier-commercial/plv-nuancier-de-couleurs",
+          "specs": [
+            {
+              "text": "Calibrage couleur"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir nuancier dibond",
+          "image": "/assets/produits/presentoir-nuancier-dibond.jpg",
+          "imageAlt": "Présentoir nuancier dibond pour peinture déco",
+          "tag": "Permanent",
+          "description": "Présentoir nuancier dibond — support métal composite premium pour les marques peinture en réseau propriétaire, durabilité multi-années, finitions soignées.",
+          "href": "/mobilier-commercial/presentoir-nuancier"
+        },
+        {
+          "title": "PLV modulable",
+          "image": "/assets/produits/Meuble-Modulable_1.jpg",
+          "imageAlt": "PLV modulable pour magasin déco",
+          "tag": "Modulable",
+          "description": "Meuble PLV modulable — modules combinables selon l'offre saisonnière déco (papier peint, accessoires, textile maison). Adaptation continue de l'assortiment.",
+          "href": "/mobilier-commercial/plv-modulable"
+        },
+        {
+          "title": "Meuble étagères en carton",
+          "image": "/assets/produits/meuble-etageres-en-carton-parapharmacie.jpg",
+          "imageAlt": "Meuble étagères en carton pour gamme déco",
+          "description": "Meuble étagères carton — solution agile pour une gamme déco saisonnière (Noël, printemps, événement). Empreinte au sol mesurée, multi-niveaux de présentation.",
+          "href": "/plv/meuble-etageres-en-carton"
+        },
+        {
+          "title": "Display de sol à broches (déco)",
+          "image": "/assets/produits/plv-sol-broches-produits-suspendus-gsb.jpg",
+          "imageAlt": "Display de sol à broches pour produits suspendus GSB",
+          "description": "Variante du display à broches pour les petits accessoires déco — petites quincailleries, mini-rangements, accessoires de pose. Lecture frontale type GSB.",
+          "href": "/display-plv/display-de-sol-a-broches-2"
+        },
+        {
+          "title": "Présentoir podium carton",
+          "image": "/assets/produits/presentoir-podium-en-carton.jpg",
+          "imageAlt": "Présentoir podium en carton pour produit déco",
+          "description": "Podium carton pour isoler un produit déco hero — luminaire signature, vase capsule, objet déco événementiel. Théâtralisation simple et économique.",
+          "href": "/plv/presentoir-podium-carton"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "mobilier-permanent",
+      "nav_label": "Mobilier métal",
+      "heading": "Mobilier métal permanent sur mesure",
+      "subtitle": "Pour les marques propriétaires d'enseigne réseau, les industriels avec corner magasin ou les réseaux de distribution exclusive : le mobilier métal sur mesure est l'ancrage marque sur 24 à 60 mois. Conception aux dimensions exactes du corner, finitions adaptables (peinture poudre, inox), démontable pour déménagement réseau.",
+      "products": [
+        {
+          "title": "Présentoir métal sur mesure",
+          "image": "/assets/produits/presentoir-metal-sur-mesure.jpg",
+          "imageAlt": "Présentoir métal sur mesure pour marque réseau",
+          "tag": "Sur mesure",
+          "description": "Présentoir métal entièrement conçu sur mesure aux dimensions et codes de la marque — solution premium pour les enseignes propriétaires ou corners exclusifs.",
+          "href": "/mobilier-commercial/presentoir-metal-sur-mesure",
+          "specs": [
+            {
+              "text": "100 % sur mesure"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir métal avec broches",
+          "image": "/assets/produits/presentoir-metal-avec-broches-amovibles.jpg",
+          "imageAlt": "Présentoir métal avec broches amovibles",
+          "description": "Présentoir métal avec broches amovibles — combine la robustesse du mobilier permanent et la flexibilité du réassort à la broche. Ajustement de gamme sans démontage.",
+          "href": "/mobilier-commercial/presentoir-metal-avec-broches"
+        },
+        {
+          "title": "Présentoir métal démontable",
+          "image": "/assets/produits/presentoir%20m%C3%A9tal%20d%C3%A9montable%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir métal démontable sur mesure",
+          "tag": "Réseau",
+          "description": "Présentoir métal démontable — facilité de transport, remontage entre points de vente d'un même réseau, idéal pour rotation entre corner test et magasin amiral.",
+          "href": "/mobilier-commercial/presentoir-metal-demontable"
+        },
+        {
+          "title": "Présentoir colonne en métal",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20colonne%20en%20m%C3%A9tal%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir colonne en métal sur mesure",
+          "description": "Colonne métal sur mesure — empreinte au sol réduite, hauteur impactante. Référence pour marques de spiritueux premium, accessoires tech ou outillage signature.",
+          "href": "/mobilier-commercial/presentoir-colonne-en-metal"
+        },
+        {
+          "title": "Meuble métallique à roulettes",
+          "image": "/assets/produits/meuble-metallique-a-roulettes%20sur%20mesure.jpg",
+          "imageAlt": "Meuble métallique à roulettes sur mesure",
+          "description": "Meuble métal sur roulettes pour mobilité corner — déplacement saisonnier de la zone d'exposition, transport entre stockage et surface de vente.",
+          "href": "/mobilier-commercial/meuble-metallique-a-roulettes"
+        },
+        {
+          "title": "Totem métal",
+          "image": "/assets/produits/totem-metallique.jpg",
+          "imageAlt": "Totem métal permanent pour réseau magasin",
+          "description": "Totem métal permanent — signalétique de marque visible depuis l'entrée du magasin, identification corner ou enseigne propriétaire avec rigueur géométrique.",
+          "href": "/mobilier-commercial/totem-metal"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "anchor": "industrie-b2b",
+      "nav_label": "Industrie & B2B",
+      "heading": "Industrie B2B et démarchage technique",
+      "subtitle": "Pour les industriels qui démarchent revendeurs, grossistes ou prescripteurs : la PLV B2B technique combine présentoir produit en salle d'exposition fournisseur, valisette commerciale pour le visiteur, coffret de présentation pour le lancement d'un nouveau produit technique. Communication sobre, technique, orientée USP produit.",
+      "products": [
+        {
+          "title": "Présentoir produit industriel B2B",
+          "image": "/assets/produits/presentoir-produit-industriel-carton.jpg",
+          "imageAlt": "Présentoir produit industriel B2B carton",
+          "tag": "B2B",
+          "description": "Présentoir technique pour une démonstration produit B2B — salle d'exposition fournisseur, salon professionnel, salle de réunion grossiste. Calage technique, codes industriels.",
+          "href": "/display-plv/presentoir-produit-industriel-b2b",
+          "specs": [
+            {
+              "text": "Démo technique"
+            }
+          ]
+        },
+        {
+          "title": "Valisette carton commerciale",
+          "image": "/assets/produits/valise-demonstration-commerciale-carton.jpg",
+          "imageAlt": "Valisette commerciale en carton pour visiteur B2B",
+          "tag": "Visiteur",
+          "description": "Valisette visiteur pour le démarchage en grossiste ou industriel — organisation des échantillons, fiches produits techniques, présentation structurée.",
+          "href": "/impression/valisette-carton"
+        },
+        {
+          "title": "Coffret de présentation",
+          "image": "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret de présentation pour lancement B2B",
+          "description": "Coffret de présentation pour un lancement produit technique B2B — destiné aux prescripteurs, distributeurs ou comptes clés. Unboxing technique premium.",
+          "href": "/impression/coffret-presentation"
+        },
+        {
+          "title": "Totem métallique",
+          "image": "/assets/produits/totem-metallique-sur-mesure.jpg",
+          "imageAlt": "Totem métallique sur mesure pour exposition industrie",
+          "description": "Totem métal sur mesure pour show-room industriel ou salon professionnel — robustesse multi-événements, identité marque industrielle assumée.",
+          "href": "/mobilier-commercial/totem-metallique"
+        },
+        {
+          "title": "Présentoir portant métallique",
+          "image": "/assets/produits/presentoir-portant-metallique-pour-jeans.jpg",
+          "imageAlt": "Présentoir portant métallique pour textile et accessoires",
+          "description": "Présentoir portant métal — solution pour les distributeurs textile, accessoires ou EPI. Capacité forte, accès cintres, robustesse en environnement industriel.",
+          "href": "/mobilier-commercial/presentoir-portant-metallique"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Maison, jardin et industrie : la PLV qui dure",
+      "content": "<p>Les univers maison, jardin et industrie partagent une caractéristique forte : <strong>la PLV doit tenir longtemps dans un environnement exigeant</strong>. Manipulations clients fréquentes en GSB, produits lourds ou tranchants à présenter, salissures en jardinerie, contraintes de roulage en grande surface : carton enduit, métal sur mesure, broches amovibles sont la grammaire technique du secteur.</p><p>Les enjeux merchandising du secteur :</p><ul><li><strong>GSB et grande surface de bricolage</strong> — broches de rayon pour blisters et accessoires, podium outillage, kit tête de gondole, présentoir bricolage sur roulettes pour déplacement réassort. Codes Leroy Merlin / Castorama / Mr Bricolage internalisés.</li><li><strong>Centre auto et équipementier</strong> — présentoir comptoir auto pour additifs et accessoires, mobilier métal lubrifiants, display sol automobile durable.</li><li><strong>Jardinerie et animalerie spécialisée</strong> — présentoir robot tondeuse pour lancement produit, présentoir pet food multi-références, cross-merchandising rayon.</li><li><strong>Industrie B2B et marque technique</strong> — présentoir produit industriel B2B, valisette commerciale pour visiteur technique, coffret de présentation pour nouveau produit en démarchage.</li></ul><p>Nous accompagnons des marques de bricolage et outillage, des équipementiers automobile, des marques de jardin et d'animalerie et des industriels B2B sur leur signalétique permanente et leurs opérations promo.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet PLV maison, jardin ou industrie ?",
+      "body": "Type de produit (outillage, jardin, auto, B2B technique), réseau ciblé (GSB, centre auto, jardinerie, industrie), durée d'opération — on cale la PLV adaptée au secteur.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

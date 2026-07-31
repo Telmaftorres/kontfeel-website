@@ -1,0 +1,151 @@
+{
+  "title": "Étiquette tour de prix avec fenêtre",
+  "seoTitle": "Étiquette tour de prix avec fenêtre",
+  "seoDescription": "Découvrez l'étiquette prix avec fenêtre, un support pratique pour afficher les prix et les promotions des produits. Facile à installer et résistant à l'eau, il met en valeur les informations importantes pour les consommateurs.",
+  "parentHref": "/plv/tour-de-prix",
+  "parentLabel": "Tour de prix et contour étiquette",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>L’étiquette tour de prix avec fenêtre est un support qui se positionne directement sur l’<strong>affichage du prix</strong> dans le linéaire. Cette ILV permet de mettre en évidence le produit, son prix, sa promotion, sa nouveauté ou toute autre information pertinente pour le consommateur. Elle est simple à installer et à retirer, à l'image de notre <a href=\"/impression/tour-etiquette-prix\">encadrement de prix rond</a> qui habille le tarif d'un simple geste. Le support en <strong>PVC souple</strong> permet à l’étiquette tour de prix avec fenêtre de résister à l’eau et à l’humidité et lui offre une meilleure <strong>durabilité</strong>.</p><ul><li>Matière PVC 500 microns</li><li>Dimensions 230 x 340 x 20 mm</li><li>Impression quadri numérique HD</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : L’étiquette tour de prix avec fenêtre peut être découpée sur mesure avec une découpe à la forme pour s’ajuster au mieux à votre design en magasin. Complétez ce dispositif par un <a href=\"/plv/habillage-de-tablette\">habillage de rebord d'étagère</a> pour une mise en avant complète.</p><p>Retrouvez l’ensemble de nos <a href=\"/plv-lineaire\">solutions de linéaires</a> pour mettre en avant vos produits.</p>",
+  "image": "/assets/produits/etiquette-tour-de-prix-avec-fenetre-rayon-frais.jpg",
+  "imageAlt": "Étiquette tour de prix avec fenêtre",
+  "gallery": [
+    "/assets/produits/contour-etiquette-prix-en-pvc.jpg",
+    "/assets/produits/contour-etiquette-prix-rond.jpg",
+    "/assets/produits/etiquette-tour-de-prix-avec-fenetre.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Étiquette tour de prix avec fenêtre face aux autres supports de balisage",
+      "subtitle": "Repères pour situer l'étiquette tour de prix par rapport à d'autres solutions de linéaire de la gamme Impression.",
+      "columns": [
+        {
+          "label": "Étiquette tour de prix avec fenêtre"
+        },
+        {
+          "label": "Bande de rive"
+        },
+        {
+          "label": "Cartonnette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC souple 500 microns"
+            },
+            {
+              "value": "Papier (usage éphémère) ou PVC souple (durée de vie plus longue)"
+            },
+            {
+              "value": "Carton compact ou carton kraft"
+            }
+          ]
+        },
+        {
+          "criterion": "Emplacement / usage",
+          "cells": [
+            {
+              "value": "Sur l'affichage du prix dans le linéaire, met en évidence prix, promotion ou nouveauté"
+            },
+            {
+              "value": "Sur le rebord des étagères où sont affichées les étiquettes de prix, balisage en rayon"
+            },
+            {
+              "value": "À l'arrière du produit ou en cavalier, suspendue sur broche via trou européen"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique HD"
+            },
+            {
+              "value": "Impression sur mesure recto (option recto/verso)"
+            },
+            {
+              "value": "Impression quadri offset ou numérique"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe / format",
+          "cells": [
+            {
+              "value": "Découpe à la forme, format 230 x 340 x 20 mm, sur-mesure possible"
+            },
+            {
+              "value": "Plusieurs hauteurs disponibles, livrée en bobines/rouleaux ou découpée à la longueur du linéaire"
+            },
+            {
+              "value": "Découpe à la forme, fenêtre plastique, partie détachable"
+            }
+          ]
+        },
+        {
+          "criterion": "Résistance",
+          "cells": [
+            {
+              "value": "Résiste à l'eau et à l'humidité"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Étiquette tour de prix avec fenêtre",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée l'étiquette tour de prix avec fenêtre ?",
+          "answer": "Elle est réalisée en PVC souple 500 microns. Ce support lui permet de résister à l'eau et à l'humidité et lui offre une meilleure durabilité en linéaire."
+        },
+        {
+          "question": "Comment s'installe-t-elle dans le linéaire ?",
+          "answer": "Elle se positionne directement sur l'affichage du prix dans le linéaire. Cette ILV est simple à installer et à retirer pour mettre en évidence le produit, son prix, sa promotion ou sa nouveauté."
+        },
+        {
+          "question": "Peut-on l'adapter à un format ou un design spécifique ?",
+          "answer": "Oui. L'étiquette est imprimée en quadri numérique HD et peut être découpée à la forme, voire sur mesure, pour s'ajuster au mieux à votre design en magasin. Format standard : 230 x 340 x 20 mm."
+        },
+        {
+          "question": "Peut-on la compléter par d'autres supports de balisage ?",
+          "answer": "Oui. Elle se combine avec un habillage de rebord d'étagère pour une mise en avant complète, et s'intègre dans l'ensemble des solutions de linéaire proposées pour mettre en avant vos produits."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Balisage de linéaire en GMS",
+      "content": "<p>Pour un projet retail en grande distribution, l'enjeu était de baliser efficacement le linéaire et la tête de gondole : faire identifier en un coup d'œil les promotions et les nouveautés. La réponse a combiné plusieurs techniques de merchandising (PLV, stop rayon, fronton, kakémono suspendu, habillage de tablettes) conçues, fabriquées et acheminées sur mesure par Kontfeel, en fabrication française intégrée, avec une intervention des experts sur les planogrammes pour clarifier l'offre. L'étiquette tour de prix avec fenêtre s'inscrit dans cette même logique de mise en avant du prix et de l'offre en rayon. <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">Voir comment équiper une tête de gondole et un rayon</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        }
+      ]
+    }
+  ]
+}

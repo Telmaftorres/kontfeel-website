@@ -1,0 +1,180 @@
+{
+  "seoTitle": "Plv Display de sol bac à fouille: support de communication de produits en vrac",
+  "seoDescription": "PLV de sol permettant de présenter les produits de magasin en vrac, le bac à fouille stocke un grand nombre de produits avec un encombrement au sol maitrisé.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Bac à fouille",
+      "subheading": "Le bac de vrac en libre-service qui déclenche l'achat d'impulsion",
+      "intro": "Le bac à fouille présente vos produits **en vrac** et invite le client à fouiller lui-même, un ressort simple et efficace de l'**achat d'impulsion** en libre-service. Il stocke un grand nombre d'articles avec un **encombrement au sol maîtrisé**. Souvent réalisé en carton, il est idéal pour écouler une promotion ou un produit de saison.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Bac-A-Fouille-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Bac à fouille",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Bac à fouille",
+      "products": [
+        {
+          "title": "Box distributeur à broches",
+          "image": "/assets/produits/box-distributeur-a-broche.jpg",
+          "imageAlt": "Box distributeur à broches",
+          "description": "Découvrez notre gamme de Box distributeur à broches en carton sur mesure pour mettre en valeur vos produits suspendus en linéaire. Idéal pour une présentation efficace !",
+          "href": "/display-plv/box-distributeur-a-broches"
+        },
+        {
+          "title": "Display de sol à broches",
+          "image": "/assets/produits/plv-sol-broches-produits-suspendus-gsb.jpg",
+          "imageAlt": "Display de sol à broches",
+          "description": "Display de sol à broches en carton pour produits suspendus. Présentoir PLV avec crochets merchandising idéal pour blister et accessoires en magasin.",
+          "href": "/display-plv/display-de-sol-a-broches-2"
+        },
+        {
+          "title": "Bac à fouille carton",
+          "image": "/assets/produits/bac-a-fouille-en-carton.jpg",
+          "imageAlt": "Bac à fouille carton",
+          "description": "Retrouvez le bac à fouille carton pour présenter des disques vinyles 33 tours. La conception élaborée par notre bureau d’étude permet d’obtenir un présentoir offrant une excellente expérience d’achat en magasin.",
+          "href": "/display-plv/bac-a-fouille-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Bac-A-Fouille-1170x780-Kontfeel_1.jpg\"></a><h2>Support PLV pour la présentation de vos produits en vrac</h2><p>Display de sol permettant de présenter les produits en vrac, le bac à fouille stocke un grand nombre de produits avec un encombrement au sol maitrisé. Comme son nom l'indique, ce dispositif invite le client à chercher le produit et éveille son envie d'acheter en libre-service.</p><p>Souvent fabriquées en carton pour des produits en promotion ou des produits de saison, nos réalisations de bac à fouille éco-conçues sont rapides à monter. Grâce à la personnalisation de l'impression ou l'ajout d’un fronton, nous rendons ce type de dispositif PLV attrayant et percutant aux yeux de vos clients.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Une PLV Display au service de vos promotions",
+      "content": "<p>Optez pour un présentoir de sol et dynamisez votre magasin, vos produits et votre documentation. Facile à positionner dans un point de vente, mais aussi sur des stands et des points de contact éphémères, cette PLV display ne manque pas de faire son effet. Personnalisé avec un logo et/ou les inscriptions de votre choix, le bac à fouille devient un excellent vecteur de communication. En plus d'être pratique, fonctionnel et multi-usage, ce support marketing est facile à monter. Réalisable sur mesure, il met en avant votre entreprise et votre offre de manière qualitative et durable.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Le bac à fouille en un coup d'œil",
+      "subtitle": "Les caractéristiques de ce display de sol pour produits en vrac.",
+      "columns": [
+        {
+          "label": "Bac à fouille"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Type de support",
+          "cells": [
+            {
+              "value": "Display de sol pour produits présentés en vrac"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton éco-conçu, souvent privilégié pour les produits en promotion ou de saison"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Présentation en libre-service : le client cherche le produit, ce qui éveille l'envie d'acheter"
+            }
+          ]
+        },
+        {
+          "criterion": "Capacité",
+          "cells": [
+            {
+              "value": "Stocke un grand nombre de produits avec un encombrement au sol maîtrisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Rapide à monter"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression personnalisée et ajout possible d'un fronton pour un rendu attrayant et percutant"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Bac à fouille",
+      "items": [
+        {
+          "question": "À quoi sert un bac à fouille ?",
+          "answer": "C'est un display de sol qui présente vos produits en vrac. Comme son nom l'indique, il invite le client à chercher le produit et éveille son envie d'acheter en libre-service. Il stocke un grand nombre de produits tout en gardant un encombrement au sol maîtrisé, ce qui en fait un support idéal pour les produits en promotion ou de saison."
+        },
+        {
+          "question": "Le bac à fouille est-il personnalisable ?",
+          "answer": "Oui. Grâce à la personnalisation de l'impression ou à l'ajout d'un fronton, nous rendons ce type de dispositif attrayant et percutant aux yeux de vos clients. Le bac à fouille peut être personnalisé avec un logo et les inscriptions de votre choix, à l'image de votre marque, et réalisé sur mesure."
+        },
+        {
+          "question": "En quelle matière le bac à fouille est-il fabriqué ?",
+          "answer": "Il est le plus souvent fabriqué en carton éco-conçu et recyclable. Kontfeel privilégie un carton issu de forêts gérées durablement (certifications FSC et PEFC) et une impression à l'encre végétale, en atelier certifié Imprim'Vert. Ce choix permet une fabrication maîtrisée et un produit rapide à monter."
+        },
+        {
+          "question": "Comment se déroule un projet de bac à fouille avec Kontfeel ?",
+          "answer": "Notre bureau d'études vous accompagne du conseil au design / PAO, puis à la fabrication et à la logistique, avec un interlocuteur unique dédié à votre projet. Nous établissons un devis sur mesure sous 24h à 48h, et la fabrication démarre après validation du bon à tirer (BAT)."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet bac à fouille ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "seoTitle": "Stèle d'exposition sur mesure : PLV haut de gamme en verre ou PVC | KONTFEEL",
+  "seoDescription": "Nos réalisations de PLV stèle sont conçues sur mesure et sur demande avec l'intégration de vitrine en PVC transparent ou en verre securit.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Stèle d'exposition",
+      "subheading": "Le socle haut de gamme qui intronise votre produit aux codes du luxe",
+      "intro": "La stèle d'exposition **intronise votre produit** en magasin, sur un salon ou en show-room, en empruntant les **codes du luxe**. Mobilier haut de gamme en plastique ou en métal, elle peut intégrer une vitrine en PVC transparent ou en verre sécurit pour protéger et sublimer la pièce. De l'exemplaire unique à la série, chaque stèle se conçoit sur mesure.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Stele-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Stèle d'exposition",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Stèle d'exposition",
+      "products": [
+        {
+          "title": "Stèle en carton",
+          "image": "/assets/produits/stele-carton-personnalisee.jpg",
+          "imageAlt": "Stèle en carton",
+          "description": "Découvrez notre Stèle carton qui glorifie votre marque en pharmacie. La conception sur mesure de cette PLV assure la mise en avant de vos produits et la présence de toute votre gamme de compléments alimentaires",
+          "href": "/display-plv/stele-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Stele-1170x780-Kontfeel_1.jpg\"></a><h2>Le mobilier commercial pour glorifier votre produit</h2><p>La PLV stèle permet la mise en avant de votre marque en intronisant votre produit en magasin, sur un salon ou dans un show-room.</p><p>En empruntant les codes du luxe, nous produisons un mobilier haut de gamme en plastique ou en métal pour glorifier votre produit. De la pièce unique à la fabrication en série, nos réalisations de PLV stèle sont conçues sur demande avec l'intégration de vitrine en PVC transparent ou en verre securit mais aussi l'installation d'éclairage LED ou d’électronique type écran, tablette ou hologramme.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Mettez en avant votre produit phare",
+      "content": "<p>Mettez facilement en avant votre produit phare du moment en optant pour une stèle haut de gamme. Placez-la à n'importe quel endroit sur un salon, dans un magasin ou ailleurs, et attirez l'œil de vos clients et prospects : la stèle valorise à la fois votre offre et votre entreprise.</p><p>Nous réalisons pour vous une stèle sur mesure, en verre ou en PVC, aux couleurs de votre marque. Faites-nous part de vos besoins et obtenez une PLV élégante qui ne passera pas inaperçue.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "La stèle d'exposition en un coup d'œil",
+      "subtitle": "Les caractéristiques de cette catégorie de mobilier de présentation.",
+      "columns": [
+        {
+          "label": "Stèle d'exposition"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Plastique (PVC) ou métal, avec vitrine en PVC transparent ou en verre securit."
+            }
+          ]
+        },
+        {
+          "criterion": "Positionnement",
+          "cells": [
+            {
+              "value": "Mobilier haut de gamme empruntant les codes du luxe pour glorifier le produit."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Intronise un produit en magasin, sur un salon ou dans un show-room."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Conçue sur demande, de la pièce unique à la fabrication en série, aux couleurs de la marque."
+            }
+          ]
+        },
+        {
+          "criterion": "Options d'intégration",
+          "cells": [
+            {
+              "value": "Vitrine PVC ou verre, éclairage LED, électronique : écran, tablette ou hologramme."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stèle d'exposition",
+      "items": [
+        {
+          "question": "Dans quels matériaux la stèle est-elle fabriquée ?",
+          "answer": "La stèle est produite en plastique (PVC) ou en métal. Elle peut intégrer une vitrine en PVC transparent ou en verre securit pour protéger et mettre en valeur le produit exposé."
+        },
+        {
+          "question": "Peut-on intégrer de l'éclairage ou de l'électronique ?",
+          "answer": "Oui. La stèle peut accueillir un éclairage LED ainsi que des éléments électroniques comme un écran, une tablette ou un hologramme, afin de renforcer l'effet de mise en avant."
+        },
+        {
+          "question": "La stèle est-elle personnalisable à mon image de marque ?",
+          "answer": "Chaque stèle est conçue sur demande, de la pièce unique à la fabrication en série, et réalisée aux couleurs de votre marque ou de votre entreprise pour une PLV qui ne passe pas inaperçue."
+        },
+        {
+          "question": "Comment obtenir une stèle sur mesure ?",
+          "answer": "Faites-nous part de vos besoins via notre demande de devis. Le bureau d'études conçoit votre stèle selon votre objectif et vos cibles, avec un interlocuteur unique de la conception à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet stèle d'exposition ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

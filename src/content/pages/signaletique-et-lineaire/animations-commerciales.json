@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Animations commerciales — Stand animation, démo en magasin, îlot événementiel | KONTFEEL",
+  "seoDescription": "Animations commerciales en magasin : stand carton clé en main, comptoir d'animation, îlot de démonstration. Pour dégustation, démo produit, jeu concours en GMS ou spécialisé.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Animations commerciales",
+      "subheading": "Le mobilier qui accueille l'animatrice ou l'animateur en magasin — comptoir de dégustation, stand de démo produit, îlot événementiel. Pensé pour être monté en 10 minutes, transporté facilement et personnalisé à votre marque.",
+      "image": "/assets/produits/Stand-animation-commerciale-carton-en-magasin.jpg",
+      "imageAlt": "Stand animation commerciale carton en magasin",
+      "badges": [
+        { "text": "Montage 10 minutes", "green": false },
+        { "text": "Fabrication française", "green": false },
+        { "text": "Sur mesure", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quel mobilier pour quelle animation ?",
+      "content": "<p>Une <strong>animation commerciale</strong>, c'est une marque qui pose un comptoir en magasin pour <strong>parler directement aux clients</strong> — dégustation, démonstration, jeu, échantillonnage. Le mobilier doit être <strong>visible, fonctionnel et déployable en quelques minutes</strong> par l'animatrice.</p><p>Quatre cas typiques où nos solutions s'adaptent :</p><ul><li><strong>Dégustation alimentaire en GMS</strong> : comptoir avec plan de travail, espace produit, fronton de marque visible à 10 mètres.</li><li><strong>Démonstration produit (cosmétique, électroménager, jouet)</strong> : ilot avec plan d'exposition, écran intégré possible, espace de stockage produits.</li><li><strong>Jeu concours, échantillonnage, recrutement client</strong> : stand léger avec porte-flyers et zone d'accueil — montage et démontage rapide.</li><li><strong>Animation événementielle (salon, foire, opération éphémère)</strong> : structure plus haute avec totem ou arche pour la visibilité à distance.</li></ul><p>Tous nos modèles sont en <strong>carton recyclable, livrés à plat</strong>, montés sans outil, et personnalisés à votre identité de marque (impression haute définition sur toutes les faces visibles).</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une animation à équiper ?",
+      "body": "Donnez-nous le type d'animation, le nombre de magasins, la durée et votre charte — on conçoit un modèle déployable sur tout votre réseau.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

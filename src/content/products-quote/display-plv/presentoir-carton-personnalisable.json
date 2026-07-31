@@ -1,0 +1,149 @@
+{
+  "title": "Présentoir carton personnalisé",
+  "seoTitle": "Présentoir Carton Personnalisable pour Magasins & Commerces",
+  "seoDescription": "Kontfeel propose des conceptions de présentoirs carton personnalisables de qualité supérieure, conçues sur mesure pour votre entreprise. ",
+  "parentHref": "/display-plv/presentoir-escalier",
+  "parentLabel": "Présentoirs escaliers",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir carton personnalisable permet la mise en avant de l'offre en point de vente. Ici la maison d'édition a opté pour un présentoir à escalier pour la présentation de sa nouvelle collection de petits livres.</p><ul><li>Matière micro cannelure</li><li>Impression offset + pelliculage</li><li>Découpe à la forme du fronton</li><li>Présentoir carton livré monté</li></ul><p>L'impression personnalisée du carton ainsi que la découpe sur mesure du fronton offre un présentoir de comptoir unique. Avec le logo de la maison d'édition sur l'avant du présentoir et son escalier, le présentoir permet la mise en avant de la collection. Pour le secteur de l'édition, retrouvez aussi notre <a href=\"/display-plv/presentoir-livre-carton\">support à marches dédié aux livres</a>.</p>",
+  "image": "/assets/produits/presentoir-carton-personnalisable-avec-escalier.jpg",
+  "imageAlt": "Présentoir carton personnalisé",
+  "gallery": [
+    "/assets/produits/presentoir-carton-personnalisable.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir carton personnalisé : quelle configuration choisir ?",
+      "subtitle": "Repères factuels entre notre présentoir carton personnalisable et les autres familles de displays Kontfeel, pour orienter votre choix selon le point de vente.",
+      "columns": [
+        {
+          "label": "Présentoir carton personnalisé"
+        },
+        {
+          "label": "Présentoir bois"
+        },
+        {
+          "label": "Présentoir plexi / PVC"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure recyclable (FSC/PEFC)"
+            },
+            {
+              "value": "Bois (bouleau, contreplaqué), certifié PEFC"
+            },
+            {
+              "value": "Plexiglass ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression offset + pelliculage, découpe à la forme du fronton"
+            },
+            {
+              "value": "Impression quadri numérique, broches et étagères ajustables"
+            },
+            {
+              "value": "Découpes précises, transparence et brillance"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Souplesse de formats et de découpes, livré monté"
+            },
+            {
+              "value": "Présence durable et élégance naturelle"
+            },
+            {
+              "value": "Mise en valeur du produit par la transparence"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation type",
+          "cells": [
+            {
+              "value": "Comptoir ou table (présentoir escalier, fronton imprimé)"
+            },
+            {
+              "value": "Mobilier de présentation permanent en magasin"
+            },
+            {
+              "value": "Vitrine ou comptoir de caisse"
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-conception",
+          "cells": [
+            {
+              "value": "Recyclable, encre végétale, atelier Imprim'Vert, fabrication française"
+            },
+            {
+              "value": "Bois issu de forêts gérées durablement (PEFC)"
+            },
+            {
+              "value": "Matériau plastique, non recyclable carton"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir carton personnalisé",
+      "items": [
+        {
+          "question": "En quelle matière le présentoir carton personnalisé est-il fabriqué ?",
+          "answer": "Il est réalisé en carton micro-cannelure recyclable, issu de forêts gérées durablement (certifications FSC et PEFC). L'impression se fait à l'encre végétale dans notre atelier certifié Imprim'Vert, en fabrication française, pour une PLV éco-conçue et recyclable."
+        },
+        {
+          "question": "Quelles personnalisations sont possibles ?",
+          "answer": "Le présentoir se personnalise par impression offset avec pelliculage, et la découpe à la forme du fronton permet d'intégrer votre logo et votre identité de marque. La configuration en escalier est adaptée à vos produits ; la fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Le présentoir est-il livré monté ?",
+          "answer": "Oui, ce présentoir carton est livré monté, prêt à installer sur un comptoir ou une table. Notre bureau d'études et notre studio PAO accompagnent le projet, avec un interlocuteur unique de la conception à la livraison."
+        },
+        {
+          "question": "À quels secteurs ce présentoir convient-il ?",
+          "answer": "C'est un présentoir de comptoir adapté à la mise en avant d'une offre en point de vente, notamment le secteur de l'édition pour présenter des collections de livres sur plusieurs niveaux grâce à l'escalier. Il s'utilise aussi bien en retail qu'en GMS."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir escalier décliné en version comptoir",
+      "content": "<p>Expert en marketing point de vente, Kontfeel a décliné un box escalier en version comptoir en réalisant un présentoir escalier pliable, conçu et fabriqué sur mesure en France. Le format escalier multiplie les facings et offre une excellente mise en avant de l'offre, avec un fronton positionné en haut pour capter le regard, dans la même logique que notre présentoir carton personnalisé.</p><p>Découvrez le détail de cette réalisation : <a href=\"/realisations-plv/box-escalier-en-carton\">notre PLV escalier pliable pour le comptoir</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

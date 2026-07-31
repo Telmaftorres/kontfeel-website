@@ -1,0 +1,148 @@
+{
+  "title": "Box bouteilles",
+  "seoTitle": "PLV en carton personnalisée pour bouteilles de vin",
+  "seoDescription": "Découvrez notre PLV box bouteilles, un présentoir élégant et robuste, idéal pour valoriser vos produits et attirer l'attention de vos clients en magasin.",
+  "parentHref": "/mobilier-commercial/presentoir-bouteilles",
+  "parentLabel": "Présentoirs bouteilles",
+  "siloSlug": "presentoir-sol",
+  "body": "<h2>Display carton sous forme de box bouteilles</h2><p>Pour agencer au mieux votre point de vente, n'hésitez pas à opter pour une <strong>PLV en carton</strong> pour vos bouteilles de vin ! En un coup d’œil, vos clients et prospects pourront visualiser vos produits, ainsi que les éventuels messages que vous souhaitez faire passer sur ces présentoirs. <br><br>En plus d'être attirantes, ces <strong>box pour bouteilles</strong> permettent de ranger de nombreux articles sur plusieurs niveaux en toute sécurité. Ce présentoir robuste <strong>protège vos bouteilles</strong> en magasin et pendant leur transport.<br><br>Dynamisez votre offre en GMS en optimisant le nombre de produits mis en avant et<strong> boostez vos ventes en rayon</strong>. </p>",
+  "image": "/assets/produits/Box%20bouteilles%20carton%20sur%20mesure.jpg",
+  "imageAlt": "Box bouteilles",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Box bouteilles carton : quelle déclinaison choisir ?",
+      "subtitle": "Comparatif des variantes de box bouteilles en carton selon la structure, l'implantation et l'atout principal.",
+      "columns": [
+        {
+          "label": "Display bouteilles de vins"
+        },
+        {
+          "label": "Présentoir cabane"
+        },
+        {
+          "label": "Présentoir colonne bouteilles"
+        },
+        {
+          "label": "Box bouteilles automatique"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton (ceinture + intercalaires et étagères)"
+            },
+            {
+              "value": "Carton (100 % carton, décor cabane)"
+            },
+            {
+              "value": "Carton double cannelure"
+            },
+            {
+              "value": "Carton recyclable, découpe à la forme"
+            }
+          ]
+        },
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Plusieurs niveaux, fronton, messages sur 4 faces"
+            },
+            {
+              "value": "Forme cabane de plage, fronton découpé, éléments décoratifs"
+            },
+            {
+              "value": "Colonne 4 niveaux, 2 faces"
+            },
+            {
+              "value": "Montage automatique"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "GMS, tête de gondole, îlot (formats quart / demi-palette)"
+            },
+            {
+              "value": "Événements, animations en magasin"
+            },
+            {
+              "value": "Allée centrale, tête de gondole, angle"
+            },
+            {
+              "value": "GMS, mise en place rapide en rayon"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Communication sur les 4 faces, capacité multi-niveaux"
+            },
+            {
+              "value": "Mise en scène décorative pour temps forts"
+            },
+            {
+              "value": "Encombrement vertical maîtrisé, visible de loin"
+            },
+            {
+              "value": "Gain de temps à l'installation, 100 % personnalisable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box bouteilles",
+      "items": [
+        {
+          "question": "Le box bouteilles protège-t-il les bouteilles pendant le transport ?",
+          "answer": "Oui. Ce présentoir robuste en carton range les bouteilles sur plusieurs niveaux en toute sécurité et les protège aussi bien en magasin que pendant leur transport, grâce à des intercalaires et étagères adaptés au calibre des bouteilles."
+        },
+        {
+          "question": "Quelles options de personnalisation sont possibles ?",
+          "answer": "Vous pouvez personnaliser les façades du box, choisir un format quart ou demi-palette et intégrer intercalaires ou étagères. L'impression est réalisée à votre image, et nos équipes design / PAO contrôlent le visuel avant fabrication."
+        },
+        {
+          "question": "Le carton utilisé est-il écologique ?",
+          "answer": "Oui. Nos box bouteilles sont en carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), imprimés à l'encre végétale dans notre atelier certifié Imprim'Vert, et fabriqués en France."
+        },
+        {
+          "question": "Dans quels points de vente installer un box bouteilles ?",
+          "answer": "Il s'intègre dans la plupart des espaces de vente — îlot, tête de gondole, devant de caisse ou angle de rayon — pour optimiser la visibilité de votre offre en GMS, cave à vins, épicerie fine ou rayon spiritueux."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — PLV et présentoir bouteilles (spiritueux & boissons)",
+      "content": "<p>Une marque du secteur spiritueux & boissons souhaitait rendre ses bouteilles plus visibles en magasin. Nos experts en merchandising ont pris en charge la conception, la fabrication et la logistique sur mesure d'un display dédié au stockage et à la mise en avant de bouteilles, en reprenant les codes du haut de gamme. Le projet a été entièrement conçu et produit en interne, en fabrication française.</p><p>Découvrez le détail de cette réalisation dans notre <a href=\"/realisations-plv/plv-et-presentoir-bouteilles\">étude de mise en valeur des bouteilles en rayon</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

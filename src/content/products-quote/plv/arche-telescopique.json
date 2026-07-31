@@ -1,0 +1,159 @@
+{
+  "title": "Arche télescopique",
+  "seoTitle": "Arche télescopique carton personnalisable pour événements en magasin — KONTFEEL",
+  "seoDescription": "Découvrez notre arche télescopique personnalisable, légère et facile à installer en magasin, idéale pour vos événements, lancements de produits et temps forts en magasin",
+  "parentHref": "/plv/totem-arche",
+  "parentLabel": "Arches carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>L’arche télescopique est un outil de communication visuelle pour les événements, les lancements de produits et les temps forts en magasin. La <strong>PLV carton</strong> est légère, facile à monter et personnalisable. Sa conception télescopique permet d’adapter au mieux le matériel à l'<strong>implantation des produits</strong> en surface de vente. </p><ul><li>Matière carton micro double cannelure</li><li>Dimensions sur mesure</li><li>Impression quadri sérigraphie</li><li>Traverse horizontal d'une amplitude de 100 cm</li></ul><p>Cette PLV est composée de deux colonnes qui permettent de stocker des produits directement dans l’<strong>arche carton</strong>. Ces modules peuvent être utilisés indépendamment de l’arche télescopique pour obtenir un <a href=\"/display-plv/box-bouteilles\">présentoir bouteilles en carton.</a></p><p>Découvrez d'autres <a href=\"/plv-carton\">PLV magasin</a> que nous concevons sur mesure pour la mise en avant des produits en point de vente.</p>",
+  "image": "/assets/produits/arche-telescopique-pour-bouteilles.jpg",
+  "imageAlt": "Arche télescopique",
+  "gallery": [
+    "/assets/produits/arche-telescopique-en-magasin.jpg",
+    "/assets/produits/arche-telescopique.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Arche télescopique : comment elle se positionne dans la gamme arche carton",
+      "subtitle": "Comparatif avec d'autres versions d'arche PLV proposées par Kontfeel, pour vous aider à choisir le support le mieux adapté à votre point de vente.",
+      "columns": [
+        {
+          "label": "Arche télescopique"
+        },
+        {
+          "label": "Arche en carton sur mesure"
+        },
+        {
+          "label": "Arche publicitaire personnalisée"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro double cannelure"
+            },
+            {
+              "value": "Matériaux robustes et durables"
+            },
+            {
+              "value": "Carton, version gonflable ou textile"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Légère et facile à monter"
+            },
+            {
+              "value": "Livrée à plat (réduit les coûts de transport)"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / traverse",
+          "cells": [
+            {
+              "value": "Format télescopique ajustable, traverse horizontale d'une amplitude de 100 cm"
+            },
+            {
+              "value": "Dimensions et découpes entièrement sur-mesure"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Particularité",
+          "cells": [
+            {
+              "value": "Deux colonnes permettant de stocker des produits dans l'arche ; modules transformables en présentoir bouteilles indépendant"
+            },
+            {
+              "value": "Dimensions, découpes et visuels entièrement sur-mesure"
+            },
+            {
+              "value": "Pour événements en intérieur comme en extérieur"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression quadri sérigraphie"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Événements, lancements de produits, temps forts en magasin"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Événements en intérieur comme en extérieur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Arche télescopique",
+      "items": [
+        {
+          "question": "En quelle matière l'arche télescopique est-elle fabriquée ?",
+          "answer": "L'arche télescopique est réalisée en carton micro double cannelure, une PLV légère et facile à monter. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Peut-on personnaliser les dimensions et les visuels ?",
+          "answer": "Oui. Les dimensions sont réalisées sur mesure et l'impression se fait en quadri sérigraphie. Sa conception télescopique permet d'adapter le support à l'implantation des produits en surface de vente, avec une traverse horizontale d'une amplitude de 100 cm."
+        },
+        {
+          "question": "Peut-on présenter des produits directement dans l'arche ?",
+          "answer": "Oui. L'arche est composée de deux colonnes qui permettent de stocker des produits directement dans la structure en carton. Ces modules peuvent aussi être utilisés indépendamment de l'arche télescopique pour obtenir un présentoir bouteilles en carton."
+        },
+        {
+          "question": "Quels sont les délais de fabrication ?",
+          "answer": "Kontfeel établit un devis sous 24 à 48h. La fabrication démarre après validation du BAT (bon à tirer), avec un interlocuteur unique dédié à votre projet et un bureau d'études / studio PAO en interne."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "Pauline LARRIEU",
+          "quote": "Julie et son équipe ont été extrêmement réactifs et nous sommes pleinement satisfaits du produit reçu."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

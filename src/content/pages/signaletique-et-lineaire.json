@@ -1,0 +1,303 @@
+{
+  "seoTitle": "Signalétique magasin et linéaire — Balisage, promo, décor, imprimés | KONTFEEL",
+  "seoDescription": "Toute la signalétique magasin Kontfeel : balisage rayon (TG, fronton, joue), promotion (stop-rayon, tour de prix), décor (palette, sol, aérien), imprimés (affiches, vitrophanie). Fabrication française.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Signalétique magasin et linéaire",
+      "subheading": "Le kit merchandising complet pour mettre en valeur vos produits en linéaire — au lieu de laisser le produit le faire tout seul. Positionnés à différents emplacements du rayon, ces supports attirent le regard du client tout en délivrant vos messages publicitaires. Quatre grandes familles pour signaler, animer, scénariser et imprimer ce qui structure le parcours d'achat en point de vente.",
+      "image": "/assets/produits/Habillage-TG-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Signalétique magasin et linéaire en GMS",
+      "gallery": [
+        "/assets/produits/Habillage-TG-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Stop-Rayon-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Habillage palette en carton.jpg",
+        "/assets/produits/Sticker-Sol-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Print management.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Multi-supports",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Quatre familles pour ne pas se perdre",
+      "subtitle": "Identifiez d'abord votre intention — le bon support en découle. Chaque famille répond à un emplacement précis du rayon et à un objectif de visibilité.",
+      "products": [
+        {
+          "title": "Balisage rayon",
+          "image": "/assets/produits/Habillage-TG-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Habillage tête de gondole et signalétique rayon",
+          "tag": "Identité durable",
+          "description": "Habillage TG, fronton ILV, joue de linéaire, cross merchandising. Les incontournables de la PLV de rayon : le fronton, placé en hauteur et sur toute la largeur du mobilier, se voit de loin et délimite l'emplacement en rayon ou en tête de gondole ; la joue dépasse sur l'avant pour faire ressortir une gamme. Des supports qui « prennent » un espace et le rattachent visuellement à votre marque sur la durée.",
+          "href": "/signaletique-et-lineaire/balisage-rayon",
+          "specs": [
+            {
+              "text": "Habillage TG / fronton"
+            },
+            {
+              "text": "Joue de linéaire"
+            },
+            {
+              "text": "Cross merchandising"
+            },
+            {
+              "text": "Durée moyenne / longue"
+            }
+          ]
+        },
+        {
+          "title": "Promotion et organisation",
+          "image": "/assets/produits/Stop-Rayon-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Stop-rayon et nez de tablette en linéaire",
+          "tag": "Animation hebdo",
+          "description": "Stop-rayon, nez de tablette, tour de prix, réglette. Les outils du rayon vivant : le stop-rayon, posé à la perpendiculaire à l'avant du linéaire, fait marquer un temps d'arrêt au client et reste très visible ; la réglette (ou bande de rive), placée au niveau de l'étiquette de prix, reprend la couleur et l'identité de la marque pour qu'on la repère immédiatement. À renouveler chaque semaine pour animer une promo, ou à poser pour organiser l'information prix dans la durée.",
+          "href": "/signaletique-et-lineaire/promotion-et-organisation",
+          "specs": [
+            {
+              "text": "Stop-rayon / wobbler"
+            },
+            {
+              "text": "Tour de prix"
+            },
+            {
+              "text": "Nez de tablette"
+            },
+            {
+              "text": "Renouvellement fréquent"
+            }
+          ]
+        },
+        {
+          "title": "Décor îlot, palette et sol",
+          "image": "/assets/produits/Habillage palette en carton.jpg",
+          "imageAlt": "Habillage de palette et décor d'îlot",
+          "tag": "Scénographie",
+          "description": "Contour de palette, jupe, habillage bac frais, sticker de sol, PLV suspendue, kakémono. Le décor qui se passe AUTOUR du rayon — palette, sol, bac, plafond — pour scénariser une opération complète, construite autour d'une thématique et de visuels élaborés sur l'univers de marque. Le produit est alors glorifié à la fois par son packaging et par les éléments visuels du rayon.",
+          "href": "/signaletique-et-lineaire/decor-ilot-palette-et-sol",
+          "specs": [
+            {
+              "text": "Palette habillée"
+            },
+            {
+              "text": "Sticker de sol"
+            },
+            {
+              "text": "PLV suspendue"
+            },
+            {
+              "text": "Mise en scène opération"
+            }
+          ]
+        },
+        {
+          "title": "Supports imprimés et documents",
+          "image": "/assets/produits/Print management.jpg",
+          "imageAlt": "Service print management et supports imprimés",
+          "tag": "Print à la demande",
+          "description": "Brochures, dépliants, affiches, vitrophanie, stickers, bloc coupons + service print management pour les réseaux multi-PdV. Tout ce qui sort de l'imprimante, géré en interne.",
+          "href": "/signaletique-et-lineaire/support-imprimes-et-documents",
+          "specs": [
+            {
+              "text": "Affiches & vitrophanie"
+            },
+            {
+              "text": "Brochures & dépliants"
+            },
+            {
+              "text": "Stickers & étiquettes"
+            },
+            {
+              "text": "Print management multi-PdV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "La signalétique magasin, c'est quoi exactement ?",
+      "content": "<p>Sous le terme « signalétique et linéaire » se cachent <strong>tous les supports qui ne sont ni des présentoirs (qui exposent un produit) ni des PLV de comptoir</strong>. C'est le balisage du parcours, l'animation du rayon, le décor de l'opération et les imprimés qui circulent entre le magasin et le client.</p><p>Par leurs formats adaptés et leurs formes personnalisées, ces solutions <strong>augmentent la visibilité de l'offre au sein du linéaire</strong> et permettent d'atteindre les consommateurs. Imprimés à la demande, ces supports marquent visuellement une délimitation dans le rayon afin de valoriser certains produits ou certaines marques au cœur d'une offre de masse. Le bon kit merchandising vous démarque en rayon : design personnalisé adapté à la catégorie de gammes, choix des formes, des couleurs et des matières pour <strong>glorifier la marque et séduire les futurs clients</strong>. Une ILV efficace facilite la compréhension du lecteur et la mise en avant des bénéfices clients.</p><p>Pour s'y retrouver, on regroupe ça en quatre familles d'intention :</p><ul><li><strong>Baliser un rayon</strong> — habillage tête de gondole, fronton, joue de linéaire, cross merchandising. La <em>marque qui prend possession</em> d'un espace : le fronton, placé en hauteur et sur toute la largeur du mobilier, se voit de loin ; la joue dépasse sur l'avant du linéaire pour faire ressortir une gamme.</li><li><strong>Animer une opération</strong> — stop-rayon, nez de tablette, tour de prix, réglette. L'<em>information renouvelable</em> qui rythme la semaine commerciale : le stop-rayon, posé à la perpendiculaire à l'avant du linéaire, fait marquer un temps d'arrêt au client dans son parcours d'achat — idéal pour une promotion ou une offre spéciale.</li><li><strong>Habiller un environnement</strong> — contour de palette, jupe, bac frais, sticker de sol, PLV suspendue. Le <em>décor scénographique</em> autour de l'opération, jusqu'au kakémono qui délimite l'extrémité du linéaire et reste lisible dans les deux sens du passage.</li><li><strong>Imprimer et distribuer</strong> — brochures, posters, vitrophanie, dépliants, stickers, bloc coupons. Tout ce qui <em>sort de l'imprimante</em>, plus le service print management pour gérer le multi-PdV.</li></ul><p>Si vous savez à quelle famille appartient votre besoin, suivez les 4 cards ci-dessus. Sinon, le formulaire devis nous permet de faire le tri avec vous.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quelle famille pour quelle intention ?",
+      "subtitle": "Le bon réflexe est de partir de votre intention — pas du support.",
+      "columns": [
+        {
+          "label": "Balisage"
+        },
+        {
+          "label": "Promotion"
+        },
+        {
+          "label": "Décor"
+        },
+        {
+          "label": "Imprimés"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Signaler une marque durablement",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Animer une promo hebdo",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Scénariser une opération",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Distribuer au client",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Multi-points de vente",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Intention",
+      "highlightFirst": false
+    },
+    {
+      "_template": "faq",
+      "heading": "Vos questions sur la signalétique magasin",
+      "items": [
+        {
+          "question": "Quelle différence entre balisage rayon et promotion en linéaire ?",
+          "answer": "Le balisage rayon (habillage TG, fronton, joue) signale durablement un territoire de marque — il reste en place plusieurs mois, parfois plusieurs années. La promotion en linéaire (stop-rayon, tour de prix, nez de tablette) s'inscrit dans un cycle court : on l'installe pour une opération, on la retire ou on la remplace la semaine suivante. Les deux se complètent : le balisage installe la marque, la promotion fait vivre les ventes."
+        },
+        {
+          "question": "Quels matériaux pour la signalétique de rayon ?",
+          "answer": "Pour les supports durables (balisage, fronton, joue) : PVC souple ou rigide, carton micro-cannelure, parfois akylux ou plexi pour les zones sensibles. Pour les supports de promo renouvelée : papier épais, carton compact, magnétique pour les zones à changement fréquent. Pour le décor (palette, sol) : carton ondulé, intissé, vinyle adhésif antidérapant pour le sol."
+        },
+        {
+          "question": "Pouvez-vous gérer la signalétique d'un réseau multi-magasins ?",
+          "answer": "Oui — c'est l'objet du service print management. Nous stockons vos fichiers, nous imprimons à la demande au format adapté à chaque PdV (dimensions tablette, longueur linéaire, taille TG), et nous livrons point de vente par point de vente sur votre rétro-planning d'opération. Idéal pour les enseignes 50+ magasins ou les marques en GMS sur plusieurs centrales."
+        },
+        {
+          "question": "Quels délais pour une opération signalétique ?",
+          "answer": "Pour les imprimés courts (affiches, vitrophanie, stop-rayon) : 5 à 10 jours à partir du BAT validé. Pour le balisage durable (habillage TG, fronton, joue PVC) : 3 à 4 semaines incluant prototype 3D. Pour le print management multi-PdV : 10 à 15 jours pour la 1re campagne, puis quelques jours pour les rotations suivantes une fois les fichiers stockés chez nous."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Notre engagement éco-responsable",
+      "content": "<p>La signalétique magasin produit du <strong>matériau jetable</strong> par nature — un stop-rayon dure une semaine, une affiche un mois. Notre engagement : <strong>minimiser l'impact</strong> de chaque support sans perdre en efficacité commerciale.</p><p>Concrètement : papiers et cartons certifiés <strong>FSC</strong> ou <strong>PEFC</strong>, encres végétales à l'eau, impression dans nos ateliers certifiés <strong>Imprim'Vert</strong>, supports PVC remplacés par du carton renforcé partout où c'est possible. Notre certification <strong>EcoVadis</strong> (Silver, Top 15 %) et notre engagement <strong>CEC</strong> (Convention des Entreprises pour le Climat) cadrent l'amélioration continue.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un dispositif de signalétique à monter ?",
+      "body": "PdV unique, réseau enseigne, opération nationale, kit tête de gondole (fronton + kakémono + bandes de rive) pour favoriser l'achat d'impulsion — décrivez-nous le contexte et on bâtit le plan signalétique adapté, avec ses délais et son budget.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

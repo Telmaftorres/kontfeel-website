@@ -1,0 +1,138 @@
+{
+  "title": "Structure en X",
+  "seoTitle": "Structure x banner avec impression tous formats et dimensions pour expo",
+  "seoDescription": "Structure en X banner pour expo, mobile et légère, elle offre la possibilité de suspendre votre communication grâce aux oeillets positionnés aux coins de la bâche.",
+  "parentHref": "/stand-evenementiel/posters-suspendus-et-x-banners",
+  "parentLabel": "Posters suspendus et X-banners",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>Le X-banner une solution imprimée au visuel renouvelable</h2><p>Appelée aussi X banner, la structure en X tire son nom de son armature en forme de croix. Support PLV mobile et léger, elle offre la possibilité d'installer votre communication en un clin d’œil grâce aux œillets positionnés aux 4 coins de la bâche.</p><p>Idéale pour les représentations commerciales en intérieur, la structure en croix se monte et se démonte rapidement pour supporter une bâche imprimée en HD certifiée M1. Solution ré-utilisable dans le temps, nous fournissons la structure X dans un sac de transport avec la possibilité de renouveler seulement votre visuel sur bâche au fil de vos campagnes de communication.</p>",
+  "image": "/assets/produits/Structure-X-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Structure en X",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Structure en X, roll up ou kakémono sur pied : quel support choisir ?",
+      "subtitle": "Trois supports légers et réutilisables pour vos représentations commerciales en intérieur. Comparatif factuel pour orienter votre choix.",
+      "columns": [
+        {
+          "label": "Structure en X"
+        },
+        {
+          "label": "Roll up"
+        },
+        {
+          "label": "Kakémono sur pied"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Armature",
+          "cells": [
+            {
+              "value": "Armature en forme de croix, visuel maintenu par œillets aux 4 coins"
+            },
+            {
+              "value": "Boîtier enrouleur en aluminium, canne de maintien"
+            },
+            {
+              "value": "Mât télescopique sur trépied, réglettes clipantes"
+            }
+          ]
+        },
+        {
+          "criterion": "Support visuel",
+          "cells": [
+            {
+              "value": "Bâche imprimée en HD, certifiée M1"
+            },
+            {
+              "value": "Bâche ou tissu imprimé HD"
+            },
+            {
+              "value": "Bâche imprimée tendue verticalement"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Montage et démontage rapides, mise en place en un clin d'œil"
+            },
+            {
+              "value": "Très peu encombrant une fois enroulé, déploiement instantané"
+            },
+            {
+              "value": "Hauteur ajustable grâce au mât télescopique"
+            }
+          ]
+        },
+        {
+          "criterion": "Visuel renouvelable",
+          "cells": [
+            {
+              "value": "Oui, renouvellement de la seule bâche au fil des campagnes"
+            },
+            {
+              "value": "Oui, remplacement du visuel simple et rapide"
+            },
+            {
+              "value": "Oui, changement de visuel facile"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "Fourni dans un sac de transport"
+            },
+            {
+              "value": "Transport facilité grâce à la légèreté"
+            },
+            {
+              "value": "Sac de transport matelassé (bâche, mât et pied)"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage recommandé",
+          "cells": [
+            {
+              "value": "Représentations commerciales en intérieur"
+            },
+            {
+              "value": "Salons, expositions, séminaires, espaces d'accueil"
+            },
+            {
+              "value": "Intérieur et extérieur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Structure en X",
+      "items": [
+        {
+          "question": "Comment la structure en X se met-elle en place ?",
+          "answer": "La structure en X tire son nom de son armature en forme de croix. Le visuel s'installe en un clin d'œil grâce aux œillets positionnés aux 4 coins de la bâche. Elle se monte et se démonte rapidement, ce qui en fait un support PLV mobile et léger, idéal pour les représentations commerciales en intérieur."
+        },
+        {
+          "question": "Peut-on réutiliser la structure et changer de visuel ?",
+          "answer": "Oui. La structure en X est une solution réutilisable dans le temps, fournie dans un sac de transport. Vous pouvez renouveler uniquement le visuel sur bâche au fil de vos campagnes de communication, sans remplacer l'armature."
+        },
+        {
+          "question": "La bâche est-elle conforme aux normes des salons professionnels ?",
+          "answer": "Oui. La bâche est imprimée en haute définition et certifiée M1, la norme de réaction au feu exigée sur les salons et événements professionnels."
+        },
+        {
+          "question": "Comment personnaliser ma structure en X et sous quel délai ?",
+          "answer": "Le visuel imprimé sur bâche est entièrement personnalisable à vos couleurs et à votre message. Notre bureau d'études et notre studio PAO contrôlent le fichier avant impression, et la fabrication démarre après validation du BAT (bon à tirer). Vous obtenez un devis sur mesure sous 24 à 48h, avec un interlocuteur unique pour suivre votre projet."
+        }
+      ]
+    }
+  ]
+}

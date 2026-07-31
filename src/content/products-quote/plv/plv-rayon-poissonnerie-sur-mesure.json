@@ -1,0 +1,130 @@
+{
+  "title": "PLV rayon poissonnerie",
+  "seoTitle": "PLV rayon poissonnerie sur mesure – Totem carton personnalisé",
+  "seoDescription": "Attirez l’œil en rayon frais avec une PLV carton sur mesure pour poissonnerie. Totem original, impression personnalisée et montage rapide pour dynamiser vos ventes.",
+  "parentHref": "/plv/totem-biscotte-carton",
+  "parentLabel": "Totems biscottes",
+  "siloSlug": "plv-carton",
+  "body": "<p>La PLV sous forme de totem est destiné au rayon poissonnerie. La mise en avant des produits de la mer est recherché par l'emploi d'un<strong> support en carton 100% personnalisée</strong>, spécialement conçue pour les rayons marée service. Ce totem original à l’esthétique estivale capte immédiatement l’attention des consommateurs et valorise les <strong>promotions saisonnières</strong>.</p><ul><li>Matière carton micro double cannelure</li><li>Impression quadri haute définition personnalisée</li><li>Format et découpe sur mesure</li><li>Support idéal pour promotions saisonnières</li></ul><p>Astuce : Ce type de PLV totem offre une communication optimisé grâce à une <strong>découpe personnalisée</strong> et des décors en relief garantissant la visibilité des <strong>produits de la mer</strong>. Facile à monter, écologique et esthétique, elle constitue un outil marketing efficace pour dynamiser les ventes durant la période estivale en dehors du linéaire traditionnel. Pour une opération à petit budget, tournez-vous vers notre <a href=\"/plv/totem-carton-economique\">totem promotionnel abordable</a>, et renforcez le balisage en rayon avec un <a href=\"/plv/stop-rayon-personnalise\">indicateur de produit en linéaire</a>.</p><p>Vous souhaitez booster vos ventes dans un rayon spécifique ? Découvrez nos autres <a href=\"/plv-lineaire\">PLV linéaires</a> sur mesure, conçues pour renforcer l’attractivité de vos espaces en GMS.</p>",
+  "image": "/assets/produits/plv-carton-sur-mesure-poissonnerie.jpg",
+  "imageAlt": "PLV rayon poissonnerie",
+  "gallery": [
+    "/assets/produits/totem-publicitaire-rayon-poisson.jpg",
+    "/assets/produits/plv-estivale-promotion-produit-mer.jpg",
+    "/assets/produits/plv-poissonnerie-personnalisee-rayon-frais.jpg",
+    "/assets/produits/plv-poissonnerie-personnalisee-rayon-maree-service.jpg",
+    "/assets/produits/plv-rayon-poissonnerie-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV rayon poissonnerie : repères de choix",
+      "subtitle": "Comparaison de la PLV totem dédiée au rayon poissonnerie avec le totem carton standard du catalogue Kontfeel.",
+      "columns": [
+        {
+          "label": "PLV rayon poissonnerie"
+        },
+        {
+          "label": "Totem carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro double cannelure"
+            },
+            {
+              "value": "Carton micro-cannelure ou double-cannelure recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri haute définition personnalisée"
+            },
+            {
+              "value": "Impression à la demande, encre végétale"
+            }
+          ]
+        },
+        {
+          "criterion": "Format et découpe",
+          "cells": [
+            {
+              "value": "Format et découpe sur mesure"
+            },
+            {
+              "value": "Plusieurs formats, option découpe à la forme"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Rayon marée / poissonnerie, promotions saisonnières"
+            },
+            {
+              "value": "Mise en avant verticale en point de vente"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Facile à monter"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV rayon poissonnerie",
+      "items": [
+        {
+          "question": "Dans quel rayon installer cette PLV ?",
+          "answer": "Elle est conçue pour le rayon poissonnerie et les rayons marée service. Ce totem capte l'attention des consommateurs et valorise les promotions saisonnières, en dehors du linéaire traditionnel."
+        },
+        {
+          "question": "En quelle matière est fabriquée cette PLV ?",
+          "answer": "Le support est réalisé en carton micro double cannelure, 100 % personnalisable et spécialement conçu pour les rayons marée service."
+        },
+        {
+          "question": "Quelles options de personnalisation sont possibles ?",
+          "answer": "Le format et la découpe sont réalisés sur mesure, avec une impression quadri haute définition personnalisée. Des décors en relief et une découpe personnalisée garantissent la visibilité des produits de la mer."
+        },
+        {
+          "question": "Cette PLV est-elle simple à mettre en place ?",
+          "answer": "Oui : elle est facile à monter, écologique et esthétique. Elle constitue un outil marketing pour dynamiser les ventes durant la période estivale."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        },
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        }
+      ]
+    }
+  ]
+}

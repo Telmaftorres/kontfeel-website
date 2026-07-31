@@ -1,0 +1,151 @@
+{
+  "title": "Présentoir boîte livreuse",
+  "seoTitle": "Présentoir boîte livreuse en carton pour comptoir ou linéaire magasin",
+  "seoDescription": "Le présentoir boîte livreuse offre une alternative économique et pratique pour promouvoir les produits. Idéal pour les baumes en pharmacie.",
+  "parentHref": "/display-plv/pret-a-vendre",
+  "parentLabel": "Prêts à vendre",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir boîte livreuse ou Prêt à vendre (PAV) est une boîte distributrice en carton livrée pré-montée et remplie de produits, prête à être mise en place sur un comptoir ou en linéaire de magasin. Cette solution de Publicité sur le Lieu de Vente offre une alternative économique et pratique pour promouvoir les produits. Grâce à sa facilité de mise en place et à sa visibilité accrue, la boîte livreuse aide à stimuler les ventes en pharmacie et attire l'attention des clients sur les baumes proposés. Dans la même logique, la <a href=\"/display-plv/pret-a-vendre-en-carton\">boîte distributrice PAV</a> se décline sur mesure, tandis qu'un <a href=\"/display-plv/presentoir-comptoir-pharmacie\">support de caisse en officine</a> complète la mise en avant à proximité du paiement.</p><ul><li>Boite livreuse éco-concue pour 12 ou 30 produits</li><li>Format 160 x 230 x 100 mm environ</li><li>Impression quadri numérique sur micro cannelure</li><li>Découpe à la forme avec calage de transport</li></ul>",
+  "image": "/assets/produits/plv-boite-livreuse.jpg",
+  "imageAlt": "Présentoir boîte livreuse",
+  "gallery": [
+    "/assets/produits/presentoir-boite-livreuse.jpg",
+    "/assets/produits/presentoir-boite-livreuse-sur-mesure.jpg",
+    "/assets/produits/presentoir-boite-livreuse-cartonne.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Boîte livreuse, prêt à vendre ou présentoir rempli : quel format choisir ?",
+      "subtitle": "Comparatif factuel du présentoir boîte livreuse Kontfeel avec deux solutions clé en main de la gamme display carton.",
+      "columns": [
+        {
+          "label": "Présentoir boîte livreuse"
+        },
+        {
+          "label": "Prêt à vendre (PAV)"
+        },
+        {
+          "label": "Présentoir rempli"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure, impression quadri numérique"
+            },
+            {
+              "value": "Carton recyclé, impression numérique ou offset"
+            },
+            {
+              "value": "Carton 100 % recyclable, impression quadri"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement",
+          "cells": [
+            {
+              "value": "Livré pré-monté et rempli, calage de transport, découpe à la forme"
+            },
+            {
+              "value": "Lot de produits regroupé sous un même colis"
+            },
+            {
+              "value": "Fourni monté et rempli, prêt à poser"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Distribuer un lot de produits prêt à poser, mise en rayon immédiate"
+            },
+            {
+              "value": "Limiter les manipulations lors de la mise en rayon"
+            },
+            {
+              "value": "Réponse aux contraintes logistiques, solution clé en main"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir ou linéaire de magasin"
+            },
+            {
+              "value": "Comptoir, linéaire"
+            },
+            {
+              "value": "Comptoir ou linéaire selon le format"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Boîte distributrice éco-conçue pour 12 ou 30 produits, format compact (env. 160 × 230 × 100 mm)"
+            },
+            {
+              "value": "Gain de temps : un seul colis pour un lot de produits"
+            },
+            {
+              "value": "Du montage au remplissage, présentoir reçu prêt à l'emploi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir boîte livreuse",
+      "items": [
+        {
+          "question": "Quelle est la capacité du présentoir boîte livreuse ?",
+          "answer": "La boîte livreuse est éco-conçue pour 12 ou 30 produits, dans un format compact d'environ 160 × 230 × 100 mm. Livrée pré-montée et remplie, avec calage de transport, elle se met en place immédiatement sur un comptoir ou en linéaire de magasin."
+        },
+        {
+          "question": "En quel matériau est fabriquée la boîte livreuse et est-elle recyclable ?",
+          "answer": "Elle est réalisée en carton micro-cannelure, imprimé en quadri numérique. Le carton utilisé par Kontfeel est recyclable, issu de forêts gérées durablement (certifications FSC et PEFC), et imprimé à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "La boîte livreuse est-elle personnalisable à notre charte ?",
+          "answer": "Oui. La découpe est réalisée à la forme avec calage adapté aux produits, et l'impression quadri numérique permet d'habiller la boîte aux couleurs de votre marque. Notre bureau d'études et notre studio PAO finalisent le projet, la fabrication démarrant après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "À quels secteurs s'adresse ce présentoir ?",
+          "answer": "C'est une solution PAV pratique pour stimuler les ventes en officine et mettre les produits en avant à proximité du paiement (un support de caisse complète le dispositif). Elle convient aux comptoirs et linéaires de pharmacie, parapharmacie et points de vente présentant des baumes, soins ou compléments."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un display de sol pliable pour le retail",
+      "content": "<p>Pour un acteur du retail et de la GMS, nous avons décliné le box escalier en version comptoir en concevant un présentoir escalier pliable. Cette PLV de sol en carton offre une bonne visibilité de l'offre grâce au fronton positionné en haut et une mise en avant des produits sur plusieurs niveaux ; elle s'installe directement au sol en magasin ou sur palette bois. La conception, la fabrication et la logistique ont été assurées sur mesure par Kontfeel, en production intégrée française, avec renforts et croisillons sous les marches adaptés aux produits présentés.</p><p>Découvrez le détail de ce <a href=\"/realisations-plv/box-escalier-en-carton\">display escalier sur mesure pour le point de vente</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

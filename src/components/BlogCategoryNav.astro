@@ -1,0 +1,76 @@
+---
+import { getCollection } from 'astro:content';
+import blogCategories from '../data/blog-categories.json';
+
+interface Props {
+  /** Slug de la catégorie active, ou "all" sur la page liste /blog-plv/. */
+  activeSlug?: string;
+}
+const { activeSlug = 'all' } = Astro.props;
+
+// On n'affiche que les catégories utilisées par au moins un article (dans
+// l'ordre du manifeste). Une catégorie sans article (ex. nouvellement créée)
+// existe à son URL + dans le sitemap, mais reste hors de cette barre tant
+// qu'aucun article ne lui est rattaché — évite un lien vers une page vide.
+const posts = await getCollection('posts', p => !!p.data.date);
+const usedSlugs = new Set(posts.map(p => p.data.category).filter(Boolean));
+const cats = blogCategories.filter(c => usedSlugs.has(c.slug));
+---
+
+<nav class="blog-filters" aria-label="Catégories d'articles">
+  <a
+    href="/blog-plv"
+    class:list={['blog-filter', { 'is-active': activeSlug === 'all' }]}
+    aria-current={activeSlug === 'all' ? 'page' : undefined}
+  >Tous</a>
+  {cats.map(c => (
+    <a
+      href={`/blog-plv/${c.slug}`}
+      class:list={['blog-filter', { 'is-active': activeSlug === c.slug }]}
+      aria-current={activeSlug === c.slug ? 'page' : undefined}
+    >{c.label}</a>
+  ))}
+</nav>
+
+<style>
+  /* ═══ Chips catégorie (vrais liens, scroll horizontal mobile) ═══ */
+  .blog-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 32px;
+  }
+  @media (max-width: 600px) {
+    .blog-filters {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-left: -24px;
+      margin-right: -24px;
+      padding-left: 24px;
+      padding-right: 24px;
+      scrollbar-width: thin;
+    }
+    .blog-filter { flex-shrink: 0; }
+  }
+  .blog-filter {
+    display: inline-block;
+    border: 1.5px solid var(--gray-100, #e5e7eb);
+    background: #fff;
+    color: var(--dark, #1a1a2e);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 8px 18px;
+    border-radius: 99px;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .blog-filter:hover { border-color: var(--rose, #E8336D); color: var(--rose, #E8336D); }
+  .blog-filter.is-active {
+    background: var(--rose-dark, #C73968);
+    border-color: var(--rose-dark, #C73968);
+    color: #fff;
+  }
+</style>

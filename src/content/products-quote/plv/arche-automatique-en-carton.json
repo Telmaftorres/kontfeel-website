@@ -1,0 +1,147 @@
+{
+  "title": "Arche automatique en carton",
+  "seoTitle": "Arche automatique en carton sur mesure pour animation magasin | KONTFEEL",
+  "seoDescription": "Nous concevons une grande variété de conceptions de produit uniques et haut de gamme telle que l'arche automatique en carton. Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/totem-arche",
+  "parentLabel": "Arches carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>L'arche à montage automatique en carton est simple à installer en magasin. Elle offre un impact visuel important pour l'animation du point de vente grâce au montage des totems. Pour prolonger la mise en scène, associez-la à un <a href=\"/plv/totem-carton-elliptique\">mât publicitaire elliptique</a> ou à un <a href=\"/plv/stand-de-degustation-avec-fronton\">corner d'animation</a> assorti.</p><ul><li>Matière : carte 400 gr</li><li>Impression offset + pelliculage</li><li>Montage automatique des totems</li><li>Remis sous kit carton unitaire</li></ul><p>Dimensions sur mesure et à la demande</p><p>Forme : carrée, elliptique, ronde</p>",
+  "image": "/assets/produits/arche%20automatique_1.jpg",
+  "imageAlt": "Arche automatique en carton",
+  "gallery": [
+    "/assets/produits/Arche-colonne-carr%C3%A9e-automatique.jpg",
+    "/assets/produits/Arche-automatique-en-carton-sur-mesure.jpg",
+    "/assets/produits/PLV-Arche-carton-en-magasin.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Arche automatique en carton : comparatif des modèles d'arche PLV",
+      "subtitle": "Repères entre l'arche à montage automatique et les autres déclinaisons d'arche en carton du catalogue Kontfeel.",
+      "columns": [
+        {
+          "label": "Arche automatique en carton"
+        },
+        {
+          "label": "Arche en carton sur mesure"
+        },
+        {
+          "label": "Arche télescopique"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Montage automatique des totems"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Facile à monter (format télescopique)"
+            }
+          ]
+        },
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Carrée, elliptique ou ronde"
+            },
+            {
+              "value": "Découpes entièrement sur-mesure"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière / impression",
+          "cells": [
+            {
+              "value": "Carte 400 gr, impression offset + pelliculage"
+            },
+            {
+              "value": "Matériaux robustes et durables"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement / transport",
+          "cells": [
+            {
+              "value": "Remis sous kit carton unitaire"
+            },
+            {
+              "value": "Livrée à plat (réduit les coûts de transport)"
+            },
+            {
+              "value": "Légère, format ajustable"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "Sur mesure et à la demande"
+            },
+            {
+              "value": "Dimensions entièrement sur-mesure"
+            },
+            {
+              "value": "Traverse ajustable (format télescopique)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Arche automatique en carton",
+      "items": [
+        {
+          "question": "Comment se monte l'arche automatique en carton ?",
+          "answer": "L'arche à montage automatique en carton est simple à installer en magasin grâce au montage automatique des totems. Elle est remise sous kit carton unitaire, prête à être déployée sur le point de vente."
+        },
+        {
+          "question": "Quelles formes sont disponibles ?",
+          "answer": "L'arche se décline en forme carrée, elliptique ou ronde. Les dimensions sont réalisées sur mesure et à la demande."
+        },
+        {
+          "question": "Quelle matière et quelle impression pour cette arche ?",
+          "answer": "L'arche est fabriquée en carte 400 gr, avec une impression offset finie par un pelliculage."
+        },
+        {
+          "question": "Avec quels supports associer l'arche pour prolonger l'animation ?",
+          "answer": "Pour prolonger la mise en scène en point de vente, l'arche peut être associée à un mât publicitaire elliptique ou à un corner d'animation assorti, afin de renforcer l'impact visuel de l'animation du point de vente."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — PLV carton à montage automatique pour la force de vente",
+      "content": "<p>Sur ce type de dispositif, Kontfeel conçoit et fabrique des PLV à montage automatique destinées à équiper la force de vente sur le terrain. À travers la <a href=\"/realisations-plv/totem-en-carton\">fabrication de totems carton recyclables en kit PLV</a>, l'atelier réunit podium, présentoir de comptoir et totem à montage automatique pour une installation rapide et une visibilité maximale sur le lieu de vente.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        }
+      ]
+    }
+  ]
+}

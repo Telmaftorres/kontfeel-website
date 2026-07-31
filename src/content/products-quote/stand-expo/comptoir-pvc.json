@@ -1,0 +1,127 @@
+{
+  "title": "Comptoir PVC",
+  "seoTitle": "Comptoir PVC personnalissable avec enseigne publicitaire sur mesure pas cher",
+  "seoDescription": "Le comptoir PVC permet de faire tester des produits et d'être particulièrement visibles grâce à l'impression personnalisé de la base et du fronton.",
+  "parentHref": "/stand-evenementiel/comptoirs-accueil",
+  "parentLabel": "Comptoirs d'accueil",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Le comptoir PVC est un support de vente adapté pour s'assurer une bonne visibilité en GMS. Matériel ré-utilisable, il permet de faire la démonstration d'un produit ou d'organiser une dégustation en magasin, à l'image de notre <a href=\"/stand-expo/stand-degustation-reutilisable\">stand promotionnel réemployable</a>.</p><ul><li>Comptoir de promotion en PVC rigide</li><li>Dimensions : 195 x 82,3 x 40,5 cm</li><li>Livré avec tablette intérieure</li><li>Poids : environ 10 kg</li></ul><p>Facile à installer, le comptoir de promotion PVC se personnalise avec l'impression HD du socle et du fronton. Il dispose également de rangements intérieurs pour conserver le stock à distribuer ou ranger les effets personnels de l'animateur ou de l'animatrice. Pour une opération en carton recyclable, découvrez aussi le <a href=\"/stand-expo/comptoir-de-degustation\">stand de test produit jetable</a>.</p>",
+  "image": "/assets/produits/Comptoir-PVC.jpg",
+  "imageAlt": "Comptoir PVC",
+  "gallery": [
+    "/assets/produits/Comptoir-PVC-imprime-en-France.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comptoir PVC ou comptoir carton : quel support choisir ?",
+      "subtitle": "Comparatif des comptoirs de promotion et de dégustation proposés par Kontfeel selon votre usage en magasin ou sur salon.",
+      "columns": [
+        {
+          "label": "Comptoir PVC"
+        },
+        {
+          "label": "Stand dégustation réutilisable"
+        },
+        {
+          "label": "Comptoir d'accueil en carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC rigide réutilisable"
+            },
+            {
+              "value": "PVC rigide réutilisable"
+            },
+            {
+              "value": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression HD du socle et du fronton"
+            },
+            {
+              "value": "Impression HD, fronton haut pour un impact visuel renforcé"
+            },
+            {
+              "value": "Impression numérique HD"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Tablette intérieure et rangements pour le stock et les effets de l'animateur"
+            },
+            {
+              "value": "Fronton haut et rangements intérieurs"
+            },
+            {
+              "value": "Montage en moins de deux minutes, livré à plat"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Démonstration et dégustation en GMS"
+            },
+            {
+              "value": "Animation en supermarché ou galerie marchande"
+            },
+            {
+              "value": "Accueil et animation nomades"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — comptoir PVC",
+      "items": [
+        {
+          "question": "Comment se personnalise le comptoir PVC ?",
+          "answer": "La personnalisation s'obtient par l'impression HD du socle et du fronton. Notre bureau d'études et notre studio PAO préparent les visuels (logo, couleurs, charte graphique) et contrôlent chaque fichier avant impression. La fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Le comptoir PVC est-il réutilisable ?",
+          "answer": "Oui. Le comptoir est en PVC rigide, conçu comme un matériel réutilisable d'une opération à l'autre. Il est livré avec une tablette intérieure et dispose de rangements pour conserver le stock à distribuer ou ranger les effets personnels de l'animateur ou de l'animatrice."
+        },
+        {
+          "question": "Pour quelles opérations est-il adapté ?",
+          "answer": "C'est un support de vente pensé pour assurer une bonne visibilité en grande surface : démonstration de produit ou dégustation en magasin. Si vous cherchez une solution carton recyclable et jetable, nous proposons aussi des comptoirs de dégustation en carton micro-cannelure."
+        },
+        {
+          "question": "Existe-t-il une alternative éco-conçue ?",
+          "answer": "Oui. Pour une opération en carton recyclable, nous fabriquons des comptoirs en carton micro ou double-cannelure issu de forêts gérées durablement (certifications FSC et PEFC), imprimés à l'encre végétale dans notre atelier certifié Imprim'Vert, en fabrication française."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — stand de démonstration PVC en magasin",
+      "content": "<p>Pour une animation en point de vente, Kontfeel a conçu un <a href=\"/realisations-plv/stand-de-demonstration-pvc\">comptoir de démonstration en PVC rigide</a> dont le montage ne nécessite que quelques secondes d'installation en magasin. Pliable mais robuste, ce comptoir de promotion se décline en plusieurs versions (fronton, borne d'accueil pliante, comptoir textile) pour s'adapter aux contraintes de l'opération.</p><p>Résistant aux chocs et aux traces, le support se nettoie avec un simple chiffon et de l'eau : il sert aussi bien de stand de démonstration que de stand de dégustation, idéal pour faire découvrir un produit alimentaire sans tacher le visuel. Conception, fabrication et logistique ont été assurées sur mesure, en fabrication française.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "caroline vial",
+          "quote": "Kontfeel a conçu pour nous des kiosques de dégustation, en assurant également la création graphique. Dès la première proposition, le design correspondait parfaitement à nos attentes. L’équipe a fait preuve d’une réactivité remarquable et le résultat final a véritablement dépassé nos espérances."
+        }
+      ]
+    }
+  ]
+}

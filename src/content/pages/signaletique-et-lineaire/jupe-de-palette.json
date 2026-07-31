@@ -1,0 +1,190 @@
+{
+  "seoTitle": "Jupe de palette sur-mesure pour habiller vos PLV",
+  "seoDescription": "Découvrez nos jupes de palette personnalisables, une solution économique pour dissimuler les podiums de vos PLV et booster l'impact visuel de vos présentoirs.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Jupe de palette",
+      "subheading": "Le rouleau imprimé qui masque la palette et prolonge votre présentoir",
+      "intro": "La jupe de palette est un **habillage en rouleau** de plusieurs mètres qui reprend le logo ou les visuels des produits présentés au-dessus. Imprimée à la demande, elle **dissimule la palette bois** installée sous un display de sol et prolonge l'univers du présentoir jusqu'au sol. Une solution économique pour un bas de palette net et vendeur.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Rouleaux-Jupe-de-palette-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Jupe de palette",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Jupe de palette",
+      "products": [
+        {
+          "title": "Banderole de palette personnalisée",
+          "image": "/assets/produits/Banderole%20de%20palette%20personnalis%C3%A9e.jpg",
+          "imageAlt": "Banderole de palette personnalisée",
+          "description": "Kontfeel: Laissez-nous concevoir votre banderole de palette personnalisée sur mesure (hauteur variable). Créez un produit à votre image.",
+          "href": "/impression/banderole-de-palette-personnalisee"
+        },
+        {
+          "title": "Cache palette carton ondulé",
+          "image": "/assets/produits/cache-palette-carton-ondule.jpg",
+          "imageAlt": "Cache palette carton ondulé",
+          "description": "Le cache palette carton ondulé personnalisée en rouleaux est un support publicitaire adaptable en hauteur et en longueur. Installation simple.",
+          "href": "/impression/cache-palette-carton-ondule"
+        },
+        {
+          "title": "Jupe de palette intissé",
+          "image": "/assets/produits/jupe-de-palette-intisse-en-rouleau.jpg",
+          "imageAlt": "Jupe de palette intissé",
+          "description": "Découvrez notre jupe de palette intissé en rouleau, une solution PLV écologique car imprimé sur un support 100% recyclé avec des encres sans solvant.",
+          "href": "/impression/jupe-de-palette-intisse"
+        },
+        {
+          "title": "Rouleau de jupe palette",
+          "image": "/assets/produits/Rouleau-jupe-de-palette-carton%20ondule%20magasin.jpg",
+          "imageAlt": "Rouleau de jupe palette",
+          "description": "Nous proposons la conception et la personnalisation des produits PLV spécialement adaptés à vos besoins comme le rouleau de jupe palette sur mesure.",
+          "href": "/impression/rouleau-de-jupe-palette"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Rouleaux-Jupe-de-palette-1170x780-Kontfeel_1.jpg\"></a><h2>L'impression de bas de palette en rouleaux pour habiller votre PLV</h2><p>Support publicitaire sous forme de bobines de plusieurs mètres, la <strong>jupe de palette en rouleaux</strong> reprend généralement le logo ou les visuels des produits installés au-dessus dans un présentoir carton.<br><br>Imprimé à la demande, l’<strong>habillage pour palette</strong> est pratique pour dissimuler une palette bois installée sous le display de sol. Amenant de la couleur et de l’esthétisme, il permet aussi d’accentuer la visibilité de votre marque en magasin. <br><br>Nos supports imprimés sont disponibles dans de nombreuses matières et hauteurs pour s’adapter à tous vos dispositifs PLV en magasin. Nous disposons d’une large gamme de supports à personnaliser.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Habiller et valoriser vos palettes en magasin",
+      "content": "<p>Véritable allié de votre marketing point de vente, l'habillage de palette met en valeur vos produits grâce à des imprimés et des couleurs vives qui attirent immédiatement le regard, tout en apportant une cohérence visuelle globale à votre marque. Plusieurs modèles existent pour s'adapter aux configurations et agencements de GMS.</p><p>L'habillage en carton imprimé est économique et facile à installer&nbsp;: sa découpe précise épouse le podium formé par les palettes en bois, pour un rendu attractif et professionnel. La ceinture de palette, livrée à plat pour faciliter le transport, enveloppe des palettes empilées et crée une surélévation esthétique de vos produits&nbsp;; fabriquée sur-mesure en carton micro-cannelure, elle reste solide et légère.</p><p>Le cache palette en carton ondulé, livré en rouleaux, se met en place rapidement et s'ajuste en hauteur comme en longueur&nbsp;: il convient aux îlots promotionnels, displays, bacs réfrigérés ou têtes de gondole. Le contour de palette, lui aussi livré à plat et fabriqué sur-mesure, dissimule la palette tout en valorisant les produits qu'elle porte, avec une impression numérique précise pour coller à votre image de marque.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques des jupes et habillages de palette",
+      "subtitle": "Les points clés de cette famille de PLV, tels que nous la fabriquons.",
+      "columns": [
+        {
+          "label": "Jupe de palette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Dissimuler la base d'une palette bois et valoriser les produits en magasin (îlots promotionnels, displays, têtes de gondole, bacs réfrigérés)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matières et hauteurs",
+          "cells": [
+            {
+              "value": "Large gamme de supports, disponibles dans de nombreuses matières et hauteurs"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement",
+          "cells": [
+            {
+              "value": "Bobines de plusieurs mètres (rouleaux) ou livraison à plat selon le modèle"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Sur-mesure selon les formats de palette&nbsp;; carton micro-cannelure pour la ceinture de palette"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Entièrement personnalisable (dimensions, formes de découpe, visuels) par impression numérique à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Installation",
+          "cells": [
+            {
+              "value": "Rapide et simple, sans matériel ni compétences particulières"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Jupe de palette",
+      "items": [
+        {
+          "question": "Quels sont les avantages d'un cache palette personnalisé ?",
+          "answer": "Ce support PLV en carton est entièrement personnalisable dans ses dimensions, formes de découpes et visuels. Sa grande flexibilité s'adapte à tous types de produits et configurations de magasin. Nos bureaux d'études imaginent pour vous des formats qui s'adaptent parfaitement à vos objectifs de vente. L'installation est rapide et simple, transformant instantanément l'espace commercial sans nécessiter de matériel ou compétences particulières."
+        },
+        {
+          "question": "Comment optimiser un espace de vente avec des PLV de palettes ?",
+          "answer": "Nos caches palettes personnalisés renforcent votre image de marque au travers des couleurs, logos et messages publicitaires imprimés sur ses différentes faces. D'un point de vue pratique, ces supports graphiques soulignent visuellement les zones d'un espace de vente, permettant un repérage facile des produits en magasin. En recouvrant les bases des palettes, vous utilisez l'intégralité de l'espace de la palette sans sacrifier l'esthétique du point de vente."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Emélie ALLIX",
+          "quote": "Première collaboration réussie, Julie s'est montrée réactive et de bons conseils, dès ma première demande et avec un excellent suivi jusqu'à la livraison. Nous avons reçu notre commande ce jour (jupe de palette) et nous en sommes pleinement satisfaits (rendu couleur, livraison soignée et avec quelques jours d'avance)."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet jupe de palette ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

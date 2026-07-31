@@ -1,0 +1,329 @@
+---
+/**
+ * ProcessBlock — Les 4 étapes du processus de collaboration
+ * Design : timeline horizontale numérotée + texte structuré
+ * Audit : simplifier le parcours en étapes clés, citer des chiffres concrets
+ */
+
+interface Step {
+  number:       string   // "01", "02", etc.
+  heading:      string   // H3 de l'étape
+  description:  string   // Corps de l'étape
+  detail?:      string   // Détail additionnel (délai, format, etc.)
+  tags?:        Array<{ text: string }> // Badges courts (format CMS)
+  image?:       string   // Photo illustrant l'étape (optionnel)
+  imageAlt?:    string
+}
+
+import { resolveAnchor } from '../../lib/blockNav'
+
+interface Props {
+  block: {
+    heading:   string
+    subtitle?: string
+    steps:     Step[]
+    cta?:      { label: string; href: string }
+    anchor?:    string
+    nav_label?: string
+  }
+}
+
+const { block } = Astro.props
+const sectionId = resolveAnchor(block) ?? 'process'
+// Sans image (ex. blocs process des réalisations), 4 colonnes côte à côte tassent
+// le texte → on empile les étapes en 1 colonne. Avec images (home), on garde la
+// timeline horizontale.
+const hasImages = block.steps.some(s => !!s.image)
+---
+
+<section class="process" id={sectionId}>
+  <div class="process__inner">
+
+    <div class="process__header">
+      <h2 class="process__heading">{block.heading}</h2>
+      {block.subtitle && (
+        <p class="process__subtitle">{block.subtitle}</p>
+      )}
+    </div>
+
+    <div class:list={["process__steps", { "process__steps--stacked": !hasImages }]}>
+      {block.steps.map((step) => (
+        <div class="process__step">
+
+          <div class="process__step-inner">
+            {step.image && (
+              <div class="process__step-cover">
+                <img
+                  src={step.image}
+                  alt={step.imageAlt ?? step.heading}
+                  loading="lazy"
+                  decoding="async"
+                  class="process__step-cover-img"
+                  width="280"
+                  height="180"
+                />
+              </div>
+            )}
+            <div class="process__step-number" aria-hidden="true">{step.number}</div>
+            <div class="process__step-text">
+              <h3 class="process__step-heading">{step.heading}</h3>
+              <p class="process__step-desc">{step.description}</p>
+              {step.detail && (
+                <p class="process__step-detail">{step.detail}</p>
+              )}
+              {step.tags && step.tags.length > 0 && (
+                <div class="process__step-tags">
+                  {step.tags.map(t => (
+                    <span class="process__step-tag">{typeof t === 'string' ? t : t.text}</span>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+
+        </div>
+      ))}
+    </div>
+
+    {block.cta && (
+      <div class="process__cta-wrap">
+        <a href={block.cta.href} class="btn-primary">{block.cta.label}</a>
+      </div>
+    )}
+
+  </div>
+</section>
+
+<style>
+  .process {
+    padding: 80px 24px;
+    background: var(--white);
+  }
+
+  .process__inner {
+    max-width: var(--max-w);
+    margin: 0 auto;
+  }
+
+  /* ── Header ── */
+  .process__header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .process__heading {
+    font-size: clamp(24px, 3.5vw, 38px);
+    font-weight: 700;
+    color: var(--dark);
+    letter-spacing: -.02em;
+    margin: 0 0 14px;
+  }
+
+  .process__subtitle {
+    font-size: 17px;
+    color: var(--text-muted);
+    max-width: 580px;
+    margin: 0 auto;
+    line-height: 1.65;
+  }
+
+  /* ── Steps wrapper — grille 2×2 (rééquilibre les hauteurs par ligne) ── */
+  .process__steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    position: relative;
+  }
+
+  /* ── Step ── */
+  .process__step {
+    display: flex;            /* l'inner remplit toute la hauteur de la cellule */
+    position: relative;
+  }
+
+  .process__step-inner {
+    flex: 1;
+    padding: 0;
+    background: var(--gray-50);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    height: 100%;
+    transition: box-shadow .2s;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .process__step-inner:hover {
+    box-shadow: 0 8px 24px rgba(26, 26, 46, .08);
+  }
+
+  /* ── Photo de l'étape ── */
+  .process__step-cover {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--gray-100);
+    flex-shrink: 0;
+  }
+
+  .process__step-cover-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s ease;
+  }
+
+  .process__step-inner:hover .process__step-cover-img {
+    transform: scale(1.04);
+  }
+
+  /* ── Contenu textuel de l'étape ── */
+  .process__step-number,
+  .process__step-heading,
+  .process__step-desc,
+  .process__step-detail,
+  .process__step-tags {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .process__step-tags {
+    padding-bottom: 20px;
+  }
+
+  /* ── Numéro ── */
+  .process__step-number {
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--rose-light);
+    line-height: 1;
+    letter-spacing: -.04em;
+    margin-bottom: 12px;
+    padding-top: 20px;
+    /* Numéro en dégradé */
+    background: linear-gradient(135deg, var(--rose) 0%, var(--rose-dark) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .process__step-heading {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0 0 10px;
+    line-height: 1.3;
+  }
+
+  .process__step-desc {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.65;
+    margin: 0 0 12px;
+  }
+
+  .process__step-detail {
+    font-size: 13px;
+    color: var(--gray-700);
+    font-weight: 500;
+    margin: 0 0 12px;
+    padding: 8px 12px;
+    background: var(--white);
+    border-left: 3px solid var(--rose);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  }
+
+  .process__step-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  .process__step-tag {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 100px;
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    color: var(--gray-700);
+    font-weight: 500;
+  }
+
+  /* ── CTA ── */
+  .process__cta-wrap {
+    text-align: center;
+    margin-top: 48px;
+  }
+
+  /* ── Variante empilée (étapes sans image, ex. réalisations) : 1 colonne,
+        numéro à gauche, texte à droite ── */
+  .process__steps--stacked {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .process__steps--stacked .process__step {
+    flex-direction: column;
+  }
+
+  .process__steps--stacked .process__step-inner {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 24px 28px;
+  }
+
+  .process__steps--stacked .process__step-number {
+    padding: 0;
+    margin: 0;
+    font-size: 44px;
+    line-height: 1;
+    min-width: 76px;
+    flex-shrink: 0;
+  }
+
+  .process__steps--stacked .process__step-text {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .process__steps--stacked .process__step-heading,
+  .process__steps--stacked .process__step-desc,
+  .process__steps--stacked .process__step-detail,
+  .process__steps--stacked .process__step-tags {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .process__steps--stacked .process__step-desc {
+    max-width: 78ch;
+    margin-bottom: 0;
+  }
+
+  /* En empilé, le passage mobile se fait plus tôt : numéro au-dessus du texte */
+  @media (max-width: 560px) {
+    .process__steps--stacked .process__step-inner {
+      flex-direction: column;
+      gap: 4px;
+    }
+  }
+
+  /* ── Responsive : 1 colonne sous 900px ── */
+  @media (max-width: 900px) {
+    .process__steps {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .process__step {
+      flex-direction: column;
+    }
+
+    .process__step-number {
+      font-size: 36px;
+    }
+  }
+</style>

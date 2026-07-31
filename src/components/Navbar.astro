@@ -1,0 +1,2027 @@
+---
+/**
+ * Navbar — En-tête principal sur 2 lignes (toutes les pages).
+ *
+ * Ligne 1 (marque) : logo · recherche (fonctionnelle, index statique) · liens
+ *                     utilitaires (intégrés au bandeau foncé) · téléphone · panier.
+ * Ligne 2 (nav)    : les 7 rubriques, chacune avec son mega-menu.
+ *
+ * Deux modes de rendu du mega-menu :
+ *   1. Default (auto-généré) : arbre depuis `src/data/silos.ts`, panneau en flow
+ *      multi-colonnes, largeur clampée au viewport (`adjustAlignment`).
+ *   2. Custom (`src/data/mega-menus.ts`) : si la rubrique a une entrée dans
+ *      `customMegaMenus`, le panneau bascule sur une grille pleine largeur
+ *      (calée sur `.nav-links`) avec colonnes éditoriales (titre + image
+ *      d'en-tête optionnelle + sous-liens) et un slot promo optionnel.
+ *      Layouts : `fixed4` / `grid-3x2` / `auto`. CTA d'en-tête via `pillarCta`.
+ *
+ * - Seule la rubrique courante ouvre son tiroir (mega desktop / accordéon mobile).
+ * - Sur la home (showAllMegaMenus=true), toutes les rubriques ouvrent leur tiroir.
+ * - Triggers du tiroir : hover, clic, clavier (Enter/Space toggle, Escape ferme).
+ *
+ * Props :
+ *   currentSiloSlug?   : string  — slug de la rubrique courante
+ *   currentPath?       : string  — chemin URL pour marquer l'élément actif
+ *   showAllMegaMenus?  : boolean — déploie toutes les rubriques (home)
+ */
+import { silos } from '../data/silos'
+import { getCustomMega } from '../data/mega-menus'
+import { ECOMMERCE_ENABLED, MEGA_MENU_PROMOS_ENABLED } from '../config/features'
+
+interface Props {
+  currentSiloSlug?: string
+  currentPath?: string
+  showAllMegaMenus?: boolean
+}
+
+const { currentSiloSlug, currentPath = '', showAllMegaMenus = false } = Astro.props
+---
+
+<header class="navbar" id="navbar">
+
+  <!-- ═══ Bandeau utilitaire foncé (NON sticky — défile au scroll) ═══ -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <nav class="topbar-links" aria-label="Liens utiles">
+        <a href="/realisations">Réalisations</a>
+        <a href="/blog-plv">Blog</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <p class="topbar-delivery">
+        <span class="flag" aria-hidden="true">
+          <svg width="18" height="12" viewBox="0 0 18 12">
+            <rect width="6" height="12" fill="#0055A4"/>
+            <rect x="6" width="6" height="12" fill="#FFFFFF"/>
+            <rect x="12" width="6" height="12" fill="#EF4135"/>
+          </svg>
+        </span>
+        Livraison partout en France
+      </p>
+    </div>
+  </div>
+
+  <!-- ═══ Ligne marque (STICKY) : logo · recherche · panier ═══ -->
+  <div class="header-top">
+    <div class="header-top-inner">
+
+      <a href="/" class="logo" aria-label="KONTFEEL — Accueil">
+        <img src="/assets/images/logo.svg" alt="KONTFEEL" width="160" height="48" />
+      </a>
+
+      <!-- Hamburger (mobile uniquement, caché en desktop via CSS).
+           Placé juste après le logo pour qu'il s'y colle naturellement quand
+           la recherche/téléphone/panier disparaissent au breakpoint mobile. -->
+      <button class="hamburger" id="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Recherche (index statique + matcher client) -->
+      <form class="search" role="search" aria-label="Recherche sur le site" onsubmit="return false;">
+        <input
+          type="search"
+          id="site-search"
+          class="search-input"
+          placeholder="Trouver un produit"
+          aria-label="Trouver un produit"
+          autocomplete="off"
+          role="combobox"
+          aria-expanded="false"
+          aria-controls="search-results"
+          aria-autocomplete="list"
+        />
+        <button type="button" class="search-btn" aria-label="Rechercher" tabindex="-1">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+            <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <div class="search-results" id="search-results" role="listbox" aria-label="Résultats de recherche" hidden></div>
+      </form>
+
+      <!-- Téléphone + accroche -->
+      <a href="tel:0278775393" class="header-phone" aria-label="Appelez-nous au 02 78 77 53 93 — conseil et prise de commande">
+        <span class="header-phone-ico" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none">
+            <path d="M6.6 3.5c.6 0 1.13.4 1.3.98l.86 2.96a1.4 1.4 0 0 1-.36 1.4L7.06 10.1a13 13 0 0 0 5.4 5.4l1.26-1.34a1.4 1.4 0 0 1 1.4-.36l2.96.86c.58.17.98.7.98 1.3v2.8c0 .82-.7 1.47-1.52 1.38C9.9 19.96 3.54 13.6 2.84 5.42 2.77 4.6 3.42 3.9 4.24 3.9L6.6 3.5Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="header-phone-txt">
+          <span class="header-phone-hook">Un conseil ou une commande ?</span>
+          <span class="header-phone-num">02 78 77 53 93</span>
+        </span>
+      </a>
+
+      <!-- Panier (drawer) — masqué tant que l'e-commerce est désactivé -->
+      {ECOMMERCE_ENABLED && (
+        <button
+          class="cart"
+          type="button"
+          data-cart-toggle
+          aria-label="Ouvrir le panier"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+          aria-controls="cart-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 4h2l2.4 12.3a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 8H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+            <circle cx="18" cy="20" r="1.4" fill="currentColor"/>
+          </svg>
+          <span class="cart-badge" data-cart-count aria-hidden="true">0</span>
+          <span class="cart-total" data-cart-total>0,00&nbsp;€</span>
+        </button>
+      )}
+
+    </div>
+  </div>
+
+  <!-- ═══ Ligne 2 : rubriques (mega-menu) ═══ -->
+  <div class="header-nav">
+    <nav class="nav-links" aria-label="Navigation principale">
+      {silos.map(silo => {
+        const isCurrent = silo.slug === currentSiloSlug
+        const showMega = showAllMegaMenus || isCurrent
+        const panelId = `mega-${silo.slug}`
+        const customMega = getCustomMega(silo.slug)
+
+        // Colonne « mise en avant » (promo) : affichée seulement si le flag est actif
+        // ET que le menu définit un promo. La grille s'adapte au nb de colonnes rendues
+        // (via la variable CSS --mega-cols) pour ne pas laisser de cellule vide.
+        const promoShown = MEGA_MENU_PROMOS_ENABLED && !!customMega?.promo
+        const megaCols = !customMega || customMega.layout === 'auto'
+          ? null
+          : customMega.layout === 'grid-3x2'
+            ? (promoShown ? 4 : 3)
+            : customMega.columns.length + (promoShown ? 1 : 0)
+
+        if (!showMega) {
+          return (
+            <a href={silo.href} class="nav-link">{silo.label}</a>
+          )
+        }
+
+        return (
+          <div class:list={['nav-item', 'nav-item--mega', { 'nav-item--mega-wide': !!customMega }]} data-mega-item data-mega-wide={customMega ? 'true' : undefined}>
+            <button
+              type="button"
+              class:list={['nav-link', 'nav-trigger', { 'is-active': isCurrent }]}
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-controls={panelId}
+            >
+              {silo.label}
+              <svg class="caret" width="10" height="10" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <div
+              class:list={['mega-panel', { 'mega-panel--custom': !!customMega }]}
+              id={panelId}
+              role="menu"
+              aria-hidden="true"
+            >
+              {customMega ? (
+                <>
+                  <a href={silo.href} class:list={['mega-pillar', 'mega-pillar--cta', { active: currentPath === silo.href }]} role="menuitem">
+                    {customMega.pillarCta ?? `Voir tout : ${silo.label}`} <span aria-hidden="true">→</span>
+                  </a>
+                  <div
+                    class:list={['mega-custom-grid', {
+                      'mega-custom-grid--auto':   customMega.layout === 'auto',
+                      'mega-custom-grid--3x2':    customMega.layout === 'grid-3x2',
+                    }]}
+                    style={megaCols ? `--mega-cols:${megaCols}` : undefined}
+                  >
+                    {customMega.columns.map(col => (
+                      <div class:list={['mega-ccol', { 'mega-ccol--no-img': !col.image }]}>
+                        <a
+                          href={col.href}
+                          role="menuitem"
+                          class:list={['mega-ccol-title', { active: currentPath === col.href }]}
+                        >
+                          {col.title}
+                          <span class="mega-ccol-arrow" aria-hidden="true">→</span>
+                        </a>
+                        {col.image ? (
+                          <a href={col.href} class="mega-ccol-img" tabindex="-1" aria-hidden="true">
+                            <img data-src={col.image} alt={col.imageAlt ?? ''} loading="lazy" />
+                          </a>
+                        ) : null}
+                        <div class="mega-ccol-list">
+                          {col.items.map(it => (
+                            <a
+                              href={it.href}
+                              role="menuitem"
+                              class:list={['mega-ccol-link', { active: currentPath === it.href }]}
+                            >
+                              {it.label}
+                            </a>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                    {promoShown && customMega.promo ? (
+                      <a href={customMega.promo.href} class="mega-promo" role="menuitem">
+                        {customMega.promo.eyebrow ? <span class="mega-promo-eyebrow">{customMega.promo.eyebrow}</span> : null}
+                        <span class="mega-promo-title">{customMega.promo.title}</span>
+                        {customMega.promo.image ? (
+                          <span class="mega-promo-img"><img data-src={customMega.promo.image} alt={customMega.promo.imageAlt ?? ''} loading="lazy" /></span>
+                        ) : null}
+                        {customMega.promo.text ? <span class="mega-promo-text">{customMega.promo.text}</span> : null}
+                        <span class="mega-promo-cta">{customMega.promo.ctaLabel} <span aria-hidden="true">→</span></span>
+                      </a>
+                    ) : null}
+                  </div>
+                </>
+              ) : (
+                <>
+                  <a href={silo.href} class:list={['mega-pillar', { active: currentPath === silo.href }]} role="menuitem">
+                    Voir tout : {silo.label} <span aria-hidden="true">→</span>
+                  </a>
+                  <div class="mega-grid">
+                    {silo.children?.map(cat => (
+                      <div class="mega-col">
+                        <a
+                          href={cat.href}
+                          role="menuitem"
+                          class:list={['mega-cat', { active: currentPath === cat.href, 'has-sub': !!cat.children?.length }]}
+                        >
+                          {cat.label}
+                        </a>
+                        {cat.children?.length ? (
+                          <div class="mega-sublist">
+                            {cat.children.map(sub => (
+                              <a
+                                href={sub.href}
+                                role="menuitem"
+                                class:list={['mega-sublink', { active: currentPath === sub.href }]}
+                              >
+                                {sub.label}
+                              </a>
+                            ))}
+                          </div>
+                        ) : null}
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+            </div>
+          </div>
+        )
+      })}
+    </nav>
+  </div>
+
+  <!-- ═══ Menu mobile ═══ -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true" inert>
+    <nav aria-label="Navigation mobile">
+
+      <!-- Recherche mobile (même index, résultats en ligne) -->
+      <form class="mobile-search" role="search" aria-label="Recherche sur le site" onsubmit="return false;">
+        <input
+          type="search"
+          id="mobile-site-search"
+          placeholder="Trouver un produit"
+          aria-label="Trouver un produit"
+          autocomplete="off"
+          role="combobox"
+          aria-expanded="false"
+          aria-controls="mobile-search-results"
+          aria-autocomplete="list"
+        />
+      </form>
+      <div class="mobile-search-results" id="mobile-search-results" role="listbox" aria-label="Résultats de recherche" hidden></div>
+
+      <!-- Panier mobile (ouvre le drawer panier, identique au bouton desktop) —
+           masqué tant que l'e-commerce est désactivé -->
+      {ECOMMERCE_ENABLED && (
+        <button
+          class="mobile-cart"
+          type="button"
+          data-cart-toggle
+          aria-label="Ouvrir le panier"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+          aria-controls="cart-drawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 4h2l2.4 12.3a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 8H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="10" cy="20" r="1.4" fill="currentColor"/>
+            <circle cx="18" cy="20" r="1.4" fill="currentColor"/>
+          </svg>
+          <span class="mobile-cart-label">Mon panier</span>
+          <span class="mobile-cart-meta">
+            <span class="mobile-cart-badge" data-cart-count>0</span>
+            <span class="mobile-cart-total" data-cart-total>0,00&nbsp;€</span>
+          </span>
+        </button>
+      )}
+
+      {silos.map(silo => {
+        const isCurrent = silo.slug === currentSiloSlug
+        const showMega = showAllMegaMenus || isCurrent
+        const customMega = getCustomMega(silo.slug)
+
+        if (!showMega) {
+          return <a href={silo.href} class="mobile-link">{silo.label}</a>
+        }
+
+        return (
+          <details class:list={['mobile-group', { 'is-current': isCurrent }]} open={isCurrent}>
+            <summary class="mobile-summary">
+              <span>{silo.label}</span>
+              <svg class="mobile-caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="mobile-children">
+              <a
+                href={silo.href}
+                class:list={['mobile-link', 'mobile-pillar-link', { active: currentPath === silo.href }]}
+              >
+                {customMega?.pillarCta ?? `Voir tout : ${silo.label}`} <span aria-hidden="true">→</span>
+              </a>
+
+              {customMega ? (
+                <>
+                  {customMega.columns.map(col => (
+                    <details class="mobile-subgroup">
+                      <summary class="mobile-subsummary">
+                        <span>{col.title}</span>
+                        <svg class="mobile-caret" width="11" height="11" viewBox="0 0 12 12" aria-hidden="true">
+                          <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </summary>
+                      <div class="mobile-subchildren">
+                        <a
+                          href={col.href}
+                          class:list={['mobile-link', 'mobile-cat-link', { active: currentPath === col.href }]}
+                        >
+                          Voir tout : {col.title} <span aria-hidden="true">→</span>
+                        </a>
+                        {col.items.map(it => (
+                          <a
+                            href={it.href}
+                            class:list={['mobile-link', 'mobile-child', { active: currentPath === it.href }]}
+                          >
+                            {it.label}
+                          </a>
+                        ))}
+                      </div>
+                    </details>
+                  ))}
+                  {customMega.promo ? (
+                    <a href={customMega.promo.href} class="mobile-link mobile-promo-link">
+                      {customMega.promo.eyebrow ? <span class="mobile-promo-eyebrow">{customMega.promo.eyebrow}</span> : null}
+                      <span>{customMega.promo.title} <span aria-hidden="true">→</span></span>
+                    </a>
+                  ) : null}
+                </>
+              ) : (
+                silo.children?.map(cat => (
+                  cat.children?.length ? (
+                    <details class="mobile-subgroup">
+                      <summary class="mobile-subsummary">
+                        <span>{cat.label}</span>
+                        <svg class="mobile-caret" width="11" height="11" viewBox="0 0 12 12" aria-hidden="true">
+                          <path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </summary>
+                      <div class="mobile-subchildren">
+                        <a
+                          href={cat.href}
+                          class:list={['mobile-link', 'mobile-cat-link', { active: currentPath === cat.href }]}
+                        >
+                          Voir tout : {cat.label} <span aria-hidden="true">→</span>
+                        </a>
+                        {cat.children.map(sub => (
+                          <a
+                            href={sub.href}
+                            class:list={['mobile-link', 'mobile-child', { active: currentPath === sub.href }]}
+                          >
+                            {sub.label}
+                          </a>
+                        ))}
+                      </div>
+                    </details>
+                  ) : (
+                    <a
+                      href={cat.href}
+                      class:list={['mobile-link', 'mobile-child', { active: currentPath === cat.href }]}
+                    >
+                      {cat.label}
+                    </a>
+                  )
+                ))
+              )}
+            </div>
+          </details>
+        )
+      })}
+
+      <!-- Liens utilitaires (mobile) -->
+      <div class="mobile-utils">
+        <a href="/realisations" class="mobile-link">Réalisations</a>
+        <a href="/blog-plv" class="mobile-link">Blog</a>
+        <a href="/contact" class="mobile-link">Contact</a>
+        <a href="tel:0278775393" class="mobile-link">02 78 77 53 93</a>
+      </div>
+
+      <a href="/devis" class="mobile-cta">Devis gratuit →</a>
+    </nav>
+  </div>
+
+  <!-- ═══ Drawer panier ═══ — masqué tant que l'e-commerce est désactivé -->
+  {ECOMMERCE_ENABLED && (
+    <Fragment>
+      <div class="cart-overlay" data-cart-overlay hidden></div>
+      <aside
+        class="cart-drawer"
+        id="cart-drawer"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Votre panier"
+        aria-hidden="true"
+        inert
+      >
+        <div class="cd-head">
+          <h2 class="cd-title">Votre panier</h2>
+          <button type="button" class="cd-close" data-cart-close aria-label="Fermer le panier">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <p class="cd-empty" data-cart-empty>Votre panier est vide.</p>
+
+        <div class="cd-lines" data-cart-lines></div>
+
+        <div class="cd-foot" data-cart-foot hidden>
+          <div class="cd-total-row">
+            <span>Total</span>
+            <span class="cd-total" data-cart-total-text>0,00 €</span>
+          </div>
+          <p class="cd-note">Livraison &amp; remises calculées à l'étape de paiement sécurisé.</p>
+          <button type="button" class="cd-checkout" data-cart-checkout>Passer commande</button>
+          <button type="button" class="cd-clear" data-cart-clear>Vider le panier</button>
+          <p class="cd-error" data-cart-error hidden></p>
+        </div>
+      </aside>
+    </Fragment>
+  )}
+</header>
+
+<script>
+import { cart } from '../scripts/cart'
+
+// ── Mega-menu : hover + clic + clavier ──────────────────────────────────────
+const items = document.querySelectorAll<HTMLElement>('[data-mega-item]')
+
+for (const item of Array.from(items)) {
+  const trigger = item.querySelector<HTMLButtonElement>('.nav-trigger')
+  const panel   = item.querySelector<HTMLElement>('.mega-panel')
+  if (!trigger || !panel) continue
+
+  let closeTimer: number | undefined
+
+  const adjustAlignment = () => {
+    const isWide = item.dataset.megaWide === 'true'
+
+    if (isWide) {
+      // Mega large : aligne le panneau sur la largeur du conteneur .nav-links
+      // (donc sur toute la largeur du header limitée par --header-max-w).
+      const navLinks = item.closest<HTMLElement>('.nav-links')
+      if (!navLinks) return
+      const navRect  = navLinks.getBoundingClientRect()
+      const itemRect = item.getBoundingClientRect()
+      panel.style.width = `${Math.round(navRect.width)}px`
+      panel.style.left  = `${Math.round(navRect.left - itemRect.left)}px`
+      return
+    }
+
+    // Clamp dans le viewport : le panneau s'ancre sous le trigger (left:0
+    // relatif à l'item) puis est décalé juste ce qu'il faut pour rester
+    // entre les deux marges, sans jamais déborder à gauche NI à droite.
+    const margin = 16
+    panel.style.left = '0px'
+    const itemLeft   = item.getBoundingClientRect().left
+    const panelWidth = panel.offsetWidth
+    const maxLeft    = window.innerWidth - margin - panelWidth
+    // Position viewport souhaitée = sous l'item ; bornée à [margin, maxLeft].
+    const clampedLeft = Math.max(margin, Math.min(itemLeft, maxLeft))
+    panel.style.left = `${Math.round(clampedLeft - itemLeft)}px`
+  }
+
+  // Images du méga-panneau chargées en lazy à la 1re ouverture : en HTML elles
+  // portent `data-src` (et aucun `src`) pour ne PAS peser sur le chargement
+  // initial de la page (sinon ~12 requêtes d'images pour des menus masqués —
+  // `loading=lazy` ne suffit pas car le panneau est rendu en opacity/visibility).
+  const loadPanelImages = () => {
+    panel.querySelectorAll<HTMLImageElement>('img[data-src]').forEach((img) => {
+      img.src = img.dataset.src!
+      img.removeAttribute('data-src')
+    })
+  }
+
+  const open = () => {
+    window.clearTimeout(closeTimer)
+    loadPanelImages()
+    trigger.setAttribute('aria-expanded', 'true')
+    panel.setAttribute('aria-hidden', 'false')
+    item.classList.add('is-open')
+    requestAnimationFrame(adjustAlignment)
+  }
+
+  const close = () => {
+    trigger.setAttribute('aria-expanded', 'false')
+    panel.setAttribute('aria-hidden', 'true')
+    item.classList.remove('is-open')
+  }
+
+  const scheduleClose = () => {
+    window.clearTimeout(closeTimer)
+    closeTimer = window.setTimeout(close, 150)
+  }
+
+  // Hover (desktop)
+  item.addEventListener('mouseenter', open)
+  item.addEventListener('mouseleave', scheduleClose)
+
+  // Clic — toggle, et empêche la fermeture immédiate par mouseleave
+  trigger.addEventListener('click', (ev) => {
+    ev.preventDefault()
+    const isOpen = trigger.getAttribute('aria-expanded') === 'true'
+    if (isOpen) close()
+    else open()
+  })
+
+  // Clavier — Enter / Space ouvrent et focusent le 1er lien ; Escape ferme
+  trigger.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Enter' || ev.key === ' ') {
+      ev.preventDefault()
+      open()
+      panel.querySelector<HTMLAnchorElement>('a')?.focus()
+    } else if (ev.key === 'Escape') {
+      close()
+    } else if (ev.key === 'ArrowDown') {
+      ev.preventDefault()
+      open()
+      panel.querySelector<HTMLAnchorElement>('a')?.focus()
+    }
+  })
+
+  panel.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape') {
+      close()
+      trigger.focus()
+    }
+  })
+
+  // Clic en dehors → ferme
+  document.addEventListener('click', (ev) => {
+    if (!item.contains(ev.target as Node)) close()
+  })
+}
+
+// ── Hamburger (mobile) ──────────────────────────────────────────────────────
+const hamburger  = document.getElementById('hamburger')
+const mobileMenu = document.getElementById('mobile-menu')
+
+if (hamburger && mobileMenu) {
+  hamburger.addEventListener('click', () => {
+    const isOpen = hamburger.getAttribute('aria-expanded') === 'true'
+    hamburger.setAttribute('aria-expanded', String(!isOpen))
+    mobileMenu.setAttribute('aria-hidden', String(isOpen))
+    // `inert` quand fermé : retire les liens de l'ordre de tabulation (a11y)
+    mobileMenu.toggleAttribute('inert', isOpen)
+    hamburger.classList.toggle('is-open', !isOpen)
+    mobileMenu.classList.toggle('is-open', !isOpen)
+  })
+}
+
+// ── Recherche : index statique + matcher client ─────────────────────────────
+type SearchEntry = { t: string; u: string; k: string; d: string; s: string }
+
+let searchIndex: SearchEntry[] | null = null
+let indexPromise: Promise<SearchEntry[]> | null = null
+
+const normalizeQuery = (str: string): string =>
+  str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+
+function loadSearchIndex(): Promise<SearchEntry[]> {
+  if (searchIndex) return Promise.resolve(searchIndex)
+  if (!indexPromise) {
+    indexPromise = fetch('/search-index.json')
+      .then((r) => (r.ok ? r.json() : []))
+      .then((d: SearchEntry[]) => (searchIndex = Array.isArray(d) ? d : []))
+      .catch(() => (searchIndex = []))
+  }
+  return indexPromise
+}
+
+function runSearch(query: string, idx: SearchEntry[], limit = 8): SearchEntry[] {
+  const q = normalizeQuery(query)
+  if (!q) return []
+  const tokens = q.split(' ').filter(Boolean)
+  const scored: { e: SearchEntry; score: number }[] = []
+  for (const e of idx) {
+    const title = normalizeQuery(e.t)
+    let score = 0
+    let ok = true
+    for (const tk of tokens) {
+      if (!e.s.includes(tk)) { ok = false; break }
+      if (title.startsWith(tk)) score += 6
+      else if (title.includes(tk)) score += 4
+      else score += 1
+    }
+    if (!ok) continue
+    if (title === q) score += 12
+    else if (title.startsWith(q)) score += 6
+    // Tie-break : à correspondance égale, la fiche produit passe devant la page
+    // catégorie. +0.5 départage les ex æquo sans jamais dépasser un meilleur
+    // score de titre (les scores de base sont entiers).
+    if (e.k.startsWith('Produit')) score += 0.5
+    scored.push({ e, score })
+  }
+  scored.sort((a, b) => b.score - a.score)
+  return scored.slice(0, limit).map((x) => x.e)
+}
+
+const escapeHtml = (s: string): string =>
+  s.replace(/[&<>"']/g, (c) =>
+    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string),
+  )
+
+function initSearch(input: HTMLInputElement | null, results: HTMLElement | null) {
+  if (!input || !results) return
+  let activeIdx = -1
+  let currentItems: SearchEntry[] = []
+  let timer: number | undefined
+
+  const closeResults = () => {
+    results.hidden = true
+    results.innerHTML = ''
+    input.setAttribute('aria-expanded', 'false')
+    input.removeAttribute('aria-activedescendant')
+    activeIdx = -1
+    currentItems = []
+  }
+
+  const renderResults = (items: SearchEntry[]) => {
+    currentItems = items
+    activeIdx = -1
+    if (!input.value.trim()) { closeResults(); return }
+    results.innerHTML = items.length
+      ? items
+          .map(
+            (e, i) =>
+              `<a class="sr-item" role="option" id="${results.id}-opt-${i}" href="${escapeHtml(e.u)}" tabindex="-1">` +
+              `<span class="sr-text">` +
+              `<span class="sr-title">${escapeHtml(e.t)}</span>` +
+              `<span class="sr-kind">${escapeHtml(e.k)}</span>` +
+              `</span>` +
+              `</a>`,
+          )
+          .join('')
+      : '<p class="sr-empty">Aucun résultat pour cette recherche</p>'
+    results.hidden = false
+    input.setAttribute('aria-expanded', 'true')
+  }
+
+  const optionEls = (): HTMLElement[] =>
+    Array.from(results.querySelectorAll<HTMLElement>('.sr-item'))
+
+  const setActive = (idx: number) => {
+    const els = optionEls()
+    if (!els.length) return
+    els.forEach((el) => el.classList.remove('is-active'))
+    activeIdx = (idx + els.length) % els.length
+    const el = els[activeIdx]
+    el.classList.add('is-active')
+    el.scrollIntoView({ block: 'nearest' })
+    input.setAttribute('aria-activedescendant', el.id)
+  }
+
+  const doSearch = async () => {
+    const idx = await loadSearchIndex()
+    renderResults(runSearch(input.value, idx))
+  }
+
+  input.addEventListener('input', () => {
+    window.clearTimeout(timer)
+    if (!input.value.trim()) { closeResults(); return }
+    void loadSearchIndex()
+    timer = window.setTimeout(doSearch, 130)
+  })
+
+  input.addEventListener('focus', () => {
+    void loadSearchIndex()
+    if (input.value.trim() && currentItems.length) results.hidden = false
+  })
+
+  input.addEventListener('keydown', (ev: KeyboardEvent) => {
+    const els = optionEls()
+    if (ev.key === 'ArrowDown') {
+      ev.preventDefault()
+      if (els.length) setActive(activeIdx + 1)
+    } else if (ev.key === 'ArrowUp') {
+      ev.preventDefault()
+      if (els.length) setActive(activeIdx - 1)
+    } else if (ev.key === 'Enter') {
+      const target = els[activeIdx] ?? els[0]
+      if (target) {
+        ev.preventDefault()
+        window.location.href = target.getAttribute('href') as string
+      }
+    } else if (ev.key === 'Escape') {
+      closeResults()
+      input.blur()
+    }
+  })
+
+  document.addEventListener('click', (ev) => {
+    const node = ev.target as Node
+    if (node !== input && !results.contains(node)) closeResults()
+  })
+}
+
+initSearch(
+  document.getElementById('site-search') as HTMLInputElement | null,
+  document.getElementById('search-results'),
+)
+initSearch(
+  document.getElementById('mobile-site-search') as HTMLInputElement | null,
+  document.getElementById('mobile-search-results'),
+)
+
+// Loupe (desktop) : focus le champ
+document
+  .querySelector<HTMLButtonElement>('.search-btn')
+  ?.addEventListener('click', () => document.getElementById('site-search')?.focus())
+
+// ── Panier : drawer + badge ─────────────────────────────────────────────────
+;(function initCart() {
+  const drawer  = document.getElementById('cart-drawer')
+  const overlay = document.querySelector<HTMLElement>('[data-cart-overlay]')
+  const toggles = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-cart-toggle]'))
+  if (!drawer || !overlay || !toggles.length) return
+
+  const linesEl = drawer.querySelector<HTMLElement>('[data-cart-lines]')!
+  const emptyEl = drawer.querySelector<HTMLElement>('[data-cart-empty]')!
+  const footEl  = drawer.querySelector<HTMLElement>('[data-cart-foot]')!
+  const errEl   = drawer.querySelector<HTMLElement>('[data-cart-error]')!
+  const countEls = Array.from(document.querySelectorAll<HTMLElement>('[data-cart-count]'))
+  const totalEls = Array.from(document.querySelectorAll<HTMLElement>('[data-cart-total]'))
+  const totalTextEl = drawer.querySelector<HTMLElement>('[data-cart-total-text]')!
+
+  const esc = (s: string) =>
+    String(s).replace(/[&<>"']/g, (c) =>
+      ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string),
+    )
+  const fmt = (n: number, cur: string) =>
+    new Intl.NumberFormat('fr-FR', { style: 'currency', currency: (cur || 'eur').toUpperCase() }).format(n)
+
+  function renderBadge() {
+    const c = cart.count()
+    countEls.forEach((el) => (el.textContent = String(c)))
+    totalEls.forEach((el) => (el.textContent = fmt(cart.total(), cart.currency())))
+  }
+
+  function renderDrawer() {
+    const lines = cart.all()
+    const empty = lines.length === 0
+    emptyEl.hidden = !empty
+    footEl.hidden = empty
+    linesEl.innerHTML = empty
+      ? ''
+      : lines
+          .map((l) => {
+            const sub = [l.variantLabel, ...(l.optionLabels ?? [])].filter(Boolean).join(' · ')
+            return (
+              `<div class="cd-line" data-line="${esc(l.id)}">` +
+              (l.image ? `<img class="cd-thumb" src="${esc(l.image)}" alt="" loading="lazy" />` : `<div class="cd-thumb"></div>`) +
+              `<div class="cd-info">` +
+              `<p class="cd-name">${esc(l.name)}</p>` +
+              (sub ? `<p class="cd-sub">${esc(sub)}</p>` : '') +
+              `<div class="cd-qty">` +
+              `<button type="button" class="cd-step" data-dec aria-label="Diminuer">−</button>` +
+              `<span class="cd-qval">${l.qty}</span>` +
+              `<button type="button" class="cd-step" data-inc aria-label="Augmenter">+</button>` +
+              `<button type="button" class="cd-rm" data-rm>Retirer</button>` +
+              `</div></div>` +
+              `<span class="cd-price">${esc(fmt(l.unitPrice * l.qty, l.currency))}</span>` +
+              `</div>`
+            )
+          })
+          .join('')
+    totalTextEl.textContent = fmt(cart.total(), cart.currency())
+  }
+
+  function refresh() {
+    renderBadge()
+    if (drawer!.classList.contains('is-open')) renderDrawer()
+  }
+
+  function open() {
+    renderDrawer()
+    drawer!.classList.add('is-open')
+    overlay!.hidden = false
+    requestAnimationFrame(() => overlay!.classList.add('is-open'))
+    drawer!.setAttribute('aria-hidden', 'false')
+    drawer!.removeAttribute('inert')
+    toggles.forEach((t) => t.setAttribute('aria-expanded', 'true'))
+    document.body.style.overflow = 'hidden'
+    // Si le menu mobile est ouvert, on le ferme (le panier prend la main).
+    const ham = document.getElementById('hamburger')
+    const mm  = document.getElementById('mobile-menu')
+    if (ham?.getAttribute('aria-expanded') === 'true' && mm) {
+      ham.setAttribute('aria-expanded', 'false')
+      mm.setAttribute('aria-hidden', 'true')
+      mm.setAttribute('inert', '')
+      ham.classList.remove('is-open')
+      mm.classList.remove('is-open')
+    }
+  }
+  function close() {
+    drawer!.classList.remove('is-open')
+    overlay!.classList.remove('is-open')
+    drawer!.setAttribute('aria-hidden', 'true')
+    drawer!.setAttribute('inert', '')
+    toggles.forEach((t) => t.setAttribute('aria-expanded', 'false'))
+    document.body.style.overflow = ''
+    setTimeout(() => { if (!drawer!.classList.contains('is-open')) overlay!.hidden = true }, 250)
+  }
+
+  toggles.forEach((t) => t.addEventListener('click', open))
+  overlay.addEventListener('click', close)
+  drawer.querySelector('[data-cart-close]')?.addEventListener('click', close)
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && drawer.classList.contains('is-open')) close()
+  })
+
+  linesEl.addEventListener('click', (e) => {
+    const btn = (e.target as HTMLElement).closest('button')
+    if (!btn) return
+    const row = btn.closest<HTMLElement>('[data-line]')
+    if (!row) return
+    const id = row.getAttribute('data-line')!
+    const line = cart.all().find((l) => l.id === id)
+    if (!line) return
+    if (btn.hasAttribute('data-rm')) cart.remove(id)
+    else if (btn.hasAttribute('data-inc')) cart.setQty(id, line.qty + 1)
+    else if (btn.hasAttribute('data-dec')) {
+      if (line.qty <= 1) cart.remove(id)
+      else cart.setQty(id, line.qty - 1)
+    }
+  })
+
+  drawer.querySelector('[data-cart-clear]')?.addEventListener('click', () => cart.clear())
+
+  const checkoutBtn = drawer.querySelector<HTMLButtonElement>('[data-cart-checkout]')!
+  checkoutBtn.addEventListener('click', async () => {
+    const items = cart.checkoutItems()
+    if (!items.length) return
+    errEl.hidden = true
+    const label = checkoutBtn.textContent
+    checkoutBtn.disabled = true
+    checkoutBtn.textContent = 'Redirection…'
+    try {
+      const res = await fetch('/api/checkout', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ items }),
+      })
+      const result = await res.json()
+      if (!res.ok || !result.url) throw new Error(result.error || 'Erreur Stripe')
+      window.location.href = result.url
+    } catch (err: any) {
+      errEl.textContent = err?.message || 'Une erreur est survenue.'
+      errEl.hidden = false
+      checkoutBtn.disabled = false
+      checkoutBtn.textContent = label
+    }
+  })
+
+  cart.onChange(refresh)
+  cart.onOpenRequest(open)
+  renderBadge()
+})()
+</script>
+
+<style>
+  /* Le <header> ne génère pas de boîte : ses sections deviennent enfants
+     directs du <body>, ce qui permet à .header-top de rester sticky sur
+     toute la hauteur de page (et non seulement sur la zone du header). */
+  .navbar { display: contents; }
+
+  /* ══ Bandeau utilitaire foncé (NON sticky — défile au scroll) ══ */
+  .topbar {
+    background: var(--dark);
+    color: var(--gray-300);
+    font-size: 13px;
+  }
+
+  .topbar-inner {
+    max-width: var(--header-max-w);
+    margin: 0 auto;
+    padding: 7px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .topbar-links { display: flex; gap: 22px; flex-wrap: wrap; }
+
+  .topbar-links a {
+    color: var(--gray-300);
+    text-decoration: none;
+    transition: color .15s;
+  }
+
+  .topbar-links a:hover { color: var(--white); }
+
+  .topbar-delivery {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    color: var(--gray-300);
+    white-space: nowrap;
+  }
+
+  .flag {
+    display: inline-flex;
+    border-radius: 2px;
+    overflow: hidden;
+    line-height: 0;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, .15);
+  }
+  .flag svg { display: block; }
+
+  /* ══ Ligne marque — la SEULE partie sticky ══ */
+  .header-top {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-100);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, .04);
+  }
+
+  .header-top-inner {
+    max-width: var(--header-max-w);
+    margin: 0 auto;
+    padding: 0 24px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .logo { flex-shrink: 0; display: flex; align-items: center; }
+  .logo img { height: 42px; width: auto; display: block; }
+
+  /* ── Recherche (placeholder) ── */
+  .search {
+    position: relative;
+    flex: 1 1 auto;
+    max-width: 440px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    background: var(--gray-50);
+    border: 1px solid var(--gray-100);
+    border-radius: 99px;
+    padding: 0 6px 0 18px;
+    height: 42px;
+    transition: border-color .15s, background .15s;
+  }
+
+  .search:focus-within { border-color: var(--rose); background: var(--white); }
+
+  /* ── Résultats de recherche (dropdown desktop) ── */
+  .search-results {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    box-shadow: 0 16px 40px rgba(26, 26, 46, .16);
+    padding: 6px;
+    z-index: 300;
+    max-height: min(64vh, 460px);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .search-results[hidden] { display: none; }
+
+  /* Les .sr-* sont injectés en JS (pas de scope Astro) → sélecteurs :global */
+  :global(.sr-item) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 12px;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    transition: background .12s;
+  }
+
+  :global(.sr-item::after) {
+    content: '›';
+    flex-shrink: 0;
+    font-size: 18px;
+    line-height: 1;
+    color: var(--gray-300);
+    transition: color .12s, transform .12s;
+  }
+
+  :global(.sr-item:hover),
+  :global(.sr-item.is-active) { background: var(--rose-light); }
+
+  :global(.sr-item:hover::after),
+  :global(.sr-item.is-active::after) {
+    color: var(--rose);
+    transform: translateX(2px);
+  }
+
+  :global(.sr-text) {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  :global(.sr-title) {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  :global(.sr-item:hover .sr-title),
+  :global(.sr-item.is-active .sr-title) { color: var(--rose-dark); }
+
+  :global(.sr-kind) {
+    font-size: 12px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  :global(.sr-empty) {
+    margin: 0;
+    padding: 16px 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+    text-align: center;
+  }
+
+  .search-input {
+    flex: 1;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--gray-900);
+    min-width: 0;
+  }
+
+  .search-input::placeholder { color: var(--text-muted); }
+
+  .search-btn {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    color: var(--rose);
+    cursor: pointer;
+  }
+
+  /* ── Téléphone + accroche ── */
+  .header-phone {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--gray-700);
+    transition: color .15s;
+  }
+
+  .header-phone-ico {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--rose-light);
+    color: var(--rose);
+    flex-shrink: 0;
+    transition: background .15s;
+  }
+
+  .header-phone:hover .header-phone-ico { background: rgba(232, 70, 124, .14); }
+
+  .header-phone-txt { display: flex; flex-direction: column; line-height: 1.2; }
+
+  .header-phone-hook {
+    font-size: 12px;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+
+  .header-phone-num {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark);
+    letter-spacing: .01em;
+    white-space: nowrap;
+    transition: color .15s;
+  }
+
+  .header-phone:hover .header-phone-num { color: var(--rose); }
+
+  /* ── Panier (placeholder) ── */
+  .cart {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    background: var(--rose-dark);
+    color: var(--white);
+    border: none;
+    border-radius: 99px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    transition: background .15s;
+  }
+
+  .cart:hover { background: var(--rose-dark); }
+
+  .cart-badge {
+    position: absolute;
+    top: -4px;
+    left: 8px;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    background: var(--white);
+    color: var(--rose);
+    border-radius: 99px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 16px;
+    text-align: center;
+  }
+
+  .cart-total { white-space: nowrap; }
+
+  /* ── Drawer panier ── */
+  .cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(26, 26, 46, .45);
+    z-index: 400;
+    opacity: 0;
+    transition: opacity .25s;
+  }
+  .cart-overlay.is-open { opacity: 1; }
+
+  .cart-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100dvh;
+    width: min(400px, 92vw);
+    background: var(--white);
+    z-index: 401;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform .28s ease;
+    box-shadow: -12px 0 40px rgba(0, 0, 0, .18);
+  }
+  .cart-drawer.is-open { transform: translateX(0); }
+
+  .cd-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+    border-bottom: 1px solid var(--gray-100);
+    flex-shrink: 0;
+  }
+  .cd-title { font-size: 17px; font-weight: 700; color: var(--dark); margin: 0; }
+  .cd-close {
+    display: inline-flex;
+    border: none;
+    background: none;
+    color: var(--gray-500);
+    cursor: pointer;
+    padding: 4px;
+    border-radius: var(--radius-sm);
+  }
+  .cd-close:hover { color: var(--rose); background: var(--gray-50); }
+
+  .cd-empty {
+    margin: 0;
+    padding: 48px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+  .cd-empty[hidden] { display: none; }
+
+  .cd-lines { flex: 1; overflow-y: auto; padding: 8px 12px; }
+
+  :global(.cd-line) {
+    display: grid;
+    grid-template-columns: 56px 1fr auto;
+    gap: 12px;
+    padding: 12px 8px;
+    border-bottom: 1px solid var(--gray-100);
+    align-items: start;
+  }
+  :global(.cd-thumb) {
+    width: 56px;
+    height: 56px;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    background: var(--gray-50);
+  }
+  :global(.cd-info) { min-width: 0; }
+  :global(.cd-name) {
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--dark);
+    line-height: 1.3;
+  }
+  :global(.cd-sub) {
+    margin: 2px 0 0;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  :global(.cd-qty) { display: flex; align-items: center; gap: 6px; margin-top: 8px; }
+  :global(.cd-step) {
+    width: 24px;
+    height: 24px;
+    border: 1px solid var(--gray-100);
+    background: var(--white);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    font-size: 15px;
+    line-height: 1;
+    color: var(--gray-700);
+  }
+  :global(.cd-step:hover) { border-color: var(--rose); color: var(--rose); }
+  :global(.cd-qval) { font-size: 13px; font-weight: 600; min-width: 18px; text-align: center; }
+  :global(.cd-rm) {
+    margin-left: 8px;
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    font-size: 12px;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  :global(.cd-rm:hover) { color: var(--rose); }
+  :global(.cd-price) {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--dark);
+    white-space: nowrap;
+  }
+
+  .cd-foot {
+    flex-shrink: 0;
+    padding: 16px 20px 20px;
+    border-top: 1px solid var(--gray-100);
+    background: var(--gray-50);
+  }
+  .cd-foot[hidden] { display: none; }
+  .cd-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--dark);
+  }
+  .cd-total { font-size: 20px; font-weight: 800; }
+  .cd-note { margin: 6px 0 14px; font-size: 12px; color: var(--text-muted); }
+  .cd-checkout {
+    width: 100%;
+    padding: 13px 20px;
+    background: var(--rose-dark);
+    color: var(--white);
+    border: none;
+    border-radius: var(--radius-sm);
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .cd-checkout:hover:not(:disabled) { background: var(--rose-darker); }
+  .cd-checkout:disabled { opacity: .6; cursor: not-allowed; }
+  .cd-clear {
+    width: 100%;
+    margin-top: 8px;
+    padding: 8px;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    font-family: inherit;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  .cd-clear:hover { color: var(--rose-dark); }
+  .cd-error {
+    margin: 10px 0 0;
+    font-size: 12.5px;
+    color: #dc2626;
+    text-align: center;
+  }
+  .cd-error[hidden] { display: none; }
+
+  /* ══ Ligne 2 : rubriques ══ */
+  .header-nav { background: var(--white); }
+
+  .nav-links {
+    max-width: var(--header-max-w);
+    margin: 0 auto;
+    padding: 0 16px;
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--gray-700);
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    transition: color .15s, background .15s;
+    white-space: nowrap;
+    letter-spacing: .01em;
+    line-height: 1.15;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .nav-link:hover { color: var(--rose); background: var(--rose-light); }
+
+  .nav-link.is-active {
+    color: var(--rose);
+    font-weight: 600;
+    background: var(--rose-light);
+  }
+
+  /* ── Item avec mega-menu ── */
+  .nav-item--mega { position: relative; }
+
+  .caret { transition: transform .2s; flex-shrink: 0; }
+  .nav-item--mega.is-open .caret { transform: rotate(180deg); }
+
+  /* ── Panneau mega-menu ── */
+  .mega-panel {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    width: max-content;
+    min-width: 760px;
+    max-width: min(1080px, 94vw);
+    max-height: min(72vh, 640px);
+    overflow-y: auto;
+    background: var(--white);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .12);
+    padding: 16px;
+    z-index: 200;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity .15s, transform .15s, visibility .15s;
+  }
+
+  .nav-item--mega.is-open .mega-panel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .mega-pillar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--rose);
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 0 0 12px;
+    border-radius: var(--radius-sm);
+    background: var(--rose-light);
+    transition: background .15s;
+  }
+
+  .mega-pillar:hover { background: rgba(232, 70, 124, .14); }
+
+  /* Flux multi-colonnes : chaque catégorie (+ ses sous-liens) ne se coupe pas */
+  .mega-grid {
+    columns: 4 220px;
+    column-gap: 20px;
+  }
+
+  .mega-col {
+    break-inside: avoid;
+    margin-bottom: 14px;
+  }
+
+  .mega-cat {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: var(--radius-sm);
+    transition: color .15s, background .15s;
+  }
+
+  .mega-cat:hover { color: var(--rose); background: var(--rose-light); }
+  .mega-cat.active { color: var(--rose); background: var(--rose-light); }
+
+  .mega-sublist {
+    display: flex;
+    flex-direction: column;
+    margin: 2px 0 0;
+    padding-left: 10px;
+    border-left: 2px solid var(--gray-100);
+    margin-left: 10px;
+  }
+
+  .mega-sublink {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--gray-700);
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: var(--radius-sm);
+    transition: color .15s, background .15s;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .mega-sublink:hover { color: var(--rose); background: var(--rose-light); }
+  .mega-sublink.active { color: var(--rose); font-weight: 600; background: var(--rose-light); }
+
+  /* ══ Mega-menu custom (4 colonnes pleine largeur avec image d'en-tête) ══ */
+  .mega-panel--custom {
+    /* width et left sont fixés en JS pour caler le panneau sur .nav-links */
+    min-width: 0;
+    max-width: none;
+    padding: 18px;
+  }
+
+  .mega-custom-grid {
+    display: grid;
+    /* --mega-cols est posé inline par la Navbar selon le nb de colonnes réellement
+       rendues (promo incluse ou non). Défaut 4 si non défini. */
+    grid-template-columns: repeat(var(--mega-cols, 4), minmax(0, 1fr));
+    gap: 18px;
+    align-items: start;
+  }
+
+  /* Variante auto-fit pour les rubriques à beaucoup de colonnes (ex. solutions-metiers) :
+     s'organise en 3 cols puis wrap selon la largeur du panneau. */
+  .mega-custom-grid--auto {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px 18px;
+  }
+
+  /* Variante 4 cols × 2 lignes : 6 secteurs en cols 1-3, promo en col 4 sur 2 lignes
+     (ex. solutions-metiers). La promo est explicitement positionnée → les secteurs
+     auto-flow contournent la cellule col 4 row 1. */
+  .mega-custom-grid--3x2 {
+    grid-template-columns: repeat(var(--mega-cols, 4), minmax(0, 1fr));
+    grid-auto-rows: auto;
+    gap: 14px 18px;
+  }
+  .mega-custom-grid--3x2 .mega-promo {
+    grid-column: 4;
+    grid-row: 1 / span 2;
+  }
+
+  .mega-ccol {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  /* Variante compacte (colonnes sans image — ex. solutions-metiers) */
+  .mega-ccol--no-img .mega-ccol-title {
+    padding-top: 0;
+    margin-bottom: 6px;
+  }
+
+  .mega-ccol-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark);
+    text-decoration: none;
+    padding: 4px 2px 8px;
+    border-bottom: 1px solid var(--gray-100);
+    margin-bottom: 10px;
+    transition: color .15s;
+  }
+
+  .mega-ccol-title:hover,
+  .mega-ccol-title.active { color: var(--rose); }
+
+  .mega-ccol-arrow {
+    font-size: 14px;
+    line-height: 1;
+    transition: transform .15s;
+  }
+
+  .mega-ccol-title:hover .mega-ccol-arrow { transform: translateX(2px); }
+
+  .mega-ccol-img {
+    display: block;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+    background: #fff;
+    margin-bottom: 10px;
+  }
+
+  .mega-ccol-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .25s;
+  }
+
+  .mega-ccol-img:hover img { transform: scale(1.04); }
+
+  .mega-ccol-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .mega-ccol-link {
+    font-size: 13px;
+    color: var(--gray-700);
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: var(--radius-sm);
+    transition: color .15s, background .15s;
+  }
+
+  .mega-ccol-link:hover { color: var(--rose); background: var(--rose-light); }
+  .mega-ccol-link.active { color: var(--rose); font-weight: 600; background: var(--rose-light); }
+
+  /* Slot promo (4ᵉ colonne) */
+  .mega-promo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-decoration: none;
+    background: var(--rose-light);
+    border: 1px solid rgba(232, 70, 124, .18);
+    border-radius: var(--radius);
+    padding: 14px;
+    color: var(--dark);
+    transition: background .15s, border-color .15s, transform .15s;
+  }
+
+  .mega-promo:hover {
+    background: rgba(232, 70, 124, .14);
+    border-color: var(--rose);
+  }
+
+  .mega-promo-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: var(--rose);
+  }
+
+  .mega-promo-title {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  .mega-promo-img {
+    display: block;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+    background: var(--white);
+    margin: 4px 0 2px;
+  }
+
+  .mega-promo-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .mega-promo-text {
+    font-size: 12.5px;
+    color: var(--gray-700);
+    line-height: 1.4;
+  }
+
+  .mega-promo-cta {
+    margin-top: auto;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--rose);
+    align-self: flex-start;
+  }
+
+  /* ── Hamburger ──
+     Placé juste après le logo dans le DOM ; caché en desktop, affiché en
+     mobile où il se retrouve naturellement collé au logo (les éléments
+     intermédiaires search/téléphone/cart sont masqués au même breakpoint). */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: var(--radius-sm);
+    transition: background .15s;
+    flex-shrink: 0;
+  }
+
+  .hamburger:hover { background: var(--gray-50); }
+
+  .hamburger span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--dark);
+    border-radius: 2px;
+    transition: transform .25s, opacity .25s;
+  }
+
+  .hamburger.is-open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.is-open span:nth-child(2) { opacity: 0; }
+  .hamburger.is-open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* ── Menu mobile ── */
+  .mobile-menu {
+    display: none;
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height .3s ease;
+    border-top: 1px solid var(--gray-100);
+    background: var(--white);
+  }
+
+  .mobile-menu.is-open { max-height: calc(100vh - 72px); overflow-y: auto; }
+
+  .mobile-menu nav {
+    max-width: var(--header-max-w);
+    margin: 0 auto;
+    padding: 16px 24px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .mobile-search {
+    display: flex;
+    align-items: center;
+    background: var(--gray-50);
+    border: 1px solid var(--gray-100);
+    border-radius: 99px;
+    padding: 0 18px;
+    height: 44px;
+    margin-bottom: 10px;
+  }
+
+  .mobile-search input {
+    flex: 1;
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 15px;
+    font-family: inherit;
+    color: var(--gray-900);
+    min-width: 0;
+  }
+
+  .mobile-search input::placeholder { color: var(--gray-500); }
+
+  /* ── Panier mobile (dans le menu déroulant, ouvre le drawer) ── */
+  .mobile-cart {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px 16px;
+    margin: 6px 0 10px;
+    background: var(--rose-dark);
+    color: var(--white);
+    border: none;
+    border-radius: 99px;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    user-select: none;
+    transition: background .15s;
+  }
+
+  .mobile-cart:hover { background: var(--rose-dark); }
+
+  .mobile-cart svg { flex-shrink: 0; }
+
+  .mobile-cart-label { flex: 1; text-align: left; }
+
+  .mobile-cart-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .mobile-cart-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 7px;
+    background: var(--white);
+    color: var(--rose);
+    border-radius: 99px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .mobile-cart-total { white-space: nowrap; font-weight: 700; }
+
+  /* Résultats recherche mobile : liste en ligne (pas de dropdown) */
+  .mobile-search-results {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    margin: 2px 0 10px;
+  }
+
+  .mobile-search-results[hidden] { display: none; }
+  :global(.mobile-search-results .sr-item) { background: var(--gray-50); }
+
+  .mobile-link {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--gray-700);
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    transition: color .15s, background .15s;
+  }
+
+  .mobile-link:hover,
+  .mobile-link.active { color: var(--rose); background: var(--rose-light); }
+
+  /* ── Accordéon mobile (un par rubrique) ── */
+  .mobile-group {
+    border-radius: var(--radius-sm);
+  }
+
+  .mobile-group + .mobile-group {
+    border-top: 1px solid var(--gray-100);
+  }
+
+  .mobile-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--dark);
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+    border-radius: var(--radius-sm);
+    transition: background .15s, color .15s;
+  }
+
+  .mobile-summary::-webkit-details-marker { display: none; }
+  .mobile-summary:hover { background: var(--gray-50); }
+
+  .mobile-group.is-current > .mobile-summary {
+    color: var(--rose);
+    background: var(--rose-light);
+  }
+
+  .mobile-caret {
+    flex-shrink: 0;
+    color: var(--gray-700);
+    transition: transform .2s;
+  }
+
+  .mobile-group[open] > .mobile-summary .mobile-caret { transform: rotate(180deg); }
+
+  .mobile-children {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding: 4px 0 12px 12px;
+    border-left: 2px solid var(--gray-100);
+    margin: 0 0 4px 16px;
+  }
+
+  .mobile-pillar-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--rose);
+    background: var(--rose-light);
+    padding: 8px 12px;
+    margin-bottom: 4px;
+  }
+
+  .mobile-pillar-link:hover { background: rgba(232, 70, 124, .14); color: var(--rose); }
+
+  .mobile-child { font-size: 14px; padding: 8px 12px; }
+
+  /* ── Sous-accordéon mobile (catégorie avec sous-catégories) ── */
+  .mobile-subgroup { border-radius: var(--radius-sm); }
+
+  .mobile-subsummary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dark);
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+    border-radius: var(--radius-sm);
+    transition: background .15s, color .15s;
+  }
+
+  .mobile-subsummary::-webkit-details-marker { display: none; }
+  .mobile-subsummary:hover { background: var(--gray-50); }
+  .mobile-subgroup[open] > .mobile-subsummary .mobile-caret { transform: rotate(180deg); }
+
+  .mobile-subchildren {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding: 2px 0 8px 10px;
+    border-left: 2px solid var(--gray-100);
+    margin: 0 0 4px 14px;
+  }
+
+  .mobile-cat-link {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--rose);
+    background: var(--rose-light);
+    padding: 7px 12px;
+    margin-bottom: 4px;
+  }
+
+  .mobile-cat-link:hover { background: rgba(232, 70, 124, .14); color: var(--rose); }
+
+  /* Lien promo (mobile, version compacte du slot 4ᵉ colonne) */
+  .mobile-promo-link {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 6px;
+    padding: 10px 12px;
+    background: var(--rose-light);
+    border: 1px solid rgba(232, 70, 124, .18);
+    border-radius: var(--radius-sm);
+    color: var(--dark);
+    font-weight: 600;
+  }
+
+  .mobile-promo-link:hover { background: rgba(232, 70, 124, .14); color: var(--rose); }
+
+  .mobile-promo-eyebrow {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: var(--rose);
+  }
+
+  .mobile-utils {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--gray-100);
+  }
+
+  .mobile-cta {
+    margin-top: 12px;
+    padding: 12px 20px;
+    background: var(--rose-dark);
+    color: var(--white);
+    text-align: center;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 1180px) {
+    .nav-link { font-size: 13px; padding: 8px 8px; }
+  }
+
+  @media (max-width: 1100px) {
+    .mega-panel { min-width: 560px; }
+    .mega-grid { columns: 3 200px; }
+  }
+
+  @media (max-width: 1040px) {
+    /* On garde l'icône + le numéro, on masque l'accroche pour gagner de la place */
+    .header-phone-hook { display: none; }
+    .search { max-width: 320px; }
+  }
+
+  @media (max-width: 900px) {
+    .header-nav { display: none; }
+    .search { display: none; }
+    .header-phone { display: none; }
+    /* Panier déplacé dans le menu mobile (.mobile-cart) */
+    .cart { display: none; }
+    .hamburger { display: flex; }
+    .mobile-menu { display: block; }
+    /* Hamburger proche du logo (justify-content: flex-start) ; rien à droite. */
+    .header-top-inner { justify-content: flex-start; gap: 20px; }
+  }
+
+  @media (max-width: 640px) {
+    .topbar-links { display: none; }
+    .topbar-inner { justify-content: center; }
+  }
+</style>

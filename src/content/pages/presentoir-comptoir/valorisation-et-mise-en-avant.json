@@ -1,0 +1,261 @@
+{
+  "seoTitle": "Valorisation et mise en avant produit au comptoir | KONTFEEL",
+  "seoDescription": "Mettez vos produits phares en scène au comptoir : sabots et stop-piles, présentoirs escaliers, présentoirs à empreintes, glorifiers. Fabrication française sur mesure.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Valorisation et mise en avant",
+      "subheading": "Donnez à vos produits la place qu'ils méritent au comptoir. Quatre approches pour théâtraliser un produit phare, structurer une gamme ou créer le réflexe d'achat d'impulsion.",
+      "image": "/assets/produits/Presentoir-Escalier-1170x780px-Kontfeel_2.jpg",
+      "imageAlt": "Présentoir escalier carton de valorisation produit",
+      "gallery": [
+        "/assets/produits/Presentoir-Escalier-1170x780px-Kontfeel_2.jpg",
+        "/assets/produits/Stop-Pile-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/presentoir-de-comptoir-avec-empreintes.jpg",
+        "/assets/produits/glorifier-de-comptoir.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Mise en valeur produit",
+          "green": false
+        },
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "4 façons de mettre vos produits en avant",
+      "subtitle": "Du sabot d'impulsion au glorifier scénographique : choisissez l'angle qui correspond à votre objectif merchandising.",
+      "products": [
+        {
+          "title": "Sabot et stop-pile",
+          "image": "/assets/produits/Stop-Pile-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Stop-pile carton de comptoir",
+          "tag": "Achat d'impulsion",
+          "description": "Le grand classique de la caisse. Calibre une zone de prise basse, force la pile à rester droite et déclenche l'achat d'impulsion pendant l'attente.",
+          "href": "/plv/stop-pile",
+          "specs": [
+            {
+              "text": "Format bas et compact"
+            },
+            {
+              "text": "Calage de pile"
+            },
+            {
+              "text": "Idéal zone caisse"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir escalier",
+          "image": "/assets/produits/Presentoir-Escalier-1170x780px-Kontfeel_2.jpg",
+          "imageAlt": "Présentoir escalier carton multi-niveaux",
+          "tag": "Toute une gamme",
+          "description": "Plusieurs niveaux qui rendent l'intégralité de la gamme visible d'un seul regard. Parfait pour cosmétiques, compléments, livres ou références à comparer.",
+          "href": "/display-plv/presentoir-escalier",
+          "specs": [
+            {
+              "text": "2 à 5 niveaux"
+            },
+            {
+              "text": "Toute la gamme visible"
+            },
+            {
+              "text": "Encombrement maîtrisé"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir à empreintes",
+          "image": "/assets/produits/presentoir-de-comptoir-avec-empreintes.jpg",
+          "imageAlt": "Présentoir comptoir avec empreintes pour calage produit",
+          "tag": "Calage premium",
+          "description": "Empreintes découpées sur mesure pour caler chaque flacon, tube ou packaging. Le rendu visuel haut de gamme préféré du cosmétique, de la bijouterie et du luxe.",
+          "href": "/display-plv/presentoir-de-comptoir-avec-empreintes",
+          "specs": [
+            {
+              "text": "Calage sur mesure"
+            },
+            {
+              "text": "Cosmétique / bijouterie / luxe"
+            },
+            {
+              "text": "Testeurs intégrables"
+            },
+            {
+              "text": "Rendu premium"
+            }
+          ]
+        },
+        {
+          "title": "Glorifier",
+          "image": "/assets/produits/glorifier-de-comptoir.jpg",
+          "imageAlt": "Glorifier de comptoir produit phare",
+          "tag": "Produit phare",
+          "description": "Le socle scénographique pour un seul produit hero — lancement, édition limitée, nouveauté. Mise en lumière, hauteur étudiée, écrin à l'image de la marque.",
+          "href": "/signaletique-et-lineaire/glorifier",
+          "specs": [
+            {
+              "text": "Un produit unique"
+            },
+            {
+              "text": "Socle scénographique"
+            },
+            {
+              "text": "Lancement / édition limitée"
+            },
+            {
+              "text": "Carton, PVC ou plexi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Mettre en valeur, oui — mais comment ?",
+      "content": "<p>« Valoriser » un produit au comptoir, ça veut dire <strong>structurer la prise de vue</strong> : guider l'œil, déclencher l'envie, donner envie de saisir. Selon que vous voulez théâtraliser <em>un seul</em> produit phare, présenter <em>une gamme entière</em>, ou simplement <em>calibrer la zone de prise</em> pour booster l'achat d'impulsion, le bon support n'est pas le même.</p><p>Trois critères pour choisir :</p><ul><li><strong>Un seul produit à magnifier ?</strong> → un <strong>glorifier</strong> (socle scénographique) ou un <strong>présentoir à empreintes</strong> qui cale chaque référence avec précision.</li><li><strong>Une gamme à exposer sur peu de surface ?</strong> → un <strong>présentoir escalier</strong> qui empile les niveaux et rend toute la gamme visible d'un coup d'œil.</li><li><strong>Un achat d'impulsion à provoquer en caisse ?</strong> → un <strong>sabot</strong> ou un <strong>stop-pile</strong> qui calibre une zone de prise basse et incite à attraper le produit en attendant son tour.</li></ul><p>Ces quatre approches sont complémentaires : on les combine fréquemment dans une même opération pour rythmer le parcours client au comptoir.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel support pour quel objectif ?",
+      "subtitle": "Croisez votre objectif merchandising avec la solution la plus adaptée.",
+      "columns": [
+        {
+          "label": "Sabot / stop-pile"
+        },
+        {
+          "label": "Escalier"
+        },
+        {
+          "label": "Empreintes"
+        },
+        {
+          "label": "Glorifier"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Un produit phare unique",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Toute une gamme",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Achat d'impulsion en caisse",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Rendu premium / luxe",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Petite surface comptoir",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Objectif",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de mise en avant à concevoir ?",
+      "body": "Partagez-nous votre produit, votre cible et votre point de vente — on revient avec une proposition merchandising sur mesure.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

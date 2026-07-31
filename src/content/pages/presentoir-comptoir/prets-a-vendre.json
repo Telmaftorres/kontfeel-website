@@ -1,0 +1,226 @@
+{
+  "seoTitle": "PLV prêt à vendre en carton rapide à monter - Kontfeel",
+  "seoDescription": "Kontfeel vous propose des PLV en carton sur mesure, prêtes à vendre et simples à assembler. Optimisez votre visibilité avec nos solutions rapides.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Prêts à vendre",
+      "subheading": "Le colis prêt à poser en rayon (PAV) qui fait gagner un temps précieux",
+      "intro": "Le prêt à vendre (ou **PAV**) regroupe un lot de produits dans un même colis, prêt à poser directement en rayon. Il **limite les manipulations** lors de la mise en rayon tout en présentant vos articles dans une PLV à votre image. Conçu à la taille de vos produits, il conjugue logistique simplifiée et attractivité sur le point de vente.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Pret-A-Vendre-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Prêts à vendre",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Prêts à vendre",
+      "products": [
+        {
+          "title": "Présentoir boîte livreuse",
+          "image": "/assets/produits/plv-boite-livreuse.jpg",
+          "imageAlt": "Présentoir boîte livreuse",
+          "description": "Le présentoir boîte livreuse offre une alternative économique et pratique pour promouvoir les produits. Idéal pour les baumes en pharmacie.",
+          "href": "/display-plv/presentoir-boite-livreuse"
+        },
+        {
+          "title": "Présentoir comptoir animalerie",
+          "image": "/assets/produits/presentoir-pour-friandises-pour-chiens.jpg",
+          "imageAlt": "Présentoir comptoir animalerie",
+          "description": "Présentoir comptoir pour animalerie en carton sur mesure : compact, résistant, personnalisé et facile à monter. Idéal pour valoriser vos produits animaux en caisse ou comptoir.",
+          "href": "/display-plv/presentoir-comptoir-animalerie"
+        },
+        {
+          "title": "Prêt à vendre en carton",
+          "image": "/assets/produits/PAV-carton.jpg",
+          "imageAlt": "Prêt à vendre en carton",
+          "description": "À disposer en linéaire ou sur un comptoir de magasin, choisissez l'efficacité avec la boîte distributrice en carton prêt à vendre ou PAV sur mesure",
+          "href": "/display-plv/pret-a-vendre-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Pret-A-Vendre-1170x780-Kontfeel_1.jpg\"></a><h2>Le prêt à vendre : la PLV gain de temps</h2><p>Le prêt à vendre en carton, souvent appelé <strong>PAV dans le domaine de la distribution</strong>, consiste à regrouper sous un même colis un lot de produits. Solution adaptée au terrain, nos conceptions de packaging limitent le nombre de manipulations lors de la mise en rayon et permettent le stockage de vos produits dans une PLV PAV à votre image.</p><p>Nous accentuons l'attractivité de votre prêt à vendre en l'adaptant <strong>à la taille et à la forme de vos produits</strong> mais aussi grâce à l'impression de vos visuels sur le support en carton recyclé.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quand déployer un prêt à vendre en magasin",
+      "content": "<p>Le prêt à vendre (PAV) constitue une solution clé en main pour exposer vos articles directement en rayon ou sur un comptoir tout en simplifiant le réassort. Pratique et rapide à installer, il s'avère particulièrement adapté aux lancements de produits, aux offres saisonnières, aux promotions ponctuelles et aux séries limitées : en quelques secondes, vous créez une zone de vente visuelle qui capte l'attention du consommateur.</p><p>Le carton recyclé sur lequel ces supports sont imprimés conserve une excellente qualité visuelle et structurelle. Sa légèreté facilite le transport et la mise en place, ce qui réduit les coûts logistiques, tandis que son recyclage limite l'usage de matières premières neuves. Chaque PAV est entièrement personnalisable : en intégrant votre logo, votre typographie et vos couleurs, vous assurez une cohérence visuelle avec vos autres supports et renforcez la reconnaissance de votre marque en point de vente.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparer les prêts à vendre",
+      "subtitle": "Repères pour orienter votre choix selon le secteur et la mise en place visés.",
+      "columns": [
+        {
+          "label": "PLV de comptoir automobile"
+        },
+        {
+          "label": "Présentoir comptoir pharmacie"
+        },
+        {
+          "label": "Présentoir à escalier carton"
+        },
+        {
+          "label": "Présentoir comptoir laboratoire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Carton micro simple"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique haute définition"
+            },
+            {
+              "value": "Offset"
+            },
+            {
+              "value": "Numérique haute précision"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions / particularités",
+          "cells": [
+            {
+              "value": "Découpe précise selon vos besoins"
+            },
+            {
+              "value": "Cale de maintien et fronton personnalisé"
+            },
+            {
+              "value": "Pelliculage ou vernis"
+            },
+            {
+              "value": "Format compact pour espaces réduits"
+            }
+          ]
+        },
+        {
+          "criterion": "Conditionnement",
+          "cells": [
+            {
+              "value": "Conditionné individuellement"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Conditionné individuellement sous gaine plastique"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Produits automobiles en caisse ou linéaire"
+            },
+            {
+              "value": "Gamme de cosmétiques en officine"
+            },
+            {
+              "value": "Présentation en escalier pour visibilité optimale"
+            },
+            {
+              "value": "Produits de santé ou de bien-être"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Prêts à vendre",
+      "items": [
+        {
+          "question": "Comment fonctionne une PLV prêt à vendre en carton recyclé ?",
+          "answer": "La PLV prêt à vendre est conçue pour simplifier la mise en avant de vos produits en magasin. Ce type de support permet de regrouper plusieurs articles dans un emballage attractif, prêt à être placé en rayon ou sur un comptoir. En quelques secondes, vous créez une zone de vente visuelle qui capte l'attention des clients. Grâce à sa personnalisation totale, vous pouvez y intégrer vos couleurs, votre logo et des visuels spécifiques, assurant une parfaite cohérence avec votre image de marque. Ce support marketing offre une grande flexibilité : il convient aux lancements de produits, aux offres saisonnières ou aux promotions ponctuelles. Avec un faible coût de production et un impact maximal, cette PLV en carton recyclé devient un atout indispensable pour tout point de vente."
+        },
+        {
+          "question": "Pourquoi un support en carton recyclé sur mesure pour votre point de vente ?",
+          "answer": "Le carton recyclé, matière première abordable, conserve une excellente qualité visuelle et structurelle après transformation. De plus, sa légèreté facilite le transport et la mise en place, réduisant ainsi les coûts logistiques. Le faible coût de production, combiné à sa capacité à augmenter les ventes, en fait une solution très rentable à long terme. Sur le plan écologique, choisir du carton recyclé contribue à la préservation des ressources naturelles en limitant l'utilisation de matières premières neuves. Le recyclage et la revalorisation du carton réduisent également les déchets et les émissions de CO₂ liées à la fabrication. En adoptant une PLV en carton recyclé, vous associez performance économique et respect de l'environnement, tout en répondant aux attentes d'un public de plus en plus sensible aux questions écologiques."
+        },
+        {
+          "question": "Comment personnaliser efficacement une PLV en carton selon vos besoins ?",
+          "answer": "Tout d'abord, il est indispensable de respecter votre charte graphique en intégrant logo, typographie et couleurs. Cela garantit une cohérence visuelle avec vos autres supports de communication et renforce la notoriété de votre marque en magasin. En termes de conception, il est possible de jouer sur les formes et dimensions pour créer une PLV unique, parfaitement adaptée à vos articles. Grâce aux technologies d'impression modernes, vous profitez d'une haute qualité d'image et de finitions soignées. Une personnalisation réussie permet d'attirer l'attention des clients tout en vous démarquant de vos concurrents."
+        },
+        {
+          "question": "Sous quel délai obtenir un devis pour un prêt à vendre ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h. Le bureau d'études vous accompagne ensuite sur l'étude technique et la conception (design et PAO), avec un interlocuteur unique dédié à votre projet ; la fabrication ne démarre qu'après validation du bon à tirer (BAT)."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet prêts à vendre ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

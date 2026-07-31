@@ -1,0 +1,122 @@
+{
+  "title": "Cavalier de comptoir",
+  "seoTitle": "Plv sur mesure avec cavaliers de comptoir ou table pour magasin",
+  "seoDescription": "Le cavalier de comptoir sur mesure aussi appelé panneau de comptoir est un moyen efficace pour communiquer sur une nouveauté, un évènement ou une offre promo.",
+  "parentHref": "/plv/panneau-chevalet",
+  "parentLabel": "Panneaux chevalets et cavaliers de table",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<h2>Pour communiquer sur une table, optez pour le cavalier de comptoir</h2><p>Support carton économique et peu encombrant, le cavalier de comptoir offre une surface de communication recto verso. Très plébiscité dans les restaurants ou les cafés pour présenter le menu ou les nouveautés du moment, ce support PLV reste discret sur les tables ou au comptoir.</p><p>Le cavalier de comptoir livré à plat s'installe très facilement. Supports éphémères imprimés à la demande en quelques jours en petites, moyennes et grandes série, nous proposons la personnalisation de votre cavalier de comptoir avec une découpe sur mesure ou encore des finitions d'impression spécifiques telles que pelliculage, vernis, pantone, etc.</p>",
+  "image": "/assets/produits/Chevalet-Comptoir-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Cavalier de comptoir",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Cavalier de comptoir : ce qui le caractérise",
+      "subtitle": "Repères pour choisir un support de communication sur table ou au comptoir.",
+      "columns": [
+        {
+          "label": "Cavalier de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Surface de communication",
+          "cells": [
+            {
+              "value": "Recto verso"
+            }
+          ]
+        },
+        {
+          "criterion": "Encombrement",
+          "cells": [
+            {
+              "value": "Support peu encombrant, reste discret sur les tables ou au comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison et installation",
+          "cells": [
+            {
+              "value": "Livré à plat, s'installe très facilement"
+            }
+          ]
+        },
+        {
+          "criterion": "Usages cités",
+          "cells": [
+            {
+              "value": "Restaurants, cafés, magasins, stands, salons professionnels, tables d'exposition"
+            }
+          ]
+        },
+        {
+          "criterion": "Séries",
+          "cells": [
+            {
+              "value": "Petites, moyennes et grandes séries, imprimées à la demande en quelques jours"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Découpe sur mesure, pelliculage, vernis, pantone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le cavalier de comptoir",
+      "items": [
+        {
+          "question": "À quoi sert un cavalier de comptoir ?",
+          "answer": "C'est un support carton économique et peu encombrant qui offre une surface de communication recto verso. Très plébiscité dans les restaurants ou les cafés, il sert à présenter le menu ou les nouveautés du moment tout en restant discret sur les tables ou au comptoir."
+        },
+        {
+          "question": "Comment se présente le cavalier à la réception ?",
+          "answer": "Le cavalier de comptoir est livré à plat et s'installe très facilement. C'est un support éphémère imprimé à la demande, disponible en petites, moyennes et grandes séries."
+        },
+        {
+          "question": "Quelles options de personnalisation sont possibles ?",
+          "answer": "La personnalisation peut porter sur une découpe sur mesure ou sur des finitions d'impression spécifiques telles que le pelliculage, le vernis ou le pantone."
+        },
+        {
+          "question": "Quel est l'engagement éco-responsable de Kontfeel ?",
+          "answer": "Kontfeel privilégie des cartons issus de forêts gérées durablement (certifications FSC et PEFC) et une impression à l'encre végétale dans un atelier certifié Imprim'Vert, dans une démarche de PLV éco-conçue et recyclable."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

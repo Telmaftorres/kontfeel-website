@@ -1,0 +1,212 @@
+{
+  "seoTitle": "Box palette PLV en carton personnalisable - Kontfeel",
+  "seoDescription": "Optimisez vos campagnes PLV avec des box palettes sur mesure : livrées montées et remplies en magasin, elles assurent protection et visibilité sous une coiffe en carton.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Box palettes",
+      "subheading": "Le display sur palette livré monté et rempli, prêt à poser en magasin",
+      "intro": "Le box palette arrive en magasin **monté et rempli**, protégé sous sa coiffe en carton : un dispositif **clé en main** posé directement sur sa palette bois. Il accueille des produits parfois lourds et volumineux tout en garantissant sa stabilité dans le temps. Conçu sur mesure en carton recyclable, il porte vos gros volumes et vos opérations promo.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Box-1-4-Palette-1170x780px-Kontfeel-1_1.jpg",
+      "imageAlt": "Box palettes",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Box palettes",
+      "products": [
+        {
+          "title": "Présentoir produit industriel B2B",
+          "image": "/assets/produits/presentoir-produit-industriel-carton.jpg",
+          "imageAlt": "Présentoir produit industriel B2B",
+          "description": "Découvrez notre présentoir industriel B2B en carton, 100 % recyclable, idéal pour la mise en avant de vos produits en point de vente. PLV de sol sur mesure, robuste et rapide à installer.",
+          "href": "/display-plv/presentoir-produit-industriel-b2b"
+        },
+        {
+          "title": "Présentoir robot tondeuse",
+          "image": "/assets/produits/presentoir-robot-tondeuse-sur-mesure.jpg",
+          "imageAlt": "Présentoir robot tondeuse",
+          "description": "Vous désirez promouvoir des produits comme le robot tondeuse dans votre magasin? Konfeel fabrique sur mesure des plv présentoirs en carton 100% recyclable.",
+          "href": "/display-plv/presentoir-robot-tondeuse"
+        },
+        {
+          "title": "Box escalier édition",
+          "image": "/assets/produits/Box%20%C3%A0%20escalier%20%C3%A9dition.jpg",
+          "imageAlt": "Box escalier édition",
+          "description": "Kontfeel crée des PLV sur mesure et personnalisées, et notamment le box escalier édition pour se démarquer dans vos campagnes promotionnelles et impacter vos clients.",
+          "href": "/display-plv/box-escalier-edition"
+        },
+        {
+          "title": "Présentoir de sol pour bouteilles",
+          "image": "/assets/produits/presentoir-box-de-sol-pour-bouteilles.png",
+          "imageAlt": "Présentoir de sol pour bouteilles",
+          "description": "Mettez en avant vos marque de boissons en magasin avec l'impression d'un présentoir de sol pour bouteilles sur mesure adapté aux contraintes de la GMS et des supermarchés",
+          "href": "/display-plv/presentoir-de-sol-pour-bouteilles"
+        },
+        {
+          "title": "Box palette 80 x 120 cm",
+          "image": "/assets/produits/box-palette-carton-80x120.jpg",
+          "imageAlt": "Box palette 80 x 120 cm",
+          "description": "Découvrez notre box palette Europe en carton, un support publicitaire robuste et personnalisable pour valoriser vos produits en grande distribution. Idéal pour les charges lourdes et les volumes importants, avec une conception légère et pratique",
+          "href": "/display-plv/box-palette-80-x-120-cm"
+        },
+        {
+          "title": "Box palette personnalisé",
+          "image": "/assets/produits/box-palette-avec-fronton.jpg",
+          "imageAlt": "Box palette personnalisé",
+          "description": "Créez vos Box Palettes Personnalisées avec Kontfeel : ???? Des textures uniques pour créer votre image sur mesure. Une solution très puissante pour développer votre marque !",
+          "href": "/display-plv/box-palette-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Box-1-4-Palette-1170x780px-Kontfeel-1_1.jpg\"></a><h2>Display sur palette : l'outil fort du marketing point de vente</h2><p>La fabrication de box palette sur mesure permet de livrer en magasin un<strong> dispositif PLV monté</strong> et rempli, protégé sous une coiffe en carton.</p><p>Installé sur une palette en bois, ce display fourni clé en main permet de stocker des <strong>produits parfois lourds et volumineux </strong>en garantissant une stabilité dans le temps. Nos conceptions de PLV en carton recyclable reprennent les différents formats au sol : box 120 x 80 cm, box demi palette 60 x 80 cm ou encore box quart de palette 60 x 40 cm.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Des box palettes prêts à poser en magasin",
+      "content": "<p>Simplifiez la mise en avant de vos produits volumineux grâce à des box palettes PLV en carton préconçus, faciles à monter et à positionner en magasin pour une présentation soignée et immédiatement fonctionnelle. Positionnés en tête de gondole ou à proximité des caisses, ils maximisent l'impact visuel tout en réduisant le temps de mise en place.</p><p>Ils sont pensés pour vos opérations marketing : promotions, lancements de produits ou opérations saisonnières. La personnalisation est totale — vos couleurs, logos et messages renforcent votre image de marque sur le lieu de vente, pour des structures conçues pour durer et s'adapter à chaque besoin.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Caractéristiques des box palettes",
+      "subtitle": "Les principales spécifications de la gamme box palettes en carton.",
+      "columns": [
+        {
+          "label": "Box palettes"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Support",
+          "cells": [
+            {
+              "value": "Palette en bois, coiffe de protection en carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats au sol",
+          "cells": [
+            {
+              "value": "Box 120 x 80 cm, demi-palette 60 x 80 cm, quart de palette 60 x 40 cm"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison",
+          "cells": [
+            {
+              "value": "Clé en main, dispositif monté et rempli (options pré-remplies) ou livré à plat"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Mise en avant de produits lourds et volumineux, tête de gondole, zone caisses"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dimensions, nombre de niveaux, rehausses et faux-fonds ; impression quadrichromie"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box palettes",
+      "items": [
+        {
+          "question": "Quels sont les avantages des box palettes en carton ?",
+          "answer": "Ces box palettes offrent une solution de présentation polyvalente et économique pour mettre en valeur vos produits en magasin. Ils sont légers, faciles à transporter et à assembler, tout en étant suffisamment robustes pour supporter des charges lourdes. De plus, ils sont entièrement personnalisables, ce qui nous permet d'adapter leur design et leurs dimensions à vos besoins spécifiques. Ces box sont parfaits pour les promotions en grande distribution et les opérations marketing saisonnières."
+        },
+        {
+          "question": "Ces supports PLV peuvent-ils être personnalisés ?",
+          "answer": "Oui, vous pouvez choisir leurs dimensions, le nombre de niveaux, et ajouter des éléments comme des rehausses ou des faux-fonds pour optimiser la présentation de vos produits. L'impression et le design sont bien sûr personnalisables, avec des options en quadrichromie pour afficher vos visuels, logos et messages promotionnels avec une qualité optimale."
+        },
+        {
+          "question": "Quelle est la capacité de charge d'un box palette ?",
+          "answer": "Les box palettes en carton sont conçus pour supporter des charges importantes. Leur capacité de charge dépend du modèle choisi. Par exemple, un box palette 80 x 120 cm peut être utilisé pour exposer des volumes conséquents de marchandises. Il offre une solution pour les périodes de promotions en grande surface."
+        },
+        {
+          "question": "Comment sont livrés les box palettes ?",
+          "answer": "Les box palettes sont livrés à plat pour faciliter le transport et réduire les coûts logistiques. Ils sont conditionnés sur palettes pour un déchargement et un stockage optimisés. Une fois sur place, leur montage est rapide et intuitif, permettant une mise en place efficace dans vos espaces de vente. Si besoin, des options pré-remplies sont également disponibles pour une installation encore plus simple."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet box palettes ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

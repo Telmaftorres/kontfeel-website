@@ -1,0 +1,160 @@
+{
+  "title": "Coin de palette personnalisé",
+  "seoTitle": "Coin de palette personnalisé en carton",
+  "seoDescription": "Chez Kontfeel, nous imprimons votre coin de palette personnalisé pour vous offrir une grande visibilité en magasin. Confiez la conception de votre prochaine PLV magasin à des professionnels du marketing point de vente",
+  "parentHref": "/signaletique-et-lineaire/contour-de-palette",
+  "parentLabel": "Contour de palette",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le coin de palette personnalisé est développé pour s’adapter à <strong>tous les formats de palettes bois</strong>. Son montage et sa mise en place est simple et rapide. Des languettes en pieds sont conçus pour être glissé sous les palettes <strong>en coin pour fixation</strong>. Ce dispositif en PDV permet une très grande visibilité en PDV durant toute l'exposition de vos produits.</p><ul><li>Matière carton cannelure</li><li>Format monté 465 x 465 x 1563 mm</li><li>Impression quadri numérique</li><li>Découpe à la forme spécifique</li></ul><p><strong>Astuce :</strong> Le coin de palette personnalisé peut-être agrémenté de médaillons prenant la forme de <strong>panneaux en carton</strong> reprenant les vues et dimensions des produits afin de visualiser le contenu. Pour une version résistante à l'humidité en extérieur, optez plutôt pour notre <a href=\"/plv/coin-de-palette-akylux\">angle de palette en akylux</a>.</p><p>Parcourez nos autres réalisations de <a href=\"/plv-carton\">PLV magasin</a><a href=\"/plv-carton\"> </a>pour la mise en avant de votre offre </p>",
+  "image": "/assets/produits/coin-de-palette-personnalise-pour-gms.jpg",
+  "imageAlt": "Coin de palette personnalisé",
+  "gallery": [
+    "/assets/produits/coin-de-palette-plv-haloween.jpg",
+    "/assets/produits/coin-de-palette-carton-en-magasin.jpg",
+    "/assets/produits/coin-de-palette-personnalise.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Coin de palette personnalisé vs autres supports imprimés",
+      "subtitle": "Comparatif du coin de palette avec d'autres supports d'impression carton et PVC fabriqués par Kontfeel, pour situer son usage en point de vente.",
+      "columns": [
+        {
+          "label": "Coin de palette personnalisé"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        },
+        {
+          "label": "Bande de rive"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton cannelure"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "PVC souple ou papier"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Coin de palette bois (s'adapte à tous les formats de palettes)"
+            },
+            {
+              "value": "Comptoir et tables (restaurants, cafés, magasins)"
+            },
+            {
+              "value": "Rebord d'étagère / linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique"
+            },
+            {
+              "value": "Recto verso"
+            },
+            {
+              "value": "Sur mesure recto (option recto/verso)"
+            }
+          ]
+        },
+        {
+          "criterion": "Format monté",
+          "cells": [
+            {
+              "value": "465 × 465 × 1563 mm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe à la forme",
+          "cells": [
+            {
+              "value": "Oui, découpe à la forme spécifique"
+            },
+            {
+              "value": "Découpe sur mesure"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Languettes en pieds glissées sous la palette en coin"
+            },
+            {
+              "value": "Livré à plat, installation très facile"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Coin de palette personnalisé",
+      "items": [
+        {
+          "question": "En quelle matière le coin de palette est-il fabriqué ?",
+          "answer": "Le coin de palette personnalisé est fabriqué en carton cannelure, imprimé en quadri numérique et découpé à la forme spécifique. Le carton utilisé par Kontfeel est recyclable et issu de forêts gérées durablement (certifications FSC et PEFC), avec une impression à l'encre végétale en atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Le coin de palette s'adapte-t-il à toutes les palettes ?",
+          "answer": "Oui. Il est développé pour s'adapter à tous les formats de palettes bois. Des languettes en pieds sont conçues pour être glissées sous les palettes en coin afin d'assurer la fixation. Son montage et sa mise en place restent simples et rapides."
+        },
+        {
+          "question": "Peut-on personnaliser davantage le coin de palette ?",
+          "answer": "Oui. Il peut être agrémenté de médaillons prenant la forme de panneaux en carton reprenant les vues et les dimensions des produits, afin de visualiser le contenu de la palette. La fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Quelle solution pour un usage en extérieur résistant à l'humidité ?",
+          "answer": "Le coin de palette en carton est destiné à une mise en avant en point de vente. Pour une version résistante à l'humidité en extérieur, Kontfeel propose plutôt un angle de palette en akylux."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "Emélie ALLIX",
+          "quote": "Première collaboration réussie, Julie s'est montrée réactive et de bons conseils, dès ma première demande et avec un excellent suivi jusqu'à la livraison. Nous avons reçu notre commande ce jour (jupe de palette) et nous en sommes pleinement satisfaits (rendu couleur, livraison soignée et avec quelques jours d'avance)."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        }
+      ]
+    }
+  ]
+}

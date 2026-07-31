@@ -1,0 +1,72 @@
+---
+/**
+ * /plv — Tête de cocon « plv-sur-mesure » (mission-seo-kontfeel.md, Phase 1).
+ *
+ * Page standalone (hors arborescence silos pour ne pas polluer le menu) qui
+ * RÉUTILISE le gabarit fiche produit `ProductLayout` : galerie cliquable +
+ * corps éditorial + formulaire de demande de devis (mode devis, pas de Stripe).
+ * Contenu repris de la page d'origine https://www.kontfeel.fr/plv ; galerie
+ * composée d'images réelles de PLV variées (arche, totem, présentoir, box,
+ * stand…). Reçoit ses inlinks des membres du cocon via le bloc PagesSoeurs.
+ */
+import ProductLayout from '../../layouts/ProductLayout.astro'
+
+const gallery = [
+  '/assets/produits/totem-metallique.jpg',
+  '/assets/produits/presentoir-bois-sur-mesure-etageres.jpg',
+  '/assets/produits/box-palette-carton-80x120.jpg',
+  '/assets/produits/stand-avec-fronton.jpg',
+  '/assets/produits/comptoir-stand-de-demonstration-en-carton.jpg',
+  '/assets/produits/presentoir-pour-friandises-pour-chiens.jpg',
+]
+
+const body = `
+<p>La PLV (publicité sur lieu de vente) regroupe de nombreux supports destinés à
+la <strong>promotion des marques</strong> en magasin. Plébiscitées pour encourager
+l'achat d'impulsion, nos PLV sur mesure sont imprimées à la demande sur des supports
+tels que totem carton, silhouette découpée ou stop pile, mais aussi des équipements
+de signalétique pour habiller les linéaires. Notre objectif : séduire et provoquer un
+« réflexe d'achat spontané ». Nous concevons chaque PLV sur mesure comme un véritable
+outil d'aide à la vente, pour accompagner vos vendeurs et
+<strong>encourager vos ventes</strong>.</p>
+
+<h2>Des supports PLV originaux pour sublimer vos produits</h2>
+<p>Nous mettons nos compétences de <strong>fabricant de PLV</strong> au service de
+votre business. Avec une PLV originale, vous attirez l'œil de vos prospects et clients :
+séduits par la forme, ils s'intéressent au fond et se souviennent mieux du
+<strong>message</strong> et de votre offre. Démarquez-vous en magasin avec un display
+carton, un présentoir métal ou du mobilier en bois imaginé par nos équipes.</p>
+
+<h2>Miser sur l'attractivité d'un support de communication sur mesure</h2>
+<p>La réussite de vos PLV sur mesure repose sur plusieurs facteurs clés, à commencer
+par le choix de <strong>supports adaptés</strong> aux circonstances, qui mettent en
+avant votre image de marque et attirent l'attention en point de vente. Cette sélection
+des formats se fait en fonction du <strong>message</strong> à transmettre et de
+l'<strong>espace disponible</strong> sur vos lieux de vente.</p>
+
+<h2>Faire appel à un spécialiste de la création graphique</h2>
+<p>La <strong>personnalisation</strong> de vos visuels est une étape incontournable pour
+transmettre votre message de manière efficace. Une création graphique de qualité joue
+un rôle majeur dans l'impact visuel de votre PLV sur mesure.</p>
+
+<h2>Théâtraliser l'offre en magasin avec des PLV sur mesure</h2>
+<p>L'agencement et le <strong>merchandising</strong> de vos lieux de vente sont
+essentiels. Avant de concevoir vos mobiliers et ILV, il est crucial de penser à leur
+disposition en privilégiant des emplacements stratégiques qui maximisent leur
+visibilité.</p>
+`
+---
+
+<ProductLayout
+  seoTitle="PLV sur mesure — Fabricant de PLV personnalisée | KONTFEEL"
+  seoDescription="Fabricant français de PLV sur mesure : totems, présentoirs, displays et signalétique personnalisés, imprimés à la demande pour promouvoir vos produits en magasin."
+  title="PLV sur mesure"
+  parentHref="/"
+  parentLabel="Solutions PLV"
+  siloSlug=""
+  currentPath="/plv"
+  image="/assets/produits/arche-carton-rayon-boissons-et-liquides.jpg"
+  imageAlt="PLV sur mesure fabriquée par Kontfeel"
+  gallery={gallery}
+  body={body}
+/>

@@ -1,0 +1,153 @@
+{
+  "seoTitle": "Distributeur carton pour stockage et présentation de produits cosmétiques",
+  "seoDescription": "Découvrez notre distributeur carton pratique et résistant pour la pharmacie. Stockez et distribuez vos produits de manière intuitive pour vos clients. Fabriqué en carton recyclable à 100%.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Distributeurs et vrac",
+      "subheading": "Le distributeur carton qui stocke et délivre vos produits de façon intuitive",
+      "intro": "Le distributeur carton **stocke et délivre vos produits** de façon intuitive grâce à une ouverture pensée pour le geste du client, un format très utilisé en cosmétique et en pharmacie. **Compact et résistant**, il présente efficacement crèmes, échantillons ou petits conditionnements. Réalisé en carton micro-cannelure **100% recyclable**, il se personnalise à votre image.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/distributeur-carton-produits-cosmetiques.jpg",
+      "imageAlt": "Distributeurs et vrac",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/distributeur-en-carton.jpg",
+        "/assets/produits/distributeur-carton-en-pharmacie.jpg",
+        "/assets/produits/distributeur-carton-avec-impression.jpg",
+        "/assets/produits/distributeur-carton-plv.jpg",
+        "/assets/produits/distributeur-carton.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Distributeurs et vrac",
+      "products": [
+        {
+          "title": "PLV comptoir avec séparateur",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20comptoir%20rempli%20avec%20s%C3%A9parateur.jpg",
+          "imageAlt": "PLV comptoir avec séparateur",
+          "description": "Kontfeel conçoit des présentoirs en carton avec séparateur pour livres offrant un réel atout en librairie. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-comptoir-avec-separateur"
+        },
+        {
+          "title": "Présentoir comptoir carton à cases",
+          "image": "/assets/produits/plv-comptoir-carton-compartiments.jpg",
+          "imageAlt": "Présentoir comptoir carton à cases",
+          "description": "Présentoir comptoir carton à cases pour organiser et valoriser petits produits en magasin. PLV compacte personnalisée idéale pour comptoir et tête de rayon.",
+          "href": "/display-plv/presentoir-comptoir-carton-a-cases"
+        },
+        {
+          "title": "Présentoir de comptoir à broches",
+          "image": "/assets/produits/presentoir-de-comptoir-broches.jpg",
+          "imageAlt": "Présentoir de comptoir à broches",
+          "description": "",
+          "href": "/display-plv/presentoir-de-comptoir-a-broches"
+        },
+        {
+          "title": "Présentoir éco-conçu",
+          "image": "/assets/produits/presentoir-comptoir-eco-concu-en-carton.jpg",
+          "imageAlt": "Présentoir éco-conçu",
+          "description": "Présentoir éco-conçu en carton recyclable. Solution PLV responsable, personnalisée et sur mesure pour valoriser vos produits en magasin",
+          "href": "/display-plv/presentoir-eco-concu"
+        },
+        {
+          "title": "Présentoir gummies",
+          "image": "/assets/produits/presentoir-gummies-en-carton.jpg",
+          "imageAlt": "Présentoir gummies",
+          "description": " Découvrez le présentoir gummies, un outil efficace pour promouvoir vos compléments alimentaires en pharmacie. Augmentez la visibilité et l'accessibilité de vos produits.",
+          "href": "/display-plv/presentoir-gummies"
+        },
+        {
+          "title": "Présentoir masque de beauté",
+          "image": "/assets/produits/presentoir-masque-de-beaute-en-lineaire.jpg",
+          "imageAlt": "Présentoir masque de beauté",
+          "description": "Découvrez notre présentoir pour masques de beauté, une solution élégante et pratique en carton, idéale pour les points de vente et instituts. Fabriqué en carte graphique avec impression sérigraphique , ce présentoir compact et haut de gamme dynamise vos l",
+          "href": "/display-plv/presentoir-masque-de-beaute"
+        },
+        {
+          "title": "Distributeur carton pilulier parapharmacie",
+          "image": "/assets/produits/plv-distributeur-carton-pilulier-parapharmacie.jpg",
+          "imageAlt": "Distributeur carton pilulier parapharmacie",
+          "description": "Optimisez la présentation de vos piluliers et compléments alimentaires avec un distributeur carton 100 % recyclable, conçu sur mesure pour les parapharmacies. PLV pratique et personnalisée.",
+          "href": "/display-plv/distributeur-carton-pilulier-parapharmacie"
+        },
+        {
+          "title": "Présentoir distributeur",
+          "image": "/assets/produits/presentoir%20distributeur%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir distributeur",
+          "description": "A la fois original, esthétique et pratique, le distributeur de canette ou tube captivera vos clients. Disponible en métal ou plexi sur mesure. Contactez-nous!",
+          "href": "/display-plv/presentoir-distributeur"
+        },
+        {
+          "title": "Distributeur en carton pharmacie",
+          "image": "/assets/produits/distributeur-en-carton-pour-pharmacie.jpg",
+          "imageAlt": "Distributeur en carton pharmacie",
+          "description": "Le distributeur en carton est une solution de PLV idéale pour le secteur pharmaceutique. Ce packaging de haute qualité est conçu pour stocker et présenter vos produits de manière intuitive, permettant aux clients d'accéder facilement à vos articles grâce ",
+          "href": "/display-plv/distributeur-en-carton-pharmacie"
+        },
+        {
+          "title": "Présentoir à encens",
+          "image": "/assets/produits/plv-encens-presentoir-3-niveaux.jpg",
+          "imageAlt": "Présentoir à encens",
+          "description": "Présentoir à encens en carton recyclable et personnalisable. Support PLV 3 niveaux, impression effet bois zen, idéal pour valoriser bâtonnets et cônes parfumés en magasin. Montage rapide et impact visuel garanti.",
+          "href": "/display-plv/presentoir-a-encens"
+        },
+        {
+          "title": "Présentoir comptoir sur mesure",
+          "image": "/assets/produits/presentoir-comptoir-personnalise%20en%20carton_1.jpg",
+          "imageAlt": "Présentoir comptoir sur mesure",
+          "description": "Comment développer un présentoir comptoir personnalisé en carton totalement à votre image? Kontfeel s'occupe de tout.Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-comptoir-sur-mesure"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/distributeur-carton-produits-cosmetiques.jpg\"></a><a href=\"/assets/produits/distributeur-carton-produits-cosmetiques.jpg\"></a><a href=\"/assets/produits/distributeur-en-carton.jpg\"></a><a href=\"/assets/produits/distributeur-carton-en-pharmacie.jpg\"></a><a href=\"/assets/produits/distributeur-carton-avec-impression.jpg\"></a><a href=\"/assets/produits/distributeur-carton-plv.jpg\"></a><a href=\"/assets/produits/distributeur-carton.jpg\"></a><p>Distributeur carton</p><p>Le distributeur carton est une PLV pratique dans le domaine de la cosmétique<strong>. </strong>Il permet de stocker et de distribuer des produits de façon <strong>intuitive </strong>aux clients grâce à son ouverture personnalisée. Le distributeur carton est conçu de manière à être <strong>compact </strong>et <strong>résistant </strong>pour présenter efficacement des produits comme des crèmes de soin ou des maquillage. Il est réalisé en matière carton 100% recyclable.</p><ul><li>Matière : carton micro cannelure</li><li>Dimensions : 141 x 75 x 264</li><li>Impression numérique recto</li><li>Finition vernis UV</li></ul><p><strong>Astuce</strong> : Le distributeur carton est éco-conçue à la demande en fonction des dimensions de vos produits, ainsi qu’à la quantité de produits à stocker dans le présentoir. Consultez notre bureau d'étude pour élaborer votre propre distributeur de produits cosmétiques !</p><p>Retrouvez l’ensemble de nos <a href=\"/plv-pharmacie\">PLV pharmacie</a> pour compléter vos supports de communication en pharmacie.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet distributeurs et vrac ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

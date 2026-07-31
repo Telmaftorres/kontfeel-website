@@ -1,0 +1,150 @@
+{
+  "title": "PLV colonne édition",
+  "seoTitle": "PLV colonne édition personnalisable pour magasin, livres, jeux vidéos",
+  "seoDescription": "Confiez-nous la fabrication de votre PLV colonne édition sur mesure. Idéal pour support de livres, jeux vidéos, autres produits à exposer. ",
+  "parentHref": "/display-plv/presentoir-colonne",
+  "parentLabel": "Présentoirs colonne édition",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>La PLV colonne édition est une PLV répandue et facile à installer en librairie. Conçue et fabriquée en carton, la PLV de sol sous forme de colonne se personnalise dans les dimensions mais aussi grâce à l'impression de visuel spécifique. Sur notre exemple, il s'agit d'une colonne de 260 cm de largeur pour présenter 25 ouvrages en pile. Economique et recyclable, elle se complète idéalement d'un <a href=\"/display-plv/presentoir-lutrin-en-carton\">support à lutrin pour livres</a> mettant un exemplaire en lecture, ou d'une <a href=\"/display-plv/boite-presentoir-edition\">boîte d'exposition pour ouvrages</a> sur le comptoir.</p><ul><li>Matière micron cannelure</li><li>Format 260 x 223 x 1176 / 350 mm</li><li>Découpe à la forme</li><li>Colonne montée sous étui carton unitaire</li></ul>",
+  "image": "/assets/produits/PLV%20colonne%20%C3%A9dition.jpg",
+  "imageAlt": "PLV colonne édition",
+  "gallery": [
+    "/assets/produits/PLV%20colonne%20%C3%A9dition%20sur%20mesure.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV colonne édition : la comparer aux autres présentoirs colonne carton",
+      "subtitle": "Repères factuels pour situer la colonne édition face aux variantes colonne de notre gamme display.",
+      "columns": [
+        {
+          "label": "PLV colonne édition"
+        },
+        {
+          "label": "Présentoir colonne personnalisable"
+        },
+        {
+          "label": "Colonne à broches 4 faces"
+        },
+        {
+          "label": "Display de sol compact"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton + crochets métalliques"
+            },
+            {
+              "value": "Carton micro-cannelure, pied PVC alvéolaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Présentation d'ouvrages en pile (jusqu'à 25)"
+            },
+            {
+              "value": "Présentation sur 5 étagères modulables"
+            },
+            {
+              "value": "Communication et accroche produits sur 4 faces"
+            },
+            {
+              "value": "Présentation compacte au sol"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout",
+          "cells": [
+            {
+              "value": "Économique, recyclable, découpe à la forme"
+            },
+            {
+              "value": "Étagères modulables, ceinture redoublée, fronton"
+            },
+            {
+              "value": "Communication 360°, crochets"
+            },
+            {
+              "value": "Pied PVC pour stabilité, compatible wobblers et stop-rayons"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Sol en librairie"
+            },
+            {
+              "value": "Point de vente"
+            },
+            {
+              "value": "Allées centrales, point de vente"
+            },
+            {
+              "value": "Sol, point de vente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV colonne édition",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la PLV colonne édition ?",
+          "answer": "Elle est conçue et fabriquée en carton micro-cannelure. Recyclable, ce carton est issu de forêts gérées durablement (certifications FSC et PEFC) et imprimé à l'encre végétale dans notre atelier certifié Imprim'Vert. La fabrication est française."
+        },
+        {
+          "question": "Quelle capacité de présentation offre cette colonne ?",
+          "answer": "Sur notre exemple, la colonne mesure 260 x 223 x 1176 / 350 mm et présente jusqu'à 25 ouvrages en pile. Les dimensions sont personnalisables selon vos contraintes de poids, de format et de produits."
+        },
+        {
+          "question": "Peut-on personnaliser la colonne aux couleurs de notre marque ?",
+          "answer": "Oui. La colonne se personnalise dans ses dimensions et par l'impression d'un visuel spécifique, avec une découpe à la forme. Notre bureau d'études et notre studio PAO conçoivent le support en fonction de votre objectif ; la fabrication démarre après validation du BAT."
+        },
+        {
+          "question": "La colonne édition se complète-t-elle d'autres supports ?",
+          "answer": "Oui. Elle s'associe idéalement à un support à lutrin pour livres, qui met un exemplaire en lecture, ou à une boîte d'exposition pour ouvrages à disposer sur le comptoir. Vous bénéficiez d'un interlocuteur unique pour l'ensemble du dispositif, avec un devis sous 24 à 48h."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un dispositif d'édition en carton pour la librairie",
+      "content": "<p>Les Éditions Hachette Jeunesse souhaitaient présenter plusieurs licences regroupées dans un même dispositif PLV pour mettre en avant leurs livres et cahiers d'activités de l'été. Kontfeel a conçu et fabriqué un box de sol ainsi qu'un présentoir sabot de comptoir, reprenant les identités graphiques et les personnages des différentes licences (Peppa Pig, Paw Patrol, Macha et Michka, etc.). Conception, fabrication et logistique sur mesure, en production intégrée française. <a href=\"/realisations-plv/presentoir-en-carton-pour-livres\">Voir ce dispositif édition pour la mise en avant de livres</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

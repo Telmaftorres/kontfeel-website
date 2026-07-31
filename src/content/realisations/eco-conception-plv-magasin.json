@@ -1,0 +1,85 @@
+{
+  "title": "L’éco conception de PLV magasin",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "ILV",
+  "order": 61,
+  "description": "Notre équipe est engagée dans la transition écologique avec la protection des ressources de notre planète, et propose l'éco conception de PLV",
+  "challenge": "Notre équipe est engagée dans la transition écologique avec la protection des ressources de notre planète, et propose l'éco conception de PLV",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Totem-Hesperide-1170x780-Kontfeel-1.jpg",
+  "imageAlt": "L’éco conception de PLV magasin",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Fournisseur de PLV responsable : spécialiste de l’éco conception\n\nL’Agence de marketing opérationnel Kontfeel met ses connaissances dans les outils de production graphique écologique et responsable au service de ses clients. Engagés dans le développement durable et la protection des ressources de notre planète, nous proposons l’éco conception de PLV pour magasin et un service d’impression durable.\n\nGrâce à une équipe de professionnels créatifs et techniques, nous assurons également la production de [display PLV](https://www.kontfeel.fr/display-plv) en carton mais aussi du [mobilier commercial](https://www.kontfeel.fr/mobilier-commercial) sur mesure en bois, en métal ou en plastique. Nous imaginons le design d’outils marketing, puis fabriquons les supports auprès d’usines partenaires certifiées et engagées avec nous dans une démarche de respect des engagements et d’éco-conception.\n\n## Empreinte carbone maîtrisée dans la gestion de la logistique des PLV\n\nLa prise de conscience de la nécessité d’un développement durable et responsable est une préoccupation primordiale au sein de nos équipes mais aussi dans notre sélection de partenaires. Acteurs engagés dans une démarche de protection de notre environnement, nous aidons nos clients dans la conception et la réalisation de supports de communication éco-responsables avec la réelle volonté de réduire les impacts environnementaux des outils marketing produits tout en conservant leurs performances.\n\nFournisseur de [totem carton](https://www.kontfeel.fr/plv/totem-carton) à montage automatique, de [stickers de sol, ](https://www.kontfeel.fr/impression/sticker-de-sol)de vitrophanie mais aussi de nombreux supports de merchandising pour assurer la visibilité des marques en linéaire, nous tachons de produire des matériels au plus proche de nos clients pour gagner en délai mais surtout pour limiter les distances de livraisons entre l’usine de production et les bases logistiques. Vous souhaitez en savoir plus sur l’éco conception de PLV pour magasin ? [Contactez-nous ](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Notre méthode pour une PLV éco-conçue",
+      "subtitle": "De l'analyse du besoin à la livraison, chaque étape vise à réduire l'impact environnemental sans sacrifier l'efficacité du dispositif en magasin.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude du besoin",
+          "description": "Notre bureau d'études analyse l'objectif marketing, la cible et les contraintes du point de vente. L'éco-conception se décide ici : choix d'un format optimisé, d'un support adapté à sa durée de vie réelle et d'un mode de fabrication maîtrisé. Un interlocuteur unique pilote le projet, devis sur mesure sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & sélection des matériaux",
+          "description": "Notre studio imagine le design (PAO, modélisation) et oriente vers des matériaux recyclables issus d'un sourcing français ou européen dès que la ressource est disponible : carton certifié FSC/PEFC, supports adaptés à la fonction future du totem à montage automatique, des stickers de sol et des vitrophanies. Les tombées d'impression et les quantités sont calibrées au plus juste du déploiement."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT & impression durable",
+          "description": "La fabrication ne démarre qu'après validation du bon à tirer. L'impression est réalisée en quadri offset avec pelliculage, à l'encre végétale et sans solvants nocifs, dans un atelier certifié Imprim'Vert. La découpe à la forme et le conditionnement sous kit carton garantissent un montage automatique en magasin, rapide et sans outillage."
+        },
+        {
+          "number": "04",
+          "heading": "Production française & logistique maîtrisée",
+          "description": "Les supports sont fabriqués auprès d'usines partenaires certifiées, au plus proche des clients. L'objectif : limiter les distances entre l'usine de production et les bases logistiques pour gagner en délai et maîtriser l'empreinte carbone. Les dispositifs qui se plient à plat réduisent encore le volume transporté et les émissions."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — éco-conception de PLV magasin",
+      "items": [
+        {
+          "question": "Qu'est-ce que l'éco-conception change concrètement sur une PLV ?",
+          "answer": "L'éco-conception intervient en amont, dès la phase de design : optimisation des tombées d'impression, calibrage des quantités au plus juste du déploiement et choix de matériaux recyclables issus d'un sourcing français ou européen. L'enjeu est de réduire les gaspillages à chaque étape du cycle projet, de la conception à la logistique, tout en conservant la performance du support en point de vente."
+        },
+        {
+          "question": "Le totem à montage automatique est-il vraiment plus écologique qu'une PLV classique ?",
+          "answer": "Son conditionnement sous kit carton lui permet d'être livré à plat puis monté en magasin sans outillage, ce qui réduit le volume transporté et les émissions liées à la livraison. Imprimé en quadri offset avec pelliculage, sur carton recyclable certifié FSC ou PEFC, il combine une présence visuelle forte et une fin de vie maîtrisée."
+        },
+        {
+          "question": "Comment maîtrisez-vous l'empreinte carbone de la livraison ?",
+          "answer": "Nous produisons les supports au plus proche de nos clients afin de limiter les distances entre l'usine de production et les bases logistiques. La fabrication française et la sélection de partenaires engagés réduisent les transports, et les dispositifs conçus pour se plier à plat diminuent le volume de chaque expédition."
+        },
+        {
+          "question": "Cette démarche est-elle transposable à d'autres supports que le totem ?",
+          "answer": "Oui. La même logique d'éco-conception s'applique aux adhésifs de sol antidérapants, aux vitrophanies, aux displays carton et au mobilier commercial sur mesure (bois, métal, plastique). Pour chaque projet, le bureau d'études part de l'objectif et de la cible pour proposer le support et le matériau les plus adaptés. Comptez un devis sous 24 à 48h, le planning étant ensuite défini selon le projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet a été mené entièrement sur mesure — de la conception à la fabrication — avec une production intégrée en France. Au-delà du dispositif livré (totem à montage automatique imprimé en quadri offset et pelliculé, adhésif de sol antidérapant, découpe à la forme, conditionnement sous kit carton), il illustre une conviction de fond : la performance en magasin et la responsabilité environnementale ne s'opposent pas.</p><p>L'enseignement clé tient à la place de l'éco-conception dans la chaîne. En l'intégrant dès l'amont — choix de matériaux recyclables issus d'un sourcing français ou européen, calibrage des quantités, optimisation des tombées d'impression, atelier Imprim'Vert à l'encre végétale — et en produisant au plus proche du client pour limiter les distances de livraison, Kontfeel réduit les gaspillages à chaque étape sans dégrader l'efficacité de la communication visuelle. C'est cette maîtrise de bout en bout, du design à la logistique, qui permet de proposer une PLV responsable réellement opérationnelle en point de vente.</p>"
+    }
+  ]
+}

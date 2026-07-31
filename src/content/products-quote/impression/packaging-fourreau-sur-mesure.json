@@ -1,0 +1,137 @@
+{
+  "title": "Packaging fourreau sur mesure",
+  "seoTitle": "Packaging fourreau sur mesure en carton",
+  "seoDescription": "Optez pour notre packaging fourreau sur mesure en carton pour compléter votre marketing produit lors d'opérations spéciales. Personnalisez-le entièrement selon vos préférences en dimensions, impression et finition.",
+  "parentHref": "/packaging-et-coffrets/etuis-et-fourreaux-personnalises",
+  "parentLabel": "Étuis et fourreaux personnalisés",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<p>Le packaging fourreau sur mesure est un <strong>emballage en carton</strong> qui est conçu pour protéger et communiquer sur votre produit. Nos fourreaux sont entièrement conçus <strong>sur-mesure</strong>. Vous pouvez personnaliser vos dimensions, votre impression et choisir parmi des options de finition comme le vernis ou le pelliculage brillant ou mat. Dans la même famille, l’<a href=\"/impression/etui-carton-packaging\">étui en carte recyclable</a> épouse au plus près la forme de vos articles.</p><ul><li>Matière carte graphique</li><li>Impression quadri offset + vernis UV</li><li>Dimensions 20 x 20 x 5 cm</li><li>Découpe à la forme</li></ul><p><strong>Astuce :</strong> le packaging fourreau sur mesure est idéal pour compléter votre <strong>marketing produit</strong> lors d’opération spéciale. Celui-ci peut permettre d’accentuer une offre ou un événement particulier en point de vente. Pour les éditions cadeaux haut de gamme, tournez-vous vers notre <a href=\"/impression/coffret-bouteille-personnalise\">coffret pour bouteille personnalisé</a>.</p><p>Retrouvez nos différentes solutions de <a href=\"/plv-packaging\">PLV packaging</a> pour communiquer sur vos produits en point de vente. </p>",
+  "image": "/assets/produits/packaging-fourreau-sur-mesure-en-carton.jpg",
+  "imageAlt": "Packaging fourreau sur mesure",
+  "gallery": [
+    "/assets/produits/packaging-fourreau-sur-mesure.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Packaging fourreau sur mesure : repères de fabrication",
+      "subtitle": "Les caractéristiques du fourreau sur mesure, à mettre en regard d'un autre packaging carton de la gamme impression.",
+      "columns": [
+        {
+          "label": "Packaging fourreau sur mesure"
+        },
+        {
+          "label": "Étui coffret"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carte graphique"
+            },
+            {
+              "value": "Carton sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset + vernis UV"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Système d'ouverture",
+          "cells": [
+            {
+              "value": "Fourreau découpé à la forme"
+            },
+            {
+              "value": "Couvercle indépendant, couvercle rattaché ou étui coulissant"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions disponibles",
+          "cells": [
+            {
+              "value": "Vernis, pelliculage brillant ou mat"
+            },
+            {
+              "value": "Vernis, pelliculage, gaufrage, fenêtre PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dimensions, impression et finition entièrement sur mesure"
+            },
+            {
+              "value": "Système d'ouverture adapté à l'usage du produit"
+            }
+          ]
+        },
+        {
+          "criterion": "Usages cités",
+          "cells": [
+            {
+              "value": "Marketing produit en point de vente, opérations spéciales et mise en avant d'une offre"
+            },
+            {
+              "value": "Produits pharmaceutiques, High Tech, accessoires, échantillons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le packaging fourreau sur mesure",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un packaging fourreau sur mesure ?",
+          "answer": "C'est un emballage en carton conçu pour protéger votre produit et communiquer dessus. Nos fourreaux sont entièrement conçus sur mesure : vous personnalisez les dimensions, l'impression et la finition."
+        },
+        {
+          "question": "Quelles finitions sont disponibles ?",
+          "answer": "Le packaging fourreau est imprimé en quadri offset avec vernis UV. Vous pouvez choisir parmi des options de finition comme le vernis ou le pelliculage brillant ou mat, ainsi qu'une découpe à la forme."
+        },
+        {
+          "question": "Dans quels cas utiliser un fourreau sur mesure ?",
+          "answer": "Le packaging fourreau sur mesure est idéal pour compléter votre marketing produit lors d'une opération spéciale. Il permet d'accentuer une offre ou un événement particulier en point de vente."
+        },
+        {
+          "question": "Kontfeel propose-t-il une démarche éco-responsable ?",
+          "answer": "Oui. Kontfeel privilégie des cartons issus de forêts gérées durablement (certifications FSC et PEFC) et une impression à l'encre végétale dans un atelier certifié Imprim'Vert, dans le cadre de sa démarche de fabrication française et responsable."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

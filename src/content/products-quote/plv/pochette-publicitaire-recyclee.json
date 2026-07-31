@@ -1,0 +1,132 @@
+{
+  "title": "Pochette publicitaire recyclée",
+  "seoTitle": "Pochette publicitaire recyclée en bâche PVC personnalisable",
+  "seoDescription": "Découvrez notre pochette publicitaire recyclée et personnalisable, soigneusement confectionnée à partir d'anciennes bâches publicitaires recyclées.",
+  "parentHref": "/stand-evenementiel/objets-publicitaires",
+  "parentLabel": "Objets publicitaires",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Cette pochette publicitaire recyclée est confectionnée à partir de bâches <strong>publicitaires obsolètes</strong> qui sont collectés et transformés en accessoires de bureau ou bagagerie. Avec un design sobre et élégant, cette pochette est idéale pour ranger différents objets de la vie quotidienne.</p><ul><li>Matière : Bâche récupérée et recyclée</li><li>Dimensions : 25 cm x 15 cm</li><li>Confectionné dans un atelier de réinsertion</li><li>Personnalisation sur demande</li></ul><p>Cette pochette peut être fabriquée avec vos <a href=\"/stand-expo/bache-publicitaire\">bâches publicitaires</a> dont les visuels sont obsolètes, à partir de votre ancien<a href=\"/stand-expo/roll-up\"> roll up</a> et de votre <a href=\"/stand-expo/mur-image-courbe\">mur d’image</a> usagé. Profitez de notre service pour réduire limiter votre impact sur l'environnement et tendre vers le zéro déchet !</p><p>Découvrez l'ensemble de nos solutions<a href=\"/display-plv/presentoir-eco-concu\"> PLV écologique</a> que nous proposons en impression à la demande.</p>",
+  "image": "/assets/produits/pochette-publicitaire-recyclee.jpg",
+  "imageAlt": "Pochette publicitaire recyclée",
+  "gallery": [
+    "/assets/produits/pochette-publicitaire-recyclee-en-pvc.jpg",
+    "/assets/produits/pochette-publicitaire-recyclee-avec-bache.jpg",
+    "/assets/produits/pochette-publicitaire-recyclee-personnalisee.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Pochette publicitaire recyclée : quelle solution selon votre objectif ?",
+      "subtitle": "Repères pour situer la pochette issue de bâches recyclées face à un objet publicitaire imprimé à la demande. Les caractéristiques non documentées sont signalées « Non précisé ».",
+      "columns": [
+        {
+          "label": "Pochette publicitaire recyclée"
+        },
+        {
+          "label": "Sac personnalisé imprimé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Bâche publicitaire récupérée et recyclée"
+            },
+            {
+              "value": "Papier couché, papier kraft ou tissu écologique"
+            }
+          ]
+        },
+        {
+          "criterion": "Origine de la matière",
+          "cells": [
+            {
+              "value": "Vos bâches obsolètes, ancien roll up ou mur d'image usagé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Dimensions",
+          "cells": [
+            {
+              "value": "25 cm x 15 cm"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Fabrication",
+          "cells": [
+            {
+              "value": "Confectionnée dans un atelier de réinsertion"
+            },
+            {
+              "value": "Petite, moyenne et grande série, avec prototype de validation"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Sur demande"
+            },
+            {
+              "value": "Impression sérigraphie ou broderie"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Rangement d'objets du quotidien, accessoire de bureau ou bagagerie"
+            },
+            {
+              "value": "Distribution en magasin, événement ou salon"
+            }
+          ]
+        },
+        {
+          "criterion": "Démarche éco",
+          "cells": [
+            {
+              "value": "Bâches recyclées, logique de réduction d'impact et de zéro déchet"
+            },
+            {
+              "value": "100 % recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — pochette publicitaire recyclée",
+      "items": [
+        {
+          "question": "À partir de quelle matière est fabriquée cette pochette ?",
+          "answer": "Elle est confectionnée à partir de bâches publicitaires obsolètes, collectées puis transformées. Elle peut être fabriquée avec vos propres bâches dont les visuels ne sont plus utilisés, à partir d'un ancien roll up ou d'un mur d'image usagé. La confection est réalisée dans un atelier de réinsertion."
+        },
+        {
+          "question": "Quel est l'intérêt écologique de cette pochette ?",
+          "answer": "En réutilisant des bâches publicitaires arrivées en fin de vie pour en faire des accessoires de bureau ou de bagagerie, cette solution permet de limiter votre impact sur l'environnement et de tendre vers le zéro déchet. Elle s'inscrit dans la démarche de PLV éco-conçue de Kontfeel, qui privilégie des supports responsables et recyclables."
+        },
+        {
+          "question": "Peut-on personnaliser la pochette ?",
+          "answer": "Oui, la personnalisation est possible sur demande. La pochette présente un design sobre et élégant et mesure 25 cm x 15 cm ; elle convient pour ranger différents objets de la vie quotidienne."
+        },
+        {
+          "question": "Comment obtenir un devis pour cette pochette recyclée ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h, avec un interlocuteur unique pour suivre votre projet. La pochette fait partie des solutions de PLV écologique proposées en impression à la demande."
+        }
+      ]
+    }
+  ]
+}

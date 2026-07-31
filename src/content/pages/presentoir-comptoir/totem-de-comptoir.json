@@ -1,0 +1,207 @@
+{
+  "seoTitle": "Totem de comptoir | KONTFEEL",
+  "seoDescription": "Totem de comptoir sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Totem de comptoir",
+      "subheading": "Le format vertical compact qui capte le regard en caisse et à l'accueil",
+      "intro": "Le totem de comptoir est un support **compact et vertical**, pensé pour les zones stratégiques du point de vente : comptoirs, caisses, espaces d'accueil. Sa **silhouette élancée** libère de la surface de communication sans encombrer le plan de travail, idéale là où chaque centimètre compte. Réalisé en carton micro-cannelure ou en PVC, il se personnalise entièrement par l'impression.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/mini-totem-comptoir-sur-mesure.jpg",
+      "imageAlt": "Totem de comptoir personnalisé en carton, PLV verticale compacte à poser sur comptoir ou caisse, fabriqué par Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Totem de comptoir",
+      "products": [
+        {
+          "title": "Totem de comptoir personnalisé",
+          "image": "/assets/produits/mini-totem-comptoir-sur-mesure.jpg",
+          "imageAlt": "Totem de comptoir personnalisé",
+          "description": "Totem de comptoir personnalisé en carton ou PVC. Support PLV compact et vertical pour maximiser la visibilité en caisse et point d’accueil.",
+          "href": "/plv/totem-de-comptoir-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>Le <strong>totem de comptoir</strong> est un support de PLV compacte au format vertical, pensé pour capter l'attention des clients sur les zones stratégiques du point de vente : comptoirs, caisses et espaces d'accueil. Sa silhouette élancée libère de la surface de communication sans encombrer le plan de travail, ce qui en fait une solution adaptée aux espaces réduits où chaque centimètre compte.</p><p>Réalisé en carton micro cannelure ou en PVC, le totem se personnalise par <strong>impression quadri haute définition</strong> et peut recevoir une découpe à la forme sur mesure. Son montage rapide et sans outil facilite le déploiement en magasin, tout en respectant votre identité visuelle.</p><ul><li>Format vertical compact, à poser sur comptoir, caisse ou point d'accueil ;</li><li>Carton micro cannelure ou PVC, impression quadri personnalisée ;</li><li>Découpe à la forme et montage sans outil ;</li><li>Mise en avant de messages promotionnels, lancements de produits et opérations commerciales.</li></ul>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Totem de comptoir et autres supports de comptoir",
+      "subtitle": "Repères pour choisir le support adapté à votre zone de comptoir, de caisse ou d'accueil.",
+      "columns": [
+        {
+          "label": "Totem de comptoir"
+        },
+        {
+          "label": "Sabot de comptoir"
+        },
+        {
+          "label": "Présentoir colonne"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Vertical compact, à poser sur comptoir, caisse ou point d'accueil"
+            },
+            {
+              "value": "Peu encombrant, à disposer en caisse, sur comptoir ou sur table"
+            },
+            {
+              "value": "Format vertical, à installer en point de vente"
+            }
+          ]
+        },
+        {
+          "criterion": "Matières",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure ou PVC"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Carton micro-cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression quadri personnalisée, découpe à la forme sur mesure"
+            },
+            {
+              "value": "Fabriqué à la demande, fronton imprimé, un ou plusieurs facings"
+            },
+            {
+              "value": "Fronton imprimé, format sur mesure à votre image"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison / montage",
+          "cells": [
+            {
+              "value": "Montage rapide sans outil"
+            },
+            {
+              "value": "Livré à plat avec notice, monté vide ou monté rempli"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usages",
+          "cells": [
+            {
+              "value": "Messages promotionnels, lancements de produits, opérations commerciales"
+            },
+            {
+              "value": "Distribution de produits en caisse ou sur comptoir, nouveautés et produits saisonniers"
+            },
+            {
+              "value": "Catalogues, romans, BD, prospectus"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totem de comptoir",
+      "items": [
+        {
+          "question": "Dans quelles matières le totem de comptoir est-il réalisé ?",
+          "answer": "Le totem de comptoir se réalise en carton micro-cannelure ou en PVC. Le carton est privilégié pour sa flexibilité de personnalisation et sa légèreté ; le PVC apporte une finition plus rigide. Chaque support est fabriqué à la demande selon votre besoin."
+        },
+        {
+          "question": "Comment personnalise-t-on un totem de comptoir ?",
+          "answer": "Le totem reçoit une impression quadri haute définition à votre charte graphique et peut bénéficier d'une découpe à la forme sur mesure. Notre studio de création (PAO, infographie, modélisation 3D) prépare les fichiers et contrôle le bon à tirer (BAT) avant lancement de la fabrication."
+        },
+        {
+          "question": "Le totem de comptoir est-il long à installer en magasin ?",
+          "answer": "Non. Son montage est rapide et se fait sans outil, ce qui facilite le déploiement sur plusieurs points de vente. Sa silhouette verticale compacte se pose directement sur un comptoir, une caisse ou un espace d'accueil sans encombrer le plan de travail."
+        },
+        {
+          "question": "Le totem de comptoir en carton est-il éco-responsable ?",
+          "answer": "Kontfeel privilégie un carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC) et imprime à l'encre végétale dans un atelier certifié Imprim'Vert. La fabrication est française et l'agence accompagne chaque projet avec un interlocuteur unique, du devis (sous 24 à 48h) à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Propolia France",
+          "quote": "Nous avons réalisé avec Kontfeel des présentoirs de comptoir et nous avons été ravis. Le service commercial est très réactif et c'est un vrai plus. Le rapport qualité prix était très intéressant également. Nous ferons de nouveau appel à eux pour nos futurs besoins de PLV."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet totem de comptoir ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

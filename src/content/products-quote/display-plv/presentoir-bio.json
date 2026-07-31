@@ -1,0 +1,166 @@
+{
+  "title": "Présentoir bio",
+  "seoTitle": "Création de Présentoir de produits Bio pour comptoir de pharmacie",
+  "seoDescription": "Nos modèles de présentoirs carton sont personnalisables pour représenter fidèlement votre marque, et peuvent être adaptés en termes de forme, de couleur.",
+  "parentHref": "/plv/stop-pile",
+  "parentLabel": "Sabots et stop-piles",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir bio est fabriqué avec des matériaux respectueux de l'environnement, notamment du <strong>carton micro</strong> cannelure imprimé ! Disposé sur les comptoir de pharmacie, le présentoir personnalisé permet de mettre en avant des<strong> produits biologiques</strong> au plus proche des clients lors de leur passage en caisse. <strong>PLV made in France</strong>, elles offrent une solution esthétique qui s'aligne parfaitement avec la philosophie de la marque qui s'engage envers la durabilité, le respect de l'environnement tout en valorisant des produits naturels.</p><ul><li>Présentoir en carton certifié FSC</li><li>Impression quadri + vernis</li><li>Découpe à la forme</li><li>Livré monté sous caisse carton unitaire</li></ul><p>Nos modèles de présentoirs carton sont totalement personnalisables pour représenter fidèlement votre marque. Ils peuvent être adaptés en termes de forme, de couleur et de design pour refléter l'<strong>identité visuelle</strong> de vos produits bio et/ou naturel. Nos présentoirs en carton sont robustes et <strong>respectueux de l'environnemen</strong>t, ils sont conçus pour maximiser la visibilité de vos produits. Chaque article est soigneusement disposé, ce qui facilite la recherche pour vos clients et les encourage à découvrir davantage. </p><p>Nos présentoirs sont conçus pour être faciles à installer mais aussi simples à mettre à jour. En effet, vous pouvez actualiser uniquement le fronton pour maintenir l'intérêt de vos clients selon vos mises en avant selon les saisons par exemple. Pour optimiser la visibilité de vos produits biologiques en linéaire, exploitez pleinement l'<strong>aspect écologique</strong> de nos PLV et <strong>présentoirs éco-conçus</strong>. Dans la même logique responsable, découvrez notre <a href=\"/display-plv/presentoir-carton-ecologique\">support à gradins éco-responsable</a> ou un <a href=\"/display-plv/presentoir-comptoir-pharmacie\">display d'officine personnalisé</a>.</p>",
+  "image": "/assets/produits/presentoir-bio-carton.png",
+  "imageAlt": "Présentoir bio",
+  "gallery": [
+    "/assets/produits/presentoir-bio-personnalise.png",
+    "/assets/produits/presentoir-bio-en-carton.png",
+    "/assets/produits/presentoir-bio-sur-mesure.png",
+    "/assets/produits/presentoir-bio-de-comptoir.png"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir bio et autres présentoirs display : comment choisir",
+      "subtitle": "Comparatif factuel entre le présentoir bio en carton et d'autres formats de présentoir de notre gamme display.",
+      "columns": [
+        {
+          "label": "Présentoir bio (carton micro-cannelure FSC)"
+        },
+        {
+          "label": "Présentoir bois"
+        },
+        {
+          "label": "Présentoir de sol (FSDU / box automatique)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière principale",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure certifié FSC"
+            },
+            {
+              "value": "Bois (bouleau) certifié PEFC"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir ou table"
+            },
+            {
+              "value": "Sol, sur pied ou mural selon le modèle"
+            },
+            {
+              "value": "Sol, hors du linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition / impression",
+          "cells": [
+            {
+              "value": "Impression quadri + vernis, découpe à la forme"
+            },
+            {
+              "value": "Impression quadri numérique, finitions soignées"
+            },
+            {
+              "value": "Impression à l'image de la marque, fronton imprimé"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Mise en avant éco-conçue de produits bio au plus près de la caisse"
+            },
+            {
+              "value": "Présentation permanente à l'esthétique naturelle"
+            },
+            {
+              "value": "Déploiement rapide pour présenter les produits en volume"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Forme, couleur et design ; fronton actualisable"
+            },
+            {
+              "value": "Broches ou étagères ajustables"
+            },
+            {
+              "value": "Niveaux ajustables, fronton personnalisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison",
+          "cells": [
+            {
+              "value": "Livré monté, sous caisse carton unitaire"
+            },
+            {
+              "value": "Assemblage en France"
+            },
+            {
+              "value": "Remis à plat sous étui, montage en magasin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir bio",
+      "items": [
+        {
+          "question": "En quoi le présentoir bio est-il éco-conçu ?",
+          "answer": "Il est fabriqué en carton micro-cannelure certifié FSC, issu de forêts gérées durablement, et imprimé en quadri avec vernis. Notre carton est recyclable et l'impression se fait à l'encre végétale dans un atelier certifié Imprim'Vert, dans une logique de fabrication française maîtrisée."
+        },
+        {
+          "question": "Le présentoir bio est-il personnalisable ?",
+          "answer": "Oui. Nos modèles sont totalement personnalisables pour représenter fidèlement votre marque : forme, couleur et design sont adaptés à l'identité visuelle de vos produits bio et naturels. Le fronton peut être actualisé seul pour suivre vos mises en avant saisonnières."
+        },
+        {
+          "question": "Où installer un présentoir bio en point de vente ?",
+          "answer": "Il est conçu pour être disposé sur le comptoir, par exemple en caisse de pharmacie, afin de mettre en avant les produits biologiques au plus proche des clients lors de leur passage. Il est facile à installer et simple à mettre à jour."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un présentoir bio ?",
+          "answer": "Nous établissons un devis sur mesure sous 24 à 48 h. La fabrication démarre après validation de votre bon à tirer (BAT), avec un bureau d'études et un studio PAO en interne, et un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir de sol carton pour la pharmacie",
+      "content": "<p>Pour la marque Revitive, qui conçoit et commercialise depuis une vingtaine d'années des dispositifs médicaux de stimulation circulatoire, il fallait mettre en avant son produit le plus vendu en pharmacie, parapharmacie et grande enseigne spécialisée. La contrainte : un dispositif pratique et suffisamment solide pour la mise en valeur en point de vente. Notre réponse : un box présentoir de sol en carton, conçu et fabriqué en interne, dans la même logique éco-responsable que le présentoir bio. Découvrez <a href=\"/realisations-plv/le-box-presentoir-de-sol-carton-une-plv-dediee-a-la-sante\">comment nous avons théâtralisé un produit santé en officine</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Alexandra Balouka",
+          "quote": "J’ai commandé des présentoirs de sol et de comptoir pour présenter ma marque de produits cosmétiques en magasin et je suis très satisfaite non seulement du résultat très professionnel mais également du service que l’on m’a proposé. Merci"
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        }
+      ]
+    }
+  ]
+}

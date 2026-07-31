@@ -1,0 +1,141 @@
+{
+  "title": "Plateau PLV rayonnage",
+  "seoTitle": "Plateau PLV rayonnage en PVC",
+  "seoDescription": "Découvrez le plateau PLV rayonnage en PVC avec un pli à chaud pour optimiser votre facing produit en linéaire. Une solution durable pour communiquer efficacement en GMS.",
+  "parentHref": "/signaletique-et-lineaire/nez-de-tablette-et-plateau",
+  "parentLabel": "Nez de tablette et plateau",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le plateau PLV rayonnage est une solution ILV en PVC, dotée d'un pli à chaud sur la partie avant pour compléter votre<strong> présentation de produits en linéaire.</strong> Cette ILV est parfaite pour communiquer de manière durable en <strong>GMS</strong>. Elle se place sous vos produits pour faciliter leur repérage par les consommateurs en magasin.</p><ul><li>Dimensions 23 x 25 cm </li><li>Matière PVC 500 microns</li><li>Impression numérique</li><li>Pose d’une bande magnétique</li></ul><p><strong>Astuce</strong> : Le plateau PLV rayonnage est disponible en<strong> version sécable</strong>, offrant ainsi une grande flexibilité d'utilisation. Cette caractéristique permet à vos équipes terrain d'adapter facilement les implantations en fonction du linéaire disponible. Pour une fixation aimantée repositionnable, voyez notre <a href=\"/plv/tablette-de-lineaire\">ILV de rayon à pli avant</a>, ou signalez vos têtes de gondole avec un <a href=\"/impression/bandeau-de-lineaire\">bandeau de rayon publicitaire</a>.</p><p>Retrouvez l’ensemble de nos <a href=\"/plv-lineaire\">PLV linéaire</a> pour assurer votre présence en rayon et fidéliser vos clients. </p>",
+  "image": "/assets/produits/plateau-plv-rayonnage-personnalise.jpg",
+  "imageAlt": "Plateau PLV rayonnage",
+  "gallery": [
+    "/assets/produits/plateau-plv-rayonnage-sur-mesure.jpg",
+    "/assets/produits/plateau-plv-rayonnage-pvc.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Plateau PLV rayonnage : comment le situer parmi nos ILV de linéaire",
+      "subtitle": "Repères pour choisir le support de balisage adapté à votre implantation en rayon.",
+      "columns": [
+        {
+          "label": "Plateau PLV rayonnage"
+        },
+        {
+          "label": "Habillage de tablette"
+        },
+        {
+          "label": "Stop rayon"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC 500 microns"
+            },
+            {
+              "value": "PVC souple"
+            },
+            {
+              "value": "Papier ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Positionnement",
+          "cells": [
+            {
+              "value": "Sous les produits, partie avant du linéaire"
+            },
+            {
+              "value": "Sous les articles en rayon (nez de tablette)"
+            },
+            {
+              "value": "Balisage vertical en linéaire"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Bande magnétique"
+            },
+            {
+              "value": "Aimant ou double-face"
+            },
+            {
+              "value": "Twister, adhésif ou aimant"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique"
+            },
+            {
+              "value": "Quadri offset"
+            },
+            {
+              "value": "Offset ou haute définition"
+            }
+          ]
+        },
+        {
+          "criterion": "Modularité",
+          "cells": [
+            {
+              "value": "Version sécable"
+            },
+            {
+              "value": "Plateau sécable"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "23 x 25 cm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Plateau PLV rayonnage",
+      "items": [
+        {
+          "question": "En quelle matière le plateau PLV rayonnage est-il fabriqué ?",
+          "answer": "Il s'agit d'une ILV en PVC 500 microns, dotée d'un pli à chaud sur la partie avant. Plus largement, Kontfeel privilégie des supports éco-conçus : pour ses PLV carton, l'entreprise utilise des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Comment se fixe-t-il en rayon ?",
+          "answer": "Le plateau se pose sous vos produits, sur la partie avant du linéaire, grâce à une bande magnétique. Cette fixation aimantée facilite le repérage des produits par les consommateurs en magasin, notamment en GMS."
+        },
+        {
+          "question": "Peut-on l'adapter à la largeur de mes linéaires ?",
+          "answer": "Oui. Le plateau PLV rayonnage est disponible en version sécable, ce qui permet à vos équipes terrain d'adapter facilement les implantations en fonction du linéaire disponible. Le visuel est, lui, imprimé en numérique selon votre personnalisation."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un plateau personnalisé ?",
+          "answer": "Kontfeel établit un devis sous 24 à 48h ; la fabrication démarre après validation du bon à tirer (BAT). Un interlocuteur unique suit votre projet, du conseil à la livraison."
+        }
+      ]
+    }
+  ]
+}

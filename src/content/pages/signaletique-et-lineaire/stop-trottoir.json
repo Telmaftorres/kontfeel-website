@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Stop-trottoir — Chevalet extérieur magasin et boutique | KONTFEEL",
+  "seoDescription": "Stop-trottoir personnalisé pour parapharmacie, boutique, restaurant : chevalet extérieur résistant aux intempéries, recto-verso, base lestée. Captez les passants devant votre vitrine.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Stop-trottoir",
+      "subheading": "Le chevalet posé sur le trottoir devant votre commerce — l'argument visuel qui arrête le passant et lui donne une raison d'entrer. Format A1 ou A0, recto-verso, base lestée pour résister au vent et aux passages.",
+      "image": "/assets/produits/Stop-Trottoir-Bois-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Stop-trottoir en bois personnalisé devant un magasin",
+      "badges": [
+        { "text": "Résiste aux intempéries", "green": false },
+        { "text": "Recto-verso", "green": false },
+        { "text": "Sur mesure", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quand choisir un stop-trottoir ?",
+      "content": "<p>Le <strong>stop-trottoir</strong> (ou chevalet extérieur) est le support de signalétique le plus direct : <strong>il interpelle le passant à 2 mètres de votre vitrine</strong>. Son atout : la flexibilité — on le rentre le soir, on change le visuel chaque semaine, on le déplace à l'envie.</p><p>Trois usages typiques où il fait la différence :</p><ul><li><strong>Parapharmacie, optique, beauté</strong> : annonce d'une promo, d'un test de produit, d'un nouveau service — visible avant même que le client n'arrive devant la vitrine.</li><li><strong>Restaurant et café</strong> : carte du jour, menu déjeuner, événement à venir — un classique qui marche en zone piétonne.</li><li><strong>Boutique de centre-ville</strong> : annonce d'arrivage, soldes, événement boutique — fait de votre devanture un point d'attraction sur la rue.</li></ul><p>Nos stop-trottoirs sont disponibles en <strong>bois traité (look chaleureux)</strong>, en <strong>PVC rigide imprimé</strong> ou en <strong>chevalet acier porte-affiche</strong> avec changement d'affiche par face. Base lestée ou eau pour la tenue au vent.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un stop-trottoir à équiper ?",
+      "body": "Précisez votre matériau préféré (bois, PVC, métal), le format souhaité et votre visuel — on cale la fabrication et la livraison sous 5 à 10 jours.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

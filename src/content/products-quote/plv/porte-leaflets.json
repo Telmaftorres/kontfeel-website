@@ -1,0 +1,116 @@
+{
+  "title": "Porte leaflets",
+  "seoTitle": "Porte brochure pour distribuer vos supports imprimés - Kontfeel",
+  "seoDescription": "Découvrez notre porte brochures en carton 100% recyclable, idéal pour présenter vos flyers et dépliants de manière élégante et écologique.",
+  "parentHref": "/plv/porte-document-en-carton",
+  "parentLabel": "Porte-document et brochures",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<h2>Le porte leaflets assure la distribution de vos imprimés</h2><p>Réalisé en carton 100% recyclable, le porte brochures se compose d'un <strong>réceptacle accueillant vos imprimés de différents formats</strong> et d’un fronton permettant la personnalisation de la PLV à votre image.</p><p>Nos conceptions de porte leaflets sont fabriquées et imprimées à la demande avec vos visuels en quadri. Faciles à installer en magasin, nos <strong>distributeurs de flyers </strong>sont fournis à plat sous étui et accueillent également vos imprimés pour former un kit PLV prêt à l'emploi. Comme toutes nos fabrications en carton, ces dispositifs PLV sont éco conçus.</p>",
+  "image": "/assets/produits/Porte-Leaflet-Carton-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Porte leaflets",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Porte leaflets carton ou porte-documents plexi : quel support choisir ?",
+      "subtitle": "Comparatif pour orienter le choix entre notre porte leaflets en carton éco-conçu et le porte-documents en plexiglas, selon l'usage et la durée d'exploitation.",
+      "columns": [
+        {
+          "label": "Porte leaflets (carton)"
+        },
+        {
+          "label": "Porte doc plexi"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton 100% recyclable"
+            },
+            {
+              "value": "Plexiglas (plastique robuste)"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Fronton imprimé en quadri avec vos visuels"
+            },
+            {
+              "value": "Stickers échenillés ou marquage en sérigraphie"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Comptoir, allée passante, entrée de magasin, salle d'attente"
+            },
+            {
+              "value": "Comptoir ou table"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison / mise en place",
+          "cells": [
+            {
+              "value": "Fourni à plat sous étui, kit PLV prêt à l'emploi"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Durée d'exploitation",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Conçu pour perdurer dans le temps"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Porte leaflets",
+      "items": [
+        {
+          "question": "En quelle matière le porte leaflets est-il fabriqué ?",
+          "answer": "Le porte leaflets (ou porte brochures) est réalisé en carton 100% recyclable et éco-conçu. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Peut-on le personnaliser à nos couleurs ?",
+          "answer": "Oui. Le porte leaflets se compose d'un réceptacle et d'un fronton permettant la personnalisation de la PLV à votre image. Il est fabriqué et imprimé à la demande avec vos visuels en quadrichromie."
+        },
+        {
+          "question": "Comment est-il livré et installé en magasin ?",
+          "answer": "Il est fourni à plat sous étui et facile à installer. Il peut accueillir directement vos imprimés pour former un kit PLV prêt à l'emploi."
+        },
+        {
+          "question": "Où placer un porte leaflets en point de vente ?",
+          "answer": "Il s'utilise idéalement en comptoir (passage en caisse ou accueil client), dans une allée passante en libre-service, à l'entrée du magasin lors d'événements ou en salle d'attente, pour présenter brochures, catalogues et flyers."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Communication Centre Social de Tasdon",
+          "quote": "Réactivité au top ! Nous avons commandés des supports pour les brochures du centre qui sont arrivés très vite, bien protégés."
+        }
+      ]
+    }
+  ]
+}

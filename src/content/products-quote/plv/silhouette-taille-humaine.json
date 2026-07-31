@@ -1,0 +1,156 @@
+{
+  "title": "Silhouette taille humaine",
+  "seoTitle": "Impression silhouette taille humaine en carton personnalisable et sur mesure",
+  "seoDescription": "Kontfeel imprime une silhouette, un personnage en taille réel ou taille humaine maintenue par un chevalet carton au dos de la PLV en carton.",
+  "parentHref": "/plv/silhouette-decoupee",
+  "parentLabel": "Silhouettes découpées",
+  "siloSlug": "plv-carton",
+  "body": "<p>Cette silhouette à taille humaine représente en grandeur nature un sportif reconnu du monde de la moto cross. L'effigie de la marque est maintenue par un chevalet carton au dos de la PLV en carton. Pour habiller toute une opération, associez-la à une <a href=\"/plv/silhouette-pop-up\">PLV de sol en relief</a> ou à un <a href=\"/plv/totem-decoupe-personnalisee\">totem à la découpe spécifique</a> qui prolonge l'univers de la campagne.</p><ul><li>Matière carton micro double</li><li>Impression quadri offset + vernis</li><li>Découpé à la forme</li><li>Remis sous étui carton plié en deux</li></ul>",
+  "image": "/assets/produits/silhouette-taille-humaine_1.jpg",
+  "imageAlt": "Silhouette taille humaine",
+  "gallery": [
+    "/assets/produits/Silhouette-humaine.jpg",
+    "/assets/produits/silhouette-taille-humaine-personnalise.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Silhouette taille humaine : comparatif des supports de silhouette carton",
+      "subtitle": "Positionnez la silhouette grandeur nature face aux autres supports de découpe carton de la gamme PLV Kontfeel.",
+      "columns": [
+        {
+          "label": "Silhouette taille humaine"
+        },
+        {
+          "label": "Silhouette découpée"
+        },
+        {
+          "label": "Totem carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Effigie en grandeur nature (taille humaine)"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "PLV verticale à faible encombrement au sol"
+            }
+          ]
+        },
+        {
+          "criterion": "Maintien",
+          "cells": [
+            {
+              "value": "Chevalet carton au dos de la PLV"
+            },
+            {
+              "value": "Chevalet au dos ou pied de stabilisation"
+            },
+            {
+              "value": "Pied de stabilisation en option"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro double-cannelure"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Carton micro ou double-cannelure recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset + vernis"
+            },
+            {
+              "value": "Numérique, offset ou sérigraphie selon les quantités"
+            },
+            {
+              "value": "Impression à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Découpée à la forme"
+            },
+            {
+              "value": "Découpée à la forme"
+            },
+            {
+              "value": "Découpe à la forme en option"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison",
+          "cells": [
+            {
+              "value": "Sous étui carton plié en deux"
+            },
+            {
+              "value": "Livrée avec son système de montage"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Silhouette taille humaine",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la silhouette taille humaine ?",
+          "answer": "Cette silhouette grandeur nature est réalisée en carton micro double-cannelure, imprimée en quadrichromie offset avec un vernis, puis découpée à la forme. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Comment la silhouette tient-elle debout en point de vente ?",
+          "answer": "L'effigie est maintenue par un chevalet carton positionné au dos de la PLV, ce qui lui permet de se tenir seule. Elle est remise sous étui carton plié en deux pour le transport et l'installation."
+        },
+        {
+          "question": "Peut-on personnaliser le visuel de la silhouette ?",
+          "answer": "Oui : la silhouette est imprimée à la demande en quadri offset et découpée à la forme, ce qui permet de reproduire en grandeur nature le personnage ou l'effigie de votre choix. Le bureau d'études et le studio PAO de Kontfeel accompagnent la conception du visuel avant fabrication."
+        },
+        {
+          "question": "Quel est le délai de fabrication d'une silhouette taille humaine ?",
+          "answer": "Kontfeel établit un devis sous 24 à 48h ; la fabrication démarre après validation du bon à tirer (BAT), avec un interlocuteur unique tout au long du projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une silhouette carton sur mesure pour le retail",
+      "content": "<p>Pour une opération en retail et GMS, Kontfeel a conçu une silhouette en carton sur mesure reproduisant une célébrité en grandeur nature. Le défi : imprimer puis découper la silhouette pour donner un visage à la marque en point de vente. La réponse a couvert la conception, la fabrication et la logistique en interne, en fabrication française, avec maintien par un chevalet positionné au dos. Découvrez le déroulé complet de ce <a href=\"/realisations-plv/plv-silhouette-carton-sur-mesure\">projet de découpe grandeur nature en point de vente</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        }
+      ]
+    }
+  ]
+}

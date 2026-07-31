@@ -1,0 +1,138 @@
+{
+  "title": "Porte affiche",
+  "seoTitle": "Porte affiche en plexi pour magasin et vitrine aux formats A4, A3 et A2",
+  "seoDescription": "Ce porte affiche en plexiglass transparent protégera dans magasins et vitrines tous vos documents, posters ou affiches au format A4, A3 ou A2.",
+  "parentHref": "/plv/porte-document-en-carton",
+  "parentLabel": "Porte-document et brochures",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<h2>Le porte affiche en plexi protège vos documents imprimés</h2><p>Pour un porte affiche en plexiglass transparent, plusieurs formats sont disponibles. Très qualitatif, ce support protégera parfaitement tous vos documents, posters ou affiches au format A4, A3 ou A2 . Vous pourrez ainsi l'utiliser et le réutiliser à de nombreuses occasions : dans un magasin, pour des opérations spéciales, mais aussi lors d'un salon professionnel par exemple. Vous avez le choix parmi des solutions de porte affiche vertical, horizontal ou encore incliné. Disponibles en plusieurs versions et dimensions, selon vos souhaits, ces supports seront parfaits pour mettre en avant vos documents, tout en les protégeant durablement. Nous pouvons aussi créer des porte-visuels ou porte-affiche sur mesure qui vous permettront de vous démarquer davantage. N'hésitez donc pas à nous solliciter pour la réalisation de votre signalétique en plexi.</p>",
+  "image": "/assets/produits/Porte%20affiche%20sur%20mesure.jpg",
+  "imageAlt": "Porte affiche",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Porte affiche plexi, porte-doc plexi ou porte-leaflets : quel support choisir ?",
+      "subtitle": "Repères pour comparer le porte affiche en plexiglass à deux autres supports d'affichage et de distribution de la gamme PLV Kontfeel.",
+      "columns": [
+        {
+          "label": "Porte affiche plexi"
+        },
+        {
+          "label": "Porte doc plexi"
+        },
+        {
+          "label": "Porte leaflets"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Plexiglass transparent"
+            },
+            {
+              "value": "Plexiglas"
+            },
+            {
+              "value": "Carton 100% recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Protéger et afficher documents, posters ou affiches"
+            },
+            {
+              "value": "Présenter documentation commerciale ou flyers"
+            },
+            {
+              "value": "Présenter brochures, catalogues et flyers"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats / documents",
+          "cells": [
+            {
+              "value": "Affiches A4, A3 ou A2"
+            },
+            {
+              "value": "Flyers, plaquettes ou cartes de visite"
+            },
+            {
+              "value": "Imprimés de différents formats"
+            }
+          ]
+        },
+        {
+          "criterion": "Orientation / pose",
+          "cells": [
+            {
+              "value": "Vertical, horizontal ou incliné ; à suspendre, à poser ou sur pied"
+            },
+            {
+              "value": "À disposer sur un comptoir ou sur une table"
+            },
+            {
+              "value": "À installer en magasin, fourni à plat sous étui"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Versions et dimensions au choix, porte-visuels sur mesure"
+            },
+            {
+              "value": "Stickers échenillés ou marquage en sérigraphie pour le logo"
+            },
+            {
+              "value": "Fronton personnalisable, visuels en quadri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le porte affiche",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le porte affiche ?",
+          "answer": "Le porte affiche est proposé en plexiglass transparent. Très qualitatif, ce support protège parfaitement tous vos documents, posters ou affiches."
+        },
+        {
+          "question": "Quels formats d'affiches peut-il accueillir ?",
+          "answer": "Plusieurs formats sont disponibles : il convient pour des documents, posters ou affiches au format A4, A3 ou A2."
+        },
+        {
+          "question": "Quelles orientations et quels modes de pose sont possibles ?",
+          "answer": "Vous avez le choix parmi des solutions de porte affiche vertical, horizontal ou encore incliné. Il peut être à suspendre, à poser, ou utilisé en support d'affichage sur pied."
+        },
+        {
+          "question": "Dans quels contextes l'utiliser ?",
+          "answer": "Il est utilisable et réutilisable à de nombreuses occasions : en magasin, pour des opérations spéciales, ou lors d'un salon professionnel. Il sert aussi à créer une signalétique ou à véhiculer des informations aux clients en comptoir."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Mila Andre",
+          "quote": "Nous avons fait appel à Kontfeel pour une impression sur du carton plume grand format. • Très belle impression"
+        },
+        {
+          "name": "Nolwenn Jacoby",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de notre kit vitrine de Noël pour nos 28 magasins de jouets. Très bonne communication et réactivité. Nos équipes et nos clients étaient ravis du résultat ! 😊"
+        }
+      ]
+    }
+  ]
+}

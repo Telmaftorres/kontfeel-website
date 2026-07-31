@@ -1,0 +1,126 @@
+{
+  "title": "PLV mobile suspendue akylux",
+  "seoTitle": "PLV mobile suspendue en akylux avec personnalisable",
+  "seoDescription": "Découvrez le mobile 2 faces pour une visibilité optimale en extérieur ou en milieu humide. Facile à monter et entièrement personnalisable, il est idéal pour une communication efficace !",
+  "parentHref": "/impression/plv-mobile-suspendue",
+  "parentLabel": "PLV mobile et suspendue",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le mobile 2 faces offre une visibilité en hauteur. Il peut-être suspendu au plafond en extérieur ou au cœur du point de vente en <strong>milieu humide</strong>. Imprimé à la demande sur ses 2 côtés, la PLV mobile suspendue se monte en quelques instants et offre une excellente visibilité en <strong>extérieur</strong> ou sur un salon professionnel. </p><ul><li>Matière Akylux 450 grs ou 600 grs</li><li>Diamètre 100 cm</li><li>Impression quadri HD + découpe à la forme</li><li>Fourni avec suspension type crochet ressort</li></ul><p><strong>Astuce</strong> : Fréquemment utilisé en jardinerie ou dans des milieux humides, le mobile en akylux résiste à toute environnement présentant un taux hygrométrie élevé. Dispositif <strong>100% personnalisable</strong>, utilisation en hauteur pour une communication pertinente de par sa forme et son format en complément de votre design percutant. Pour une animation à l'intérieur du magasin, découvrez aussi sa <a href=\"/plv/mobile-carton-suspendu\">déclinaison à suspendre en carton</a>, et complétez votre dispositif aérien avec un <a href=\"/impression/kakemono-suspendu\">visuel vertical accroché au plafond</a>.</p><p>Retrouvez d'autres solutions de <a href=\"/plv-carton\">PLV magasin</a> pour animer vos points de vente en quelques instants</p>",
+  "image": "/assets/produits/plv-mobile-a-suspendre-akylux.jpg",
+  "imageAlt": "PLV mobile suspendue akylux",
+  "gallery": [
+    "/assets/produits/plv-mobile-suspendue-akylux.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV mobile suspendue akylux : situer le support face à d'autres PLV imprimées",
+      "subtitle": "Repères pour choisir selon l'implantation et le matériau. La PLV mobile suspendue akylux est décrite ici d'après sa fiche ; les autres supports d'après leurs fiches respectives. « Non précisé » signale une information non documentée pour ce support.",
+      "columns": [
+        {
+          "label": "PLV mobile suspendue akylux"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        },
+        {
+          "label": "Cartonnette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Akylux 450 grs ou 600 grs"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton compact ou carton kraft (PEFC et FSC)"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Suspendu au plafond, en hauteur (extérieur, point de vente, salon professionnel)"
+            },
+            {
+              "value": "Sur table ou au comptoir"
+            },
+            {
+              "value": "À l'arrière du produit, en cavalier, ou suspendu sur broche dans le linéaire (trou européen)"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri HD + découpe à la forme, 2 faces"
+            },
+            {
+              "value": "Recto verso"
+            },
+            {
+              "value": "Impression quadri offset ou numérique, recto seul ou recto/verso"
+            }
+          ]
+        },
+        {
+          "criterion": "Tenue en milieu humide",
+          "cells": [
+            {
+              "value": "Résiste à un taux d'hygrométrie élevé (jardinerie, milieux humides)"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dispositif 100% personnalisable, livré avec suspension type crochet ressort"
+            },
+            {
+              "value": "Découpe sur mesure, pelliculage, vernis, pantone"
+            },
+            {
+              "value": "Découpe à la forme, fenêtre plastique, partie détachable, pelliculage, vernis, pantone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV mobile suspendue akylux",
+      "items": [
+        {
+          "question": "Dans quel matériau est fabriquée la PLV mobile suspendue ?",
+          "answer": "Elle est réalisée en akylux 450 grs ou 600 grs, avec un diamètre de 100 cm. Fréquemment utilisée en jardinerie ou dans des milieux humides, elle résiste à tout environnement présentant un taux d'hygrométrie élevé."
+        },
+        {
+          "question": "Où peut-on l'installer ?",
+          "answer": "Le mobile 2 faces offre une visibilité en hauteur. Il peut être suspendu au plafond en extérieur ou au cœur du point de vente en milieu humide, ainsi que sur un salon professionnel. Il est fourni avec une suspension type crochet ressort et se monte en quelques instants."
+        },
+        {
+          "question": "Comment est imprimée et personnalisée la PLV ?",
+          "answer": "Elle est imprimée à la demande en quadri HD sur ses 2 côtés, avec découpe à la forme. C'est un dispositif 100% personnalisable, pensé pour mettre en valeur votre design en hauteur."
+        },
+        {
+          "question": "Existe-t-il une version pour l'intérieur du magasin ?",
+          "answer": "Oui, pour une animation à l'intérieur du magasin, il existe une déclinaison à suspendre en carton. Vous pouvez compléter le dispositif aérien avec un visuel vertical accroché au plafond."
+        }
+      ]
+    }
+  ]
+}

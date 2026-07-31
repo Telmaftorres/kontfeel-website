@@ -1,0 +1,320 @@
+{
+  "seoTitle": "Stand événementiel sur mesure — Salon, foire, animation magasin | KONTFEEL",
+  "seoDescription": "Stand parapluie, roll-up, oriflamme, plv digitale, comptoir d'accueil : tout le mobilier nomade pour aller à la rencontre de vos clients en salon, événement extérieur ou animation magasin. Fabrication française.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Stand & événementiel",
+      "subheading": "Quand vous allez à la rencontre du client — et non l'inverse. Salons professionnels, foires grand public, animations magasin, lancements en point de vente : un arsenal complet de mobilier nomade, de signalétique portable et de visibilité extérieure pour que votre marque occupe l'espace et accroche le regard, où que vous soyez.",
+      "image": "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+      "imageAlt": "Stand parapluie textile pour salon professionnel",
+      "gallery": [
+        "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+        "/assets/produits/Roll-up-1170x780px-Kontfeel-1_1.jpg",
+        "/assets/produits/Drapeau-Kontfeel-1170x780px_1.jpg",
+        "/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg",
+        "/assets/produits/Mur-Images-Courbe-1170x780-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Montage rapide",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 grandes familles événementielles",
+      "subtitle": "Au lieu d'éparpiller, commencez par identifier le rôle du dispositif : occuper un stand, faire de la signalétique portable, occuper l'extérieur ou animer un point de vente. Chaque famille couvre un usage précis.",
+      "products": [
+        {
+          "title": "Stands parapluie, textile et photocall",
+          "image": "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+          "imageAlt": "Stand parapluie textile pour salon",
+          "tag": "Salons & événements",
+          "description": "Mobilier de stand pour salons professionnels et foires grand public. Système parapluie pliable, structure textile tendue, photocall pour zone presse ou interviews.",
+          "href": "/stand-expo/stand-parapluie-textile",
+          "specs": [
+            {
+              "text": "3×3, 4×3, 6×3 m"
+            },
+            {
+              "text": "Pliable & transportable"
+            },
+            {
+              "text": "Sac de transport inclus"
+            },
+            {
+              "text": "Visuel grand format HD"
+            }
+          ]
+        },
+        {
+          "title": "Roll-up et kakémonos",
+          "image": "/assets/produits/Roll-up-1170x780px-Kontfeel-1_1.jpg",
+          "imageAlt": "Roll-up publicitaire pour stand",
+          "tag": "Signalétique portable",
+          "description": "Le grand classique du salon : déployez votre message en 30 secondes. Roll-up enrouleur, kakémono à pied ou suspendu — léger, économique, transportable en sac.",
+          "href": "/stand-expo/roll-up",
+          "specs": [
+            {
+              "text": "Déploiement < 30 s"
+            },
+            {
+              "text": "Sac de transport"
+            },
+            {
+              "text": "Visuel interchangeable"
+            },
+            {
+              "text": "Format 85×200 cm"
+            }
+          ]
+        },
+        {
+          "title": "PLV digitale",
+          "image": "/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg",
+          "imageAlt": "PLV digitale écran pour point de vente",
+          "tag": "Animation dynamique",
+          "description": "Écran intégré dans un mobilier PLV : diffusion de spots vidéo, démos produits, contenu interactif. Pour animer un point de vente ou attirer le regard sur un stand.",
+          "href": "/plv-digitale",
+          "specs": [
+            {
+              "text": "Écran 22 à 55 pouces"
+            },
+            {
+              "text": "Lecture USB / HDMI"
+            },
+            {
+              "text": "Habillage personnalisé"
+            },
+            {
+              "text": "Sons & vidéo HD"
+            }
+          ]
+        },
+        {
+          "title": "Drapeaux, oriflammes et beach flags",
+          "image": "/assets/produits/Drapeau-Kontfeel-1170x780px_1.jpg",
+          "imageAlt": "Drapeau oriflamme publicitaire extérieur",
+          "tag": "Visibilité extérieure",
+          "description": "Pour signaler votre présence depuis loin sur un événement extérieur : oriflamme à voile, beach flag, drapeau plume. Mât léger, sac de transport, base lestée ou piquet sol.",
+          "href": "/stand-expo/drapeau",
+          "specs": [
+            {
+              "text": "Hauteur 2,5 à 5 m"
+            },
+            {
+              "text": "Beach flag ou oriflamme"
+            },
+            {
+              "text": "Base lestée incluse"
+            },
+            {
+              "text": "Tissu polyester résistant"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Un stand événementiel, pour quel scénario ?",
+      "content": "<p>Le stand événementiel répond à une logique inverse du magasin classique : <strong>vous n'attendez pas le client, vous allez le chercher</strong>. Salon professionnel, foire grand public, animation en hyper, présence sur un événement sportif ou culturel — le mobilier doit être <strong>portable, montable vite et démontable plus vite encore</strong>, tout en projetant votre marque comme si elle était chez elle.</p><p>Quatre questions pour cadrer votre besoin :</p><ul><li><strong>Vous montez un stand de salon</strong> (3×3, 4×3, 6×3 m, photocall) ? → <a href=\"/stand-expo/stand-parapluie-textile\">stands parapluie textile et photocall</a>, <a href=\"/stand-evenementiel/murs-image-scourbes\">murs d'image courbés</a>.</li><li><strong>Vous voulez de la signalétique portable</strong> à déployer en 30 secondes ? → <a href=\"/stand-expo/roll-up\">roll-up et kakémonos</a>, <a href=\"/stand-evenementiel/posters-suspendus-et-x-banners\">posters suspendus et X-banners</a>.</li><li><strong>Vous occupez un événement extérieur</strong> (foire, marché, festival) ? → <a href=\"/stand-evenementiel/tentes-publicitaires\">tentes publicitaires</a>, <a href=\"/stand-expo/drapeau\">drapeaux et beach flags</a>, <a href=\"/impression/parasol-publicitaire\">parasols publicitaires</a>.</li><li><strong>Vous voulez animer un point de vente</strong> avec un dispositif digital ou lumineux ? → <a href=\"/plv-digitale\">PLV digitale</a>, <a href=\"/plv-digitale/cadre-lumineux\">PLV lumineuses</a>, <a href=\"/stand-evenementiel/bornes-digitales\">bornes digitales</a>.</li></ul><p>Si votre besoin est plutôt l'<em>équipement permanent du magasin</em> (rappel de marque mural, totem fixe, signalétique de rayon), regardez plutôt notre rubrique <a href=\"/plv-lineaire\">signalétique et linéaire</a>.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Salon, extérieur ou point de vente — quel dispositif ?",
+      "subtitle": "Croisez votre contexte d'usage avec la colonne adaptée pour trier rapidement entre les grandes familles.",
+      "columns": [
+        {
+          "label": "Stand parapluie"
+        },
+        {
+          "label": "Roll-up / kakémono"
+        },
+        {
+          "label": "Drapeaux / oriflammes"
+        },
+        {
+          "label": "PLV digitale"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage intérieur",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage extérieur",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage rapide",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "Sac textile"
+            },
+            {
+              "value": "Sac"
+            },
+            {
+              "value": "Sac"
+            },
+            {
+              "value": "Flight-case"
+            }
+          ]
+        },
+        {
+          "criterion": "Impact visuel",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "Salons pros"
+            },
+            {
+              "value": "Présentations"
+            },
+            {
+              "value": "Foires, événements"
+            },
+            {
+              "value": "Animation magasin"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "faq",
+      "heading": "Vos questions sur le stand événementiel",
+      "items": [
+        {
+          "question": "Quelle est la différence entre un stand parapluie et un stand courbé ?",
+          "answer": "Le stand parapluie utilise une structure « pop-up » à ouverture parapluie : armature qui se déploie d'un geste, sur laquelle on tend des panneaux magnétiques imprimés. Montage en 5 minutes par une seule personne. Le stand courbé (ou structure aluminium tendue) repose sur des profilés démontables qui s'assemblent, avec une toile textile tendue par fermeture éclair. Montage plus long (15-30 min), mais surface d'impression continue sans coutures et look plus premium. Pour un salon avec rotation hebdomadaire, le parapluie gagne ; pour un stand qui restera 4 jours sur place, le courbé offre un meilleur rendu."
+        },
+        {
+          "question": "Combien de temps faut-il pour fabriquer un stand sur mesure ?",
+          "answer": "Pour les produits standards personnalisés (roll-up, oriflamme, parapluie 3×3) : 5 à 10 jours ouvrés entre validation du BAT et livraison. Pour un stand parapluie 4×3 ou 6×3 m avec visuels HD : comptez 10 à 15 jours. Pour un mur d'image courbé ou un stand sur mesure avec mobilier intégré (comptoir, étagères, PLV digitale) : 3 à 5 semaines. Pour les rushes, nous proposons une production express en 48-72h sur certains formats standards — nous consulter."
+        },
+        {
+          "question": "Comment se transporte un stand parapluie ?",
+          "answer": "Un stand parapluie 3×3 m se range dans un sac de transport à roulettes type valise rigide (env. 100×40×40 cm, 25-35 kg) qui contient la structure pliée, les panneaux imprimés enroulés, l'éclairage spot et les accessoires (mât drapeau, comptoir parapluie textile assorti). Un seul collaborateur peut tout transporter en voiture ou en train. Pour un stand 6×3 m, prévoir 2 sacs. Les structures courbées plus grandes voyagent en flight-case ou caisse bois."
+        },
+        {
+          "question": "Faut-il acheter ou louer un stand ?",
+          "answer": "Si vous faites moins de 2 salons par an : la location peut être pertinente, surtout pour les grands formats (6×3 m et plus) avec mobilier complet. Au-delà de 3-4 salons annuels, l'achat devient rentable dès la première année — le stand parapluie standard s'amortit en 2 à 3 utilisations. Pour les visuels, nous proposons des panneaux interchangeables : vous achetez la structure une fois, vous changez juste l'habillage à chaque opération. Devis comparatif possible sur demande."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Notre engagement éco-responsable",
+      "content": "<p>Les supports événementiels ont la particularité d'être <strong>réutilisables</strong> sur de nombreux événements — c'est leur premier atout écologique. Nous concevons nos stands parapluie, oriflammes et roll-up pour <strong>durer plusieurs années</strong>, avec des structures aluminium recyclables et des tissus polyester garantis 5 ans. Les visuels imprimés peuvent être remplacés sans changer la structure, ce qui réduit drastiquement la matière utilisée.</p><p>Nos impressions sont réalisées avec des encres à l'eau ou éco-solvant dans nos ateliers certifiés <strong>Imprim'Vert</strong>. Nous proposons également des supports cartonnés 100 % recyclables (totems, comptoirs, kakémonos carton) pour les opérations courtes. Notre certification <strong>EcoVadis</strong> et notre engagement <strong>CEC</strong> (Convention des Entreprises pour le Climat) cadrent cette démarche au quotidien.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un événement à venir ? Cadrons votre dispositif.",
+      "body": "Donnez-nous votre date, votre lieu (salon, extérieur, magasin) et votre format — on revient sous 24h avec une proposition cadrée et un devis chiffré.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

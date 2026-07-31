@@ -1,0 +1,240 @@
+{
+  "seoTitle": "Contour de palette | KONTFEEL",
+  "seoDescription": "Contour de palette sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Contour de palette",
+      "subheading": "L'habillage qui transforme une palette bois en zone promotionnelle",
+      "intro": "Le contour de palette **habille une palette bois** pour transformer une simple implantation en véritable **zone promotionnelle**. Fabriqué à la demande en carton micro-cannelure, il entoure la palette ou ses angles, dissimule les palettes superposées et met l'offre en avant en GMS comme en magasin de bricolage. Livré à plat, il se met en place en quelques gestes.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/cache-palette-personnalise-carton.jpg",
+      "imageAlt": "Contour de palette en carton personnalisé habillant une palette en magasin, fabriqué par Kontfeel"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Contour de palette",
+      "products": [
+        {
+          "title": "PLV carton Leroy Merlin",
+          "image": "/assets/produits/plv-carton-leroy-merlin.jpg",
+          "imageAlt": "PLV carton Leroy Merlin",
+          "description": "Optimisez l’impact de vos promotions chez Leroy Merlin avec un contour de palette en carton sur mesure. Facile à installer, économique et adapté aux formats standards, il dynamise vos offres et attire l’attention en magasin ",
+          "href": "/plv/plv-carton-leroy-merlin"
+        },
+        {
+          "title": "Cache palette personnalisé",
+          "image": "/assets/produits/cache-palette-personnalise-pour-magasin.jpg",
+          "imageAlt": "Cache palette personnalisé",
+          "description": "Avec Kontfeel, concevez votre cache palette personnalisé pour promouvoir vos produits présentés sur une palette en magasin. ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/cache-palette-personnalise"
+        },
+        {
+          "title": "Ceinture de palette carton",
+          "image": "/assets/produits/CEINTURE%20%20PALETTE%20CARTON%20A%20PLAT.jpg",
+          "imageAlt": "Ceinture de palette carton",
+          "description": "Kontfeel fabrique des ceintures de palettes carton sur mesure et adaptées aux standards du magasin comme le format de palette Europe.",
+          "href": "/display-plv/ceinture-de-palette-carton"
+        },
+        {
+          "title": "Coin de palette akylux",
+          "image": "/assets/produits/coin-de-palette-en-akylux.jpg",
+          "imageAlt": "Coin de palette akylux",
+          "description": "Découvrez le coin de palette akylux, un support publicitaire personnalisable qui attire l'attention et renforce l'impact de votre message. Idéal pour promouvoir vos produits ou marques lors d'événements spéciaux.",
+          "href": "/plv/coin-de-palette-akylux"
+        },
+        {
+          "title": "Coin de palette droit",
+          "image": "/assets/produits/coin-de-palette-droit-en-carton.jpg",
+          "imageAlt": "Coin de palette droit",
+          "description": "Découvrez le coin de palette droit, une PLV en carton écologique et robuste, idéale pour mettre en avant vos produits en magasin. Optimisez votre espace de vente !",
+          "href": "/plv/coin-de-palette-droit"
+        },
+        {
+          "title": "Coin de palette personnalisé",
+          "image": "/assets/produits/coin-de-palette-personnalise-pour-gms.jpg",
+          "imageAlt": "Coin de palette personnalisé",
+          "description": "Chez Kontfeel, nous imprimons votre coin de palette personnalisé pour vous offrir une grande visibilité en magasin. Confiez la conception de votre prochaine PLV magasin à des professionnels du marketing point de vente",
+          "href": "/impression/coin-de-palette-personnalise"
+        },
+        {
+          "title": "Contour de palette carton",
+          "image": "/assets/produits/PLV%20Contour%20de%20palette%20carton.jpg",
+          "imageAlt": "Contour de palette carton",
+          "description": "Découvrez la solution sur mesure pour le contour ou jupe palette en carton pour grand magasin: Design innovant, qualité durable",
+          "href": "/display-plv/contour-de-palette-carton"
+        },
+        {
+          "title": "Habillage palette carton",
+          "image": "/assets/produits/PLV%20Habillage%20palette%20en%20carton.jpg",
+          "imageAlt": "Habillage palette carton",
+          "description": "Personnalisez votre PLV habillage palette (formats standards) en carton, et faites ressortir votre produit. Contactez Kontfeel pour obtenir une estimation gratuite.",
+          "href": "/display-plv/habillage-palette-carton"
+        },
+        {
+          "title": "Tour de palette en carton",
+          "image": "/assets/produits/tour-de-palette-en-carton-personnalise.jpg",
+          "imageAlt": "Tour de palette en carton",
+          "description": "Créez un habillage impactant autour de vos produits avec un tour de palette en carton sur mesure. Facile à monter, personnalisable et livré à plat, ce support transforme vos palettes en véritables zones promotionnelles attractives en GMS ou en point de ve",
+          "href": "/plv/tour-de-palette-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La gamme <strong>contour de palette</strong> regroupe les supports imprimés conçus pour habiller une palette bois en point de vente et transformer une simple implantation en zone promotionnelle. Fabriqués à la demande en carton micro-cannelure, ces décors entourent la palette ou ses angles, dissimulent les palettes superposées et mettent l'offre en avant en GMS comme en magasin de bricolage. Livrés à plat, ils se montent en quelques instants et s'adaptent aux standards du marché, notamment le format de palette Europe 80 x 120 cm.</p><p>Chaque support est <strong>100 % personnalisable</strong> : impression quadri ou numérique, choix des dimensions et découpe à la forme pour un rendu original. Selon l'effet recherché, la gamme couvre plusieurs configurations :</p><ul><li><strong>Contour, ceinture et jupe de palette</strong> pour envelopper l'ensemble de l'îlot ;</li><li><strong>Cache palette et habillage palette</strong> ajustés aux formats standards ;</li><li><strong>Tour de palette</strong> pour les palettes empilées les unes sur les autres ;</li><li><strong>Coins de palette</strong> droits, personnalisés ou en akylux, ce dernier résistant à l'humidité et adapté à l'extérieur.</li></ul><p>Économiques et simples à installer, ces dispositifs renforcent la visibilité des nouveautés et opérations saisonnières, notamment en allée centrale de magasin.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Le contour de palette en un coup d'œil",
+      "subtitle": "Les caractéristiques de la gamme contour de palette Kontfeel.",
+      "columns": [
+        {
+          "label": "Contour de palette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure recyclable, certifié FSC / PEFC ; version coin de palette en akylux pour les implantations exposées à l'humidité ou en extérieur."
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Dimensions sur mesure, adaptées aux standards du marché, notamment la palette Europe 80 x 120 cm."
+            }
+          ]
+        },
+        {
+          "criterion": "Configurations",
+          "cells": [
+            {
+              "value": "Contour, ceinture et jupe de palette ; cache et habillage de palette ; tour de palette pour palettes empilées ; coins de palette droits, personnalisés ou akylux."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Habillage d'une palette bois en point de vente pour transformer l'implantation en zone promotionnelle, en GMS comme en magasin de bricolage, notamment en allée centrale."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "100 % personnalisable : impression quadri ou numérique, choix des dimensions et découpe à la forme."
+            }
+          ]
+        },
+        {
+          "criterion": "Logistique",
+          "cells": [
+            {
+              "value": "Livré à plat, montage en quelques instants ; pliage à plat optimisant le transport."
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-conception",
+          "cells": [
+            {
+              "value": "Carton recyclable, impression à l'encre végétale en atelier Imprim'Vert, fabrication française."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Contour de palette",
+      "items": [
+        {
+          "question": "À quel format de palette le contour s'adapte-t-il ?",
+          "answer": "Les supports sont fabriqués sur mesure et s'ajustent aux standards du marché, notamment le format de palette Europe 80 x 120 cm. Les dimensions sont définies projet par projet selon votre implantation."
+        },
+        {
+          "question": "Quelle configuration choisir pour habiller une palette ?",
+          "answer": "La gamme couvre plusieurs effets : contour, ceinture et jupe de palette pour envelopper tout l'îlot ; cache et habillage de palette ajustés aux formats standards ; tour de palette pour les palettes empilées ; coins de palette droits, personnalisés ou en akylux. Le choix dépend de l'effet recherché et du lieu d'installation."
+        },
+        {
+          "question": "Le contour de palette résiste-t-il à l'extérieur ou à l'humidité ?",
+          "answer": "Les décors sont produits en carton micro-cannelure pour un usage en magasin. Pour les coins de palette exposés à l'humidité ou installés en extérieur, une version en akylux, résistante à l'humidité, est disponible."
+        },
+        {
+          "question": "Quel est le délai pour recevoir un contour de palette ?",
+          "answer": "Kontfeel établit un devis sous 24 à 48h ; la fabrication démarre après validation du bon à tirer (BAT). Vous bénéficiez d'un interlocuteur unique tout au long du projet, du conseil à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Emélie ALLIX",
+          "quote": "Première collaboration réussie, Julie s'est montrée réactive et de bons conseils, dès ma première demande et avec un excellent suivi jusqu'à la livraison. Nous avons reçu notre commande ce jour (jupe de palette) et nous en sommes pleinement satisfaits (rendu couleur, livraison soignée et avec quelques jours d'avance)."
+        },
+        {
+          "name": "Chargé de com MAA",
+          "company": "Marché aux Affaires",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet contour de palette ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

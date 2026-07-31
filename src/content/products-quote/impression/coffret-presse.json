@@ -1,0 +1,143 @@
+{
+  "title": "Coffret de presse",
+  "seoTitle": "Coffret de presse publicitaire: le support plv en carton pour communiquer",
+  "seoDescription": "Le coffret de presse est personnalisable et peut contenir des échantillons de produit présentés lors d'un lancement de produit.",
+  "parentHref": "/impression/coffret-carton",
+  "parentLabel": "Coffrets cartons",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<h2>Le coffret presse est l'outil privilégié pour communiquer auprès de la presse</h2><p>A destination des journalistes ou d'influenceurs, le coffret presse doit être innovant, original pour présenter la nouveauté produit. Nous vous accompagnons dans la création de coffret de presse personnalisé, pour assurer un dispositif qui saura marquer les esprits et mettre en avant votre marque.</p><p>Packaging réalisé en carton, sur un support plastique ou sous forme de coffret bois, nous adaptons nos réalisations de coffret presse à vos objectifs de communication : insertion d'échantillons ou de documentation commerciale, personnalisation du destinataire, intégration d'écran vidéo embarqué à l'intérieur du coffret presse, etc. Pour un lancement autour d'un flacon ou d'une cuvée, optez plutôt pour notre <a href=\"/impression/coffret-bouteille-personnalise\">écrin de bouteille sur mesure</a> ou une <a href=\"/impression/valise-commerciale\">mallette de présentation transportable</a>.</p>",
+  "image": "/assets/produits/Dossier-Presse-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Coffret de presse",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Coffret de presse et autres coffrets sur mesure",
+      "subtitle": "Repères pour situer le coffret de presse parmi les coffrets personnalisés fabriqués par Kontfeel.",
+      "columns": [
+        {
+          "label": "Coffret de presse"
+        },
+        {
+          "label": "Coffret écrin"
+        },
+        {
+          "label": "Coffret de présentation"
+        },
+        {
+          "label": "Coffret bouteille personnalisé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Communiquer auprès de la presse et présenter la nouveauté produit aux journalistes et influenceurs"
+            },
+            {
+              "value": "Protéger et sublimer le produit dans un emballage de très haute qualité"
+            },
+            {
+              "value": "Démonstration et rangement de produit, outil promotionnel destiné au terrain"
+            },
+            {
+              "value": "Présentation et protection de bouteilles d'excellence"
+            }
+          ]
+        },
+        {
+          "criterion": "Matériaux",
+          "cells": [
+            {
+              "value": "Carton, support plastique ou coffret bois"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Boîte en carton ou valisette en plastique"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation et options",
+          "cells": [
+            {
+              "value": "Personnalisation du destinataire, insertion d'échantillons ou de documentation, intégration d'un écran vidéo embarqué"
+            },
+            {
+              "value": "Pelliculage, vernis sélectif, fermeture aimantée, calage en mousse, papier de soie, marquage à chaud, dorure or/argent"
+            },
+            {
+              "value": "Fermeture intégrée, poignée de manutention, calage carton ou mousse"
+            },
+            {
+              "value": "Découpe de fenêtre, pelliculage, vernis sélectif, impression or/argent, dorure à chaud, flash code, RFID, code barre"
+            }
+          ]
+        },
+        {
+          "criterion": "Destinataires et contextes",
+          "cells": [
+            {
+              "value": "Journalistes, influenceurs, lancement de nouveauté produit"
+            },
+            {
+              "value": "Cadeaux clients, partenaires, employés ; produits haut de gamme"
+            },
+            {
+              "value": "Force de vente terrain, salons, stands, magasins"
+            },
+            {
+              "value": "Événements, cuvées d'exception, cadeaux clients et partenaires"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Coffret de presse",
+      "items": [
+        {
+          "question": "Avec quels matériaux le coffret de presse est-il fabriqué ?",
+          "answer": "Le coffret de presse est réalisé en carton, sur un support plastique ou sous forme de coffret bois, selon vos objectifs de communication. Le carton utilisé par Kontfeel est recyclable et issu de forêts gérées durablement (certifications FSC et PEFC), imprimé à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Comment personnaliser le coffret de presse ?",
+          "answer": "La personnalisation porte sur le destinataire, l'insertion d'échantillons ou de documentation commerciale, et peut aller jusqu'à l'intégration d'un écran vidéo embarqué à l'intérieur du coffret. Nous vous accompagnons dans la création d'un coffret de presse sur mesure adapté à vos objectifs."
+        },
+        {
+          "question": "À qui s'adresse le coffret de presse ?",
+          "answer": "Le coffret de presse est l'outil privilégié pour communiquer auprès de la presse, à destination des journalistes ou des influenceurs. Il doit être innovant et original pour présenter la nouveauté produit et marquer les esprits autour de votre marque."
+        },
+        {
+          "question": "Quel est le délai pour obtenir un devis et lancer la fabrication ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 heures. La fabrication, française, démarre après validation du bon à tirer (BAT), avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "Alexandre Chavatte",
+          "quote": "Je suis passé par Kontfeel pour un besoin de PLV et je n'ai pas été déçu. Très réactif, communication fluide et prix compétitifs, j'ai en plus reçu ma commande rapidement. Je n'hésiterai pas à refaire appel à eux pour mes prochaines PLV et vous les recommande vivement."
+        },
+        {
+          "name": "Pauline LARRIEU",
+          "quote": "Julie et son équipe ont été extrêmement réactifs et nous sommes pleinement satisfaits du produit reçu."
+        }
+      ]
+    }
+  ]
+}

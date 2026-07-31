@@ -1,0 +1,63 @@
+{
+  "title": "Présentoir livre carton",
+  "seoTitle": "Présentoir pour livre en carton sur mesure",
+  "seoDescription": "Découvrez notre présentoir livre carton en escalier, idéal pour exposer vos livres de façon organisée et visible sur un comptoir. Optez pour une présentation optimale de vos ouvrages !",
+  "parentHref": "/display-plv/presentoir-escalier",
+  "parentLabel": "Présentoirs escaliers",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir livre carton offre la possibilité d’exposer vos livres de manière <strong>organisée </strong>et <strong>visible </strong>sur un comptoir ou une table. Sa <strong>structure en escalier</strong>, composée de trois niveaux, permet une présentation optimale de plusieurs livres, sans que ces derniers se masquent mutuellement. </p><ul><li>Matière carton micro cannelure</li><li>Dimension 295 x 235 x 355 mm </li><li>Impression numérique HD</li><li>PLV remis sous étui à plat avec notice de montage</li></ul><p><strong>Astuce : </strong>Pour obtenir une présentation optimale, il est possible d'ajuster le présentoir en carton pour livres en fonction des <strong>dimensions de vos ouvrages</strong> et de l'espace disponible en librairie. Pour une opération spéciale, complétez avec notre <a href=\"/display-plv/presentoir-comptoir-anniversaire\">display évènementiel pour collection</a>.</p><p>Améliorez la visibilité de vos produits en point de vente grâce à nos <a href=\"/solutions-metiers/edition-culture-loisirs\">PLV de librairie</a> conçues pour le secteur de l’édition.</p>",
+  "image": "/assets/produits/presentoir-livre-carton-sur-mesurejpg.jpg",
+  "imageAlt": "Présentoir livre carton",
+  "gallery": [
+    "/assets/produits/presentoir-livre-carton-avec-escaliers.jpg",
+    "/assets/produits/presentoir-livre-carton-personnalisejpg.jpg",
+    "/assets/produits/presentoir-livre-carton-pour-comptoirjpg.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le présentoir livre carton",
+      "items": [
+        {
+          "question": "Quelles sont les dimensions du présentoir livre carton ?",
+          "answer": "Sa structure en escalier mesure 295 x 235 x 355 mm et se compose de trois niveaux, pour exposer plusieurs livres sur un comptoir ou une table sans qu'ils se masquent mutuellement. Le présentoir peut être ajusté en fonction du format de vos ouvrages et de l'espace disponible en librairie."
+        },
+        {
+          "question": "En quelle matière est-il fabriqué ?",
+          "answer": "Il est réalisé en carton micro-cannelure, un matériau recyclable issu de forêts gérées durablement (certifications FSC et PEFC). L'impression numérique HD se fait à l'encre végétale, dans notre atelier certifié Imprim'Vert, pour une PLV éco-conçue et fabriquée en France."
+        },
+        {
+          "question": "Comment est-il livré et monté ?",
+          "answer": "Le présentoir est remis à plat, sous étui, accompagné d'une notice de montage : il se déploie facilement une fois sur place et limite le volume de transport. Vous pouvez l'installer directement sur votre comptoir de librairie."
+        },
+        {
+          "question": "Peut-on le personnaliser à l'image de notre maison d'édition ?",
+          "answer": "Oui. Notre bureau d'études et notre studio PAO conçoivent le support selon votre charte graphique, avec un interlocuteur unique pour piloter le projet. La fabrication démarre après validation du BAT (bon à tirer) ; un devis sur mesure vous est remis sous 24 à 48 h."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une PLV escalier pour la librairie",
+      "content": "<p>Pour mettre en avant une de leurs collections phares en librairie, des éditeurs nous ont confié la conception d'un présentoir escalier en carton, pratique et économique, capable de donner de la hauteur à leurs ouvrages sur le comptoir. De la conception à la fabrication française, nous avons réalisé ce support sur mesure, à découvrir dans <a href=\"/realisations-plv/donnez-de-la-hauteur-a-vos-produits-avec-le-presentoir-escalier-en-carton\">cette réalisation pour le secteur de l'édition</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

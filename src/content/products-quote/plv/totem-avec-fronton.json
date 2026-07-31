@@ -1,0 +1,156 @@
+{
+  "title": "Totem avec fronton",
+  "seoTitle": "Totem avec fronton en carton",
+  "seoDescription": "Découvrez le totem avec fronton en carton, une solution de PLV de sol originale et efficace. Attirez l'attention des clients avec son fronton personnalisable. Profitez également de ses équipements dédiés aux jeux concours en magasin.",
+  "parentHref": "/plv/totem-carre-en-carton",
+  "parentLabel": "Totems carrés",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le totem avec fronton en carton, aussi appelé “totem T” est une <strong>PLV de sol 100% recyclable</strong>. Ce dispositif magasin pour la GMS se distingue par ses équipements dédiés à la mise en place de jeux concours en magasin notamment un <a href=\"/plv/porte-flyers-en-carton\">distributeur de prospectus</a> et une <strong>fente </strong>pour récupérer les bulletins de participation.</p><ul><li>Matière carton cannelure </li><li>Format 1350 x 460 x 2300 mm environ</li><li>Impression quadri sérigraphie</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : Pour ajouter une touche d'originalité à votre totem carton, nous pouvons prévoir une <strong>découpe à la forme</strong> sur le panneau ou une mise en relief d'un élément pour obtenir une PLV en volume comme avec une patte à frein. Pour vos jeux concours, il se combine aussi très bien avec une <a href=\"/plv/totem-urne\">borne de collecte en carton</a> dédiée aux bulletins.</p><p>Retrouvez l’ensemble de nos réalisations de <a href=\"/plv-carton\">PLV de magasin</a> pour assurer votre visibilité en magasin.</p>",
+  "image": "/assets/produits/totem-sur-mesure-pour-animation-gms.jpg",
+  "imageAlt": "Totem avec fronton",
+  "gallery": [
+    "/assets/produits/totem-avec-fronton.jpg",
+    "/assets/produits/totem-avec-porte-flyers-pour-animation-gms.jpg",
+    "/assets/produits/totem-avec-fronton-pour-gms.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Totem avec fronton, totem cubes ou totem arche : comparatif",
+      "subtitle": "Repères pour situer le totem avec fronton parmi les PLV de sol en carton du catalogue Kontfeel. Chaque projet reste étudié sur mesure.",
+      "columns": [
+        {
+          "label": "Totem avec fronton"
+        },
+        {
+          "label": "Totem cubes"
+        },
+        {
+          "label": "Totem arche"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton cannelure, 100% recyclable"
+            },
+            {
+              "value": "PVC ou carton micro-cannelure, 100% recyclable"
+            },
+            {
+              "value": "Carton éco-conçu"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri sérigraphie"
+            },
+            {
+              "value": "Quadri"
+            },
+            {
+              "value": "À la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe",
+          "cells": [
+            {
+              "value": "Découpe à la forme"
+            },
+            {
+              "value": "Découpe à la forme et sur-mesure"
+            },
+            {
+              "value": "Découpes entièrement sur-mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "PLV de sol pour la GMS, jeux concours en magasin"
+            },
+            {
+              "value": "Affichage promotionnel, présentation de produits"
+            },
+            {
+              "value": "Théâtralisation en point de vente, corners de marque éphémère"
+            }
+          ]
+        },
+        {
+          "criterion": "Équipement spécifique",
+          "cells": [
+            {
+              "value": "Distributeur de prospectus et fente de récupération des bulletins"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "1350 x 460 x 2300 mm environ"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le totem avec fronton",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un totem avec fronton ?",
+          "answer": "Le totem avec fronton en carton, aussi appelé « totem T », est une PLV de sol 100% recyclable. C'est un dispositif magasin destiné à la GMS."
+        },
+        {
+          "question": "À quoi sert-il pour les jeux concours en magasin ?",
+          "answer": "Il se distingue par ses équipements dédiés à la mise en place de jeux concours en magasin, notamment un distributeur de prospectus et une fente permettant de récupérer les bulletins de participation. Il se combine aussi très bien avec une borne de collecte en carton dédiée aux bulletins."
+        },
+        {
+          "question": "Quelles sont ses caractéristiques techniques ?",
+          "answer": "Matière carton cannelure, format 1350 x 460 x 2300 mm environ, impression quadri sérigraphie et découpe à la forme."
+        },
+        {
+          "question": "Le totem peut-il être personnalisé ?",
+          "answer": "Pour ajouter une touche d'originalité, Kontfeel peut prévoir une découpe à la forme sur le panneau ou une mise en relief d'un élément pour obtenir une PLV en volume, comme avec une patte à frein."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        }
+      ]
+    }
+  ]
+}

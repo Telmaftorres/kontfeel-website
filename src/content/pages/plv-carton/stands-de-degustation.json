@@ -1,0 +1,188 @@
+{
+  "seoTitle": "Stand de dégustation pour magasin : la PLV chaleureuse - Kontfeel",
+  "seoDescription": "Idéal pour faire déguster vos produits en magasin ou sur un salon, le stand de dégustation est un support pratique qui crée du lien avec vos clients.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Stands de dégustation",
+      "subheading": "Le comptoir d'animation chaleureux qui crée le lien avec vos clients",
+      "intro": "Pensé pour faire **déguster vos produits** en magasin ou sur un salon, le stand de dégustation instaure un lien direct avec vos clients. Il associe un **comptoir ergonomique** et, souvent, un **fronton surélevé sur mât** pour relayer votre message en hauteur. Fabriqué à la demande et entièrement personnalisable, il se complète volontiers d'autres supports PLV pour une animation cohérente.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Stand-Degustation-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Stands de dégustation",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Stands de dégustation",
+      "products": [
+        {
+          "title": "Comptoir dégustation carton",
+          "image": "/assets/produits/Comptoir%20d%C3%A9gustation%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Comptoir dégustation carton",
+          "description": "Conception sur mesure de comptoir de dégustation en carton créée spécifiquement pour répondre à vos exigences.",
+          "href": "/display-plv/comptoir-degustation-carton"
+        },
+        {
+          "title": "Comptoir promotionnel",
+          "image": "/assets/produits/comptoir-promotionnel-carton.jpg",
+          "imageAlt": "Comptoir promotionnel",
+          "description": "Découvrez notre comptoir promotionnel sur mesure pour mettre en valeur vos produits. Composé de carton, étagère et fronton rectangulaire, il s'adapte à vos besoins.",
+          "href": "/plv/comptoir-promotionnel"
+        },
+        {
+          "title": "PLV spiritueux",
+          "image": "/assets/produits/plv-spiritueux.jpg",
+          "imageAlt": "PLV spiritueux",
+          "description": "Optez pour notre PLV spiritueux en carton avec montage automatique pour un déploiement rapide en magasin. Pratique, résistant et écologique, un support apprécié de vos équipes terrain.",
+          "href": "/display-plv/plv-spiritueux"
+        },
+        {
+          "title": "Présentoir de dégustation",
+          "image": "/assets/produits/presentoir-degustation-en-magasin.jpg",
+          "imageAlt": "Présentoir de dégustation",
+          "description": "Créez du lien avec vos clients lors des évènements en GMS grâce à notre présentoir de dégustation personnalisable. Mettez en avant les couleurs de votre marque avec son fronton et sa ceinture personnalisable pour gagner en notoriété rapidement.",
+          "href": "/plv/presentoir-de-degustation"
+        },
+        {
+          "title": "Comptoir stand de démonstration",
+          "image": "/assets/produits/comptoir-stand-de-demonstration-en-carton.jpg",
+          "imageAlt": "Comptoir stand de démonstration",
+          "description": "Découvrez notre comptoir stand de démonstration en carton recyclable, personnalisable pour votre marque. Augmentez votre visibilité en GMS avec ce comptoir léger et facile à monter",
+          "href": "/plv/comptoir-stand-de-demonstration"
+        },
+        {
+          "title": "Stand dégustation automatique",
+          "image": "/assets/produits/stand-degustation-automatique-effet-bois.jpg",
+          "imageAlt": "Stand dégustation automatique",
+          "description": "Faites-nous confiance pour promouvoir vos produits lors d'une opération de dégustation réussie: stand de dégustation en carton facile à installer.",
+          "href": "/plv/stand-de%CC%81gustation-automatique"
+        },
+        {
+          "title": "Comptoir à cocktail en carton",
+          "image": "/assets/produits/comptoir-a-cocktail-avec-fronton-sur-mats.jpg",
+          "imageAlt": "Comptoir à cocktail en carton",
+          "description": "Découvrez notre comptoir à cocktail en carton sur mesure, 100% personnalisable. Idéal pour promouvoir vos produits en magasin et renforcer votre notoriété.",
+          "href": "/stand-expo/comptoir-a-cocktail-en-carton"
+        },
+        {
+          "title": "Comptoir carton personnalisé",
+          "image": "/assets/produits/Comptoir%20carton%20personnalise_1.jpg",
+          "imageAlt": "Comptoir carton personnalisé",
+          "description": "Kontfeel, le spécialiste en PLV sur mesure ! Conception de présentoirs en carton personnalisés, uniques et créatifs à l'image de votre marque ! ",
+          "href": "/stand-expo/comptoir-carton-personnalise"
+        },
+        {
+          "title": "Comptoir d'animation carton",
+          "image": "/assets/produits/Comptoir%20pour%20animation%20carton.jpg",
+          "imageAlt": "Comptoir d'animation carton",
+          "description": "Imprimez en haute qualité et personnalisez votre comptoir d'animation carton auprès de votre fabricant de PLV sur mesure : Kontfeel",
+          "href": "/stand-expo/comptoir-danimation-carton"
+        },
+        {
+          "title": "Comptoir de dégustation",
+          "image": "/assets/produits/comptoir-de-degustation-avec-fronton.jpg",
+          "imageAlt": "Comptoir de dégustation",
+          "description": "Découvrez notre comptoir de dégustation en carton, idéal pour accueillir vos clients en point de vente. Facile à monter et personnalisable, il crée un espace convivial pour faire déguster vos produits.",
+          "href": "/stand-expo/comptoir-de-degustation"
+        },
+        {
+          "title": "Stand animation commerciale",
+          "image": "/assets/produits/Stand%20animation%20commerciale%20carton%20pour%20magasin.jpg",
+          "imageAlt": "Stand animation commerciale",
+          "description": "Kontfeel crée des stands animation commerciale en carton uniques et personnalisés. Faites-nous confiance pour un stand d'animation pour le commerce de qualité supérieure.",
+          "href": "/stand-expo/stand-animation-commerciale"
+        },
+        {
+          "title": "Stand animation en carton",
+          "image": "/assets/produits/stand-animation-carton-pour-magasin.jpg",
+          "imageAlt": "Stand animation en carton",
+          "description": "Découvrez notre stand animation en carton, idéal pour mettre en valeur vos produits en GMS ou en salon. Léger, robuste, recyclable et facile à monter, il facilitera vos événements.",
+          "href": "/plv/stand-animation-en-carton"
+        },
+        {
+          "title": "Stand carton grande distribution",
+          "image": "/assets/produits/Stand%20carton%20grande%20distribution.jpg",
+          "imageAlt": "Stand carton grande distribution",
+          "description": "Découvrez les stands en carton grande distribution sur mesure conçus par Kontfeel. Idéal pour le bornes d'accueil des GMS.",
+          "href": "/stand-expo/stand-carton-grande-distribution"
+        },
+        {
+          "title": "Stand de dégustation avec fronton",
+          "image": "/assets/produits/stand-avec-fronton.jpg",
+          "imageAlt": "Stand de dégustation avec fronton",
+          "description": "Découvrez notre stand de dégustation avec fronton en carton personnalisable pour une visibilité accrue de votre implantation. Facile à monter et à démonter, il se transporte et se range aisément après utilisation. ",
+          "href": "/plv/stand-de-degustation-avec-fronton"
+        },
+        {
+          "title": "Stand dégustation sur-mesure en carton",
+          "image": "/assets/produits/stand-degustation-sur-mesure-en-carton.jpg",
+          "imageAlt": "Stand dégustation sur-mesure en carton",
+          "description": "Découvrez notre stand dégustation en carton sur-mesure, idéal pour promouvoir vos produits. Pratique et compact, il se monte facilement et vous permet de vous démarquer de vos concurrents. Livraison à plat pour un transport facile.",
+          "href": "/plv/stand-degustation-sur-mesure-en-carton"
+        },
+        {
+          "title": "Stand en carton écologique",
+          "image": "/assets/produits/stand-carton-ecologique.jpg",
+          "imageAlt": "Stand en carton écologique",
+          "description": "Découvrez notre stand en carton écologique avec fronton pour une visibilité optimale en magasin. Idéal pour attirer l'attention des visiteurs lors de vos événements. Facile à transporter et à installer grâce à sa conception économique et simplifié",
+          "href": "/plv/stand-en-carton-ecologique"
+        },
+        {
+          "title": "Stand hexagonal automatique",
+          "image": "/assets/produits/stand-hexagonal-automatique-en-carton-pour-bouteilles.jpg",
+          "imageAlt": "Stand hexagonal automatique",
+          "description": "Kontfeel vous offre des stands hexagonaux automatique personnalisables facile à monter. Réalisez sur mesure pour les GMS. ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/stand-hexagonal-automatique"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Stand-Degustation-1170x780px-Kontfeel_1.jpg\"></a><h2>Invitez vos clients à la dégustation avec un stand PLV</h2><p>Idéal pour faire déguster vos produits en magasin ou lors d'un salon, le stand de dégustation est un support PLV qui<strong> instaure un lien direct</strong> avec vos clients. </p><p>Nos stands publicitaires sont composés d'un <strong>comptoir ergonomique et chaleureux</strong> et, très souvent, d'un fronton surélevé par un mât permettant de relayer vos messages en hauteur.</p><p>Fabriqués à la demande, nos stands de dégustation sont <strong>entièrement personnalisables </strong>et peuvent être agrémentés d'autres outils PLV : totem, sticker de sol ou porte flyers qui vous permettront de créer un<strong> kit d'animation complet</strong> pour vos dégustations en magasin.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet stands de dégustation ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

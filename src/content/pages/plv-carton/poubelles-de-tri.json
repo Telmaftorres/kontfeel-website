@@ -1,0 +1,193 @@
+{
+  "seoTitle": "Poubelle de tri personnalisable en Akilux, fabricant français | KONTFEEL",
+  "seoDescription": "Découvrez notre poubelle personnalisable en Akilux, idéale pour le tri des déchets. Fabriquée pour une meilleure tenue dans le temps.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Poubelles de tri",
+      "subheading": "La box de tri en Akilux étanche, personnalisable à votre image de marque",
+      "intro": "La poubelle de tri est une box de collecte des déchets recyclables, fabriquée en **Akilux alvéolaire** : une matière **étanche** qui tient même en lieu de stockage humide. **100% personnalisable** en impression quadri HD et découpe à la forme, elle peut recevoir un fronton et un couvercle pour structurer votre point de collecte tout en portant votre message.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/poubelle-personnalisable-pour-collecte.jpg",
+      "imageAlt": "Poubelles de tri",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "gallery": [
+        "/assets/produits/poubelle-personnalisable-avec-couvercle.jpg",
+        "/assets/produits/poubelle-de-recyclage.jpg",
+        "/assets/produits/poubelle-personnalisable.jpg"
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Poubelles de tri",
+      "products": [
+        {
+          "title": "Box poubelle carton",
+          "image": "/assets/produits/poubelle%20en%20carton%20imprim%C3%A9.jpg",
+          "imageAlt": "Box poubelle carton",
+          "description": "Boxes poubelles en carton et sur mesure: une PLV recyclable. nous imprimons vos visuels et adaptons le format de nos modèles aux produits à collecter.",
+          "href": "/display-plv/box-poubelle-carton"
+        },
+        {
+          "title": "Corbeille de tri",
+          "image": "/assets/produits/corbeille-de-tri-en-pvc-alveolaire.jpg",
+          "imageAlt": "Corbeille de tri",
+          "description": "Découvrez notre corbeille de tri en matière Akilux, résistante aux environnements humides. Sur mesure et facile à transporter, elle s'intègre parfaitement dans divers espaces.",
+          "href": "/plv/corbeille-de-tri"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/poubelle-personnalisable-pour-collecte.jpg\"></a><a href=\"/assets/produits/poubelle-personnalisable-pour-collecte.jpg\"></a><a href=\"/assets/produits/poubelle-personnalisable-avec-couvercle.jpg\"></a><a href=\"/assets/produits/poubelle-de-recyclage.jpg\"></a><a href=\"/assets/produits/poubelle-personnalisable.jpg\"></a><p>Poubelle personnalisable</p><p>La poubelle personnalisable est une box de tri permettant de collecter des déchets pour les recycler. Cette poubelle est fabriquée à partir d’Akilux. Cette matière lui permet de la rendre <strong>étanche </strong>et de pouvoir collecter de nombreux déchets dans des lieux de stockage humide par exemple. </p><ul><li>Matière Akilux alvéolaire</li><li>Impression quadri en haute définition</li><li>Dimensions 385 x 350 x 800 mm</li><li>Découpe à la forme</li></ul><p><strong>A</strong><strong>stuce</strong> : Cette poubelle est <strong>100 % personnalisable. </strong> Equipé d'un fronton et/ou d'un couvercle pour tenir à un sac-poubelle à l’intérieur par exemple. Nous proposons des versions carton ou en plastique alvéolaire pour une <strong>durée de vie prolongée</strong>.</p><p>Découvrez l'ensemble des matériels de <a href=\"/blog-plv/comment-gerer-le-recyclage-de-vos-plv\">PLV responsable</a> que nous proposons en impression à la demande.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Box de tri : carton ou plastique alvéolaire ?",
+      "subtitle": "Deux matières pour la collecte de déchets en point de vente, selon l'environnement et la durée d'exploitation visés.",
+      "columns": [
+        {
+          "label": "Poubelle Akilux alvéolaire"
+        },
+        {
+          "label": "Box poubelle carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Plastique alvéolaire (Akilux)"
+            },
+            {
+              "value": "Carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Tenue en milieu humide",
+          "cells": [
+            {
+              "value": "Étanche, adaptée aux lieux de stockage humide"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Durée de vie",
+          "cells": [
+            {
+              "value": "Prolongée"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri haute définition"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "100 % personnalisable, découpe à la forme, fronton et/ou couvercle en option"
+            },
+            {
+              "value": "Imprimé à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Maintien d'un sac-poubelle",
+          "cells": [
+            {
+              "value": "Couvercle prévu pour tenir un sac à l'intérieur"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Poubelles de tri",
+      "items": [
+        {
+          "question": "La poubelle de tri convient-elle à un environnement humide ?",
+          "answer": "Oui. La version en Akilux alvéolaire est étanche, ce qui lui permet de collecter de nombreux déchets dans des lieux de stockage humide. Pour une exploitation plus durable, nous proposons cette matière plastique en complément des versions carton."
+        },
+        {
+          "question": "Peut-on personnaliser la box de tri ?",
+          "answer": "La poubelle est 100 % personnalisable : impression quadri en haute définition, découpe à la forme et ajout possible d'un fronton et/ou d'un couvercle, par exemple pour tenir un sac-poubelle à l'intérieur."
+        },
+        {
+          "question": "La poubelle de tri est-elle disponible en carton ?",
+          "answer": "Oui. Nous proposons des versions carton ou en plastique alvéolaire selon la durée de vie recherchée et l'environnement d'installation. Les supports carton sont imprimés à la demande, en carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC)."
+        },
+        {
+          "question": "Comment obtenir un devis et quels sont les délais ?",
+          "answer": "Le devis est établi sur mesure sous 24 à 48 h. La fabrication démarre après validation du bon à tirer (BAT), avec un interlocuteur unique pour suivre le projet. La fabrication est française et l'impression est réalisée à l'encre végétale, en atelier certifié Imprim'Vert."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet poubelles de tri ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

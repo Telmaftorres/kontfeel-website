@@ -1,0 +1,158 @@
+{
+  "title": "Box carton avec barquettes",
+  "seoTitle": "Box carton avec barquettes personnalisables",
+  "seoDescription": "Découvrez notre box carton avec barquettes, l’outil de présentation idéal pour mettre en valeur vos produits. Avec son design élégant et ses compartiments pratiques, il attire l’œil des clients et stimule les achats. Organisez et segmentez votre offre de ",
+  "parentHref": "/presentoir-sol/box-barquettes-emplilables",
+  "parentLabel": "Box barquettes empilables",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le box carton avec barquettes est un display composé d’une ceinture, d'un 1er niveau de présentation qui sert de contenant principal, et de barquettes, qui sont des compartiments individuels destinés à segmenter l’offre. Ce <strong>display 100% carton </strong>permet de présenter des produits de manière attrayante et organisée, ce qui facilite la segmentation de l'offre.</p><ul><li>Matière carton micro cannelure</li><li>Impression quadri numérique HD</li><li>Barquettes découpées avec des empreintes</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : Le box carton avec barquettes est <strong>personnalisable</strong> sur demande. Il peut être adapté aux dimensions de vos produits et à vos contraintes d’implantation en pharmacie ou parapharmacie. Pour une exposition au sol, découvrez aussi le <a href=\"/display-plv/presentoir-de-sol-bacs-empilables\">présentoir avec bacs gerbables</a> ou notre <a href=\"/display-plv/presentoir-barquette-pharmacie\">barquette dédiée à l’officine</a>.</p>",
+  "image": "/assets/produits/box-avec-barquettes.jpg",
+  "imageAlt": "Box carton avec barquettes",
+  "gallery": [
+    "/assets/produits/box-carton-avec-barquettes.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Box carton avec barquettes : quelle déclinaison choisir ?",
+      "subtitle": "Comparez le box carton avec barquettes aux autres formats de la gamme box barquettes Kontfeel, pour identifier la configuration adaptée à votre offre et à votre point de vente.",
+      "columns": [
+        {
+          "label": "Box carton avec barquettes"
+        },
+        {
+          "label": "Box carton à étages"
+        },
+        {
+          "label": "Display barquettes en carton"
+        },
+        {
+          "label": "Présentoir sur socle"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Ceinture + 1er niveau de présentation + barquettes individuelles"
+            },
+            {
+              "value": "Plusieurs étages au format quart de palette"
+            },
+            {
+              "value": "Étagères + chapeau modulable en toit de cabane"
+            },
+            {
+              "value": "Présentoir monté sur socle, option podium au sol"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière carton",
+          "cells": [
+            {
+              "value": "Micro-cannelure, 100 % carton"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Micro-cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique HD"
+            },
+            {
+              "value": "Impression personnalisée, sous étui avec notice"
+            },
+            {
+              "value": "Impression personnalisée"
+            },
+            {
+              "value": "Quadri offset"
+            }
+          ]
+        },
+        {
+          "criterion": "Charge supportée",
+          "cells": [
+            {
+              "value": "Sur mesure selon vos produits"
+            },
+            {
+              "value": "Jusqu'à 10 kg par étage"
+            },
+            {
+              "value": "Jusqu'à 30 kg par étagère (produits lourds, bouteilles verre)"
+            },
+            {
+              "value": "Sur mesure selon vos produits"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage privilégié",
+          "cells": [
+            {
+              "value": "Segmenter l'offre en officine et parapharmacie"
+            },
+            {
+              "value": "Présentation au sol multi-niveaux"
+            },
+            {
+              "value": "Produits lourds et bouteilles en verre"
+            },
+            {
+              "value": "Mise en avant sur socle ou podium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Box carton avec barquettes : vos questions fréquentes",
+      "items": [
+        {
+          "question": "Comment est composé le box carton avec barquettes ?",
+          "answer": "Le box carton avec barquettes associe une ceinture, un premier niveau de présentation qui sert de contenant principal, et des barquettes : des compartiments individuels destinés à segmenter l'offre. Ce display 100 % carton présente vos produits de façon attrayante et organisée."
+        },
+        {
+          "question": "Le box carton avec barquettes est-il personnalisable ?",
+          "answer": "Oui. Il est personnalisable sur demande et peut être adapté aux dimensions de vos produits comme à vos contraintes d'implantation en pharmacie ou parapharmacie. Les barquettes sont découpées avec des empreintes et l'ensemble est réalisé en découpe à la forme."
+        },
+        {
+          "question": "Quelle impression est utilisée sur ce display carton ?",
+          "answer": "Le box est imprimé en quadri numérique HD, sur carton micro-cannelure. Chez Kontfeel, l'impression se fait à l'encre végétale dans un atelier certifié Imprim'Vert, sur du carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC)."
+        },
+        {
+          "question": "Comment obtenir un box carton avec barquettes sur mesure ?",
+          "answer": "Notre bureau d'études conçoit votre display selon vos produits et votre objectif, avec design et PAO contrôlés avant fabrication. Vous validez un BAT (bon à tirer) avant lancement, le tout fabriqué en France avec un interlocuteur unique. Le devis sur mesure est établi sous 24 à 48 h."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "PATRICIA REMY LEGRAND",
+          "quote": "Laetitia a été à l'écoute de mon projet et m'a fait une offre commerciale intéressante. Mon magasin a pu profiter de caisses en carton à l'effigie de notre logo pour réaliser un podium commerçant et attractif. Objectif atteint ! Merci KONTFEEL, vous êtes au top !"
+        },
+        {
+          "name": "Manu Jenni",
+          "quote": "Plusieurs commandes réalisées chez Kontfeel pour des display et jamais déçue. Réactivité et qualité ! Merci Julie et l'équipe ! Je recommande vivement Manuella - MANY"
+        }
+      ]
+    }
+  ]
+}

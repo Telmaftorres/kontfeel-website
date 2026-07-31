@@ -1,0 +1,153 @@
+{
+  "title": "Display métal",
+  "seoTitle": "Display métal pour charges lourdes",
+  "seoDescription": "Découvrez le display métal, une PLV made in France pour la mise en avant de produits automobile en concessions. Consultez notre bureau d’étude pour votre projet de présentoir métallique.",
+  "parentHref": "/mobilier-commercial/presentoir-metal",
+  "parentLabel": "Présentoirs métal et permanents",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le display métal se compose de <strong>4 plateaux en tôle</strong> permettant la charge de 25 Kg par niveau. La jupe en partie basse est soudée puis habillée d’un décor PVC imprimé en quadri HD. Enfin le display métal est équipé de roulettes dont 2 avec freins pour faciliter l’utilisation en point de vente. Ce <strong>présentoir métallique </strong>est peint en RAL noir pour rappeler l’univers de la marque et permettre une communication professionnelle.</p><ul><li>Ossature monobloc </li><li>Dimensions 565 X 365 X 1800 MM</li><li>Kit habillage interchangeable</li><li>Remis sur palette 600 x 400 mm</li></ul><p><strong>Astuce :</strong> Le display métal se personnalise avec l’ajout de <strong>PLV wobbler</strong> ou de <strong>signalétique </strong>pour communiquer sur une animation commerciale ou une promotion permettant la mise en avant d’un produit spécifique. Un <a href=\"/plv/stop-rayon-magnetique\">arrêt de rayon aimanté</a> renforce aussi le repérage du produit en linéaire.</p><p>Retrouvez d’autres réalisations de <a href=\"/mobilier-commercial/presentoir-metal\">PLV métal</a> la mise en avant de vos produits techniques chez vos revendeurs.</p>",
+  "image": "/assets/produits/display-metal-automobile.jpg",
+  "imageAlt": "Display métal",
+  "gallery": [
+    "/assets/produits/display-metallique.jpg",
+    "/assets/produits/display-metal-pour-charges-lourdes.jpg",
+    "/assets/produits/display-en-metal-pour-magasin.jpg",
+    "/assets/produits/display-metal-pour-produits.jpg",
+    "/assets/produits/display-metal.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Display métal et autres mobiliers de présentation : comment choisir",
+      "subtitle": "Repères matière, habillage et usage pour positionner le display métal face à d'autres solutions de présentation permanentes.",
+      "columns": [
+        {
+          "label": "Display métal"
+        },
+        {
+          "label": "Présentoir PLV plastique"
+        },
+        {
+          "label": "Stèle"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Tôle métal, ossature monobloc"
+            },
+            {
+              "value": "PVC / PMMA"
+            },
+            {
+              "value": "Plastique ou métal"
+            }
+          ]
+        },
+        {
+          "criterion": "Habillage / impression",
+          "cells": [
+            {
+              "value": "Décor PVC imprimé en quadri HD, kit interchangeable"
+            },
+            {
+              "value": "Impression haute définition"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Mobilité",
+          "cells": [
+            {
+              "value": "Roulettes dont 2 avec freins"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Charge supportée",
+          "cells": [
+            {
+              "value": "25 kg par niveau (4 plateaux)"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "PLV permanente en point de vente"
+            },
+            {
+              "value": "PLV premium durable"
+            },
+            {
+              "value": "Glorification de produit, mobilier haut de gamme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le display métal",
+      "items": [
+        {
+          "question": "Quelle charge supporte le display métal ?",
+          "answer": "Le display métal se compose de 4 plateaux en tôle permettant la charge de 25 kg par niveau. L'ossature monobloc et la jupe soudée en partie basse assurent la stabilité de l'ensemble."
+        },
+        {
+          "question": "Comment le display métal est-il personnalisé ?",
+          "answer": "La jupe en partie basse est habillée d'un décor PVC imprimé en quadri HD. Le display est peint en RAL noir pour rappeler l'univers de la marque, et il est équipé d'un kit d'habillage interchangeable. Il peut aussi recevoir une PLV wobbler, de la signalétique ou un arrêt de rayon aimanté pour renforcer le repérage du produit en linéaire."
+        },
+        {
+          "question": "Le display métal est-il facile à déplacer en magasin ?",
+          "answer": "Oui. Le display est équipé de roulettes, dont 2 avec freins, pour faciliter son utilisation et son déplacement en point de vente."
+        },
+        {
+          "question": "Quelles sont les dimensions et le conditionnement ?",
+          "answer": "Le display métal mesure 565 x 365 x 1800 mm. Il est remis sur palette au format 600 x 400 mm. La fabrication est française et démarre après validation du bon à tirer (BAT)."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir métal à étagères en magasin",
+      "content": "<p>Pour un acteur du secteur Bricolage &amp; Maison, nos équipes ont conçu et fabriqué un présentoir métallique destiné à assurer la visibilité de la marque et à identifier les produits en magasin. Modélisé en 3D puis réalisé en prototype, ce mobilier illustre notre approche sur mesure, de la conception à la logistique. Découvrez le détail de <a href=\"/realisations-plv/presentoir-metal-a-etageres-pour-commerce\">cette réalisation de PLV métallique pour le commerce</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

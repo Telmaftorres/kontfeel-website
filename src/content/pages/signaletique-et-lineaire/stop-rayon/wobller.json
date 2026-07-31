@@ -1,0 +1,35 @@
+{
+  "seoTitle": "Wobbler personnalisé — Stop-rayon oscillant PVC | KONTFEEL",
+  "seoDescription": "Wobbler PVC imprimé sur mesure : stop-rayon oscillant qui attire l'œil par le mouvement. Découpe à la forme, attache adhésive ou aimantée, fabrication française.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Wobbler",
+      "subheading": "Le stop-rayon qui oscille — un petit panneau monté sur une tige flexible qui bouge au moindre courant d'air. L'œil humain est programmé pour détecter le mouvement : le wobbler exploite ce réflexe pour signaler une promo, un nouveau produit ou une marque.",
+      "image": "/assets/produits/Wobbler-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Wobbler PVC personnalisé en rayon",
+      "badges": [
+        { "text": "Attire l'œil par le mouvement", "green": false },
+        { "text": "Découpe à la forme", "green": false },
+        { "text": "Fabrication française", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quand le wobbler est-il efficace ?",
+      "content": "<p>Le <strong>wobbler</strong> tire son nom de l'anglais <em>to wobble</em> (osciller). Son fonctionnement repose sur un principe simple : <strong>au milieu d'un rayon statique, tout ce qui bouge capte l'œil</strong>. Une promo signalée par un wobbler génère 3 à 5 fois plus de regards qu'un simple stop-rayon plat.</p><p>Trois cas typiques où il fait la différence :</p><ul><li><strong>Promo prix éclair en GMS</strong> : annonce d'un nouveau prix ou d'une offre limitée — le mouvement attire le regard du client qui passe vite.</li><li><strong>Nouveau produit en linéaire</strong> : signale l'arrivée d'une nouveauté noyée parmi 50 références concurrentes.</li><li><strong>Rappel de marque en pharmacie ou parapharmacie</strong> : sur un linéaire dense de petits packs, le wobbler isole visuellement votre marque.</li></ul><p>Nos wobblers sont en <strong>PVC rigide ou carton compact</strong>, montés sur tige flexible PVC, avec attache adhésive double-face ou pince magnétique selon votre mobilier. <strong>Découpe à la forme libre</strong> (rond, étoile, silhouette produit).</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un wobbler à imprimer ?",
+      "body": "Donnez-nous le format, la forme (rond, découpe libre), le type d'attache et votre visuel — on cale les quantités et le délai de livraison.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

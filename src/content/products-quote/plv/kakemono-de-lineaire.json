@@ -1,0 +1,128 @@
+{
+  "title": "Kakémono de linéaire",
+  "seoTitle": "Concevez Votre Kakémono de linéaire Personnalisé | Unique et Attractif",
+  "seoDescription": "Kontfeel conçoit des kakémonos  de linéaire sur mesure et personnalisés, parfaitement adapté à vos besoins, pour des résultats garantis!",
+  "parentHref": "/signaletique-et-lineaire/joue-de-lineaire-et-descente",
+  "parentLabel": "Joue de linéaire et descente",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Le kakémono de linéaire permet de segmenter le linéaire en point de vente. Accroché sur une potence magnétique, la PLV est suspendue pour séparer l'espace des univers produits ou des marques. Dans le même esprit, le <a href=\"/plv/separateur-de-rayon-vertical\">balisage vertical de gondole</a> délimite nettement chaque zone, tandis qu’un <a href=\"/plv/fronton-lineaire\">bandeau de tête de rayon</a> coiffe l’ensemble pour un repérage à distance.</p><ul><li>Matière PVC 1200 microns</li><li>Dimensions : 150 x 500 mm</li><li>Impression numérique recto verso</li><li>Potence magnétique aimanté multi positions</li></ul>",
+  "image": "/assets/produits/Kakemono-de-lineaire-en-PVC-souple.jpg",
+  "imageAlt": "Kakémono de linéaire",
+  "gallery": [
+    "/assets/produits/Kakemono-de-lineaire-avec-potence-magnetique.jpg",
+    "/assets/produits/Kakemono-de-lineaire-en-PVC-imprime_1.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Kakémono de linéaire et autres supports de balisage",
+      "subtitle": "Repères pour situer le kakémono de linéaire parmi les supports de signalétique en rayon. Chaque support se choisit selon l'emplacement et le message à transmettre.",
+      "columns": [
+        {
+          "label": "Kakémono de linéaire"
+        },
+        {
+          "label": "Stop rayon"
+        },
+        {
+          "label": "Fronton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "PVC 1200 microns"
+            },
+            {
+              "value": "Papier ou PVC"
+            },
+            {
+              "value": "Carton ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Potence magnétique aimantée multi-positions"
+            },
+            {
+              "value": "Twister, adhésif ou magnet (gondoles métalliques)"
+            },
+            {
+              "value": "Bandes magnétiques avec adhésif / système d'emboîtement"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique recto verso"
+            },
+            {
+              "value": "Personnalisée à l'image de la marque"
+            },
+            {
+              "value": "Numérique HD, sur 1 ou 2 faces"
+            }
+          ]
+        },
+        {
+          "criterion": "Fonction",
+          "cells": [
+            {
+              "value": "Segmenter le linéaire, séparer les univers produits ou les marques"
+            },
+            {
+              "value": "Souligner une nouveauté, une promotion ou une opération spéciale"
+            },
+            {
+              "value": "Segmenter l'offre en hauteur, au sommet des gondoles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le kakémono de linéaire",
+      "items": [
+        {
+          "question": "À quoi sert le kakémono de linéaire ?",
+          "answer": "Le kakémono de linéaire permet de segmenter le linéaire en point de vente. Suspendu sur une potence magnétique, il sépare l'espace des univers produits ou des marques."
+        },
+        {
+          "question": "Comment se fixe-t-il en rayon ?",
+          "answer": "Il s'accroche sur une potence magnétique aimantée multi-positions, ce qui permet de l'installer et de le repositionner facilement en rayon."
+        },
+        {
+          "question": "Quelles sont les dimensions et la matière ?",
+          "answer": "Il est réalisé en PVC 1200 microns, au format 150 x 500 mm, avec une impression numérique recto verso."
+        },
+        {
+          "question": "Le visuel est-il visible des deux côtés du rayon ?",
+          "answer": "Oui. Grâce à l'impression numérique recto verso, le message est lisible dans les deux sens du parcours client."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Balisage de linéaire en magasin",
+      "content": "<p>Il existe de multiples techniques de merchandising pour baliser un linéaire de façon efficace : PLV, stop rayon, fronton ou kakémono suspendu. Les équipes Kontfeel interviennent sur la mise en avant de l'offre pour que les consommateurs identifient en un coup d'œil la promotion ou la nouveauté en rayon. Découvrez notre approche du <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">merchandising de rayon sur mesure</a>, de la conception à la logistique.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        }
+      ]
+    }
+  ]
+}

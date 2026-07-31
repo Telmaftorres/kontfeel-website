@@ -1,0 +1,146 @@
+{
+  "title": "Stop rayon rond",
+  "seoTitle": "PLV Stop rayon rond personnalisable pour gondole magasin",
+  "seoDescription": "PLV indispensable et originale pour les gondoles de magasins, le stop rayon rond se fixe de différentes manières pour être visible par le plus grand nombre.",
+  "parentHref": "/plv/stop-rayon",
+  "parentLabel": "Stop-rayon",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>Ce stop rayon rond est économique et facile à déployer sur les gondoles en magasin. Équipe d'un <strong>twister en aluminium</strong>, la PLV se fixe de différentes manières pour être visible par le plus grand nombre sans gêner la prise en main des produits.</p><ul><li>Stop rayon PVC 280 microns</li><li>Impression quadri R° seul</li><li>Diamètre 10 cm</li><li>Twister adhésif en aluminium</li></ul><p>{barre}<br><strong>Astuce :</strong> Ce stop rayon rond peut aussi être imprimé sur un support papier pour une implantation éphémère. Il partage la même fixation orientable que notre <a href=\"/plv/stop-rayon-avec-twister-alu\">modèle à twister aluminium</a>.</p><p>Retrouvez l'ensemble de nos solutions de <a href=\"/plv-lineaire\">PLV de linéaire</a> pour améliorer votre visibilité en magasin. </p>",
+  "image": "/assets/produits/Stop%20rayon%20rond%20pvc.jpg",
+  "imageAlt": "Stop rayon rond",
+  "gallery": [
+    "/assets/produits/Stop%20rayon%20rond%20sur%20mesure.jpg",
+    "/assets/produits/Stop%20rayon%20rond%20magasin_1.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Stop rayon rond : comparatif des modèles de stop rayon",
+      "subtitle": "Repères pour choisir la fixation et le support adaptés à votre balisage de linéaire. Selon les éléments décrits par Kontfeel pour chaque modèle ; « Non précisé » lorsque la donnée n'est pas indiquée.",
+      "columns": [
+        {
+          "label": "Stop rayon rond"
+        },
+        {
+          "label": "Stop rayon aimanté"
+        },
+        {
+          "label": "Stop rayon plastique"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Support / matière",
+          "cells": [
+            {
+              "value": "PVC 280 microns (option papier pour implantation éphémère)"
+            },
+            {
+              "value": "PVC"
+            },
+            {
+              "value": "Plastique"
+            }
+          ]
+        },
+        {
+          "criterion": "Fixation",
+          "cells": [
+            {
+              "value": "Twister adhésif en aluminium (orientable)"
+            },
+            {
+              "value": "Aimant (gondoles métalliques)"
+            },
+            {
+              "value": "Patte avec scotch double face"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri recto seul"
+            },
+            {
+              "value": "Deux faces"
+            },
+            {
+              "value": "Offset"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / forme",
+          "cells": [
+            {
+              "value": "Rond, diamètre 10 cm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Forme de découpe originale"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Balisage de gondole, économique et facile à déployer"
+            },
+            {
+              "value": "Délimiter une offre en rayon, gondoles métalliques"
+            },
+            {
+              "value": "GMS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Stop rayon rond",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le stop rayon rond ?",
+          "answer": "Le stop rayon rond est fabriqué en PVC 280 microns, avec une impression quadri en recto seul et un diamètre de 10 cm. Il peut aussi être imprimé sur un support papier pour une implantation éphémère."
+        },
+        {
+          "question": "Comment se fixe-t-il en linéaire ?",
+          "answer": "Il est équipé d'un twister adhésif en aluminium qui permet une fixation orientable sur les gondoles. Cette fixation est partagée avec notre modèle de stop rayon à twister aluminium, et la PLV se positionne pour rester visible sans gêner la prise en main des produits."
+        },
+        {
+          "question": "Le stop rayon rond est-il personnalisable ?",
+          "answer": "Oui. Comme l'ensemble des PLV de linéaire Kontfeel, il est imprimé à la demande en quadrichromie à l'image de votre marque, pour relayer une nouveauté, une promotion ou une opération spéciale en un coup d'œil."
+        },
+        {
+          "question": "Le stop rayon rond est-il éco-responsable ?",
+          "answer": "Kontfeel privilégie une impression à l'encre végétale dans un atelier certifié Imprim'Vert et une fabrication française. Le stop rayon rond peut par ailleurs être décliné sur support papier pour une implantation éphémère."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Baliser un linéaire en magasin",
+      "content": "<p>Il existe de multiples techniques de merchandising pour baliser efficacement un linéaire en magasin : PLV, stop rayon, fronton, kakémono suspendu ou habillage de tablettes. Les équipes Kontfeel interviennent sur la mise en avant de l'offre afin que les consommateurs identifient en un coup d'œil la promotion en tête de gondole ou la nouveauté en linéaire, jusqu'à la réorganisation des gammes via des planogrammes.</p><p>Conception, fabrication et logistique sont assurées sur mesure par Kontfeel, en production française intégrée. Découvrez le détail de cette opération de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">mise en avant en tête de gondole</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Cepasco Spigol",
+          "quote": "très satisfait de la prestation (stop rayon et petit présentoir)"
+        },
+        {
+          "name": "Chargé de com MAA",
+          "quote": "La Franchise Marché aux Affaires travaille avec Kontfeel pour plusieurs PLV pour nos magasins (habillage TG, stop rayon, contour prix...). Nous sommes très satisfaits de la qualité des produits, de la rapidité de livraison et de l'accompagnement durant le processus."
+        }
+      ]
+    }
+  ]
+}

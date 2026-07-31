@@ -1,0 +1,228 @@
+{
+  "seoTitle": "Plv coffret en carton pour un packaging personnalisé à votre image",
+  "seoDescription": "Kontfeel crée pour votre image des coffrets, packaging en carton sur mesure avec une impression HD et des finitions personnalisées. Contactez-nous!",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Coffrets cartons",
+      "subheading": "Le coffret carton premium qui fait de l'unboxing une expérience",
+      "intro": "Pensé pour **offrir, valoriser ou éditer en série limitée**, le coffret carton se décline avec fond automatique ou fermeture aimantée et un **calage intérieur sur mesure**. Les finitions luxe (dorure, gaufrage, vernis sélectif) signent une expérience d'**unboxing mémorable**. Fabriqué à votre image, il donne à votre produit l'écrin qu'il mérite.",
+      "image": "/assets/produits/Boite-Coffret-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Coffret carton premium sur mesure",
+      "badges": [
+        {
+          "text": "Finitions premium",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Coffrets cartons",
+      "products": [
+        {
+          "title": "Coffret bouteille",
+          "image": "/assets/produits/Coffret-Bouteille-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret bouteille",
+          "description": "A votre image, nous concevons sur mesure des coffrets publicitaires de bouteilles sécurisés, avec une impression HD et surtout de nombreuses possibilités de finition.",
+          "href": "/impression/coffret-bouteille-personnalise"
+        },
+        {
+          "title": "Coffret écrin",
+          "image": "/assets/produits/Ecrin-1170x780px-Kontfeel-2_1.jpg",
+          "imageAlt": "Coffret écrin",
+          "description": "Fabriqué à la demande et sur mesure, nos réalisations de coffret écrin en carton sont personnalisées, et étudiées pour protéger votre produit.",
+          "href": "/impression/coffret-ecrin"
+        },
+        {
+          "title": "Coffret écrin avec fermeture aimantée",
+          "image": "/assets/produits/coffret-ecrin-avec-fermeture-aimant.jpg",
+          "imageAlt": "Coffret écrin avec fermeture aimantée",
+          "description": "Découvrez nos coffrets écrins avec fermeture aimantée personnalisables pour une expérience d'ouverture de produit unique. Protégez et mettez en valeur vos produits avec une mousse découpée sur mesure.",
+          "href": "/impression/coffret-ecrin-avec-fermeture-aimantee"
+        },
+        {
+          "title": "Coffret présentation",
+          "image": "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret présentation",
+          "description": "Si vous cherchez des outils promotionnels sur mesure, Kontfeel vous propose des coffrets de présentation pour évènements: salon, stand, magasin.",
+          "href": "/impression/coffret-presentation"
+        },
+        {
+          "title": "Coffret de presse",
+          "image": "/assets/produits/Dossier-Presse-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Coffret de presse",
+          "description": "Le coffret de presse est personnalisable et peut contenir des échantillons de produit présentés lors d'un lancement de produit.",
+          "href": "/impression/coffret-presse"
+        },
+        {
+          "title": "Etui coffret",
+          "image": "/assets/produits/Etui-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Etui coffret",
+          "description": "L’étui coffret est un packaging en carton pouvant s’adapter à tous types de produits : bouteilles, accessoires, produits High Tech, etc.",
+          "href": "/impression/etui-coffret"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Coffret : l'emballage qui transforme un produit en cadeau",
+      "content": "<a href=\"/assets/produits/Boite-Coffret-1170x780px-Kontfeel_1.jpg\"></a><h2>Le coffret carton : l'emballage qui assure la protection de votre produit</h2><p>Ultra personnalisables, nos packagings sous forme de coffret carton sont imprimés recto ou recto/verso et fabriqués en carton micro cannelure ou en carte graphique.</p><p>Pour optimiser les conditions de livraison et de stockage, nos fabrications de coffret carton sont généralement livrées à plat et se montent très facilement par encliquetage. Pour une finition personnalisée, vous pouvez opter pour des options de pelliculage mat ou brillant, vernis sélectif, finition anti-rayures mais aussi des fermetures spécifiques type rabat aimanté ou velcro mais aussi l'insertion de calage produit en carton ou en mousse.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Emballer, protéger et valoriser vos produits",
+      "content": "<p>Le coffret carton emballe facilement vos produits, cadeaux et goodies tout en assurant leur protection. Personnalisé avec votre logo, vos textes, vos inscriptions ou vos visuels, il attire l'œil en point de vente et soigne la présentation d'un produit en caisse comme à l'expédition. En tant que fabricant de PLV, Kontfeel prend en charge l'ensemble du projet : design du coffret, réalisation du packaging et livraison. N'hésitez pas à nous faire part de vos besoins en coffrets carton personnalisables pour étudier la solution la mieux adaptée.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Choisir le bon coffret selon l'usage",
+      "subtitle": "Repères pour orienter votre projet parmi nos déclinaisons de coffrets carton.",
+      "columns": [
+        {
+          "label": "Coffret carton"
+        },
+        {
+          "label": "Coffret écrin"
+        },
+        {
+          "label": "Coffret bouteille"
+        },
+        {
+          "label": "Étui coffret"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Coffret cadeau, packaging produit, emballage e-commerce, point de vente"
+            },
+            {
+              "value": "Cadeaux clients et partenaires, produits haut de gamme, packaging exclusif de marque"
+            },
+            {
+              "value": "Présentation et protection de bouteilles d'excellence, cuvées, cadeaux"
+            },
+            {
+              "value": "Produits pharmaceutiques, High Tech, accessoires, échantillons"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière / montage",
+          "cells": [
+            {
+              "value": "Carton micro cannelure ou carte graphique, livré à plat, montage par encliquetage"
+            },
+            {
+              "value": "Carton, fabriqué à la demande"
+            },
+            {
+              "value": "Carton, fabriqué à la demande"
+            },
+            {
+              "value": "Carton, ouverture par couvercle ou fourreau coulissant"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions disponibles",
+          "cells": [
+            {
+              "value": "Pelliculage mat ou brillant, vernis sélectif, anti-rayures, rabat aimanté, velcro, calage carton ou mousse"
+            },
+            {
+              "value": "Pelliculage, vernis sélectif, fermeture par aimant, calage mousse, papier de soie, marquage à chaud, dorure or/argent"
+            },
+            {
+              "value": "Découpe de fenêtre, pelliculage, vernis sélectif, impression or/argent, dorure à chaud, flash code, RFID, code barre"
+            },
+            {
+              "value": "Vernis, pelliculage, gaufrage, découpe d'une fenêtre en PVC"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Coffrets cartons",
+      "items": [
+        {
+          "question": "En quelle matière sont fabriqués vos coffrets carton ?",
+          "answer": "Nos coffrets carton sont fabriqués en carton micro cannelure ou en carte graphique, imprimés recto ou recto/verso. Ils sont livrés à plat pour optimiser le stockage et le transport, et se montent très facilement par encliquetage."
+        },
+        {
+          "question": "Quelles options de finition sont possibles ?",
+          "answer": "Plusieurs finitions sont disponibles selon le rendu recherché : pelliculage mat ou brillant, vernis sélectif, finition anti-rayures, fermetures spécifiques type rabat aimanté ou velcro, ainsi que l'insertion d'un calage produit en carton ou en mousse."
+        },
+        {
+          "question": "Le coffret peut-il être entièrement personnalisé à notre image ?",
+          "answer": "Oui. Le coffret est imprimé avec votre logo, vos textes, vos inscriptions ou vos visuels. Notre bureau d'études et notre studio PAO conçoivent le coffret en fonction de votre produit et de vos objectifs ; la fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Vos coffrets sont-ils éco-responsables ?",
+          "answer": "Kontfeel privilégie un carton issu de forêts gérées durablement (certifications FSC et PEFC), recyclable, et une impression à l'encre végétale dans un atelier certifié Imprim'Vert. La fabrication est française et les coffrets livrés à plat réduisent le volume transporté."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Charlotte Vicedo",
+          "quote": "Nous avons commandé des présentoirs à bouteilles le mois dernier : produits de très bonne qualité que ce soit au niveau de la solidité des matériaux cartons que de la qualité d'impression."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un coffret premium à concevoir ?",
+      "body": "Dimensions du produit, volume estimé, finitions souhaitées et délai cible — on revient avec un prototype 3D et un prix sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

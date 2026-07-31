@@ -1,0 +1,133 @@
+{
+  "title": "Display de sol compact",
+  "seoTitle": "Display de sol compact en carton",
+  "seoDescription": "Découvrez notre display de sol compact en carton pour une visibilité optimale de vos produits en magasin. Stabilité garantie grâce à son pied en alikux !",
+  "parentHref": "/display-plv/fsdu",
+  "parentLabel": "Présentoirs étagères et FSDU",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le display de sol compact est un présentoir en carton conçu pour optimiser la visibilité de vos produits en magasin dans des espaces restreints. Le display est équipé d'un pied de maintien en pvc alvéolaire, pour lui assurer une bonne stabilité , empêchant tout balancement, même dans des environnements soumis à de forts passages.</p><ul><li>Matière carton micro cannelure</li><li>Dimensions 240 x 222 x 1600 mm</li><li>Impression numérique</li><li>Emballage unitaire</li></ul><p>Astuce : Le display de sol compact peut être complété d’ILV composé de <a href=\"/plv/wobbler\">wobbler suspendu</a> ou de <a href=\"/plv/stop-rayon-personnalise\">balisage de rayon sur mesure</a> pour mettre en relief votre offre en point de vente. </p><p>Retrouvez nos solutions de <a href=\"/plv-carton\">PLV carton</a> pour présenter votre offre en magasin.</p>",
+  "image": "/assets/produits/display-de-sol-compact.jpg",
+  "imageAlt": "Display de sol compact",
+  "gallery": [
+    "/assets/produits/display-carton-compact.jpg",
+    "/assets/produits/display-de-sol-compact-carton-sur-mesure.jpg",
+    "/assets/produits/plv-de-sol-compact.jpg",
+    "/assets/produits/display-de-sol-compact-en-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Display de sol compact face aux autres formats colonne",
+      "subtitle": "Repère factuel pour situer le display de sol compact parmi les présentoirs verticaux en carton de la gamme Kontfeel.",
+      "columns": [
+        {
+          "label": "Display de sol compact"
+        },
+        {
+          "label": "Présentoir colonne à broches 4 faces"
+        },
+        {
+          "label": "Présentoir colonne en carton personnalisable"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure, pied de maintien en PVC alvéolaire"
+            },
+            {
+              "value": "Carton avec crochets métalliques (option Akylux en extérieur)"
+            },
+            {
+              "value": "Carton avec ceinture redoublée"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Présentoir de sol vertical, adapté aux espaces restreints"
+            },
+            {
+              "value": "Présentoir 4 faces pour une communication à 360°"
+            },
+            {
+              "value": "Présentoir colonne au sol, étagères modulables"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Stabilité du pied PVC alvéolaire, sans balancement en forte affluence"
+            },
+            {
+              "value": "Visibilité sur les quatre faces, crochets pour produits suspendus"
+            },
+            {
+              "value": "Étagères modulables pour adapter le facing aux produits"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression numérique, compatible ILV (wobbler suspendu, balisage de rayon)"
+            },
+            {
+              "value": "Finition vernis brillant, communication sur 4 faces"
+            },
+            {
+              "value": "Fronton personnalisé, étagères modulables"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Display de sol compact",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué le display de sol compact ?",
+          "answer": "Il est réalisé en carton micro-cannelure, équipé d'un pied de maintien en PVC alvéolaire qui assure sa stabilité et empêche tout balancement, même dans des environnements à forte affluence. Chez Kontfeel, le carton est recyclable et issu de forêts gérées durablement (certifications FSC et PEFC), imprimé à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Quelles sont les dimensions du display de sol compact ?",
+          "answer": "Le display est proposé au format 240 x 222 x 1600 mm. Ce gabarit vertical permet d'optimiser la visibilité de vos produits en magasin tout en occupant un espace réduit, ce qui le rend adapté aux points de vente où la place au sol est limitée."
+        },
+        {
+          "question": "Peut-on personnaliser le display de sol compact ?",
+          "answer": "Oui. Le display est imprimé en impression numérique à l'image de votre marque. Il peut être complété par de l'ILV, composée de wobbler suspendu ou de balisage de rayon sur mesure, pour mettre en relief votre offre en point de vente. Le bureau d'études et le studio PAO de Kontfeel accompagnent la conception, avec fabrication lancée après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Sous quel délai obtenir un devis et comment est-il livré ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h. Le display de sol compact est conditionné en emballage unitaire. La fabrication est française et un interlocuteur unique suit votre projet de la conception à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

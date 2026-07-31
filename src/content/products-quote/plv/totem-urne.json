@@ -1,0 +1,136 @@
+{
+  "title": "Totem urne",
+  "seoTitle": "Totem urne en carton sur mesure",
+  "seoDescription": "Optez pour le totem urne personnalisé pour vos jeux concours. Porte-flyers, fente pour bulletins et récupération facile, il s'adapte parfaitement à vos besoins d'implantation.",
+  "parentHref": "/plv/totem-biscotte-carton",
+  "parentLabel": "Totems biscottes",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le totem urne est un équipement conçu pour les jeux concours, comprenant un <strong>porte-flyers</strong>, une <strong>fente </strong>pour les <strong>bulletins </strong>et une ouverture à l'arrière pour la récupération de ces derniers. Cette PLV totem urne est réalisé <strong>sur-mesure</strong> en fonction de votre besoin d’implantation.</p><ul><li>Format : 500 x 150 x 1750 mm </li><li>Impression quadri numérique</li><li>Découpe à la forme</li><li>Porte flyers + fente sur mesure</li></ul><p>Astuce : Le totem urne est complété d’un <strong>pied de maintien </strong>en Akilux<strong> </strong>pour permettre une <strong>meilleure stabilisation</strong> au sol de la PLV. Ce pied offre une bonne tenue du dispositif durant les dates de l'opération en magasin. Pour un simple relais d'information sans urne, préférez le <a href=\"/plv/totem-biscotte-rectangulaire\">totem porte-flyers sur pied</a> ; pour théâtraliser un grand jeu, complétez avec une <a href=\"/plv/arche-carton-jeu-concours\">structure d'animation événementielle</a>.</p><p>Découvrez l’ensemble de nos solutions <a href=\"/plv-carton\">PLV magasin</a> pour une mise en avant réussie.</p>",
+  "image": "/assets/produits/totem-carton-avec-urne.jpg",
+  "imageAlt": "Totem urne",
+  "gallery": [
+    "/assets/produits/totem-carton-urne.jpg",
+    "/assets/produits/totem-urne-en-carton.jpg",
+    "/assets/produits/totem-urne-pour-flyers.jpg",
+    "/assets/produits/totem-urne.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Totem urne ou totem carton : quel support choisir ?",
+      "subtitle": "Le totem urne est dédié au recueil de bulletins de jeux concours ; le totem carton est le support promotionnel vertical standard. Comparatif selon les éléments documentés pour chaque modèle.",
+      "columns": [
+        {
+          "label": "Totem urne"
+        },
+        {
+          "label": "Totem carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Jeux concours : recueil et récupération des bulletins"
+            },
+            {
+              "value": "Mise en avant d'une opération promotionnelle"
+            }
+          ]
+        },
+        {
+          "criterion": "Recueil de bulletins",
+          "cells": [
+            {
+              "value": "Fente pour les bulletins + ouverture arrière de récupération"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Porte-flyers",
+          "cells": [
+            {
+              "value": "Intégré (porte-flyers + fente sur mesure)"
+            },
+            {
+              "value": "Distributeur de flyers intégré en option"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique"
+            },
+            {
+              "value": "Impression quadri à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Sur mesure, découpe à la forme"
+            },
+            {
+              "value": "Sur mesure, plusieurs formats, découpe à la forme"
+            }
+          ]
+        },
+        {
+          "criterion": "Stabilisation au sol",
+          "cells": [
+            {
+              "value": "Pied de maintien en Akilux"
+            },
+            {
+              "value": "Pied de stabilisation en option"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totem urne",
+      "items": [
+        {
+          "question": "À quoi sert le totem urne ?",
+          "answer": "Le totem urne est un équipement conçu pour les jeux concours. Il comprend un porte-flyers, une fente pour déposer les bulletins et une ouverture à l'arrière pour récupérer ces derniers. Pour un simple relais d'information sans urne, on lui préfère un totem porte-flyers sur pied."
+        },
+        {
+          "question": "Le totem urne est-il personnalisable ?",
+          "answer": "Oui. La PLV totem urne est réalisée sur mesure en fonction de votre besoin d'implantation : impression quadri numérique, découpe à la forme et porte-flyers + fente dimensionnés sur mesure. Le studio Kontfeel assure la création graphique et le contrôle PAO avant impression."
+        },
+        {
+          "question": "Le totem urne est-il stable une fois installé en magasin ?",
+          "answer": "Le totem urne est complété d'un pied de maintien en Akilux qui assure une meilleure stabilisation au sol et une bonne tenue du dispositif pendant toute la durée de l'opération en magasin."
+        },
+        {
+          "question": "Le totem urne est-il éco-conçu ?",
+          "answer": "Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française. Le devis est établi sous 24 à 48h et la fabrication démarre après validation du bon à tirer (BAT), avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        }
+      ]
+    }
+  ]
+}

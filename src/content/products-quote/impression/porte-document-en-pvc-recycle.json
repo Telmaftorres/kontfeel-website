@@ -1,0 +1,114 @@
+{
+  "title": "Porte-document en PVC recyclé",
+  "seoTitle": "Porte-documents en PVC recyclé: la plv éco-responsable",
+  "seoDescription": "Créez un porte-documents durable en PVC recyclé, sur mesure et personnalisables par Kontfeel pour une utilisation optimale.",
+  "parentHref": "/stand-evenementiel/objets-publicitaires",
+  "parentLabel": "Objets publicitaires",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Ce porte-documents est un produit pratique et <strong>éco responsable</strong> conçu pour vous accompagner dans votre quotidien. Fabriqué à partir de <strong>bâches publicitaires</strong> obsolètes en PVC, ce porte-documents affiche un design unique et élégant. Il permet de valoriser vos anciens supports imprimés, comme un <a href=\"/stand-expo/roll-up-publicitaire\">enrouleur de salon</a> obsolète, tout en réduisant l’empreinte carbone de votre <strong>communication visuelle</strong>.</p><ul><li>Matière : bâche PVC obsolète</li><li>Dimensions : 26 x 34 cm</li><li>Confectionné dans un atelier de réinsertion</li><li>Demande de création sur mesure</li></ul><p>Ce porte-document en <strong>PLV recyclée</strong> est divisé en 3 compartiments, un compartiment pour des documents A4 pouvant contenir jusqu’à 50 feuilles et deux compartiments A5 pouvant contenir des cartes de visites ou différents documents. Dans le même esprit zéro déchet, découvrez aussi notre <a href=\"/mobilier-commercial/trousse-publicitaire-recyclee\">étui de rangement upcyclé</a>.</p>",
+  "image": "/assets/produits/porte-documents-en-bache-recycle.jpg",
+  "imageAlt": "Porte-document en PVC recyclé",
+  "gallery": [
+    "/assets/produits/porte-documents-en-bache.jpg",
+    "/assets/produits/porte-documents-bache-pvc.jpg",
+    "/assets/produits/porte-documents-en-pvc-recycle.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Porte-document en PVC recyclé : comment le situer dans notre gamme impression",
+      "subtitle": "Comparé à deux supports imprimés éco-responsables de notre catalogue, pour vous aider à choisir selon votre usage.",
+      "columns": [
+        {
+          "label": "Porte-document en PVC recyclé"
+        },
+        {
+          "label": "Cartonnette"
+        },
+        {
+          "label": "Sac personnalisé"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Bâche publicitaire en PVC obsolète revalorisée"
+            },
+            {
+              "value": "Carton compact ou carton kraft"
+            },
+            {
+              "value": "Papier couché, papier kraft ou tissu écologique"
+            }
+          ]
+        },
+        {
+          "criterion": "Démarche éco-responsable",
+          "cells": [
+            {
+              "value": "Upcycling d'anciens supports imprimés ; confectionné dans un atelier de réinsertion"
+            },
+            {
+              "value": "Carton recyclable, kraft biodégradable, pâte de bois certifiée PEFC et FSC"
+            },
+            {
+              "value": "Sacs 100 % recyclables, tissu écologique disponible"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Rangement et transport de documents au quotidien (1 compartiment A4 jusqu'à 50 feuilles + 2 compartiments A5)"
+            },
+            {
+              "value": "Mise en valeur du produit en linéaire (back card, accrochage sur broche)"
+            },
+            {
+              "value": "Distribution de produits en magasin et événementiel (salon)"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Demande de création sur mesure"
+            },
+            {
+              "value": "Dimensions exactes, épaisseur, impression une ou deux faces ; prototype avant lancement"
+            },
+            {
+              "value": "Choix du matériau et des formats ; prototype produit pour valider les finitions"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Porte-document en PVC recyclé",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué ce porte-document ?",
+          "answer": "Il est confectionné à partir de bâches publicitaires obsolètes en PVC, comme un enrouleur de salon arrivé en fin de vie. Cette démarche d'upcycling valorise d'anciens supports imprimés tout en réduisant l'empreinte carbone de votre communication visuelle."
+        },
+        {
+          "question": "Quelles sont ses dimensions et sa capacité de rangement ?",
+          "answer": "Le porte-document mesure 26 x 34 cm. Il est divisé en 3 compartiments : un compartiment A4 pouvant contenir jusqu'à 50 feuilles et deux compartiments A5 pour des cartes de visite ou différents documents."
+        },
+        {
+          "question": "Peut-on le personnaliser ou le commander sur mesure ?",
+          "answer": "Oui. Une demande de création sur mesure est possible. Comme pour l'ensemble de nos supports, un bureau d'études et un studio PAO accompagnent le projet, avec un interlocuteur unique dédié et un devis sous 24 à 48 h."
+        },
+        {
+          "question": "En quoi ce porte-document est-il une solution éco-responsable ?",
+          "answer": "Il s'inscrit dans une logique zéro déchet : la bâche PVC obsolète est réemployée plutôt que jetée, et la confection est réalisée dans un atelier de réinsertion. Cette approche prolonge la durée de vie de vos anciens supports de communication."
+        }
+      ]
+    }
+  ]
+}

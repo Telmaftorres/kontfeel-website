@@ -1,0 +1,142 @@
+{
+  "title": "Borne tactile",
+  "seoTitle": "Borne tactile pour mener une expérience shopper du bout des doigts",
+  "seoDescription": "Exposée sur votre stand durant un salon, installée dans un magasin ou dans votre hall d'accueil, la borne tactile éveille la curiosité d'un large public.",
+  "parentHref": "/stand-evenementiel/bornes-digitales",
+  "parentLabel": "Bornes digitales",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>PLV tactile pour une expérience shopper au bout des doigts</h2><p>La borne tactile permet de donner une dimension ludique à vos actions de communication. Exposée sur votre stand durant un salon, installée dans un magasin ou dans votre hall d'accueil, la borne tactile éveille la curiosité d'un large public et génère un premier contact avec vos visiteurs.</p><p>Nous intervenons pour la fabrication de bornes tactiles sur mesure et pour l'intégration de vos contenus interactifs pour obtenir une PLV digitale qui facilite la compréhension de votre activité en diffusant du contenu enrichi.</p>",
+  "image": "/assets/produits/Borne-Tactile-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Borne tactile",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Borne tactile et autres supports de PLV digitale",
+      "subtitle": "Repères pour situer la borne tactile parmi nos solutions d'affichage interactif sur mesure.",
+      "columns": [
+        {
+          "label": "Borne tactile"
+        },
+        {
+          "label": "Totem écran"
+        },
+        {
+          "label": "Borne tablette"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Type de support",
+          "cells": [
+            {
+              "value": "Borne à écran tactile interactif"
+            },
+            {
+              "value": "Totem vidéo, écran parfois tactile"
+            },
+            {
+              "value": "Support recevant une tablette tactile"
+            }
+          ]
+        },
+        {
+          "criterion": "Interaction visiteur",
+          "cells": [
+            {
+              "value": "Écran tactile interactif"
+            },
+            {
+              "value": "Affichage dynamique, version tactile possible"
+            },
+            {
+              "value": "Tablette tactile (Apple, Samsung, Acer…)"
+            }
+          ]
+        },
+        {
+          "criterion": "Contenus diffusés",
+          "cells": [
+            {
+              "value": "Catalogue produit, jeux concours, collecte d'opt-in"
+            },
+            {
+              "value": "Information enrichie et contenu vidéo"
+            },
+            {
+              "value": "Vidéo et applications spécifiques"
+            }
+          ]
+        },
+        {
+          "criterion": "Usages",
+          "cells": [
+            {
+              "value": "Magasin, stand de salon, hall d'accueil, restaurant"
+            },
+            {
+              "value": "Point de vente, salon, hall d'accueil d'entreprise"
+            },
+            {
+              "value": "Magasin, showroom, salon professionnel"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Fabrication sur mesure et intégration de contenus"
+            },
+            {
+              "value": "Personnalisation complète du châssis"
+            },
+            {
+              "value": "Fabrication sur mesure ou support sur stock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la borne tactile",
+      "items": [
+        {
+          "question": "Où installer une borne tactile ?",
+          "answer": "La borne tactile s'expose sur un stand durant un salon, s'installe dans un magasin ou dans un hall d'accueil. Elle éveille la curiosité d'un large public et génère un premier contact avec vos visiteurs. Dans un restaurant, elle permet aussi de présenter les menus et les plats de façon ludique et originale."
+        },
+        {
+          "question": "À quoi sert concrètement une borne tactile en point de vente ?",
+          "answer": "Elle peut guider les personnes, communiquer des informations, proposer des jeux concours, présenter et valoriser des produits ou encore récolter des opt-in. En diffusant du contenu enrichi, elle facilite la compréhension de votre activité et donne une dimension ludique à vos actions de communication."
+        },
+        {
+          "question": "Les bornes tactiles sont-elles fabriquées sur mesure ?",
+          "answer": "Oui. Kontfeel intervient pour la fabrication de bornes tactiles sur mesure et pour l'intégration de vos contenus interactifs (catalogue produit, jeux concours, collecte de coordonnées), afin d'obtenir une PLV digitale en accord avec votre image de marque."
+        },
+        {
+          "question": "Comment se déroule un projet de borne tactile avec Kontfeel ?",
+          "answer": "Vous recevez un devis sur mesure sous 24 à 48h, puis une étude technique et la création des contenus par notre studio design et PAO. La fabrication, française, démarre après validation du BAT (bon à tirer), et vous bénéficiez d'un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Mila GROUPE EMILE",
+          "quote": "Impressions au top pour un stand de salon : impeccable ! Hyper réactifs, service rapide et efficace. Un grand merci à Julie pour ses précieux conseils et sa bonne humeur 😊 Je recommande vivement !"
+        },
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Elise Z",
+          "quote": "Nous avons eu une excellente expérience avec Kontfeel. La qualité de service est remarquable — un grand merci à Julie qui est au top : réactive, toujours à l’écoute et disponible."
+        }
+      ]
+    }
+  ]
+}

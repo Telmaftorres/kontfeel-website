@@ -1,0 +1,320 @@
+{
+  "seoTitle": "Packaging et coffrets sur mesure — étuis, valises, cartonnettes | KONTFEEL",
+  "seoDescription": "Packaging produit, coffrets cadeaux, étuis, fourreaux, cartonnettes et valises de présentation. Fabrication française, carton FSC, encres végétales, devis sous 24h.",
+  "siloSlug": "packaging-et-coffrets",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Packaging et coffrets",
+      "subheading": "Séduisez vos clients avec un packaging personnalisé qui reflète votre marque et met en valeur vos produits. Habiller votre produit pour le mettre en valeur, le protéger lorsqu'il est fragile ou de valeur et permettre de le transporter en toute sécurité — du coffret cadeau premium au sleeve cosmétique en passant par la valise commerciale, quatre familles entièrement personnalisables par l'impression de logo, textes et visuels pour couvrir toute la chaîne du contenant.",
+      "image": "/assets/produits/Boite-Coffret-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Coffret carton sur mesure pour produit premium",
+      "gallery": [
+        "/assets/produits/Boite-Coffret-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Cartonnette-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Coffret-Bouteille-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/Etui-1170x780-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Carton FSC / PEFC",
+          "green": true
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Quatre familles pour couvrir toute la chaîne du contenant",
+      "subtitle": "Au lieu de comparer 30 références, commencez par identifier votre intention : emballer un produit fragile en rayon, glorifier un cadeau premium, transporter une démo commerciale ou habiller un produit déjà conditionné. Chaque famille regroupe les packagings qui partagent la même logique d'usage et tous se personnalisent par l'impression de votre logo, de vos textes et de vos visuels.",
+      "products": [
+        {
+          "title": "Valises de présentation",
+          "image": "/assets/produits/Valise-Presentation-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Valise de présentation commerciale en carton",
+          "tag": "Démonstration commerciale",
+          "description": "Valise carton personnalisée avec calage produits intérieur pour transporter votre démo en clientèle, sur salon ou en formation. Légère, robuste, à votre image.",
+          "href": "/impression/valise-demonstration-commerciale",
+          "specs": [
+            {
+              "text": "Calage produits sur mesure"
+            },
+            {
+              "text": "Poignée intégrée"
+            },
+            {
+              "text": "Impression HD à votre image"
+            },
+            {
+              "text": "Carton micro-cannelure"
+            }
+          ]
+        },
+        {
+          "title": "Emballages personnalisés et cartonnettes",
+          "image": "/assets/produits/Cartonnette-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Cartonnette personnalisée emballage produit",
+          "tag": "Emballage primaire",
+          "description": "Boîte carton ou cartonnette imprimée à votre marque pour vendre en rayon, conçue pour protéger vos produits tout en les mettant en valeur. Impression recto seul ou recto/verso, carton micro-cannelure ou carte graphique, petite ou grande série, livrable à plat (stockage facile, approvisionnement par lots) ou monté.",
+          "href": "/impression/cartonnette",
+          "specs": [
+            {
+              "text": "Carton compact ou ondulé"
+            },
+            {
+              "text": "Impression offset / numérique"
+            },
+            {
+              "text": "Petite ou grande série"
+            },
+            {
+              "text": "Vernis, pelliculage, gaufrage"
+            }
+          ]
+        },
+        {
+          "title": "Coffrets cartons",
+          "image": "/assets/produits/Coffret-Bouteille-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Coffret bouteille premium en carton",
+          "tag": "Cadeau & premium",
+          "description": "Coffret bouteille, coffret cadeau ou coffret produit haut de gamme, parfait pour emballer des biens, cadeaux ou goodies particulièrement fragiles ou de valeur. Fond automatique ou aimanté, finitions luxe (dorure, gaufrage, vernis sélectif) pour faire bonne impression et soigner l'expérience d'unboxing.",
+          "href": "/impression/coffret-carton",
+          "specs": [
+            {
+              "text": "Fond automatique ou aimanté"
+            },
+            {
+              "text": "Finitions premium"
+            },
+            {
+              "text": "Calage intérieur sur mesure"
+            },
+            {
+              "text": "Idéal vins, parfums, gourmet"
+            }
+          ]
+        },
+        {
+          "title": "Étuis et fourreaux personnalisés",
+          "image": "/assets/produits/Etui-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Étui et fourreau carton personnalisé",
+          "tag": "Sleeve produit",
+          "description": "Étui carton ou fourreau (sleeve) glissé autour de votre produit ou de son emballage primaire. Communication ponctuelle, opération promo ou habillage cosmétique.",
+          "href": "/packaging-et-coffrets/etuis-et-fourreaux-personnalises",
+          "specs": [
+            {
+              "text": "Sleeve glissable"
+            },
+            {
+              "text": "Petit format compact"
+            },
+            {
+              "text": "Impression quadri"
+            },
+            {
+              "text": "Idéal cosmé, parfumerie, gourmet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Quel packaging pour quel objectif ?",
+      "content": "<p>Le <strong>packaging</strong> ne se résume pas à un emballage : c'est le premier contact physique entre votre marque et le client. Utilisée en magasin pour emballer des produits parfois fragiles ou de valeur et permettre au client de transporter ses achats en toute sécurité, la PLV packaging protège autant qu'elle séduit. Selon que vous voulez <strong>séduire en rayon</strong>, <strong>offrir une expérience d'unboxing</strong>, <strong>transporter une démo commerciale</strong> ou <strong>protéger un produit fragile</strong>, le format change radicalement.</p><p>Quatre questions pour cibler la bonne solution :</p><ul><li><strong>Vous emballez un produit unique à vendre en rayon</strong> (cosmétique, alimentaire, accessoire) ? → la <strong>cartonnette</strong> ou l'<strong>étui personnalisé</strong>, emballage primaire imprimé à votre marque, recto seul ou recto/verso.</li><li><strong>Vous offrez un produit premium ou un cadeau d'entreprise</strong> (vin, parfum, gourmet) ? → le <strong>coffret carton</strong> à fond automatique ou aimanté, conçu pour protéger des biens, cadeaux ou goodies de valeur tout en les mettant en valeur, finitions luxe possibles.</li><li><strong>Vous voulez transporter une démo commerciale</strong> en clientèle ou sur salon ? → la <strong>valise de présentation</strong> avec calage produits intérieur.</li><li><strong>Vous habillez un produit déjà emballé</strong> avec un sleeve marketing ? → le <strong>fourreau personnalisé</strong>, glissé autour du produit ou de son packaging primaire.</li></ul><p>Tous nos packagings sont <strong>entièrement personnalisables</strong> par l'impression de logo, textes et visuels, conçus en <strong>carton FSC ou PEFC</strong> — micro-cannelure ou carte graphique selon l'usage — imprimés avec des <strong>encres végétales</strong> et entièrement recyclables. Généralement livrés par lots pour approvisionner vos différents lieux de vente et faciles à stocker à plat, ils sont sublimés par différentes finitions : design, échantillon, BAT et fabrication française dans nos ateliers <strong>Imprim'Vert</strong>.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Coffret, étui, cartonnette ou valise — comment trancher ?",
+      "subtitle": "Croisez votre intention avec la colonne adaptée. À noter : pour présenter en comptoir un lot de plusieurs produits regroupés dans un même réceptacle carton — le prêt-à-vendre (PAV) — la cartonnette se décline en barquette qui limite les manipulations lors de la mise en rayon tout en renforçant l'impact visuel des produits en magasin.",
+      "columns": [
+        {
+          "label": "Valise"
+        },
+        {
+          "label": "Cartonnette"
+        },
+        {
+          "label": "Coffret"
+        },
+        {
+          "label": "Étui / fourreau"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Démo commerciale"
+            },
+            {
+              "value": "Vente en rayon"
+            },
+            {
+              "value": "Cadeau / premium"
+            },
+            {
+              "value": "Habillage marketing"
+            }
+          ]
+        },
+        {
+          "criterion": "Niveau de finition",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Calage intérieur",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport / poignée",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Petite série OK",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "VRP, salons"
+            },
+            {
+              "value": "GMS, e-commerce"
+            },
+            {
+              "value": "Vins, parfums"
+            },
+            {
+              "value": "Cosmé, promo"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "faq",
+      "heading": "Vos questions sur les packagings et coffrets",
+      "items": [
+        {
+          "question": "Quelle est la différence entre un coffret et un étui ?",
+          "answer": "Le coffret est un contenant fermé à plusieurs faces avec un fond et un couvercle — il accueille un ou plusieurs produits, avec calage intérieur, et se déballe comme un cadeau. L'étui (ou fourreau / sleeve) est un manchon glissé autour d'un produit ou de son emballage primaire ; il n'a pas de fond, juste deux ouvertures latérales. Le coffret travaille l'expérience d'unboxing premium ; l'étui ajoute une couche de communication marketing à moindre coût."
+        },
+        {
+          "question": "Quels sont les délais de fabrication d'un packaging sur mesure ?",
+          "answer": "Pour une cartonnette ou un étui standard : 3 à 4 semaines entre la validation du BAT et la livraison, prototype inclus. Pour un coffret premium avec finitions (gaufrage, dorure, vernis sélectif) : 4 à 6 semaines. Pour une valise de présentation avec calage produits sur mesure : 5 à 7 semaines (la maquette du calage demande une itération supplémentaire). Sur petites séries urgentes, nous proposons des solutions à partir de gabarits éprouvés livrables en 10 à 15 jours."
+        },
+        {
+          "question": "Quelles finitions premium proposez-vous sur les coffrets ?",
+          "answer": "Toute la palette du packaging haut de gamme : pelliculage mat ou brillant, vernis UV sélectif, dorure à chaud or/argent/couleur, gaufrage et débossage, découpe à la forme, fond automatique ou aimanté, doublure intérieure couleur, ruban et fermeture personnalisée. Sur les coffrets bouteilles et parfumerie, nous pouvons combiner plusieurs finitions sur un même coffret pour créer un effet d'unboxing très qualitatif."
+        },
+        {
+          "question": "Quel est le minimum de commande (MOQ) ?",
+          "answer": "Pas de MOQ rigide chez Kontfeel — nous travaillons aussi bien en petite série (50 à 500 unités) qu'en grande série (jusqu'à plusieurs dizaines de milliers). Sur les très petites séries, l'impression numérique est privilégiée pour rester accessible ; au-delà de 500-1 000 unités, l'offset devient plus économique. Nous adaptons le procédé à votre volume et votre budget."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Notre engagement éco-responsable",
+      "content": "<p>Le packaging est le poste qui pèse le plus dans l'empreinte environnementale d'un produit grand public. C'est aussi celui où l'éco-conception fait le plus de différence. Nos coffrets, étuis et cartonnettes sont fabriqués en <strong>carton certifié FSC ou PEFC</strong>, imprimés avec des <strong>encres végétales</strong> (à l'eau ou à l'huile végétale) et entièrement <strong>recyclables</strong> dans la filière papier-carton domestique.</p><p>Nos ateliers sont certifiés <strong>Imprim'Vert</strong> (gestion des déchets dangereux, non-utilisation de produits toxiques), audités <strong>EcoVadis</strong> (RSE) et engagés dans la <strong>Convention des Entreprises pour le Climat</strong>. Sur demande, nous proposons des coffrets sans plastique (sans pelliculage, sans encart PET) pour une recyclabilité 100 % monomatière.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de packaging ou de coffret ? Parlons-en.",
+      "body": "Conception, personnalisation par impression de votre logo et de vos visuels, prototype, fabrication française et logistique de A à Z — y compris la livraison par lots pour approvisionner vos différents lieux de vente. Devis gratuit sous 24h, échantillon physique sur demande.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

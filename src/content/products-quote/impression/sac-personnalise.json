@@ -1,0 +1,142 @@
+{
+  "title": "Sac personnalisé",
+  "seoTitle": "Impression HD personnalisée sur sac publicitaire papier ou tissu recyclables",
+  "seoDescription": "Pour un évènement lors d'un salon ou pour la distribution de vos produits en magasin, nous imprimons votre pubicité sur un sac papier personnalisé 100% recyclable.",
+  "parentHref": "/stand-evenementiel/objets-publicitaires",
+  "parentLabel": "Objets publicitaires",
+  "siloSlug": "stand-evenementiel",
+  "body": "<h2>L’impression de votre sac personnalisé à la demande</h2><p>Pour un événement lors d'un salon ou pour la distribution de vos produits en magasin, nous imprimons votre sac personnalisé 100% recyclable. Fabriqués à votre mesure en petite, moyenne et grande série, nous proposons un large choix de sacs publicitaires imprimés en haute qualité soit sur papier couché, papier kraft ou encore tissu écologique.</p><p>Bénéficiez des conseils de nos experts en création graphique pour la réalisation de votre sac personnalisé et confirmez votre commande avec la mise en production d'un prototype pour valider les finitions, le type de corde, la dimension des soufflets, etc.</p>",
+  "image": "/assets/produits/Sac-Papier-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Sac personnalisé",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Sac personnalisé : quel support imprimé selon le besoin ?",
+      "subtitle": "Comparatif du sac publicitaire imprimé avec d'autres supports imprimés Kontfeel pour le magasin et l'événementiel.",
+      "columns": [
+        {
+          "label": "Sac personnalisé"
+        },
+        {
+          "label": "Nappe personnalisée"
+        },
+        {
+          "label": "Parasol publicitaire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Papier couché, papier kraft ou tissu écologique"
+            },
+            {
+              "value": "Polyester, coton ou support intissé"
+            },
+            {
+              "value": "Textile anti-feu"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Distribution de produits en magasin et notoriété de la marque hors du point de vente lors d'un salon"
+            },
+            {
+              "value": "Habiller la table d'exposition en espace de communication sur stand expo, salon ou magasin"
+            },
+            {
+              "value": "Théâtralisation estivale en magasin et visibilité de loin sur salons et foires"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression HD ; choix de la corde et de la dimension des soufflets ; sérigraphie ou broderie sur tissu"
+            },
+            {
+              "value": "Impression haute définition ; formes carrée, ronde ou rectangulaire ; dimensions sur mesure"
+            },
+            {
+              "value": "Impression à la demande, personnalisation complète, différentes tailles"
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-responsabilité / classement",
+          "cells": [
+            {
+              "value": "Sacs 100 % recyclables ; tissu écologique disponible"
+            },
+            {
+              "value": "Matières classées M1 (résistance au feu)"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Validation avant production",
+          "cells": [
+            {
+              "value": "Prototype produit pour valider finitions, type de corde et dimension des soufflets"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Modèle imprimé à la demande pour validation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Sac personnalisé",
+      "items": [
+        {
+          "question": "En quelles matières le sac personnalisé est-il fabriqué ?",
+          "answer": "Le sac publicitaire est imprimé en haute qualité sur papier couché, papier kraft ou tissu écologique. Les sacs sont fabriqués 100 % recyclables. Sur le tissu écologique, l'impression peut se faire en sérigraphie ou en broderie."
+        },
+        {
+          "question": "Comment personnaliser mon sac et valider le rendu avant production ?",
+          "answer": "Vous bénéficiez des conseils des experts en création graphique de Kontfeel pour la réalisation de votre sac. Avant la mise en production, un prototype est réalisé afin de valider les finitions, le type de corde, la dimension des soufflets, etc."
+        },
+        {
+          "question": "Pouvez-vous produire de petites comme de grandes quantités ?",
+          "answer": "Oui. Les sacs personnalisés sont fabriqués sur mesure en petite, moyenne et grande série, selon le volume dont vous avez besoin."
+        },
+        {
+          "question": "Pour quels usages le sac personnalisé est-il adapté ?",
+          "answer": "Il convient à la distribution de vos produits en magasin comme à un événement lors d'un salon. Hors du point de vente, le sac publicitaire imprimé contribue à la notoriété de la marque."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

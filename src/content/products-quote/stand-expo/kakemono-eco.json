@@ -1,0 +1,123 @@
+{
+  "title": "Kakémono éco",
+  "seoTitle": "Concevez Votre Kakémono Éco Personnalisé de Qualité | PLV Attractive et Unique",
+  "seoDescription": "Kontfeel conçoit sur mesure vos kakémonos éco de qualité! Plus léger et plus économique que le roll up.Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/stand-expo/roll-up",
+  "parentLabel": "Roll-up et kakémonos",
+  "siloSlug": "stand-evenementiel",
+  "body": "<p>Le kakémono éco est un modèle d'enrouleur en apparence identique au roll up classique mais avec l'avantage d'être plus léger et moins chère. Idéale pour l'installation en magasin ou lors d'un évènement éphémère, il est recommandé lors de production en grande quantité. Pour un rendu plus robuste, comparez-le à notre <a href=\"/stand-expo/roll-up-publicitaire\">enrouleur standard en aluminium</a> ; en extérieur, pensez au <a href=\"/stand-expo/drapeau-publicitaire\">drapeau de communication</a> qui complète parfaitement votre dispositif.</p><ul><li>Matière Tissu Polyester 250g M1 ou PVC Dos gris</li><li>Impression quadri HD enroulée dans la structure</li><li>Dimensions du visuel (L x h) : 84x204cm</li><li>Poids : 2,5 kg</li></ul>",
+  "image": "/assets/produits/kakemono%20eco.jpg",
+  "imageAlt": "Kakémono éco",
+  "gallery": [
+    "/assets/produits/Kak%C3%A9mono-%C3%A9conomique-imprime-en-France.jpg",
+    "/assets/produits/rollup-economique-imprime-en-France.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Kakémono éco, roll up aluminium ou enrouleur luxe : quel support choisir ?",
+      "subtitle": "Trois enrouleurs de la gamme stand expo Kontfeel, conformes à la norme M1, à comparer selon votre budget et votre usage.",
+      "columns": [
+        {
+          "label": "Kakémono éco"
+        },
+        {
+          "label": "Roll up publicitaire"
+        },
+        {
+          "label": "Stand enrouleur luxe"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Enrouleur léger, plus économique que le roll up classique"
+            },
+            {
+              "value": "Carter en aluminium robuste avec canne de maintien"
+            },
+            {
+              "value": "Pied chromé massif, gamme haut de gamme"
+            }
+          ]
+        },
+        {
+          "criterion": "Support imprimé",
+          "cells": [
+            {
+              "value": "Tissu polyester 250 g M1 ou PVC dos gris, impression quadri HD"
+            },
+            {
+              "value": "Bâche imprimée en très haute définition"
+            },
+            {
+              "value": "Visuel imprimé en très haute définition"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / poids",
+          "cells": [
+            {
+              "value": "Visuel 84 x 204 cm, 2,5 kg"
+            },
+            {
+              "value": "Format standard 85 x 200 cm"
+            },
+            {
+              "value": "Livré dans un sac de transport matelassé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage conseillé",
+          "cells": [
+            {
+              "value": "Installation en magasin, événement éphémère, productions en grande quantité"
+            },
+            {
+              "value": "Salons, expositions et séminaires nécessitant un rendu robuste"
+            },
+            {
+              "value": "Accueil et stands où l'on recherche une finition haut de gamme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Kakémono éco",
+      "items": [
+        {
+          "question": "Quelle est la différence avec un roll up classique ?",
+          "answer": "Le kakémono éco est un enrouleur d'apparence identique au roll up classique, mais plus léger et moins cher. Il est particulièrement recommandé pour les productions en grande quantité et pour une installation en magasin ou lors d'un événement éphémère. Pour un rendu plus robuste avec carter aluminium, nous proposons en parallèle notre enrouleur standard."
+        },
+        {
+          "question": "Quels matériaux et quelle impression pour le visuel ?",
+          "answer": "Le visuel est imprimé en quadrichromie haute définition, enroulé dans la structure, sur tissu polyester 250 g certifié M1 (réaction au feu) ou sur PVC dos gris. Le format du visuel est de 84 x 204 cm pour un poids de 2,5 kg."
+        },
+        {
+          "question": "Le visuel est-il personnalisable et conforme aux normes salon ?",
+          "answer": "Oui. Le visuel est imprimé sur mesure à votre image par notre studio PAO, et le support répond à la norme M1 exigée sur les salons professionnels. Notre bureau d'études conçoit le support en fonction de votre objectif et de vos cibles ; vous restez propriétaire des fichiers créés."
+        },
+        {
+          "question": "Quels sont les délais et le déroulé d'une commande ?",
+          "answer": "Nous établissons un devis sur mesure sous 24 à 48 h. La fabrication, française, démarre après validation du bon à tirer (BAT) par un contrôle PAO, avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        }
+      ]
+    }
+  ]
+}

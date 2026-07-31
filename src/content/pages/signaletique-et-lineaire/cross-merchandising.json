@@ -1,0 +1,173 @@
+{
+  "seoTitle": "PLV sur mesure et Cross merchandising pour l’animation du linéaire",
+  "seoDescription": "La PLV cross merchandising permet de sortir un produit de son rayon habituel et de le positionner dans un autre rayon afin de réaliser des ventes croisées",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Cross merchandising",
+      "subheading": "La PLV de ventes croisées qui place votre produit dans le bon rayon voisin",
+      "intro": "Le cross merchandising **sort un produit de son rayon habituel** pour le placer dans un rayon complémentaire et déclencher des **ventes croisées**. La tige cross, équipée de broches, accueille de petits produits sous blister, tandis que la cravate PLV se fixe au linéaire. Sur support métal rigide, ces dispositifs se conçoivent à la demande pour créer l'association qui vend.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/PLV-crossmerchandising_1.jpg",
+      "imageAlt": "Cross merchandising",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Cross merchandising",
+      "products": [
+        {
+          "title": "Cravate de linéaire",
+          "image": "/assets/produits/plv-cravate-de-lineaire.jpg",
+          "imageAlt": "Cravate de linéaire",
+          "description": "Découvrez la cravate de linéaire, un outil de communication essentiel pour dynamiser vos points de vente et attirer l'attention des clients en rayon.",
+          "href": "/plv/cravate-de-lineaire"
+        },
+        {
+          "title": "Présentoir cross merchandising",
+          "image": "/assets/produits/presentoir-cross-merchandising-en-metal.jpg",
+          "imageAlt": "Présentoir cross merchandising",
+          "description": "Découvrez notre présentoir cross merchandising en métal pour linéaire, idéal pour disposer tablettes ou broches. Personnalisez-le selon votre charte graphique !",
+          "href": "/mobilier-commercial/presentoir-cross-merchandising"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/PLV-crossmerchandising_1.jpg\"></a><h2>PLV cross merchandising en linéaire de magasin</h2><p>La PLV cross merchandising permet de sortir un produit de son rayon habituel et de le positionner dans un autre rayon afin de réaliser des ventes croisées. On distingue la tige cross merchandising qui est généralement une PLV équipée de broches pour recevoir des petits produits sous blister, de la cravate PLV.</p><p>Sur support métal rigide, nos conceptions de cravate PLV à suspendre supportent des produits volumineux et parfois lourds. Constituée généralement de barquettes ou de paniers pour recevoir des produits spécifiques, notre large gamme de matériel cross merch s’adapte à tous les secteurs d’activités pour un cross marketing réussi.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Les avantages du cross merchandising",
+      "content": "<p>Le cross merchandising — ou cross selling — est une pratique marketing largement employée en grande distribution. Elle consiste à mettre à disposition du consommateur un ou plusieurs produits complémentaires, hors de leur rayon habituel, dans un meuble de cross merchandising. Les suggérer au même endroit, dans le linéaire, favorise un achat supplémentaire auquel le client n'aurait peut-être pas pensé : c'est l'histoire des paquets de croûtons dans le rayon des soupes.</p><p>Au-delà des ventes additionnelles qu'il génère, le cross merchandising véhicule une image positive : le consommateur le perçoit davantage comme un service que comme une offre agressive. Les accessoires pour réaliser ce marchandisage sont nombreux — porte-étiquette, stop rayon, porte-coupons, balisage de linéaire. Avec une PLV cravate, vous réalisez des ventes croisées hors du rayon habituel, avec de larges possibilités de personnalisation : bande cross PVC avec broches, bande cross avec joues en akylux, tiges métal avec crochets ou pinces, ou cross merchandising à fond perforé en tôle ou en isorel pour des produits spécifiques.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Le cross merchandising en un coup d'œil",
+      "subtitle": "Caractéristiques de notre matériel de cross merchandising pour la vente croisée en linéaire.",
+      "columns": [
+        {
+          "label": "Cross merchandising"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Fonction",
+          "cells": [
+            {
+              "value": "Sortir un produit de son rayon habituel et le positionner dans un autre rayon pour réaliser des ventes croisées."
+            }
+          ]
+        },
+        {
+          "criterion": "Supports de la gamme",
+          "cells": [
+            {
+              "value": "Tige cross merchandising équipée de broches (petits produits sous blister) et cravate PLV à suspendre sur support métal rigide pour produits volumineux ou lourds."
+            }
+          ]
+        },
+        {
+          "criterion": "Réceptacles",
+          "cells": [
+            {
+              "value": "Barquettes ou paniers destinés à recevoir des produits spécifiques."
+            }
+          ]
+        },
+        {
+          "criterion": "Matières & finitions",
+          "cells": [
+            {
+              "value": "Bande cross PVC avec broches, bande cross avec joues en akylux, tiges métal avec crochets ou pinces, fond perforé en tôle ou en isorel."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Conception sur mesure (ex. présentoir en fil métallique pour cartouches de mastic avec porte-étiquette intégré), adaptée au produit à mettre en avant."
+            }
+          ]
+        },
+        {
+          "criterion": "Secteurs",
+          "cells": [
+            {
+              "value": "Large gamme adaptée à tous les secteurs d'activité pour un cross marketing réussi."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Cross merchandising",
+      "items": [
+        {
+          "question": "Qu'est-ce que le cross merchandising ?",
+          "answer": "Le cross merchandising — ou cross selling — consiste à présenter au consommateur un ou plusieurs produits complémentaires hors de leur rayon habituel, dans un meuble dédié. Suggérer ces articles au même endroit dans le linéaire favorise un achat supplémentaire et génère des ventes croisées."
+        },
+        {
+          "question": "Quelle différence entre la tige cross merchandising et la cravate PLV ?",
+          "answer": "La tige cross merchandising est généralement une PLV équipée de broches pour recevoir de petits produits sous blister. La cravate PLV, sur support métal rigide, se suspend dans le linéaire et supporte des produits plus volumineux, parfois lourds. Elle se compose souvent de barquettes ou de paniers pour recevoir des produits spécifiques."
+        },
+        {
+          "question": "Le matériel de cross merchandising est-il personnalisable ?",
+          "answer": "Oui. Les possibilités de personnalisation sont nombreuses : bande cross PVC avec broches, bande cross avec joues en akylux, tiges métal avec crochets ou pinces, ou cross merchandising à fond perforé en tôle ou en isorel pour des produits spécifiques. Chaque support est conçu sur mesure par notre bureau d'études en fonction du produit à valoriser."
+        },
+        {
+          "question": "Comment obtenir un cross merchandising sur mesure ?",
+          "answer": "Kontfeel conçoit et fabrique en France des PLV cravate sur mesure adaptées à tous les secteurs d'activité. Décrivez-nous votre produit et votre objectif : nous établissons un devis sous 24 à 48h, avec un interlocuteur unique dédié à votre projet, du conseil à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet cross merchandising ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

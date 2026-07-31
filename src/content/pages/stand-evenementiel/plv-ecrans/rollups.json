@@ -1,0 +1,36 @@
+{
+  "seoTitle": "Roll-up écran — Enrouleur avec écran vidéo intégré | KONTFEEL",
+  "seoDescription": "Roll-up enrouleur avec écran HD vidéo intégré : signalétique portable dynamique pour salons et rdv commerciaux. Déploiement 2 minutes, lecture USB, sac de transport. Visuel imprimé HD.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Roll-up écran",
+      "subheading": "Le roll-up nouvelle génération, avec écran vidéo encastré",
+      "intro": "Structure enrouleur classique 85×200 cm intégrant un **écran HD 22 pouces** : votre visuel imprimé occupe la partie haute, la démo vidéo joue dans l'écran encastré. Déploiement en **2 minutes**, sac de transport inclus, lecture autonome via clé USB. L'outil idéal des commerciaux itinérants et des salons.",
+      "image": "/assets/produits/Rollup-Luxe-Kakemono-Pied-Ecrans-1170x780-V2_1.jpg",
+      "imageAlt": "Roll-up écran enrouleur avec vidéo intégrée",
+      "badges": [
+        { "text": "Écran 22\" intégré", "green": false },
+        { "text": "Déploiement 2 minutes", "green": false },
+        { "text": "Sac de transport", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Roll-up écran : la démo qui voyage avec vous",
+      "content": "<p>Le <strong>roll-up écran</strong> combine deux outils en un seul format transportable : la <strong>signalétique imprimée</strong> (votre identité visuelle, votre message principal) et l'<strong>écran vidéo</strong> (votre démo produit, votre témoignage client, votre slideshow promo). Tout dans une structure de 85 cm de large qui se range dans un sac à roulettes.</p><p>Quatre cas d'usage :</p><ul><li><strong>Commercial itinérant</strong> en RDV client — vous arrivez avec un seul sac, vous déployez en 2 minutes, votre démo produit tourne en boucle pendant que vous parlez.</li><li><strong>Stand de salon avec budget limité</strong> — un roll-up écran remplace 2-3 supports séparés (roll-up + tablette + comptoir vidéo).</li><li><strong>Salon professionnel grand format</strong> — le mouvement de l'écran capte l'œil dans un alignement de 50 stands roll-up classiques.</li><li><strong>Animation magasin</strong> ponctuelle où vous voulez faire défiler une promo dynamique sans investir dans un mobilier permanent.</li></ul><p>Écran 22 pouces FullHD intégré, lecture autonome MP4 via clé USB (alimentation secteur 230V, câble 5 m inclus). Visuel imprimé sur film polyester anti-reflet, format 85×120 cm dans la partie haute. Structure aluminium garantie 5 ans, sac à roulettes inclus.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de roll-up écran ? Parlons-en.",
+      "body": "Conception, fabrication, intégration écran et habillage. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+---
+/**
+ * ComparisonTableBlock — Tableau comparatif de produits
+ *
+ * Schéma CMS : { heading, columns: [{label}], rows: [{criterion, cells: [{value}]}] }
+ *
+ * Affichage :
+ *  - Desktop : tableau classique avec scroll horizontal si nécessaire
+ *  - Mobile   : même tableau, scroll horizontal
+ *  - ✓ → pastille verte, — → tiret discret
+ *
+ * Freshness note : date de mise à jour affichée en pied de tableau.
+ */
+
+import { resolveAnchor } from '../../lib/blockNav'
+
+interface Column { label: string }
+interface Cell   { value?: string }
+interface Row    { criterion?: string; cells?: Cell[] }
+
+interface Props {
+  block: {
+    heading?:  string
+    subtitle?: string
+    featureLabel?:   string
+    highlightFirst?: boolean
+    columns?:  Column[]
+    rows?:     Row[]
+    anchor?:    string
+    nav_label?: string
+  }
+}
+
+const { block } = Astro.props
+const columns = block.columns ?? []
+const rows    = block.rows    ?? []
+const sectionId = resolveAnchor(block) ?? 'comparer'
+// En-tête de la colonne des critères (gauche). Surbrillance de la 1re colonne
+// produit = produit courant : désactivable (highlightFirst:false) pour les
+// comparatifs neutres (rubriques / hubs, sans « produit actuel »).
+const featureLabel   = block.featureLabel ?? ''
+const highlightFirst = block.highlightFirst !== false
+const RATING = ['✓', '✓✓', '—', '-']
+const hasRatings = rows.some(r => (r.cells ?? []).some(c => RATING.includes((c.value ?? '').trim())))
+---
+
+{(rows.length > 0) && (
+  <section class="ct-block" id={sectionId}>
+    <div class="ct-inner">
+
+      {(block.heading || block.subtitle) && (
+        <header class="ct-header">
+          {block.heading  && <h2 class="ct-heading">{block.heading}</h2>}
+          {block.subtitle && <p  class="ct-subtitle">{block.subtitle}</p>}
+        </header>
+      )}
+
+      <div class="ct-scroll-wrap">
+        <table class="ct-table">
+
+          <thead>
+            <tr>
+              <th class="ct-th-feature" scope="col">{featureLabel}</th>
+              {columns.map((col, ci) => (
+                <th
+                  class:list={['ct-th-product', highlightFirst && ci === 0 ? 'ct-th-product--featured' : '']}
+                  scope="col"
+                >
+                  {col.label}
+                </th>
+              ))}
+            </tr>
+          </thead>
+
+          <tbody>
+            {rows.map((row, ri) => (
+              <tr class:list={['ct-row', ri % 2 === 0 ? 'ct-row--alt' : '']}>
+                <th scope="row" class="ct-td-feature">{row.criterion}</th>
+                {(row.cells ?? []).map((cell, ci) => {
+                  const v = cell.value ?? ''
+                  const isBest  = v === '✓✓'
+                  const isCheck = v === '✓'
+                  const isDash  = v === '—' || v === '-'
+                  return (
+                    <td
+                      class:list={[
+                        'ct-td-value',
+                        highlightFirst && ci === 0 ? 'ct-td-value--featured' : '',
+                        (isCheck || isBest) ? 'ct-td-value--check' : '',
+                        isDash  ? 'ct-td-value--empty'  : '',
+                      ]}
+                    >
+                      {isBest
+                        ? <span class="ct-rate ct-rate--best" title="Idéal" aria-label="Idéal">✓✓</span>
+                        : isCheck
+                          ? <span class="ct-rate ct-rate--ok" title="Adapté" aria-label="Adapté">✓</span>
+                          : isDash
+                            ? <span class="ct-icon-dash" aria-label="Non adapté">—</span>
+                            : v
+                      }
+                    </td>
+                  )
+                })}
+              </tr>
+            ))}
+          </tbody>
+
+        </table>
+      </div>
+
+      {hasRatings && (
+        <p class="ct-legend" aria-label="Légende">
+          <span class="ct-legend-item"><span class="ct-rate ct-rate--best">✓✓</span> Idéal</span>
+          <span class="ct-legend-item"><span class="ct-rate ct-rate--ok">✓</span> Adapté</span>
+          <span class="ct-legend-item"><span class="ct-icon-dash">—</span> Non adapté</span>
+        </p>
+      )}
+
+      <p class="ct-freshness">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display:inline;vertical-align:-2px;margin-right:5px"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        Informations mises à jour en juillet 2026. Disponibilité et caractéristiques sur devis.
+      </p>
+
+    </div>
+  </section>
+)}
+
+<style>
+  /* ── Section ─────────────────────────────────────────────────────── */
+  .ct-block {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 64px 24px;
+  }
+
+  /* ── Header ──────────────────────────────────────────────────────── */
+  .ct-header { margin-bottom: 36px; }
+
+  .ct-heading {
+    font-size: clamp(22px, 3vw, 28px);
+    font-weight: 700;
+    color: var(--dark, #1a1a2e);
+    margin: 0 0 10px;
+  }
+
+  .ct-subtitle {
+    font-size: 16px;
+    color: var(--gray-500, #6b7280);
+    margin: 0;
+  }
+
+  /* ── Scroll wrapper ──────────────────────────────────────────────── */
+  .ct-scroll-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.07), 0 4px 16px rgba(0,0,0,.05);
+  }
+
+  /* ── Table ───────────────────────────────────────────────────────── */
+  .ct-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: #fff;
+    min-width: 560px;
+  }
+
+  /* ── En-têtes ────────────────────────────────────────────────────── */
+  .ct-th-feature,
+  .ct-th-product {
+    padding: 16px 20px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark, #1a1a2e);
+    background: #f8f9fb;
+    border-bottom: 2px solid #eee;
+    white-space: nowrap;
+    position: relative;
+  }
+
+  .ct-th-feature { width: 28%; min-width: 140px; }
+  .ct-th-product { text-align: center; }
+
+  /* Colonne du produit courant (la page sur laquelle on se trouve) */
+  .ct-th-product--featured {
+    background: rgba(232, 51, 109, .06);
+    border-top: 3px solid var(--rose, #E8336D);
+    color: var(--rose-darker, #A82E54);
+  }
+
+  /* ── Lignes ──────────────────────────────────────────────────────── */
+  .ct-row--alt { background: #fafafa; }
+
+  .ct-td-feature {
+    padding: 14px 20px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+    color: var(--gray-700, #374151);
+    border-bottom: 1px solid #f0f0f0;
+  }
+
+  .ct-td-value {
+    padding: 14px 20px;
+    font-size: 13px;
+    color: var(--gray-700, #374151);
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+    line-height: 1.4;
+  }
+
+  .ct-td-value--featured {
+    background: rgba(232, 51, 109, .03);
+  }
+
+  /* ── Échelle de notation ✓✓ (idéal) / ✓ (adapté) / — (non) ───────────
+     Hiérarchie visuelle : ✓✓ = pastille verte pleine (domine), ✓ = pastille
+     verte claire, — = tiret discret. */
+  .ct-rate {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 7px;
+    border-radius: 11px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .5px;
+  }
+
+  .ct-rate--ok {
+    background: var(--green-badge, #d1fae5);
+    color: var(--green-text, #065f46);
+  }
+
+  .ct-rate--best {
+    background: var(--green-text, #047857);
+    color: #fff;
+  }
+
+  .ct-icon-dash {
+    color: #d1d5db;
+    font-size: 16px;
+  }
+
+  /* ── Légende ─────────────────────────────────────────────────────── */
+  .ct-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    margin: 16px 0 0;
+    font-size: 12px;
+    color: var(--gray-500, #6b7280);
+  }
+  .ct-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* ── Note de fraîcheur ───────────────────────────────────────────── */
+  .ct-freshness {
+    margin: 16px 0 0;
+    font-size: 12px;
+    color: var(--text-muted, #69697B);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  /* ── Responsive ──────────────────────────────────────────────────── */
+  @media (max-width: 768px) {
+    .ct-block { padding: 48px 16px; }
+  }
+</style>

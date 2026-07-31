@@ -1,0 +1,262 @@
+{
+  "seoTitle": "Mobilier et agencement de stand — Parapluie, courbé, comptoir, tente | KONTFEEL",
+  "seoDescription": "Le mobilier qui construit votre espace d'exposition : stand parapluie, mur d'image courbé, comptoir d'accueil, tente publicitaire. Fabrication française, devis sous 24h.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Mobilier et agencement de stand",
+      "subheading": "Tout ce qui construit physiquement votre espace d'exposition",
+      "intro": "La **structure** qui se déplie, le **mur de fond** qui pose le décor, le **comptoir** qui accueille, l'**auvent** qui couvre : quatre familles pour bâtir votre stand. De quoi composer un espace qui tient debout et raconte votre marque, du sol au fronton.",
+      "image": "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+      "imageAlt": "Stand parapluie textile sur salon professionnel",
+      "gallery": [
+        "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+        "/assets/produits/Mur-Images-Courbe-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/Comptoir-Textile-1170x780-Kontfeel-1_1.jpg",
+        "/assets/produits/Barnum-1170x780px-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Pliable et transportable",
+          "green": false
+        },
+        {
+          "text": "Pose en quelques minutes",
+          "green": false
+        },
+        {
+          "text": "Sur mesure",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Les 4 familles de mobilier de stand",
+      "subtitle": "Du stand pliable au comptoir d'accueil — chaque pièce a son rôle dans l'agencement d'un stand qui fonctionne.",
+      "products": [
+        {
+          "title": "Stand parapluie textile & photocall",
+          "image": "/assets/produits/Stand-Parapluie-Kontfeel-1170x780px_1.jpg",
+          "imageAlt": "Stand parapluie textile sur mesure",
+          "tag": "Structure dépliable",
+          "description": "L'incontournable du salon : structure parapluie en aluminium, visuel tendu sur tissu. 6 à 18 m², montage à une personne en 15 minutes, housse de transport incluse.",
+          "href": "/stand-expo/stand-parapluie-textile",
+          "specs": [
+            {
+              "text": "Pliable type parapluie"
+            },
+            {
+              "text": "Tissu tendu haute définition"
+            },
+            {
+              "text": "Montage 15 min, 1 personne"
+            },
+            {
+              "text": "Housse de transport"
+            }
+          ]
+        },
+        {
+          "title": "Mur d'image courbé",
+          "image": "/assets/produits/Mur-Images-Courbe-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Mur d'image courbé pour salon",
+          "tag": "Fond de stand premium",
+          "description": "La structure incurvée qui transforme votre fond de stand en décor narratif. 3, 4 ou 6 m linéaires, parfait pour photocall et accroche depuis l'allée.",
+          "href": "/stand-evenementiel/murs-image-scourbes",
+          "specs": [
+            {
+              "text": "3, 4 ou 6 m linéaires"
+            },
+            {
+              "text": "Courbe = + impact"
+            },
+            {
+              "text": "Tissu ou bâche"
+            },
+            {
+              "text": "Idéal photocall"
+            }
+          ]
+        },
+        {
+          "title": "Comptoir d'accueil",
+          "image": "/assets/produits/Comptoir-Textile-1170x780-Kontfeel-1_1.jpg",
+          "imageAlt": "Comptoir d'accueil textile pour stand",
+          "tag": "Zone d'accueil",
+          "description": "PVC, textile ou carton — le mobilier qui accueille vos visiteurs en bord de stand. Surface de travail, dépôt documentation, zone de discussion à hauteur de comptoir.",
+          "href": "/stand-evenementiel/comptoirs-accueil",
+          "specs": [
+            {
+              "text": "PVC, textile ou carton"
+            },
+            {
+              "text": "Surface accueil + travail"
+            },
+            {
+              "text": "Plusieurs formats"
+            },
+            {
+              "text": "Personnalisable"
+            }
+          ]
+        },
+        {
+          "title": "Tente publicitaire",
+          "image": "/assets/produits/Barnum-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Tente publicitaire pliable extérieur",
+          "tag": "Extérieur couvert",
+          "description": "Pour les événements en plein air — foire, festival, animation extérieure. Tente pliable 3×3 ou 4×4 m, montée à 2 personnes, parois imprimées en option.",
+          "href": "/stand-evenementiel/tentes-publicitaires",
+          "specs": [
+            {
+              "text": "3×3 ou 4×4 m"
+            },
+            {
+              "text": "Montage 2 personnes"
+            },
+            {
+              "text": "Toit + parois imprimés"
+            },
+            {
+              "text": "Pour extérieur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Comment construit-on votre espace d'exposition ?",
+      "content": "<p>Le mobilier de stand n'est pas un détail : c'est <strong>la structure physique qui rend votre marque visible et l'événement vivable</strong>. Sur 3 jours de salon, vous ne supporterez pas un comptoir mal pensé, et un mur d'image qui flotte derrière vous ruine tous les visuels.</p><p>Quatre questions pour cadrer le mobilier :</p><ul><li><strong>Vous avez un stand de 6 à 18 m² à monter en moins d'une heure</strong> avec votre commercial ? → un <strong>stand parapluie textile</strong> ou <strong>photocall</strong>. La structure se déplie comme un parapluie, le visuel tendu est tiré sur l'armature.</li><li><strong>Vous voulez un fond de stand spectaculaire</strong> (3, 4 ou 6 m linéaires) qui sert de décor à vos photos et présentations ? → un <strong>mur d'image courbé</strong>, plus impactant qu'un fond plat parce que la courbe attire l'œil de l'allée.</li><li><strong>Vous accueillez vos visiteurs en bord de stand</strong> et il vous faut une surface de travail / dépôt documentation ? → un <strong>comptoir d'accueil</strong> en PVC, textile, ou carton selon votre univers et le budget.</li><li><strong>Vous êtes en extérieur</strong> (foire, festival, événement public) ? → une <strong>tente publicitaire</strong> pliable qui couvre 3×3 ou 4×4 m, montée à 2 personnes.</li></ul><p>Tous nos mobiliers se rangent dans des housses de transport — un stand parapluie 4×3 pèse une dizaine de kilos et se transporte en coffre de voiture.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel mobilier pour quel événement ?",
+      "subtitle": "Croisez le contexte avec la pièce de mobilier adaptée.",
+      "columns": [
+        {
+          "label": "Stand parapluie"
+        },
+        {
+          "label": "Mur courbé"
+        },
+        {
+          "label": "Comptoir"
+        },
+        {
+          "label": "Tente"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Salon intérieur",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Événement extérieur",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Effet photocall",
+          "cells": [
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Surface de travail",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "—"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage rapide (< 30 min)",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un stand à équiper pour votre prochain salon ?",
+      "body": "Donnez-nous votre format (m², intérieur ou extérieur, durée) — on cale la combinaison de pièces qui vous suit sans vous encombrer.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

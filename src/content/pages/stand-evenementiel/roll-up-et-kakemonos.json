@@ -1,0 +1,136 @@
+{
+  "seoTitle": "Rollup sur-mesure imprimé sur tissu ou bâche - Kontfeel",
+  "seoDescription": "Découvrez ce support publicitaire essentiel pour vos salons et événements. Optez pour nos roll-ups et kakémonos en tissu ou bâche imprimée pour un impact visuel optimal.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Roll-up et kakémonos",
+      "subheading": "Le grand classique de la signalétique portable",
+      "intro": "Déployez votre message en **30 secondes** : roll-up enrouleur, kakémono à pied ou suspendu, au format 85×200 cm. Léger, transportable en sac et économique. L'outil de base de tout commercial itinérant et de chaque animation de salon.",
+      "image": "/assets/produits/Roll-up-1170x780px-Kontfeel-1_1.jpg",
+      "imageAlt": "Roll-up enrouleur publicitaire pour salon",
+      "badges": [
+        {
+          "text": "Déploiement 30 s",
+          "green": false
+        },
+        {
+          "text": "Sac de transport",
+          "green": false
+        },
+        {
+          "text": "Format 85×200 cm",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Roll-up et kakémonos",
+      "products": [
+        {
+          "title": "Kakémono 85 x 200",
+          "image": "/assets/produits/Kak%C3%A9mono%2085%20x%20200%20cm.jpg",
+          "imageAlt": "Kakémono 85 x 200",
+          "description": "Créez votre propre Kakémono 85 x 200 cm sur mesure et personnalisé avec Kontfeel ! Améliorez l'image de votre entreprise grâce à des PLV conçus pour votre marque.",
+          "href": "/stand-expo/kakemono-85-x-200"
+        },
+        {
+          "title": "Kakémono éco",
+          "image": "/assets/produits/kakemono%20eco.jpg",
+          "imageAlt": "Kakémono éco",
+          "description": "Kontfeel conçoit sur mesure vos kakémonos éco de qualité! Plus léger et plus économique que le roll up.Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/stand-expo/kakemono-eco"
+        },
+        {
+          "title": "Kakémono sur pied",
+          "image": "/assets/produits/Kakemono-Pied-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Kakémono sur pied",
+          "description": "Le kakémono sur pied pour intérieur ou extérieur permet d'ajuster la hauteur de votre signalétique à l'aide d'un mat télescopique. Contactez-nous!",
+          "href": "/stand-expo/kakemono-sur-pied"
+        },
+        {
+          "title": "PLV enrouleur XXL",
+          "image": "/assets/produits/plv-enrouleur-grand-format.jpg",
+          "imageAlt": "PLV enrouleur XXL",
+          "description": "Imprimez votre PLV enrouleur XXL et obtenez un affichage dynamique en grand format avec une qualité d'impression hors du commun",
+          "href": "/stand-expo/plv-enrouleur-xxl"
+        },
+        {
+          "title": "PLV kakémono",
+          "image": "/assets/produits/PLV%20kak%C3%A9mono%20bi%C3%A8res%20normandie.jpg",
+          "imageAlt": "PLV kakémono",
+          "description": "Kontfeel est le spécialiste de PLV kakémono sur mesure et personnalisé. Support publicitaire composé d'une bâche enroulée, roll up: idéal pour magasin, brasserie.",
+          "href": "/stand-expo/plv-kakemono"
+        },
+        {
+          "title": "Roll up publicitaire",
+          "image": "/assets/produits/Roll%20up%20publicitaire%20eco.jpg",
+          "imageAlt": "Roll up publicitaire",
+          "description": "Roll up publicitaires, bannières autres - Toute Conception sur mesure dont vous avez besoin ! Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/stand-expo/roll-up-publicitaire"
+        },
+        {
+          "title": "Roll up Salon Pharmacie",
+          "image": "/assets/produits/roll-up-salon-pharmacies.jpg",
+          "imageAlt": "Roll up Salon Pharmacie",
+          "description": "Confiez l'impression de votre PLV type Roll up Salon pour des laboratoires ou des marques présentes en Pharmacie",
+          "href": "/stand-expo/roll-up-salon-pharmacie"
+        },
+        {
+          "title": "Roll up XXL",
+          "image": "/assets/produits/roll-up-xxl-avec-impression-personnalise.jpg",
+          "imageAlt": "Roll up XXL",
+          "description": "Concevez sur mesure votre PLV Roll up au format XXL personnalisée pour un impact maximum. Idéal pour des salons, des expositions ou des conférences.",
+          "href": "/stand-expo/roll-up-xxl"
+        },
+        {
+          "title": "Stand enrouleur luxe",
+          "image": "/assets/produits/stand%20enrouleu%20luxejpg.jpg",
+          "imageAlt": "Stand enrouleur luxe",
+          "description": "Optez pour roll up publicitaire haut de gamme avec le stand enrouleur luxe avec impression HD personnalisable. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/stand-expo/stand-enrouleur-luxe"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Roll-up ou kakémono — comment choisir ?",
+      "content": "<a href=\"/assets/produits/Roll-up-1170x780px-Kontfeel-1_1.jpg\"></a><h2>Déroulez votre communication avec nos solutions d'enrouleurs</h2><p>Le roll up ou kakémono est un support publicitaire <strong>composé d’un tissu ou d'une bâche imprimée</strong> et d’un boîtier permettant de dérouler et d’enrouler le visuel imprimé.</p><p>C’est un moyen de communication accessible à tous et très efficace. Peu encombrant lorsqu’il est enroulé, il se transporte facilement. Sa légèreté et sa maniabilité vous permettent de l’installer en un clin d’œil. De fabrication rapide, le kakémono <strong>habille vos stands lors des salons</strong>, expositions et séminaires.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de roll-up ou kakémono ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

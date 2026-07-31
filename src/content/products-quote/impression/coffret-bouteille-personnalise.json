@@ -1,0 +1,128 @@
+{
+  "title": "Coffret bouteille",
+  "seoTitle": "Fabricant de coffret bouteille publicitaire personnalisé et sur mesure",
+  "seoDescription": "A votre image, nous concevons sur mesure des coffrets publicitaires de bouteilles sécurisés, avec une impression HD et surtout de nombreuses possibilités de finition.",
+  "parentHref": "/impression/coffret-carton",
+  "parentLabel": "Coffrets cartons",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<h2>Le coffret bouteille personnalisé sublime vos bouteilles</h2><p>Le coffret bouteille à votre mesure est le packaging adéquat pour la présentation et la protection de bouteille d'excellence. Nous imaginons votre coffret bouteille personnalisé pour vos événements mais aussi pour vos cuvées d'exception en petites, moyennes et grandes séries.</p><p>Conçues à la demande, nos impressions de coffret bouteille sont personnalisables avec de nombreuses possibilités de finition telles que découpe de fenêtre, pelliculage, vernis sélectif, impression couleur Or et Argent, dorure à chaud, impression flash code mais aussi étiquettes RFID ou code barre intelligent pour assurer la traçabilité de votre coffret bouteille personnalisé. Pour accompagner vos cuvées, découvrez aussi notre <a href=\"/impression/etui-coffret\">boîte sur mesure imprimée</a> ou nos <a href=\"/impression/cartonnette-personnalisee\">supports cartonnés à votre image</a>.</p>",
+  "image": "/assets/produits/Coffret-Bouteille-1170x780px-Kontfeel_1.jpg",
+  "imageAlt": "Coffret bouteille",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Coffret bouteille face aux autres coffrets carton sur mesure",
+      "subtitle": "Repères pour situer le coffret bouteille personnalisé parmi les packagings carton fabriqués à la demande par Kontfeel.",
+      "columns": [
+        {
+          "label": "Coffret bouteille"
+        },
+        {
+          "label": "Coffret écrin"
+        },
+        {
+          "label": "Étui coffret"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Présentation et protection de bouteilles d'excellence"
+            },
+            {
+              "value": "Protéger et sublimer un produit dans un emballage haut de gamme"
+            },
+            {
+              "value": "Accueillir produits pharmaceutiques, High Tech, accessoires ou échantillons"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions possibles",
+          "cells": [
+            {
+              "value": "Découpe de fenêtre, pelliculage, vernis sélectif, impression or et argent, dorure à chaud"
+            },
+            {
+              "value": "Pelliculage, vernis sélectif, fermeture par aimant, calage en mousse, marquage à chaud, dorure or/argent"
+            },
+            {
+              "value": "Vernis, pelliculage, gaufrage, découpe d'une fenêtre en PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Traçabilité",
+          "cells": [
+            {
+              "value": "Impression flash code, étiquettes RFID ou code barre intelligent"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Séries de fabrication",
+          "cells": [
+            {
+              "value": "Petites, moyennes et grandes séries, conçues à la demande"
+            },
+            {
+              "value": "Fabriqués à la demande"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Coffret bouteille personnalisé",
+      "items": [
+        {
+          "question": "Pour quels usages le coffret bouteille est-il adapté ?",
+          "answer": "Il sert de packaging pour la présentation et la protection de bouteilles d'excellence : événements, cuvées d'exception, cadeaux clients ou partenaires, et packaging de bouteilles destinées à la vente."
+        },
+        {
+          "question": "Quelles options de finition sont disponibles ?",
+          "answer": "De nombreuses finitions sont possibles : découpe de fenêtre, pelliculage, vernis sélectif, impression couleur Or et Argent et dorure à chaud."
+        },
+        {
+          "question": "Peut-on assurer la traçabilité du coffret ?",
+          "answer": "Oui. Le coffret peut intégrer une impression flash code, des étiquettes RFID ou un code barre intelligent pour assurer la traçabilité."
+        },
+        {
+          "question": "Le coffret est-il réalisé sur mesure et en quelles quantités ?",
+          "answer": "Chaque coffret bouteille est conçu à la demande, à votre image, et fabriqué en petites, moyennes ou grandes séries. Kontfeel fabrique en France, avec un interlocuteur unique et un devis sous 24 à 48h."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ]
+    }
+  ]
+}

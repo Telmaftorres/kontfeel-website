@@ -1,0 +1,36 @@
+{
+  "seoTitle": "Cadre lumineux LED — Visuel rétro-éclairé | KONTFEEL",
+  "seoDescription": "Cadre lumineux LED rétro-éclairé pour vitrine, mur ou comptoir. Visuel sur film backlit interchangeable, formats A2 à A0. Faible consommation, durée de vie LED 50 000 heures.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Cadre lumineux",
+      "subheading": "Le visuel qui brille de l'intérieur",
+      "intro": "Cadre aluminium fin à **rétro-éclairage LED** diffusant la lumière de façon homogène derrière votre visuel, imprimé sur **film backlit translucide** : l'image gagne 3 à 5 fois en impact perçu par rapport à une impression classique. Formats A2 à A0, fixation murale ou pose libre, **visuel interchangeable** en quelques secondes.",
+      "image": "/assets/produits/Cadre-Lumineux.jpg",
+      "imageAlt": "Cadre lumineux LED format A1 rétro-éclairé",
+      "badges": [
+        { "text": "LED 50 000 heures", "green": true },
+        { "text": "Faible consommation", "green": true },
+        { "text": "Visuel interchangeable", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cadre lumineux LED : quand un visuel doit accrocher le regard",
+      "content": "<p>Le <strong>cadre lumineux LED</strong> répond à un besoin précis : quand un visuel imprimé classique se noie dans un environnement très éclairé ou rivalise avec d'autres supports, le rétro-éclairage LED <strong>multiplie son impact visuel par 3 à 5</strong>. La technique : un film backlit translucide imprimé HD est tendu sur un cadre aluminium fin, et un panneau LED encastré diffuse une lumière homogène à l'arrière.</p><p>Quatre cas d'usage typiques :</p><ul><li><strong>Vitrine de boutique</strong> qui doit travailler 24h/24 — le cadre lumineux reste visible la nuit, prolongeant l'impact même quand le magasin est fermé.</li><li><strong>Hall d'accueil ou zone d'attente premium</strong> (hôtel, clinique, espace corporate) — le rétro-éclairage évoque la qualité, élève la perception de la marque.</li><li><strong>Allée de centre commercial</strong> avec éclairage zénital agressif — l'imprimé classique disparaît, le cadre lumineux ressort.</li><li><strong>Comptoir bar ou restaurant</strong> pour menu rétro-éclairé — lisibilité accrue dans la pénombre du soir.</li></ul><p>Formats standards A2 (42×59), A1 (59×84), A0 (84×118), 50×70, 70×100 cm. Cadre aluminium anodisé 14 à 18 mm d'épaisseur, ouverture clic à charnière pour changer le visuel en quelques secondes. LED basse consommation 15 à 30 W selon le format, garantie 50 000 heures. Fixation murale incluse, version posable disponible.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de cadre lumineux ? Parlons-en.",
+      "body": "Conception, fabrication, intégration LED et impression backlit. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

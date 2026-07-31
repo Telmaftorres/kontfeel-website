@@ -1,0 +1,340 @@
+---
+/**
+ * HeroBlock — Section hero d'une page pilier ou enfant.
+ * Le champ `intro` est un string markdown (format natif Sveltia CMS).
+ */
+import { marked } from 'marked'
+import DOMPurify from 'isomorphic-dompurify'
+import { resolveAnchor } from '../../lib/blockNav'
+
+interface Badge  { text: string; green?: boolean }
+/** Une certif est soit :
+ *   - un `label` (avec un emoji optionnel intégré au texte) — variante texte ;
+ *   - une `image` (URL d'un logo) + `alt` — variante logo (footer).
+ *   Si `image` est fournie, elle a la priorité sur `label`. */
+interface Certif { label?: string; image?: string; alt?: string }
+interface Cta    { label: string; href: string; variant?: 'primary' | 'secondary' }
+
+interface Props {
+  block: {
+    heading:    string
+    subheading?: string
+    intro?:      string
+    image?:      string
+    imageAlt?:   string
+    /** Vignettes complémentaires (cliquables → swap l'image principale).
+     *  N'inclut PAS l'image principale, elle est gérée à part. */
+    gallery?:    string[]
+    badges?:     Badge[]
+    certifs?:    Certif[]
+    ctas?:       Cta[]
+    anchor?:     string
+    nav_label?:  string
+  }
+}
+
+const { block } = Astro.props
+const introHtml = block.intro
+  ? DOMPurify.sanitize(marked.parse(block.intro, { async: false }) as string)
+  : ''
+const sectionId = resolveAnchor(block) ?? 'hero'
+
+// Galerie complète (hero + miniatures), dédoublonnée. Vignettes affichées en
+// bas de la colonne média, cliquables — swap l'image principale via JS inline.
+const galleryAll = block.image
+  ? [block.image, ...(block.gallery ?? [])].filter((v, i, a) => v && a.indexOf(v) === i)
+  : []
+const heroAlt = block.imageAlt ?? block.heading
+---
+
+<section class="hero-block" id={sectionId}>
+  <div class="hero-inner">
+
+    {block.image && (
+      <div class="hero-media" data-hero-gallery>
+        <img
+          src={block.image}
+          alt={heroAlt}
+          loading="eager"
+          decoding="async"
+          class="hero-img hero-main-img"
+        />
+        {galleryAll.length > 1 && (
+          <div class="hero-thumbs" role="group" aria-label="Photos de la gamme">
+            {galleryAll.map((src, i) => (
+              <button
+                type="button"
+                class={`hero-thumb${i === 0 ? ' is-active' : ''}`}
+                data-src={src}
+                data-alt={heroAlt}
+                aria-label={`Voir l'image ${i + 1}`}
+              >
+                <img src={src} alt="" loading="lazy" />
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+    )}
+
+    <div class="hero-content">
+      <h1 class="hero-heading">{block.heading}</h1>
+
+      {block.subheading && (
+        <p class="hero-subheading">{block.subheading}</p>
+      )}
+
+      {introHtml && (
+        <div class="hero-intro" set:html={introHtml} />
+      )}
+
+      {block.badges && block.badges.length > 0 && (
+        <div class="hero-badges">
+          {block.badges.map(b => (
+            <span class:list={['badge', { 'badge--green': b.green }]}>
+              <span class="badge-dot" aria-hidden="true"></span>
+              {b.text}
+            </span>
+          ))}
+        </div>
+      )}
+
+      {block.certifs && block.certifs.length > 0 && (
+        <div class="hero-certifs">
+          {block.certifs.map(c => (
+            c.image
+              ? <img src={c.image} alt={c.alt ?? c.label ?? ''} class="certif-logo" loading="lazy" />
+              : <span class="certif-badge">{c.label}</span>
+          ))}
+        </div>
+      )}
+
+      {block.ctas && block.ctas.length > 0 && (
+        <div class="hero-ctas">
+          {block.ctas.map(cta => (
+            <a href={cta.href} class:list={['btn', cta.variant === 'secondary' ? 'btn--secondary' : 'btn--primary']}>
+              {cta.label}
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+
+  </div>
+</section>
+
+<style>
+  .hero-block {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 40px 24px 56px;
+  }
+
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  /* ── Média (image principale + vignettes) ── */
+  .hero-media { order: -1; }
+  .hero-main-img,
+  .hero-media > .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    border-radius: var(--radius);
+    background: var(--gray-50);
+  }
+
+  .hero-thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .hero-thumb {
+    appearance: none;
+    width: 64px;
+    height: 64px;
+    padding: 0;
+    border: 2px solid var(--gray-100);
+    background: var(--white);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    overflow: hidden;
+    transition: border-color .15s;
+  }
+  .hero-thumb:hover,
+  .hero-thumb.is-active { border-color: var(--rose); }
+  .hero-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* ── Texte ── */
+  .hero-heading {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.2;
+    letter-spacing: -.02em;
+    margin: 0 0 16px;
+  }
+
+  .hero-subheading {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--gray-700);
+    margin: 0 0 16px;
+  }
+
+  .hero-intro {
+    font-size: 16px;
+    color: var(--gray-700);
+    line-height: 1.7;
+    margin: 0 0 16px;
+  }
+
+  /* ── Badges ── */
+  .hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 24px 0 0;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 500;
+    background: var(--gray-50);
+    color: var(--gray-700);
+    border: 1px solid var(--gray-100);
+  }
+
+  .badge--green {
+    background: var(--green-badge);
+    color: var(--green-text);
+    border-color: transparent;
+  }
+
+  .badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+    flex-shrink: 0;
+  }
+
+  /* ── Certifications ── */
+  .hero-certifs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+  }
+
+  .certif-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    background: var(--green-badge);
+    color: var(--green-text);
+    border: 1px solid rgba(46, 125, 50, .15);
+  }
+
+  /* Variante logo (images footer Imprim'Vert / CEC / EcoVadis) */
+  .certif-logo {
+    height: 44px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  /* ── CTAs ── */
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 28px;
+    border-radius: var(--radius-sm);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all .2s;
+  }
+
+  .btn--primary {
+    background: var(--rose-dark);
+    color: var(--white);
+    border: none;
+  }
+
+  .btn--primary:hover { background: var(--rose-darker); }
+
+  .btn--secondary {
+    background: transparent;
+    color: var(--gray-700);
+    border: 1px solid var(--gray-300);
+  }
+
+  .btn--secondary:hover {
+    border-color: var(--rose);
+    color: var(--rose);
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 768px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .hero-media { order: 0; }
+
+    .hero-heading { font-size: 28px; }
+  }
+</style>
+
+<script is:inline>
+  /* Vignettes hero : clic → swap l'image principale (même mécanique que
+     ProductLayout). Code dupliqué volontairement pour rester inline et
+     éviter un bundle dédié. */
+  (function () {
+    document.querySelectorAll('[data-hero-gallery]').forEach((g) => {
+      const main = g.querySelector('.hero-main-img')
+      const thumbs = g.querySelectorAll('.hero-thumb')
+      if (!main || thumbs.length < 2) return
+      thumbs.forEach((t) => {
+        t.addEventListener('click', () => {
+          const src = t.dataset.src
+          const alt = t.dataset.alt || ''
+          if (src) { main.src = src; main.alt = alt }
+          thumbs.forEach((x) => x.classList.toggle('is-active', x === t))
+        })
+      })
+    })
+  })()
+</script>

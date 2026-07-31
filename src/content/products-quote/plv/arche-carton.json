@@ -1,0 +1,135 @@
+{
+  "title": "Arche carton",
+  "seoTitle": "Arche carton publicitaire sur mesure, impression HD pour magasin | KONTFEEL",
+  "seoDescription": "L'arche carton dynamise la visibilité de l'offre en magasin avec un dispositif PLV d'envergure",
+  "parentHref": "/plv/totem-arche",
+  "parentLabel": "Arches carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>L'arche carton est PLV intéressante pour assurer sa visibilité en magasin. Disposée à l'entrée d'une zone de vente, son envergure permet au visiteur de passer en dessous. L'arche carton invite à la découverte d'une marque, d'une offre comme une promotion par exemple. Déclinez le dispositif avec une <a href=\"/plv/arche-en-carton-grand-format\">portique géant pour entrée de magasin</a> ou un <a href=\"/plv/fronton-publicitaire-en-carton\">visuel d'enseigne suspendu</a> assorti.</p><ul><li>Arche carton MICRODOUBLE WW - Blanc</li><li>Impression Numérique HD</li><li>Découpe et rainage des éléments</li><li>Mise en carton unitaire avec notice de montage</li></ul>",
+  "image": "/assets/produits/arche-carton-sur-mesure.jpg",
+  "imageAlt": "Arche carton",
+  "gallery": [
+    "/assets/produits/arche-carton_1.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Arche carton : comparer les déclinaisons d'arche PLV",
+      "subtitle": "Repères pour choisir le format d'arche adapté à votre point de vente. Les caractéristiques sont indiquées telles que documentées pour chaque modèle ; « Non précisé » lorsque l'information n'est pas spécifiée.",
+      "columns": [
+        {
+          "label": "Arche carton (cette fiche)"
+        },
+        {
+          "label": "Arche télescopique"
+        },
+        {
+          "label": "Arche publicitaire personnalisée"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matériau",
+          "cells": [
+            {
+              "value": "Carton MICRODOUBLE WW blanc"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Carton, version gonflable ou textile"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Numérique HD"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage / installation",
+          "cells": [
+            {
+              "value": "Mise en carton unitaire avec notice de montage"
+            },
+            {
+              "value": "Format télescopique ajustable, facile à monter"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Particularité",
+          "cells": [
+            {
+              "value": "Découpe et rainage des éléments ; envergure permettant le passage en dessous"
+            },
+            {
+              "value": "Stockage de produits dans la structure ou modules transformables en présentoirs indépendants"
+            },
+            {
+              "value": "Pour événements en intérieur comme en extérieur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur l'arche carton",
+      "items": [
+        {
+          "question": "Où installer une arche carton en magasin ?",
+          "answer": "Disposée à l'entrée d'une zone de vente, son envergure permet au visiteur de passer en dessous. Elle invite à la découverte d'une marque ou d'une offre, comme une promotion par exemple."
+        },
+        {
+          "question": "En quel matériau l'arche carton est-elle fabriquée ?",
+          "answer": "Cette arche est réalisée en carton MICRODOUBLE WW blanc, avec impression numérique HD. La découpe et le rainage des éléments sont réalisés en atelier."
+        },
+        {
+          "question": "L'arche est-elle livrée montée ?",
+          "answer": "Elle fait l'objet d'une mise en carton unitaire avec notice de montage, pour un assemblage des éléments sur place."
+        },
+        {
+          "question": "Peut-on décliner le dispositif sur d'autres supports ?",
+          "answer": "Oui : l'arche carton peut être déclinée avec un portique géant pour entrée de magasin ou un visuel d'enseigne suspendu assorti."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une arche publicitaire pour le point de vente",
+      "content": "<p>Kontfeel conçoit et fabrique des arches carton sur mesure pour théâtraliser l'entrée d'une zone de vente. Découvrez le détail d'une <a href=\"/realisations-plv/impression-darche-carton-publicitaire\">arche publicitaire imprimée pour le retail</a>, confiée à nos équipes spécialistes du marketing point de vente et de l'impression de PLV sur mesure (conception, fabrication et logistique en production intégrée française).</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ]
+    }
+  ]
+}

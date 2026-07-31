@@ -1,0 +1,352 @@
+{
+  "seoTitle": "Présentoir comptoir : PLV en carton personnalisée",
+  "seoDescription": "Le présentoir PLV de comptoir est le support de communication idéal pour présenter votre gamme de produits. En carton éco-conçu, il s’installe facilement en magasin.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoir comptoir",
+      "subheading": "Le support PLV à disposer sur un comptoir ou une table pour mettre vos produits à la vue des clients — fabrication française, conception sur mesure, devis sous 24h.",
+      "image": "/assets/produits/Presentoir-Comptoir-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Présentoir comptoir plv en carton pour magasin",
+      "gallery": [
+        "/assets/produits/Presentoir-Comptoir-1170x780px-Kontfeel_1.jpg",
+        "/assets/produits/presentoir-comptoir-personnalise en carton_1.jpg",
+        "/assets/produits/Boîte présentoir de produits.jpg",
+        "/assets/produits/box comptoir en carton.jpg",
+        "/assets/produits/presentoir-escalier-pharmacie.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Découvrez notre gamme de présentoirs de comptoir",
+      "subtitle": "Les présentoirs de comptoir sont particulièrement appréciés pour leur aspect esthétique et pratique. Différents des chevalets de comptoir, ils servent à mettre en valeur une gamme complète de produits sur un espace restreint. Placés à proximité immédiate des yeux, ces présentoirs offrent une excellente visibilité à vos produits.",
+      "products": [
+        {
+          "title": "Présentoir de comptoir sur-mesure",
+          "image": "/assets/produits/presentoir-comptoir-personnalise en carton_1.jpg",
+          "imageAlt": "Présentoir comptoir personnalisé en carton",
+          "tag": "Best-seller",
+          "description": "Cette PLV de comptoir haute en couleurs sublime vos produits en moyennes et grandes surfaces. Frontons imprimés en haute définition pour plonger le client dans votre univers de marque.",
+          "href": "/display-plv/presentoir-comptoir-sur-mesure",
+          "specs": [
+            {
+              "text": "Dimensions adaptées aux produits"
+            },
+            {
+              "text": "Frontons imprimés HD"
+            },
+            {
+              "text": "Simulation 3D fournie"
+            },
+            {
+              "text": "Vernis & pelliculage"
+            }
+          ]
+        },
+        {
+          "title": "Boîte présentoir de produits",
+          "image": "/assets/produits/Boîte présentoir de produits.jpg",
+          "imageAlt": "Boîte présentoir de produits en carton",
+          "description": "Idéale pour présenter différents produits d'une marque. Équipée d'empreintes spécifiques s'adaptant à la forme de vos flacons et emballages, personnalisée aux couleurs de votre marque.",
+          "href": "/display-plv/boite-presentoir-de-produits",
+          "specs": [
+            {
+              "text": "Empreintes sur mesure"
+            },
+            {
+              "text": "Impression numérique"
+            },
+            {
+              "text": "100 % recyclable"
+            },
+            {
+              "text": "Livrée à plat"
+            }
+          ]
+        },
+        {
+          "title": "Box comptoir en carton",
+          "image": "/assets/produits/box comptoir en carton.jpg",
+          "imageAlt": "Box comptoir en carton sur mesure",
+          "description": "Boîte de comptoir en carton fabriquée sur-mesure et imprimée à la demande pour valoriser votre offre en caisse ou sur une table. Impression offset et vernis UV pour un impact maximal.",
+          "href": "/display-plv/box-comptoir-en-carton",
+          "specs": [
+            {
+              "text": "Carton 100 % recyclable"
+            },
+            {
+              "text": "Impression offset"
+            },
+            {
+              "text": "Vernis UV"
+            },
+            {
+              "text": "Découpes ajustées"
+            }
+          ]
+        },
+        {
+          "title": "Présentoir escalier pharmacie",
+          "image": "/assets/produits/presentoir-escalier-pharmacie.jpg",
+          "imageAlt": "Présentoir escalier carton pharmacie",
+          "description": "Idéal pour mettre en valeur vos produits pharmaceutiques. Plusieurs niveaux pour former un escalier — taille, forme, couleurs et design entièrement personnalisables.",
+          "href": "/display-plv/presentoir-escalier-pharmacie",
+          "specs": [
+            {
+              "text": "Plusieurs niveaux"
+            },
+            {
+              "text": "Carton solide et recyclable"
+            },
+            {
+              "text": "Impression quadri offset"
+            },
+            {
+              "text": "Découpes à la forme"
+            }
+          ]
+        },
+        {
+          "title": "Sabots et stop-piles",
+          "image": "/assets/produits/Stop-Pile-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Stop-pile carton de comptoir",
+          "description": "Le grand classique du comptoir : sabot bas ou stop-pile haut pour calibrer une zone de prise et booster les ventes d'impulsion.",
+          "href": "/plv/stop-pile",
+          "specs": [
+            {
+              "text": "Format compact"
+            },
+            {
+              "text": "Hauteur calibrée"
+            },
+            {
+              "text": "Personnalisable à votre image"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Présentoirs escaliers",
+          "image": "/assets/produits/Presentoir-Escalier-1170x780px-Kontfeel_2.jpg",
+          "imageAlt": "Présentoir escalier carton multi-niveaux",
+          "description": "Présentation multi-niveaux pour valoriser une gamme entière sur peu de surface — 2, 3 ou plusieurs étages.",
+          "href": "/display-plv/presentoir-escalier",
+          "specs": [
+            {
+              "text": "2 à 5 niveaux"
+            },
+            {
+              "text": "Format vertical"
+            },
+            {
+              "text": "Mise en valeur gamme"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Distributeurs et vrac",
+          "image": "/assets/produits/distributeur-carton-produits-cosmetiques.jpg",
+          "imageAlt": "Distributeur carton de comptoir",
+          "description": "Distributeurs à broches, cases ou casiers pour produits en vrac, échantillons, accessoires ou small parts.",
+          "href": "/plv/distributeur-carton",
+          "specs": [
+            {
+              "text": "Broches / cases / casiers"
+            },
+            {
+              "text": "Vrac ou échantillons"
+            },
+            {
+              "text": "Réapprovisionnement facile"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Porte-document et brochures",
+          "image": "/assets/produits/Porte%20document%20en%20carton%20pour%20flyers.jpg",
+          "imageAlt": "Porte-document carton de comptoir avec flyers",
+          "description": "Pour distribuer plaquettes, flyers, cartes de visite et leaflets directement à proximité du produit ou de la caisse.",
+          "href": "/plv/porte-document-en-carton",
+          "specs": [
+            {
+              "text": "Flyers / brochures / leaflets"
+            },
+            {
+              "text": "Format A5 ou A4"
+            },
+            {
+              "text": "Plusieurs poches"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Panneaux chevalets et cavaliers de table",
+          "image": "/assets/produits/Panneau-Chevalet-1170x780_1.jpg",
+          "imageAlt": "Panneau chevalet de comptoir avec visuel publicitaire",
+          "description": "Communication ponctuelle au comptoir ou à la table : chevalet pliable, cavalier de table, panneau de comptoir.",
+          "href": "/plv/panneau-chevalet",
+          "specs": [
+            {
+              "text": "Recto verso"
+            },
+            {
+              "text": "Chevalet ou cavalier"
+            },
+            {
+              "text": "Carton ou PVC"
+            },
+            {
+              "text": "Personnalisable"
+            }
+          ]
+        },
+        {
+          "title": "Présentoirs à empreintes",
+          "image": "/assets/produits/presentoir-de-comptoir-avec-empreintes.jpg",
+          "imageAlt": "Présentoir comptoir avec empreintes pour calage produits",
+          "description": "Empreintes / découpes sur mesure pour caler précisément chaque produit — idéal cosmétique, bijouterie ou testeurs.",
+          "href": "/display-plv/presentoir-de-comptoir-avec-empreintes",
+          "specs": [
+            {
+              "text": "Calage sur mesure"
+            },
+            {
+              "text": "Pour cosmétique / bijouterie"
+            },
+            {
+              "text": "Testeurs intégrés"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Prêts à vendre",
+          "image": "/assets/produits/Pret-A-Vendre-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Prêt-à-vendre carton rempli en magasin",
+          "description": "PAV livrés remplis, prêts à être posés au comptoir — démarche logistique simplifiée pour vos opérations courtes.",
+          "href": "/display-plv/pret-a-vendre",
+          "specs": [
+            {
+              "text": "Livré rempli"
+            },
+            {
+              "text": "Pose immédiate"
+            },
+            {
+              "text": "Pour opérations courtes"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "title": "Totem de comptoir",
+          "image": "/assets/produits/totem-de-comptoir-personnalise.jpg",
+          "imageAlt": "Totem carton de comptoir personnalisé",
+          "description": "Totem compact dédié au comptoir, à la caisse ou à la zone d'accueil — verticalité et visibilité à hauteur des yeux.",
+          "href": "/presentoir-comptoir/totem-de-comptoir",
+          "specs": [
+            {
+              "text": "Format compact"
+            },
+            {
+              "text": "Hauteur des yeux"
+            },
+            {
+              "text": "Visuel haute visibilité"
+            },
+            {
+              "text": "Carton recyclable"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Le support PLV à disposer sur un comptoir ou une table",
+      "content": "<p>Le présentoir de comptoir est la solution idéale pour présenter votre gamme de produits directement <strong>à la vue des clients</strong>.</p><p>Fabriqués en carton, nos présentoirs à positionner sur comptoir sont peu encombrants et représentent un réel atout pour la <strong>visibilité de votre marque</strong> grâce à l'impression personnalisée et à l'installation d'un fronton à votre image.</p><p>Nous réalisons votre présentoir de comptoir sur demande en respectant les procédés d'éco-fabrication. Livrées à plat ou montées, nos conceptions PLV nécessitent un nombre limité de manipulations pour être installées par votre force de vente ou vos distributeurs rapidement en magasin.</p>"
+    },
+    {
+      "_template": "faq",
+      "heading": "Vos questions sur les présentoirs de comptoir",
+      "items": [
+        {
+          "question": "Comment créer un présentoir de comptoir efficace ?",
+          "answer": "En faisant appel à un fabricant de PLV, vous bénéficiez d'un support de communication de haute qualité, parfaitement adapté à vos besoins et à votre image de marque. Nos équipes soignent la conception visuelle et sélectionnent le format adéquat pour un rendu impeccable. D'autres matériaux sont disponibles pour d'autres besoins : métal, plexi, PVC… La qualité de l'impression et des finitions joue un rôle déterminant dans la réussite de votre PLV."
+        },
+        {
+          "question": "Quel présentoir de comptoir pour la pharmacie ?",
+          "answer": "En pharmacie, le présentoir de comptoir offre une mise en avant attractive et pratique de vos produits. Il est particulièrement adapté pour des médicaments en vente libre, des cosmétiques et des compléments alimentaires. Personnalisé aux couleurs de votre marque, il sublime votre offre en officine. Posé à la vue des clients, il informe sur les promotions et les nouveaux produits disponibles. Utilisé en complément de présentoirs de sol, de têtes de gondoles et d'étagères murales, il optimise votre espace de vente."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Notre engagement éco-responsable",
+      "content": "<p>Soucieux de l'impact environnemental de notre activité, nous mettons nos connaissances dans les outils de production graphique à votre service pour la fabrication de PLV responsable. Entourés de professionnels engagés dans une démarche de développement durable et de protection des ressources de notre planète, nous assurons la production de PLV éco-conçue et recyclable.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de présentoir comptoir ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+---
+/**
+ * PillarLayout — Layout des pages piliers (ex : /plv-carton/)
+ *
+ * Props :
+ *   seoTitle       : string
+ *   seoDescription : string
+ *   siloSlug       : string   — ex : "plv-carton"
+ *   siloLabel      : string   — ex : "PLV carton" (pour le breadcrumb)
+ *   ogImage?       : string
+ */
+import BaseLayout   from './BaseLayout.astro'
+import Breadcrumb   from '../components/Breadcrumb.astro'
+import BlockRenderer from '../components/blocks/BlockRenderer.astro'
+import SubNav        from '../components/SubNav.astro'
+import JsonLd        from '../components/JsonLd.astro'
+import { buildSubNav } from '../lib/blockNav'
+import { serviceSchema } from '../lib/seo'
+
+interface Props {
+  seoTitle:       string
+  seoDescription: string
+  siloSlug:       string
+  siloLabel:      string
+  ogImage?:       string
+  blocks:         any[]
+}
+
+const { seoTitle, seoDescription, siloSlug, siloLabel, ogImage, blocks } = Astro.props
+const subNavEntries = buildSubNav(blocks)
+
+// Balisage Service (prestation générique, sur devis). Image = ogImage ou visuel du hero.
+const heroImage = ogImage ?? blocks?.find((b: any) => b?._template === 'hero')?.image
+const service = serviceSchema(Astro.site, {
+  name: siloLabel,
+  description: seoDescription,
+  url: Astro.url.pathname,
+  image: heroImage,
+})
+---
+
+<BaseLayout
+  title={seoTitle}
+  description={seoDescription}
+  siloSlug={siloSlug}
+  ogImage={ogImage}
+>
+  <JsonLd schema={service} />
+
+  <!-- Sub-nav (raccourcis d'ancres dans la page) -->
+  <SubNav entries={subNavEntries} />
+
+  <!-- Breadcrumb : Accueil › Pilier -->
+  <Breadcrumb crumbs={[
+    { label: 'Accueil', href: '/' },
+    { label: siloLabel },
+  ]} />
+
+  <!-- Blocs de contenu -->
+  <BlockRenderer blocks={blocks} />
+
+  <slot />
+</BaseLayout>

@@ -1,0 +1,139 @@
+{
+  "seoTitle": "Plv Panneau chevalet comptoir imprimé en haute définition,petit et grand format",
+  "seoDescription": "Nos conceptions Plv de panneaux chevalet sur mesure, sont composées d'un support carton ou parfois PVC avec au dos un chevalet simple ou double collé.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Panneaux chevalets et cavaliers de table",
+      "subheading": "Le panneau autoportant qui affiche votre message sur tout comptoir ou table",
+      "intro": "Le panneau chevalet associe un **support carton ou PVC** à un chevalet simple ou double collé au dos, pour tenir seul sur un comptoir ou une table. Imprimé en haute définition, en numérique ou en offset selon la quantité, il prend **la forme que vous voulez** et peut intégrer des broches ou un distributeur de flyers. Un support d'appoint polyvalent, du petit au grand format.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Panneau-Chevalet-1170x780_1.jpg",
+      "imageAlt": "Panneaux chevalets et cavaliers de table",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Panneaux chevalets et cavaliers de table",
+      "products": [
+        {
+          "title": "Chevalet de comptoir pvc",
+          "image": "/assets/produits/chevalet-de-comptoir-pvc-souple.jpg",
+          "imageAlt": "Chevalet de comptoir pvc",
+          "description": "Découvrez notre chevalet de comptoir en PVC, idéal pour afficher vos messages ou promotions avec élégance. Robuste, durable et facile à nettoyer, il offre une excellente visibilité à vos annonces.",
+          "href": "/plv/chevalet-de-comptoir-pvc"
+        },
+        {
+          "title": "Panneau de comptoir PVC",
+          "image": "/assets/produits/panneau-de-comptoir-pvc-avec-decoupe-specifique.jpg",
+          "imageAlt": "Panneau de comptoir PVC",
+          "description": "Découvrez notre panneau de comptoir en PVC électrostatique qui se positionne sur toutes vos surfaces lisses. Profitez d'un design et d'une forme d'impression personnalisable à 100%. ",
+          "href": "/plv/panneau-de-comptoir-pvc"
+        },
+        {
+          "title": "Cavalier de table",
+          "image": "/assets/produits/cavalier%20de%20table_1.jpg",
+          "imageAlt": "Cavalier de table",
+          "description": "Le cavalier de table ou de comptoir offre une excellente visibilité pour la promotion d'une offre en magasin ou dans un restaurant",
+          "href": "/impression/cavalier-de-table"
+        },
+        {
+          "title": "Cavalier de comptoir",
+          "image": "/assets/produits/Chevalet-Comptoir-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Cavalier de comptoir",
+          "description": "Le cavalier de comptoir sur mesure aussi appelé panneau de comptoir est un moyen efficace pour communiquer sur une nouveauté, un évènement ou une offre promo.",
+          "href": "/impression/cavalier-de-comptoir"
+        },
+        {
+          "title": "Cavalier de comptoir en carton",
+          "image": "/assets/produits/cavlier-de-comptoir-en%20carton.jpg",
+          "imageAlt": "Cavalier de comptoir en carton",
+          "description": "Idéal pour les nouveautés en librairie ou kiosque, la Plv cavalier de comptoir est fabriquée en carton et sur mesure. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/cavalier-de-comptoir-en-carton"
+        },
+        {
+          "title": "Chevalet de comptoir porte cartes",
+          "image": "/assets/produits/presentoir-panneau-carton-avec-porte-carte.jpg",
+          "imageAlt": "Chevalet de comptoir porte cartes",
+          "description": "Découvrez le chevalet de comptoir porte-carte, un outil essentiel pour mettre en valeur vos cartes et capter l'attention de vos clients dans tous les espaces commerciaux",
+          "href": "/plv/chevalet-de-comptoir-porte-cartes"
+        },
+        {
+          "title": "Panneau chevalet de comptoir",
+          "image": "/assets/produits/Panneau%20chevalet%20de%20comptoir%20optique.jpg",
+          "imageAlt": "Panneau chevalet de comptoir",
+          "description": "Kontfeel conçoit des PLV uniques sur mesure et personnalisées pour votre panneau chevalet de comptoir optique. Idéal pour magasin d'optique.",
+          "href": "/plv/panneau-chevalet-de-comptoir"
+        },
+        {
+          "title": "Panneau de comptoir",
+          "image": "/assets/produits/Panneau-Comptoir-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Panneau de comptoir",
+          "description": "La PLV de comptoir positionne votre marque à la hauteur des yeux des visiteurs en magasin. Elle relaie efficacement votre offre en comptoir de vente ou en caisse.",
+          "href": "/plv/panneau-de-comptoir"
+        },
+        {
+          "title": "Panneau de table de masse",
+          "image": "/assets/produits/panneau-de-table-de-masse-sur-mesure.jpg",
+          "imageAlt": "Panneau de table de masse",
+          "description": "Découvrez le panneau de table de masse en GMS, une PLV économique, facile à monter offrant une visibilité maximale à votre marque avec l'impression et la découpe sur mesure de support en carton",
+          "href": "/plv/panneau-de-table-de-masse"
+        },
+        {
+          "title": "Silhouette comptoir personnalisée",
+          "image": "/assets/produits/silhouette-de%20comptoir%20personnalis%C3%A9.jpg",
+          "imageAlt": "Silhouette comptoir personnalisée",
+          "description": "Contribuez à vos objectifs marketing avec une silhouette comptoir personnalisée conçue spécifiquement pour votre marque. Livraison rapide.",
+          "href": "/plv/silhouette-comptoir-personnalise"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Panneau-Chevalet-1170x780_1.jpg\"></a><h2>Panneau chevalet imprimé en haute définition du petit au grand format</h2><p>Nos conceptions de panneau chevalet sur mesure, sont composées d'un support carton ou parfois PVC avec au dos un chevalet simple ou chevalet double collé. Imprimé à la demande en numérique ou en offset selon la quantité à produire, le panneau chevalet prend la forme que vous souhaitez.</p><p>Il est également possible d'intégrer des accessoires comme des broches, un distributeur de flyers ou des coupons détachables pour relayer votre offre commerciale en caisse ou sur un comptoir de vente.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet panneaux chevalets et cavaliers de table ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "seoTitle": "Mur d'image courbé — Photocall premium pour salons | KONTFEEL",
+  "seoDescription": "Mur d'image courbé et structure textile tendue pour salons professionnels et photocall premium. Surface d'impression continue sans coutures, look luxe, montage rapide.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Murs d'image courbés",
+      "subheading": "Le photocall premium qui change la perception de votre stand",
+      "intro": "Structure aluminium **courbée** habillée d'une toile textile tendue par fermeture éclair : une **surface d'impression continue sans coutures**, au rendu mat sans reflet, pour une immersion visuelle maximale. Le format qui frappe fort sur les salons où il faut se démarquer visuellement.",
+      "image": "/assets/produits/Mur-Images-Courbe-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Mur d'image courbé pour photocall premium",
+      "badges": [
+        {
+          "text": "Surface continue",
+          "green": false
+        },
+        {
+          "text": "Look premium",
+          "green": false
+        },
+        {
+          "text": "Toile textile tendue",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Mur d'image courbé : le format premium du photocall",
+      "content": "<p>Le <strong>mur d'image courbé</strong> est la solution choisie quand vous voulez un <strong>impact visuel premium</strong> qui dépasse le stand parapluie classique. Sa courbure (concave ou convexe) crée une <strong>profondeur visuelle</strong> que les visiteurs perçoivent immédiatement — votre marque ne ressemble plus à un panneau, elle devient un <strong>univers</strong>.</p><p>Quatre scénarios où ce format gagne :</p><ul><li><strong>Photocall presse ou influenceurs</strong> — fond textile tendu avec votre logo répété, sans coutures visibles à la photo. Rendu professionnel garanti.</li><li><strong>Lancement produit premium</strong> sur un salon — surface immersive qui crée une ambiance pour révéler le produit (cosmétique, luxe, automobile).</li><li><strong>Stand de marque haut de gamme</strong> qui doit incarner son positionnement par le mobilier lui-même.</li><li><strong>Show-room temporaire</strong> ou pop-up store éphémère où la mise en scène prime sur la fonction.</li></ul><p>Structure démontable en sections, transport en flight-case rigide. Toile textile polyester 220 g/m² imprimée sublimation — couleurs éclatantes, garantie 5 ans. Formats standards 3 m, 4 m, 6 m linéaires (développés). Variations courbe / segment / arche selon votre plan d'implantation.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Mur d'image courbé, stand parapluie PVC ou textile : quel fond de stand ?",
+      "subtitle": "Les trois grands formats de fond de stand de la gamme Kontfeel, à mettre en regard de votre implantation et de votre budget.",
+      "columns": [
+        {
+          "label": "Mur d'image courbé"
+        },
+        {
+          "label": "Stand parapluie PVC"
+        },
+        {
+          "label": "Stand parapluie textile"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Support imprimé",
+          "cells": [
+            {
+              "value": "Toile textile, impression haute définition"
+            },
+            {
+              "value": "Lés plastifiés, quadri numérique HD"
+            },
+            {
+              "value": "Textile imprimé HD, visuel recto/verso interchangeable"
+            }
+          ]
+        },
+        {
+          "criterion": "Structure",
+          "cells": [
+            {
+              "value": "Structure légère et mobile, courbe"
+            },
+            {
+              "value": "Structure en aluminium"
+            },
+            {
+              "value": "Structure robuste type parapluie"
+            }
+          ]
+        },
+        {
+          "criterion": "Norme feu",
+          "cells": [
+            {
+              "value": "Répond à la norme anti-feu (M1)"
+            },
+            {
+              "value": "Norme M1"
+            },
+            {
+              "value": "Norme M1 (anti-feu)"
+            }
+          ]
+        },
+        {
+          "criterion": "Transport",
+          "cells": [
+            {
+              "value": "Livré avec un sac de transport"
+            },
+            {
+              "value": "Livré dans un trolley de transport à roulettes"
+            },
+            {
+              "value": "Sac de transport matelassé"
+            }
+          ]
+        },
+        {
+          "criterion": "Visuels",
+          "cells": [
+            {
+              "value": "Visuels imprimés remplaçables, réutilisable à volonté"
+            },
+            {
+              "value": "Lés interchangeables selon les événements"
+            },
+            {
+              "value": "Visuels interchangeables recto et verso"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "2x3, 3x3 et 4x3"
+            },
+            {
+              "value": "2x3, 3x3 et 4x3"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Mur d'image courbé",
+      "items": [
+        {
+          "question": "Le mur d'image courbé est-il conforme à la norme anti-feu pour un salon ?",
+          "answer": "Oui. Le mur d'image courbé répond à la norme anti-feu, comme l'ensemble du matériel de stand expo Kontfeel conforme à la norme M1 (réaction au feu) exigée sur les salons professionnels."
+        },
+        {
+          "question": "Peut-on changer le visuel sans racheter la structure ?",
+          "answer": "Oui. La structure est conçue pour réutiliser le fond d'un événement à l'autre : il suffit de remplacer le support textile imprimé. Le dispositif est ainsi réutilisable à volonté au fil de vos campagnes."
+        },
+        {
+          "question": "Le mur d'image courbé est-il facile à transporter et à installer ?",
+          "answer": "Oui. C'est une structure légère et mobile, facile à déployer et à ranger, livrée avec un sac de transport. Elle se transporte sur tous les événements et se déploie pour aménager rapidement l'espace de marque."
+        },
+        {
+          "question": "Avec quels autres supports peut-on l'associer ?",
+          "answer": "Le mur d'image courbé s'associe à d'autres supports d'exposition de la gamme — roll-up, comptoir d'accueil, drapeaux — pour garantir la visibilité de votre point de contact lors des manifestations commerciales."
+        },
+        {
+          "question": "Comment obtenir un devis et un visuel personnalisé ?",
+          "answer": "Le bureau d'études et le studio PAO Kontfeel conçoivent votre visuel à partir de vos objectifs et de votre charte. Un devis sur mesure est établi sous 24 à 48h, la fabrication démarrant après validation du bon à tirer (BAT)."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de mur d'image courbé ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

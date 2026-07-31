@@ -1,0 +1,486 @@
+---
+/**
+ * ProductLayout — Fiches produits servies à leur URL d'origine (préservation
+ * SEO). Hors arborescence cocon : rattachée à `parentHref`/`parentLabel`
+ * (catégorie du silo) pour le fil d'Ariane et la surbrillance du mega-menu.
+ *
+ * Mise en page (calquée sur l'origine) :
+ *   ┌──────── breadcrumb ─────────┐
+ *   ┌──────────────┬──────────────┐
+ *   │  galerie     │  H1          │
+ *   │  (image +    │  body (HTML  │
+ *   │  vignettes)  │  cleané)     │
+ *   └──────────────┴──────────────┘
+ *   ┌─── bloc d'action 1-colonne ─┐  ← devis (défaut) OU commande Stripe
+ *   ┌──── extras (zone libre) ────┐  ← réalisations liées, etc.
+ *
+ * `body` est de l'HTML déjà nettoyé (whitelist tags + liens relatifs), rendu
+ * via `set:html`. La galerie est facultative (`gallery: string[]`).
+ *
+ * Bloc d'action (sous photos/description) :
+ *  - **Devis** (par défaut) : DevisForm en variante "page", pleine largeur
+ *    de la zone contenu (`--max-w`).
+ *  - **Commande directe** (si `stripeProductSlug` défini) : ProductBuyBlock
+ *    pointant sur le produit Stripe correspondant.
+ *  ⚠️ Le DevisModal global est désactivé sur ces pages (`hideDevisModal=true`)
+ *  pour éviter les conflits d'IDs avec le DevisForm inline.
+ */
+import { getEntry } from 'astro:content'
+import BaseLayout from './BaseLayout.astro'
+import Breadcrumb from '../components/Breadcrumb.astro'
+import PagesSoeurs from '../components/PagesSoeurs.astro'
+import DevisForm from '../components/DevisForm.astro'
+import ProductBuyBlock from '../components/blocks/ProductBuyBlock.astro'
+import BlockRenderer from '../components/blocks/BlockRenderer.astro'
+import JsonLd from '../components/JsonLd.astro'
+import { abs, SITE_NAME, orgRef } from '../lib/seo'
+import { ECOMMERCE_ENABLED } from '../config/features'
+
+interface Props {
+  seoTitle:       string
+  seoDescription: string
+  title:          string
+  parentHref:     string
+  parentLabel:    string
+  siloSlug:       string
+  image?:         string
+  imageAlt?:      string
+  gallery?:       string[]
+  body:           string
+  stripeProductSlug?: string
+  /** Blocs EEAT additionnels rendus sous la fiche (zone extras). Additif. */
+  extraBlocks?:   any[]
+  /** Surcharge le chemin actif passé à la Navbar (défaut : parentHref). Permet à
+      une page-tête réutilisant ce gabarit d'éviter le mode home (currentPath='/'). */
+  currentPath?:   string
+}
+
+const {
+  seoTitle, seoDescription,
+  title, parentHref, parentLabel, siloSlug,
+  image, imageAlt, gallery = [], body,
+  stripeProductSlug, extraBlocks = [], currentPath,
+} = Astro.props
+
+const crumbs = [
+  { label: 'Accueil', href: '/' },
+  { label: parentLabel, href: parentHref },
+  { label: title },
+]
+
+// Toutes les images de la galerie, hero en tête (les vignettes l'incluent
+// pour que cliquer sur le hero reste cohérent).
+const allImages = [image, ...gallery].filter(Boolean) as string[]
+const heroAlt = imageAlt ?? title
+
+// Mode commande directe si un produit Stripe est associé, sinon devis.
+// Gate e-commerce : tant que la vente en ligne est désactivée (ECOMMERCE_ENABLED),
+// même une fiche avec `stripeProductSlug` retombe sur le formulaire de devis.
+const isShopMode = ECOMMERCE_ENABLED && Boolean(stripeProductSlug)
+
+// Données structurées Product — émises sur TOUTES les fiches (choix produit assumé).
+// ⚠️ Rappel (cf. commit c60b8cf) : un `Product` sans `offers`/`review`/`aggregateRating`
+// n'est PAS éligible au rich result Product et est marqué « invalide » dans le rapport
+// Search Console (aucune pénalité de classement, juste pas de rich result). C'est
+// ASSUMÉ ici : sans prix ni avis officiels, on privilégie un signal d'entité valide
+// schema.org (name / marque / fabricant / catégorie / images). Ne JAMAIS fabriquer de
+// faux prix (0) ni d'avis auto-servis (interdit Google, cf. GoogleReviewsBlock.astro).
+// Dès qu'un prix Stripe existe, `offers` s'ajoute et la fiche devient pleinement
+// éligible au rich result — sans changement de code. Ne pas re-restreindre l'émission
+// sans en rediscuter (ce serait annuler ce choix).
+const stripeEntry = isShopMode && stripeProductSlug ? await getEntry('products-checkout', stripeProductSlug) : null
+const productSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: title,
+  ...(seoDescription ? { description: seoDescription } : {}),
+  ...(allImages.length ? { image: allImages.map(i => abs(Astro.site, i)) } : {}),
+  brand: { '@type': 'Brand', name: SITE_NAME },
+  // Kontfeel fabrique ses produits (fabricant français) → lien vers l'entité Organisation
+  // via son @id (nœud complet émis sur l'accueil). Renforce le graphe d'entités.
+  manufacturer: orgRef(Astro.site),
+  ...(parentLabel ? { category: parentLabel } : {}),
+  url: Astro.url.href,
+  ...(stripeEntry?.data
+    ? {
+        offers: {
+          '@type': 'Offer',
+          price: stripeEntry.data.price,
+          priceCurrency: (stripeEntry.data.currency ?? 'eur').toUpperCase(),
+          availability: 'https://schema.org/InStock',
+          url: Astro.url.href,
+        },
+      }
+    : {}),
+}
+---
+
+<BaseLayout
+  title={seoTitle}
+  description={seoDescription}
+  siloSlug={siloSlug}
+  currentPath={currentPath ?? parentHref}
+  ogImage={image}
+  productRef={title}
+  hideDevisModal={true}
+>
+  <JsonLd schema={productSchema} />
+  <Breadcrumb crumbs={crumbs} />
+
+  <article class="product-page">
+    <div class="product-container">
+
+      <div class="product-grid">
+
+        <!-- Colonne gauche : galerie -->
+        <div class="product-gallery" data-product-gallery>
+          {image && (
+            <img
+              src={image}
+              alt={heroAlt}
+              class="product-main-img"
+              loading="eager"
+            />
+          )}
+          {allImages.length > 1 && (
+            <div class="product-thumbs" role="group" aria-label="Photos du produit">
+              {allImages.map((src, i) => (
+                <button
+                  type="button"
+                  class={`product-thumb${i === 0 ? ' is-active' : ''}`}
+                  data-src={src}
+                  data-alt={heroAlt}
+                  aria-label={`Voir l'image ${i + 1}`}
+                >
+                  <img src={src} alt="" loading="lazy" />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <!-- Colonne droite : titre + corps + CTA -->
+        <div class="product-info">
+          <h1 class="product-title">{title}</h1>
+          <div class="product-body" set:html={body}></div>
+
+          <!-- CTA d'appel : ancre native vers la section d'action plus bas
+               (scroll-behavior smooth est global) -->
+          <div class="product-cta">
+            <a
+              href={isShopMode ? '#commander' : '#demande-de-devis'}
+              class="btn-primary product-cta-btn"
+            >
+              {isShopMode ? 'Commander en ligne' : 'Demande de devis'}
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bloc d'action REMONTÉ : juste sous la galerie + le résumé.
+           Devis (par défaut) OU commande directe (Stripe) — un seul est rendu. -->
+      {isShopMode ? (
+        <div class="product-shop">
+          <ProductBuyBlock
+            block={{
+              productSlug: stripeProductSlug,
+              heading: 'Commander en ligne',
+              anchor: 'commander',
+            }}
+          />
+        </div>
+      ) : (
+        <section class="product-devis" id="demande-de-devis" aria-label="Demande de devis">
+          <header class="product-devis-header">
+            <h2 class="product-devis-title">Demande de devis</h2>
+            <p class="product-devis-subtitle">
+              Configurez votre projet — réponse personnalisée sous <strong>48h ouvrées</strong>.
+            </p>
+          </header>
+          <DevisForm productRef={title} variant="page" />
+        </section>
+      )}
+    </div>
+
+    <!-- Contenu EEAT additionnel (comparatif, FAQ, témoignages, cas client…) —
+         pleine largeur, rendu via le même système de blocs que les pages silos.
+         ADDITIF : n'altère jamais le `body` ci-dessus. -->
+    {extraBlocks.length > 0 && (
+      <div class="product-eeat">
+        <BlockRenderer blocks={extraBlocks} />
+      </div>
+    )}
+
+    <div class="product-container">
+      <!-- Rappel CTA en bas de page : renvoie au bloc d'action remonté plus haut. -->
+      <aside class="product-cta-reminder">
+        <p class="product-cta-reminder-text">
+          {isShopMode
+            ? 'Prêt à commander ce produit ?'
+            : 'Un projet sur mesure ? Réponse personnalisée sous 48h ouvrées.'}
+        </p>
+        <a
+          href={isShopMode ? '#commander' : '#demande-de-devis'}
+          class="btn-primary product-cta-reminder-btn"
+        >
+          {isShopMode ? 'Commander en ligne' : 'Demander un devis'}
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </aside>
+
+      <!-- Zone libre pour contenus complémentaires futurs (réalisations
+           liées, produits associés, etc.). À enrichir au fur et à mesure. -->
+      <section class="product-extras" aria-label="Contenus complémentaires">
+        <PagesSoeurs url={Astro.url.pathname} />
+      </section>
+
+    </div>
+  </article>
+</BaseLayout>
+
+<script is:inline>
+  // Galerie produit : clic sur une vignette → swap l'image principale.
+  (function () {
+    document.querySelectorAll('[data-product-gallery]').forEach((g) => {
+      const main = g.querySelector('.product-main-img')
+      const thumbs = g.querySelectorAll('.product-thumb')
+      if (!main || !thumbs.length) return
+      thumbs.forEach((t) => {
+        t.addEventListener('click', () => {
+          const src = t.dataset.src
+          const alt = t.dataset.alt || ''
+          if (src) { main.src = src; main.alt = alt }
+          thumbs.forEach((x) => x.classList.toggle('is-active', x === t))
+        })
+      })
+    })
+  })()
+</script>
+
+<style>
+  .product-page { padding: 24px 0 96px; background: white; }
+  .product-container {
+    max-width: var(--max-w);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ── Layout 2 colonnes ────────────────────────────────────────── */
+  .product-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+    margin: 32px 0 64px;
+  }
+  @media (max-width: 860px) {
+    .product-grid {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+  }
+
+  /* ── Galerie ──────────────────────────────────────────────────── */
+  .product-gallery { position: sticky; top: 96px; }
+  @media (max-width: 860px) {
+    .product-gallery { position: static; }
+  }
+  .product-main-img {
+    display: block;
+    max-width: 100%;
+    height: auto;             /* résolution naturelle (pas de crop) */
+    border-radius: var(--radius);
+    background: var(--gray-50);
+  }
+  .product-thumbs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .product-thumb {
+    appearance: none;
+    width: 76px;
+    height: 76px;
+    padding: 0;
+    border: 2px solid var(--gray-100);
+    background: white;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    overflow: hidden;
+    transition: border-color .15s;
+  }
+  .product-thumb:hover { border-color: var(--rose); }
+  .product-thumb.is-active { border-color: var(--rose); }
+  .product-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  /* ── Bloc info (titre + corps + CTA) ──────────────────────────── */
+  .product-info {}
+  .product-cta { margin-top: 28px; }
+  .product-cta-btn svg { transition: transform .2s; }
+  .product-cta-btn:hover svg { transform: translateX(3px); }
+
+  .product-title {
+    font-size: clamp(24px, 3.4vw, 34px);
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.2;
+    margin: 0 0 24px;
+  }
+
+  /* Corps éditorial (HTML repris de l'origine, rendu set:html) */
+  .product-body :global(h2) {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.3;
+    margin: 32px 0 12px;
+  }
+  .product-body :global(h2:first-child) { margin-top: 0; }
+  .product-body :global(h3) {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--dark);
+    margin: 24px 0 8px;
+  }
+  .product-body :global(p) {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--gray-700);
+    margin-bottom: 16px;
+  }
+  /* Listes : chevrons rose pour les UL (custom), numéros standards pour les OL */
+  .product-body :global(ul) {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 16px;
+  }
+  .product-body :global(ol) {
+    padding-left: 22px;
+    margin-bottom: 16px;
+  }
+  .product-body :global(li) {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--gray-700);
+    margin-bottom: 6px;
+  }
+  .product-body :global(ul > li) {
+    position: relative;
+    padding-left: 22px;
+  }
+  .product-body :global(ul > li)::before {
+    content: "›";
+    position: absolute;
+    left: 4px;
+    top: -2px;
+    color: var(--rose);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.5;
+  }
+  .product-body :global(strong) { font-weight: 600; color: var(--dark); }
+  .product-body :global(a) {
+    color: var(--rose-dark);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .product-body :global(img) {
+    max-width: 100%;
+    height: auto;
+    border-radius: var(--radius-sm);
+    margin: 16px 0;
+  }
+
+  /* ── Bloc d'action — Devis (1 colonne, pleine largeur du contenu) ── */
+  .product-devis {
+    margin-top: 16px;
+    padding-top: 48px;
+    border-top: 1px solid var(--gray-100);
+  }
+  .product-devis-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 24px;
+  }
+  .product-devis-title {
+    font-size: clamp(22px, 2.8vw, 28px);
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.25;
+    margin: 0 0 8px;
+  }
+  .product-devis-subtitle {
+    font-size: 15px;
+    color: var(--gray-700);
+    line-height: 1.55;
+    margin: 0;
+  }
+  .product-devis-subtitle strong { color: var(--dark); font-weight: 600; }
+
+  /* ── Bloc d'action — Commande directe (Stripe) ──────────────────── */
+  /* Le ProductBuyBlock fournit son propre wrapper (fond, padding, max-width).
+     On lui retire juste son padding horizontal externe pour ne pas doubler
+     celui du .product-container. */
+  .product-shop {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--gray-100);
+  }
+  .product-shop :global(.pb-block) { padding-left: 0; padding-right: 0; }
+
+  /* ── Contenu EEAT (blocs pleine largeur sous la fiche) ──────────── */
+  .product-eeat { margin: 8px 0 0; }
+
+  /* ── Rappel CTA en bas de page (renvoie au formulaire remonté) ──── */
+  .product-cta-reminder {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 28px;
+    margin-top: 16px;
+    padding: 22px 28px;
+    background: var(--rose-light, #fdf2f6);
+    border: 1px solid var(--gray-100);
+    border-radius: var(--radius);
+  }
+  .product-cta-reminder-text {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dark);
+    line-height: 1.45;
+  }
+  .product-cta-reminder-btn {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .product-cta-reminder-btn svg { transition: transform .2s; }
+  .product-cta-reminder-btn:hover svg { transform: translateX(3px); }
+  @media (max-width: 560px) {
+    .product-cta-reminder { flex-direction: column; align-items: stretch; text-align: center; }
+    .product-cta-reminder-btn { justify-content: center; }
+  }
+
+  /* ── Zone extras (placeholder) ────────────────────────────────── */
+  .product-extras:empty { display: none; }
+  .product-extras {
+    margin-top: 32px;
+    padding-top: 40px;
+    border-top: 1px solid var(--gray-100);
+  }
+</style>

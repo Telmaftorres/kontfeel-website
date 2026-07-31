@@ -1,0 +1,146 @@
+{
+  "title": "Cartonnette emballage",
+  "seoTitle": "Cartonnettes d'emballage sur-mesure pour un emballage réussi",
+  "seoDescription": "Présentez vos produits de manière transparente grâce à la cartonnette d'emballage, une solution d'emballage écologique et pratique.",
+  "parentHref": "/impression/cartonnette",
+  "parentLabel": "Emballages personnalisés et cartonnettes",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<p>La cartonnette d’emballage est un incontournable dans le monde de la PLV. Fabriquée à partir de matériaux durables et recyclables, ce packaging offre une solution d’emballage écologique et efficace pour une variété de produits. La cartonnette personnalisé est idéale pour sublimer et mettre en avant vos produits en point de vente sous les yeux des clients. </p><ul><li>Carton compact contrecollé</li><li>Dimensions 195x 125 mm</li><li>Impression quadri offset</li><li>Découpe à la forme avec trou européen</li></ul><p><strong>A</strong><strong>stuce</strong> : Grâce à sa facilité d’accroche, la cartonnette d'emballage s'assemble facilement sur de nombreux produits, ce processus de conditionnement optimise les coûts de manipulation et la mise en rayon dès lors que la cartonnette est pourvue d'un trou européen.</p><p>Pour un emballage encore plus distinctif, complétez votre gamme avec une <a href=\"/impression/cartonnette-personnalisee\">cartonnette à découpe spécifique</a> ou un <a href=\"/plv/fourreau-emballage\">manchon carton enveloppant</a> selon le format de vos produits.</p>",
+  "image": "/assets/produits/cartonnette-emballage-en-compact.jpg",
+  "imageAlt": "Cartonnette emballage",
+  "gallery": [
+    "/assets/produits/cartonnette-carton-packaging.jpg",
+    "/assets/produits/cartonnette-packaging.jpg",
+    "/assets/produits/cartonnette-emballage.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Cartonnette d'emballage : la situer parmi nos supports PLV",
+      "subtitle": "La cartonnette s'accroche directement sur le produit pour le mettre en avant en rayon. Voici comment elle se distingue d'autres supports PLV de la gamme, selon les caractéristiques décrites pour chacun.",
+      "columns": [
+        {
+          "label": "Cartonnette d'emballage"
+        },
+        {
+          "label": "Porte leaflets"
+        },
+        {
+          "label": "Stop rayon"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Fonction principale",
+          "cells": [
+            {
+              "value": "Sublimer et mettre en avant le produit en point de vente, directement sur l'article"
+            },
+            {
+              "value": "Présenter brochures, catalogues et flyers dans un réceptacle à fronton"
+            },
+            {
+              "value": "Baliser le rayon et souligner une nouveauté, une promotion ou une opération spéciale"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton compact contrecollé, matériaux durables et recyclables"
+            },
+            {
+              "value": "Carton 100% recyclable"
+            },
+            {
+              "value": "Papier ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en place",
+          "cells": [
+            {
+              "value": "S'assemble facilement sur le produit ; trou européen pour la mise en rayon"
+            },
+            {
+              "value": "Fourni à plat sous étui, facile à installer en magasin"
+            },
+            {
+              "value": "Accroche par twister, adhésif ou aimant (gondoles métalliques)"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset, découpe à la forme"
+            },
+            {
+              "value": "Visuels en quadri, fronton personnalisable"
+            },
+            {
+              "value": "Personnalisée à l'image de la marque, forme souhaitée"
+            }
+          ]
+        },
+        {
+          "criterion": "Emplacement type",
+          "cells": [
+            {
+              "value": "Sur le produit, en rayon (trou européen)"
+            },
+            {
+              "value": "Comptoir, allée passante, entrée de magasin, salle d'attente"
+            },
+            {
+              "value": "En linéaire, sur gondole"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — cartonnette d'emballage",
+      "items": [
+        {
+          "question": "Quel est le format de la cartonnette d'emballage ?",
+          "answer": "La cartonnette est réalisée en carton compact contrecollé, au format 195 x 125 mm, avec impression quadri offset et découpe à la forme intégrant un trou européen. Selon le format de vos produits, la gamme se complète avec une cartonnette à découpe spécifique ou un manchon carton enveloppant."
+        },
+        {
+          "question": "Comment la cartonnette se fixe-t-elle sur les produits ?",
+          "answer": "Grâce à sa facilité d'accroche, la cartonnette s'assemble facilement sur de nombreux produits. Ce conditionnement optimise les coûts de manipulation et la mise en rayon, d'autant plus lorsque la cartonnette est pourvue d'un trou européen pour la suspension."
+        },
+        {
+          "question": "La cartonnette d'emballage est-elle un support écologique ?",
+          "answer": "La cartonnette est fabriquée à partir de matériaux durables et recyclables, ce qui en fait une solution d'emballage écologique pour mettre vos produits en avant. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "La cartonnette est-elle personnalisable selon nos produits ?",
+          "answer": "Oui. La cartonnette est personnalisée par impression quadri offset et découpe à la forme. Pour un emballage encore plus distinctif, elle se décline en version à découpe spécifique ou se complète d'un manchon carton enveloppant adapté au format de vos produits. Le devis est établi sous 24 à 48h et la fabrication démarre après validation du BAT."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "helene picard",
+          "quote": "Kontfeel m'a accompagnée du début, à la fin de ma création de PAV personnalisé, pour le lancement de ma marque. Professionnels et d'un excellent contact, disponibles et toujours prêt à imaginer des solutions techniques intelligentes, je me"
+        },
+        {
+          "name": "Franck",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de plusieurs cubes en carton empilable, personnalisé avec nos logos et nos couleurs, et le résultat est au rendez-vous !"
+        }
+      ]
+    }
+  ]
+}

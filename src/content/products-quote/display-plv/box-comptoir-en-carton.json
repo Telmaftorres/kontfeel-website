@@ -1,0 +1,170 @@
+{
+  "title": "Box comptoir en carton",
+  "seoTitle": "Box Comptoir en Carton uniques pour la distribution de produits cosmétiques",
+  "seoDescription": "Avec Kontfeel, créez des box comptoir en carton pour présenter les produits cosmétiques en caisse ou sur une table. Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/stop-pile",
+  "parentLabel": "Sabots et stop-piles",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le box comptoir en carton permet de présenter les produits en caisse ou sur une table. Cette PLV en carton recyclable est installé en magasin pour la distribution de produits cosmétiques.</p><ul><li>Matière carton micro cannelure</li><li>Format : 200 x 140 x 105 / 185 mm</li><li>Impression offset + vernis UV</li><li>Fourni avec un escalier en carton</li></ul><p>Conditionné monté à l'unité sous caisse carton, le format du box comptoir s'ajuste selon vos produits : quantité et format. PLV fabriquée en carton 100 % recyclable, nous disposons de plusieurs formats optimisés pour obtenir une PLV fiable et économique. Pour davantage de niveaux de présentation, complétez avec un <a href=\"/display-plv/presentoir-a-escalier-carton\">support à gradins en carton</a> ou un <a href=\"/display-plv/presentoir-de-comptoir-carton\">display de caisse économique</a>.</p>",
+  "image": "/assets/produits/box%20plv%20comptoir%20en%20carton.jpg",
+  "imageAlt": "Box comptoir en carton",
+  "gallery": [
+    "/assets/produits/box%20de%20comptoir%20en%20carton%20pharmacie.jpg",
+    "/assets/produits/box%20comptoir%20en%20carton%20recylable.jpg",
+    "/assets/produits/plv%20box%20comptoir%20en%20carton.jpg",
+    "/assets/produits/box%20comptoir%20en%20carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Box comptoir en carton : le situer parmi les supports de comptoir",
+      "subtitle": "Comparatif factuel du box comptoir face aux autres présentoirs de comptoir en carton fabriqués par Kontfeel, pour choisir le format adapté à vos produits.",
+      "columns": [
+        {
+          "label": "Box comptoir en carton"
+        },
+        {
+          "label": "Présentoir escalier"
+        },
+        {
+          "label": "Sabot de comptoir"
+        },
+        {
+          "label": "Présentoir rempli (PAV)"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure recyclable"
+            },
+            {
+              "value": "Carton recyclable (kraft ou micro selon version)"
+            },
+            {
+              "value": "Carton 100 % recyclable"
+            },
+            {
+              "value": "Carton micro-cannelure recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "En caisse, sur comptoir ou sur table"
+            },
+            {
+              "value": "Sur comptoir ou étagère"
+            },
+            {
+              "value": "En caisse, sur comptoir ou sur table"
+            },
+            {
+              "value": "Comptoir ou linéaire selon le format"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "Format ajustable aux produits, fourni avec escalier en carton"
+            },
+            {
+              "value": "Multiplie les facings sur plusieurs niveaux"
+            },
+            {
+              "value": "Peu encombrant, un ou plusieurs facings"
+            },
+            {
+              "value": "Livré monté et rempli, clé en main"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition possible",
+          "cells": [
+            {
+              "value": "Impression offset + vernis UV"
+            },
+            {
+              "value": "Impression numérique ou offset, vernis ou pelliculage"
+            },
+            {
+              "value": "Impression numérique personnalisée"
+            },
+            {
+              "value": "Impression quadri, fronton personnalisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Distribution de produits cosmétiques"
+            },
+            {
+              "value": "Comptoir, librairie, pharmacie"
+            },
+            {
+              "value": "Caisse magasin, pharmacie, bien-être"
+            },
+            {
+              "value": "Pharmacie, cosmétiques, compléments alimentaires"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box comptoir en carton",
+      "items": [
+        {
+          "question": "Le box comptoir en carton est-il recyclable ?",
+          "answer": "Oui. Le box comptoir est fabriqué en carton micro-cannelure 100 % recyclable, issu de forêts gérées durablement (certifications FSC et PEFC). L'impression est réalisée à l'encre végétale dans notre atelier certifié Imprim'Vert, pour une PLV éco-conçue."
+        },
+        {
+          "question": "Le format du box comptoir peut-il s'adapter à mes produits ?",
+          "answer": "Oui. Nous disposons de plusieurs formats optimisés et le format du box s'ajuste selon vos produits, en quantité et en dimensions. Notre bureau d'études conçoit le support après étude technique pour obtenir une PLV fiable et économique adaptée à votre référence."
+        },
+        {
+          "question": "Comment est-il livré et comment le personnaliser ?",
+          "answer": "Le box comptoir est conditionné monté à l'unité, sous caisse carton, et fourni avec un escalier en carton. La personnalisation se fait par impression offset avec vernis UV, en accord avec votre charte graphique ; la fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Pour quels secteurs le box comptoir convient-il ?",
+          "answer": "Il est particulièrement adapté à la distribution de produits cosmétiques en magasin, et plus largement aux univers comptoir comme la pharmacie, la parapharmacie ou les compléments alimentaires. Pour davantage de niveaux de présentation, il peut être complété par un support à gradins ou un display de caisse."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un présentoir de comptoir cosmétique sur mesure",
+      "content": "<p>Pour une marque de cosmétiques, le défi était de présenter de manière très spécifique des produits nécessitant des empreintes dédiées. Notre bureau d'études a pris en charge la conception, la fabrication et la logistique du support : un présentoir de comptoir réalisé en carton, calé sur la forme exacte des références à mettre en avant, dans une logique de fabrication française et de production intégrée.</p><p>Comme le box comptoir, ce support joue la carte du sur-mesure et de la mise en avant en caisse ou sur table pour stimuler l'achat. Découvrez le détail de cette <a href=\"/realisations-plv/plv-presentoir-comptoir\">PLV de caisse pour produits de beauté</a> et la manière dont nous l'avons fabriquée.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

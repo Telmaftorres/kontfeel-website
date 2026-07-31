@@ -1,0 +1,36 @@
+{
+  "seoTitle": "PLV digitale — Signalétique dynamique avec écran intégré | KONTFEEL",
+  "seoDescription": "PLV digitale avec écran intégré pour point de vente, accueil, vitrine : diffusion vidéo, démos produit, contenu dynamique. Habillage personnalisé, lecture USB ou HDMI, écran 22 à 55 pouces.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "PLV digitale",
+      "subheading": "L'écran intégré à votre PLV qui capte le regard, sans réimprimer chaque mois",
+      "intro": "Un écran haute définition intégré dans un **mobilier PLV personnalisé** : diffusion vidéo, slideshow de promotions, démos produits, contenu dynamique. En magasin, en salon ou en exposition, la PLV digitale modernise votre communication, renforce votre image et **capte instantanément le regard** des shoppers. Vous faites évoluer le message à volonté, sans réimprimer à chaque campagne.",
+      "image": "/assets/produits/PLV-Ecran-Kontfeel-1170x780-1_1.jpg",
+      "imageAlt": "PLV digitale avec écran intégré pour point de vente",
+      "badges": [
+        { "text": "Écran 22 à 55\"", "green": false },
+        { "text": "Lecture USB / HDMI", "green": false },
+        { "text": "Habillage personnalisé", "green": false }
+      ],
+      "ctas": [
+        { "label": "Demandez une étude →", "href": "#devis", "variant": "primary" },
+        { "label": "Voir nos solutions →", "href": "#gamme", "variant": "secondary" }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "PLV digitale : quand l'écran fait le travail à votre place",
+      "content": "<p>La <strong>PLV digitale</strong> répond à une logique précise : <strong>quand un visuel statique ne suffit pas</strong> pour transmettre l'information. Démo produit, défilé promotion, témoignage client vidéo, plan d'agencement interactif — autant de scénarios où l'écran est plus convaincant qu'un imprimé. Avec l'évolution du retail et l'importance croissante du marketing point de vente, la dimension digitale de la PLV a pris une place prépondérante, des centres commerciaux aux boutiques spécialisées.</p><p><strong>Proposez une expérience nouvelle en magasin.</strong> Souvent utilisés en complément des PLV classiques (roll-up, totem, affiches), les écrans interactifs dynamisent les points de vente : très visuels, ils captent instantanément le regard des shoppers et créent l'événement. Voici quatre situations où ça change la donne :</p><ul><li><strong>Démo produit complexe</strong> (technologie, électroménager, services) — la vidéo explique en 30 secondes ce qu'un dépliant met 5 minutes à raconter.</li><li><strong>Promotion qui change chaque semaine</strong> — au lieu de réimprimer un visuel à chaque opération, vous mettez à jour le contenu numérique via une clé USB.</li><li><strong>Animation de vitrine</strong> — un totem écran ou un cadre lumineux attire le chaland et fait travailler votre boutique même fermée le soir.</li><li><strong>Témoignage client en boutique</strong> ou en showroom — la vidéo apporte la preuve sociale au moment de la décision d'achat.</li></ul><p><strong>Véhiculez votre image de marque par la personnalisation.</strong> Ces outils de communication visuelle permettent de consulter informations produits et promotions, et de personnaliser les écrans (catalogue produit, vidéos promotionnelles, simulation d'achat). On construit un univers virtuel calé sur votre identité visuelle, avec des visuels attractifs en haute définition. Idéalement placées à l'entrée du magasin ou dans un lieu stratégique, totems, pupitres et bornes interactives deviennent un intermédiaire entre le client et la marque : ils délivrent les informations essentielles tout en véhiculant une image positive.</p><p><strong>Des supports modernes au service de votre merchandising.</strong> Le digital offre une connaissance accrue des cibles : on personnalise les messages selon le profil du shopper, voire on amorce un véritable tunnel de conversion. Installable à peu près n'importe où, l'affichage dynamique stimule l'acte d'achat. Côté technique : tailles d'écran de 22 à 55 pouces, format portrait ou paysage ; lecture autonome via clé USB (vidéo MP4, slideshow images) ou branchement HDMI ; habillage personnalisé en encadrement haut/bas (impression UV directe sur le mobilier). Options : écran tactile pour interaction, WiFi pour mise à jour à distance, intégration audio.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de PLV digitale ? Parlons-en.",
+      "body": "Du sur-mesure pour totems, pupitres, bornes tactiles ou de jeu : conception, fabrication, intégration écran et personnalisation pour une solution digitale complète, intuitive et prête à l'emploi. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

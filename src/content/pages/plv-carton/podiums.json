@@ -1,0 +1,132 @@
+{
+  "seoTitle": "Le podium carton : une PLV qui théâtralise votre offre",
+  "seoDescription": "En vitrine ou en point de vente, le podium personnalisé offre une grande polyvalence. Idéal pour créer un corner de marque ou lors d'un évènement magasin.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Podiums carton",
+      "subheading": "Le socle cube modulable pour créer un vrai corner de marque en magasin",
+      "intro": "En forme de cube, le podium carton crée un **espace de marque** modulable, à vos couleurs, en vitrine comme en plein magasin. Dès qu'il accueille un produit, il devient un **présentoir** à part entière. Sa conception s'adapte à la taille et au poids des articles, avec des **croisillons internes** qui garantissent stabilité et tenue dans le temps.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Podium-Carton-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Podiums carton",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Podiums carton",
+      "products": [
+        {
+          "title": "PLV démonstration cosmétique",
+          "image": "/assets/produits/plv-de-demonstration-cosmetique.jpg",
+          "imageAlt": "PLV démonstration cosmétique",
+          "description": "Découvrez notre kit de démonstration cosmétique, une solution pratique pour valoriser vos produits de beauté lors d'événements, salons et boutiques.",
+          "href": "/plv/plv-demonstration-cosmetique"
+        },
+        {
+          "title": "PLV loisirs créatifs",
+          "image": "/assets/produits/plv-pour-loisirs-creatifs.jpg",
+          "imageAlt": "PLV loisirs créatifs",
+          "description": "La PLV loisirs créatifs sous forme de podium offre une visibilité à 360 degrés, ce qui permet aux messages et aux images d'être vus de tous les côtés. Cela garantit un impact publicitaire optimal et attire l'attention des clients, quel que soit l'angle so",
+          "href": "/plv/plv-loisirs-creatifs"
+        },
+        {
+          "title": "Borne carton",
+          "image": "/assets/produits/plv-borne-carton-de-noel.jpg",
+          "imageAlt": "Borne carton",
+          "description": "Découvrez la borne carton, un support de communication de qualité qui valorise vos articles avec son affichage attractif.",
+          "href": "/plv/borne-carton"
+        },
+        {
+          "title": "Podium de présentation sol",
+          "image": "/assets/produits/podium-de-presentation-de-sol.jpg",
+          "imageAlt": "Podium de présentation sol",
+          "description": "Découvrez notre podium de présentation de sol en carton pour une présentation optimale de vos produits en point de vente. ",
+          "href": "/plv/podium-de-presentation-sol"
+        },
+        {
+          "title": "Podium outillage",
+          "image": "/assets/produits/Podium%20outillage%20en%20carton.jpg",
+          "imageAlt": "Podium outillage",
+          "description": "Kontfeel conçoit et fabrique sur mesure des présentoirs en carton comme le podium outillage en carton pour Grande Surface de Bricolage.",
+          "href": "/display-plv/podium-outillage"
+        },
+        {
+          "title": "Podium PLV en carton",
+          "image": "/assets/produits/Podium%20PLV%20en%20carton%20sur%20mesure.jpg",
+          "imageAlt": "Podium PLV en carton",
+          "description": "Fabrication de podium PLV en carton sur mesure: Kontfeel a conçu cette plv en forme de cube entièrement personnalisable avec charge jusqu'à  15 kg.",
+          "href": "/plv/podium-plv-en-carton"
+        },
+        {
+          "title": "Podium sur mesure",
+          "image": "/assets/produits/podium-sur-mesure-carton.jpg",
+          "imageAlt": "Podium sur mesure",
+          "description": "Découvrez notre podium en carton sur mesure, personnalisable à 100%, pour mettre en valeur votre marque et vos produits dans les points de vente. ➤ ✆ 02 78 77 53 93.",
+          "href": "/plv/podium-sur-mesure"
+        },
+        {
+          "title": "Podium vitrine carton",
+          "image": "/assets/produits/kit-vitrine-podium-carton.jpg",
+          "imageAlt": "Podium vitrine carton",
+          "description": "Kontfeel fabrique sur mesure selon vos besoins vos PLV podium en carton pour animer votre vitrine de magasin. Pour nous contacter ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/podium-vitrine-carton"
+        },
+        {
+          "title": "Présentoir podium carton",
+          "image": "/assets/produits/presentoir-podium-en-carton.jpg",
+          "imageAlt": "Présentoir podium carton",
+          "description": "Déployez le présentoir podium carton pour créer un effet de hauteur et de profondeur dans votre vitrine ou votre espace de vente.",
+          "href": "/plv/presentoir-podium-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Podium-Carton-1170x780px-Kontfeel_1.jpg\"></a><h2>Le support PLV pour théâtraliser votre offre en magasin</h2><p>Se présentant sous forme de cube, le podium en carton est un <strong>outil polyvalent</strong> pour communiquer en magasin. <br>Modulable et personnalisé à vos couleurs, le podium PLV permet de <strong>créer un véritable espace de marque</strong>. Il s'utilise comme présentoir dès lors qu'il accueille un produit. La <strong>conception du podium</strong> <strong>carton </strong>s'adapte à la taille et au poids des produits présentés pour le rendre stable et résistant dans le temps avec notamment l'ajout de croisillons à l'intérieur.<br><br>Avec ses 6 faces imprimées, le podium carton offre de <strong>larges possibilités de communication</strong>. Multipliez les messages en constituant un kit de plusieurs cubes de tailles différentes que vous disposez à votre guise. Offrez-vous une visibilité à 360 degrés en vitrine ou en magasin pour animer vos opérations marketing.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet podiums carton ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

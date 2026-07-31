@@ -1,0 +1,85 @@
+{
+  "title": "PLV table de magasin rétro éclairé",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "Événementielle",
+  "order": 66,
+  "description": "Habillage table de magasin sur mesure pour la mise en avant des produits electroménager de la marque SMEG sur PVC imprimés et écran intégré",
+  "challenge": "Habillage table de magasin sur mesure pour la mise en avant des produits electroménager de la marque SMEG sur PVC imprimés et écran intégré",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/contenu.jpg",
+  "imageAlt": "PLV table de magasin rétro éclairé",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## L’impression d’un habillage de table pour les magasins\n\nL’impression numérique permet la fabrication d’habillage pour table de magasin et de produire un merchandising sur mesure. S’adaptant au mobilier existant et aux différentes contraintes des magasins nos décors sont imprimés à la demande en seulement quelques jours. Plébiscité en surface de vente, nous proposons la personnalisation d’espace de marque en boutique avec l’installation de PLV dynamique.\n\nNous avons conçu ce corner spécifique en magasin avec un kit PLV équipé d’un écran pour diffuser les vidéos de produits électroménagers de la marque SMEG. Vous souhaitez en savoir plus sur ce dispositif et nos réalisations d’habillage table en magasin ? [Contactez-nous](https://www.kontfeel.fr/contact)"
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Notre méthode pour cet habillage de table rétro éclairé",
+      "subtitle": "Du brief de marque au kit prêt à poser, la fabrication intégrée d'un corner SMEG équipé d'un écran.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude technique du mobilier",
+          "description": "Notre bureau d'études part de votre objectif de mise en avant et relève les contraintes du point de vente : dimensions de la table existante à habiller, emplacement et univers de marque. L'enjeu est de concevoir un décor qui s'adapte au mobilier en place plutôt que de le remplacer, et d'intégrer la contrainte d'un écran 12 pouces dans le fronton."
+        },
+        {
+          "number": "02",
+          "heading": "Conception, PAO & validation du BAT",
+          "description": "Le studio crée le visuel rétro de la marque SMEG et prépare les fichiers d'impression. Le calage de la découpe à la forme et de l'emplacement de l'écran est arrêté à cette étape. La fabrication ne démarre qu'après votre validation du bon à tirer (BAT), pour livrer un rendu conforme au design attendu."
+        },
+        {
+          "number": "03",
+          "heading": "Impression HD sur PVC, découpe & assemblage",
+          "description": "L'habillage est imprimé en numérique haute définition sur PVC, découpé à la forme puis équipé d'une pose de double face au dos pour la fixation sur la table. L'écran 12 pouces est inséré dans le fronton pour diffuser les vidéos produits électroménager. La production est française et intégrée dans nos ateliers."
+        },
+        {
+          "number": "04",
+          "heading": "Kit prêt à poser & logistique",
+          "description": "Le corner est livré en kit prêt à poser, pensé pour une installation simple sur le mobilier existant en magasin. Cette logistique maîtrisée — un interlocuteur unique du brief à la livraison — permet de déployer le dispositif rapidement sur la surface de vente."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — habillage de table de magasin",
+      "items": [
+        {
+          "question": "Pourquoi avoir choisi le PVC imprimé plutôt que le carton ?",
+          "answer": "Le décor habille un mobilier déjà en place et intègre un écran : il demande un support rigide, durable et net visuellement sur la durée d'exploitation en surface de vente. Le PVC imprimé en HD, découpé à la forme, répond à cette exigence tout en restant léger à poser. Le carton reste pertinent pour des dispositifs éphémères ou pliables ; le choix du support se décide selon l'usage et la durée de votre opération."
+        },
+        {
+          "question": "Faut-il remplacer le mobilier du magasin pour ce type de PLV ?",
+          "answer": "Non. L'habillage est conçu sur mesure pour s'adapter à la table existante et à ses contraintes : il vient se poser dessus grâce au double face au dos, sans remplacement de mobilier. C'est précisément l'intérêt d'un habillage à la demande — transformer un mobilier standard en corner de marque."
+        },
+        {
+          "question": "Peut-on intégrer un écran sur un dispositif PLV comme celui-ci ?",
+          "answer": "Oui. Sur ce projet, un écran 12 pouces a été inséré dans le fronton pour diffuser les vidéos des produits SMEG, ce qui ajoute une dimension dynamique au corner. L'emplacement et le format de l'écran sont étudiés dès la conception pour s'intégrer proprement au visuel et au format de la table."
+        },
+        {
+          "question": "Combien de temps pour un dispositif d'habillage de table similaire ?",
+          "answer": "Nos décors imprimés à la demande sont produits en quelques jours, le planning précis dépendant de la complexité (découpe, intégration d'écran, volume). Comptez un devis sous 24 à 48h, puis une production qui démarre après validation du BAT. Le calendrier exact vous est confirmé à l'étude de votre brief."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce corner SMEG illustre deux apports concrets revendiqués sur le projet : une conception et une fabrication entièrement sur mesure, et une production française intégrée. L'habillage a transformé une simple table de magasin en espace de marque rétro éclairé, sans remplacer le mobilier en place — l'impression HD sur PVC, la découpe à la forme et la pose au double face suffisent à requalifier le support existant.</p><p>L'enseignement clé tient à la combinaison du print et du dynamique : insérer un écran 12 pouces dans le fronton pour diffuser les vidéos produits ajoute une dimension d'animation à un dispositif imprimé, tout en restant livré en kit prêt à poser. Ce projet montre qu'un habillage à la demande peut s'adapter au mobilier et aux contraintes d'un point de vente, et être déployé rapidement — la même logique de PLV dynamique étant transposable à d'autres univers de marque en surface de vente.</p>"
+    }
+  ]
+}

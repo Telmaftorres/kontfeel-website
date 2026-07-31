@@ -1,0 +1,144 @@
+{
+  "title": "Présentoir pour produits de bien-être",
+  "seoTitle": "Plv Présentoirs publiciatires pour produits de bien-être",
+  "seoDescription": "Kontfeel : Design d'enseignes, présentoirs & stands sur mesure pour les produits de bien-être. Conception premium et originales.",
+  "parentHref": "/plv/stop-pile",
+  "parentLabel": "Sabots et stop-piles",
+  "siloSlug": "presentoir-comptoir",
+  "body": "<p>Le présentoir pour produits de bien-être est une PLV de comptoir conçu pour présenter et promouvoir des produits liés à la santé en pharmacie. Ce type de présentoir carton peut être utilisé pour exposer une large gamme de produits tels que des cosmétiques, des compléments alimentaires, des produits de soins personnels et bien d'autres encore. Eco conçu ce type de présentoir carton est 100% recyclable pour une communication responsable. Pour l'officine, complétez avec notre <a href=\"/display-plv/presentoir-comptoir-pharmacie\">display de comptoir pour pharmacie</a> ou un <a href=\"/display-plv/presentoir-produits-de-sante\">support compact en libre-service</a>.</p><ul><li>Matière carton micro cannelure</li><li>Impression quadri numérique</li><li>Dimensions : sur mesure</li><li>Découpe à la forme</li></ul>",
+  "image": "/assets/produits/presentoir-pour-produits-de-bien-etre.jpg",
+  "imageAlt": "Présentoir pour produits de bien-être",
+  "gallery": [
+    "/assets/produits/presentoir-bien-etre-pour-pharmacie.jpg",
+    "/assets/produits/presentoir-bien-etre-en-carton.jpg",
+    "/assets/produits/presentoir-bien-etre.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir bien-être vs panneau de comptoir : quel support de comptoir choisir ?",
+      "subtitle": "Comparatif factuel pour orienter votre PLV de comptoir en pharmacie. Toute caractéristique non documentée pour un produit est indiquée « Non précisé ».",
+      "columns": [
+        {
+          "label": "Présentoir pour produits de bien-être"
+        },
+        {
+          "label": "Panneau de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Vocation",
+          "cells": [
+            {
+              "value": "Présenter et promouvoir des produits liés à la santé en pharmacie (PLV de comptoir)"
+            },
+            {
+              "value": "Mettre la marque à hauteur des yeux et diffuser messages promotionnels et nouveautés en comptoir ou caisse"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro cannelure"
+            },
+            {
+              "value": "Carton recyclé ou PVC rigide / carton compact selon les objectifs"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique"
+            },
+            {
+              "value": "Imprimé à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Mise en forme",
+          "cells": [
+            {
+              "value": "Découpe à la forme, dimensions sur mesure"
+            },
+            {
+              "value": "Découpe à la forme, pliages, formats variés, intégration de porte-flyers possible"
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-conception",
+          "cells": [
+            {
+              "value": "Éco-conçu, 100% recyclable"
+            },
+            {
+              "value": "Carton recyclé (version carton)"
+            }
+          ]
+        },
+        {
+          "criterion": "Produits / secteurs visés",
+          "cells": [
+            {
+              "value": "Cosmétiques, compléments alimentaires, produits de soins personnels en pharmacie"
+            },
+            {
+              "value": "GMS et magasins spécialisés ; univers librairie, pharmacie, jeux pour enfants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — présentoir pour produits de bien-être",
+      "items": [
+        {
+          "question": "En quelle matière est fabriqué ce présentoir ?",
+          "answer": "Le présentoir pour produits de bien-être est réalisé en carton micro cannelure. Il est éco-conçu et 100% recyclable, pour une communication responsable. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert."
+        },
+        {
+          "question": "Quels produits peut-on y présenter ?",
+          "answer": "Ce présentoir de comptoir est conçu pour exposer et promouvoir une large gamme de produits liés à la santé en pharmacie : cosmétiques, compléments alimentaires, produits de soins personnels, entre autres."
+        },
+        {
+          "question": "Le présentoir est-il personnalisable ?",
+          "answer": "Oui. Il est réalisé sur mesure en dimensions, avec une découpe à la forme et une impression quadri numérique pour s'adapter à votre identité graphique et à vos produits. Le bureau d'études et le studio PAO de Kontfeel accompagnent la conception."
+        },
+        {
+          "question": "Quels sont les délais et le déroulé d'un projet ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48h. La fabrication, française, démarre après validation du bon à tirer (BAT), avec un interlocuteur unique pour suivre votre projet de la conception à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une PLV cosmétique sur mesure pour la pharmacie",
+      "content": "<p>Pour Fleurance Nature, marque de cosmétiques bios et naturels attachée à la préservation de l'environnement, Kontfeel a conçu un display sur mesure destiné à disposer ses produits de beauté bio en pharmacie. L'enjeu : un meuble PLV qui reflète l'univers de la marque, avec des codes à la fois forts et simples, pour valoriser des produits naturels en officine. La conception, la fabrication et la logistique ont été assurées en interne, en production française intégrée. Découvrez le détail de cette <a href=\"/realisations-plv/sublimez-vos-produits-en-pharmacie-avec-une-plv-cosmetique\">réalisation pour une marque de cosmétiques bios</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Alexandra Balouka",
+          "quote": "J’ai commandé des présentoirs de sol et de comptoir pour présenter ma marque de produits cosmétiques en magasin et je suis très satisfaite non seulement du résultat très professionnel mais également du service que l’on m’a proposé. Merci"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

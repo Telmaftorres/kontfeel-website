@@ -1,0 +1,124 @@
+{
+  "title": "PLV factice",
+  "seoTitle": "Plv factice en carton avec impression personnalisée et formats sur mesure",
+  "seoDescription": "Fabriquée à la demande, la PLV factice est une reproduction à l'échelle 1 de vos produits et disponible en tout format et sur mesure.",
+  "parentHref": "/plv/factice-geant-de-packaging",
+  "parentLabel": "Factices géants",
+  "siloSlug": "plv-carton",
+  "body": "<h2>La PLV factice, la reproduction de votre produit plus vraie que nature</h2><p>La PLV factice est une réplique fidèle d'un emballage ou d'un produit sous forme de support PLV. Fabriqué à la demande, le factice est généralement une reproduction à l'échelle 1 ou dans un format inférieur ou supérieur à la réalité assurant la visibilité de votre marque en point de vente.</p><p>Matériel publicitaire conçu en carte ou en carton recyclable, la PLV factice géante ou réduite est imprimée à la demande en quadri, pour scénariser vos actions de communication en magasin, par exemple pour simuler un effet de masse de produit disponible à la vente.</p>",
+  "image": "/assets/produits/Boite-Factice-1170x780px-Kontfeel_1.jpg",
+  "imageAlt": "PLV factice",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV factice ou autre support carton : quel choix en magasin ?",
+      "subtitle": "Repères pour situer la PLV factice par rapport à d'autres supports imprimés en carton du catalogue Kontfeel.",
+      "columns": [
+        {
+          "label": "PLV factice"
+        },
+        {
+          "label": "Cartonnette"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Fonction principale",
+          "cells": [
+            {
+              "value": "Réplique fidèle d'un emballage ou d'un produit sous forme de support PLV"
+            },
+            {
+              "value": "Packaging économique qui met en valeur le produit (back card)"
+            },
+            {
+              "value": "Surface de communication recto verso, discrète sur table ou comptoir"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carte ou carton recyclable"
+            },
+            {
+              "value": "Carton compact ou carton kraft"
+            },
+            {
+              "value": "Support carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage / positionnement",
+          "cells": [
+            {
+              "value": "Scénariser une action en magasin, simuler un effet de masse de produit disponible à la vente"
+            },
+            {
+              "value": "À l'arrière du produit ou en cavalier, suspendue sur broche dans le linéaire (trou européen)"
+            },
+            {
+              "value": "Comptoir et tables (restaurants, cafés, magasins, stands, salons)"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "Reproduction à l'échelle 1, ou format inférieur ou supérieur à la réalité (géante ou réduite)"
+            },
+            {
+              "value": "Dimensions optimisées, découpe adaptée au produit"
+            },
+            {
+              "value": "Livré à plat, peu encombrant"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Imprimée à la demande en quadri"
+            },
+            {
+              "value": "Impression quadri (offset ou numérique)"
+            },
+            {
+              "value": "Impression recto verso à la demande"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV factice",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'une PLV factice ?",
+          "answer": "La PLV factice est une réplique fidèle d'un emballage ou d'un produit sous forme de support PLV. Fabriquée à la demande, elle reproduit votre produit à l'échelle 1, ou dans un format inférieur ou supérieur à la réalité, pour assurer la visibilité de votre marque en point de vente."
+        },
+        {
+          "question": "En quelle matière la PLV factice est-elle fabriquée ?",
+          "answer": "Elle est conçue en carte ou en carton recyclable. Comme l'ensemble de nos supports imprimés, elle est imprimée à la demande en quadri."
+        },
+        {
+          "question": "À quoi sert une PLV factice en magasin ?",
+          "answer": "Elle sert à scénariser vos actions de communication en magasin : la PLV factice, géante ou réduite, permet par exemple de simuler un effet de masse de produit disponible à la vente et de renforcer la présence de votre marque en point de vente."
+        },
+        {
+          "question": "Comment obtenir une PLV factice personnalisée ?",
+          "answer": "Chaque PLV factice est fabriquée à la demande, en fabrication française. Vous recevez un devis sur mesure sous 24 à 48h ; la fabrication démarre après validation du bon à tirer (BAT), avec l'accompagnement de notre bureau d'études et de notre studio PAO."
+        }
+      ]
+    }
+  ]
+}

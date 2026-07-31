@@ -1,0 +1,277 @@
+{
+  "seoTitle": "Présentoir de sol sur mesure — Carton, bois, métal, plexi | KONTFEEL",
+  "seoDescription": "Présentoirs de sol pour magasin et GMS : box automatiques, palettes, FSDU, bouteilles, bac à fouille, mobilier permanent bois/métal/plexi. Fabrication française, devis sous 24h.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Présentoir de sol",
+      "subheading": "Le format « grande surface » de la PLV — pour accueillir, théâtraliser et écouler du volume directement depuis le sol. Trois grandes familles pour couvrir tous vos besoins, de l'opération promo éclair au mobilier permanent qui équipe votre magasin pour 5 à 10 ans.",
+      "image": "/assets/produits/FSDU-Box-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Présentoir de sol FSDU en carton multi-niveaux",
+      "gallery": [
+        "/assets/produits/FSDU-Box-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/box-automatique-1170x780px-kontfeel_2.jpg",
+        "/assets/produits/Box-1-4-Palette-1170x780px-Kontfeel-1_1.jpg",
+        "/assets/produits/Presentoir-Bois-1170x780-V2_1.jpg",
+        "/assets/produits/Presentoir-Metal-1170x780-Kontfeel_1.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Trois familles pour cibler la bonne solution",
+      "subtitle": "Au lieu de comparer 12 formats, commencez par identifier votre intention. Chaque famille regroupe les présentoirs qui partagent la même logique d'usage.",
+      "products": [
+        {
+          "title": "Gros volume et promo",
+          "image": "/assets/produits/box-automatique-1170x780px-kontfeel_2.jpg",
+          "imageAlt": "Box automatique en carton pour grande distribution",
+          "tag": "Opérations massives",
+          "description": "Box automatique, box palette, box canadien, barquettes empilables. Pour les lancements GMS, les opérations promo et les opérations où il faut écouler beaucoup, vite, sans force de vente sur place.",
+          "href": "/presentoir-sol/gros-volume-et-promo",
+          "specs": [
+            {
+              "text": "Forte capacité"
+            },
+            {
+              "text": "Mise en place rapide"
+            },
+            {
+              "text": "Carton recyclable"
+            },
+            {
+              "text": "Idéal GMS / promo"
+            }
+          ]
+        },
+        {
+          "title": "Display et présentoirs spécifiques",
+          "image": "/assets/produits/Presentoir-Bouteille-sur mesure.jpg",
+          "imageAlt": "Présentoir bouteilles sur mesure",
+          "tag": "Calage produit dédié",
+          "description": "Présentoir bouteilles, FSDU étagères, bac à fouille, stèle d'exposition. Pour les produits qui ont des exigences propres : forme, poids, vrac, présentation premium.",
+          "href": "/presentoir-sol/display-et-presentoirs-specifiques",
+          "specs": [
+            {
+              "text": "Calage sur mesure"
+            },
+            {
+              "text": "Multi-niveaux possibles"
+            },
+            {
+              "text": "Conception 3D fournie"
+            },
+            {
+              "text": "Vins, cosmé, pharma, luxe"
+            }
+          ]
+        },
+        {
+          "title": "Mobilier permanent",
+          "image": "/assets/produits/Presentoir-Bois-1170x780-V2_1.jpg",
+          "imageAlt": "Présentoir bois pour magasin permanent",
+          "tag": "Investissement long terme",
+          "description": "Bois, métal, plastique-plexi, colonne édition. Quand vous équipez votre point de vente pour 5 à 10 ans — résistance, nettoyabilité, finitions premium.",
+          "href": "/presentoir-sol/mobilier-permanent",
+          "specs": [
+            {
+              "text": "Bois, métal, plexi"
+            },
+            {
+              "text": "Durabilité 5+ ans"
+            },
+            {
+              "text": "Finitions premium"
+            },
+            {
+              "text": "Caviste, GMS, luxe, sport"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Un présentoir de sol, pour quoi faire ?",
+      "content": "<p>Le <strong>présentoir de sol</strong> est l'unité de mesure de la PLV en grande surface : il accueille du <strong>volume</strong>, occupe un <strong>emplacement stratégique</strong> (tête de gondole, rond-point d'entrée, allée promo) et travaille pour vous <strong>en autonomie</strong>, sans force de vente sur place.</p><p>C'est le bon choix quand vous voulez :</p><ul><li><strong>Écouler beaucoup de produits, vite</strong> — lancement, promotion saisonnière, déstockage.</li><li><strong>Donner de la visibilité à une marque</strong> sur une zone entière du magasin, pas juste au comptoir.</li><li><strong>Présenter une gamme complète</strong> sur plusieurs niveaux (étagères, FSDU).</li><li><strong>Équiper un point de vente sur la durée</strong> avec du mobilier permanent (bois, métal, plexi).</li></ul><p>À l'inverse, si votre objectif est d'<em>animer un comptoir</em>, un <em>accueil</em> ou la <em>zone caisse</em>, regardez plutôt notre rubrique <a href=\"/display-plv/presentoir-comptoir\">présentoir comptoir</a> — un format plus compact, taillé pour la prise de vue à hauteur des yeux.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Carton, permanent ou spécifique — comment trancher ?",
+      "subtitle": "Les trois familles répondent à des logiques différentes. Croisez votre contexte avec la colonne adaptée.",
+      "columns": [
+        {
+          "label": "Gros volume"
+        },
+        {
+          "label": "Spécifique"
+        },
+        {
+          "label": "Permanent"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Durée d'exploitation",
+          "cells": [
+            {
+              "value": "Court terme (semaines)"
+            },
+            {
+              "value": "Moyen terme (mois)"
+            },
+            {
+              "value": "Long terme (années)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matériau principal",
+          "cells": [
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carton / mixte"
+            },
+            {
+              "value": "Bois / métal / plexi"
+            }
+          ]
+        },
+        {
+          "criterion": "Capacité produit",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Calage produit fin",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Nettoyabilité",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "Lancement, promo GMS"
+            },
+            {
+              "value": "Cosmé, vins, pharma"
+            },
+            {
+              "value": "Équipement boutique"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "faq",
+      "heading": "Vos questions sur les présentoirs de sol",
+      "items": [
+        {
+          "question": "Quelle est la différence entre un présentoir de sol carton et un présentoir permanent ?",
+          "answer": "Le présentoir de sol carton est conçu pour des opérations ponctuelles (quelques semaines à quelques mois) — léger, économique, livré à plat et 100 % recyclable. Le présentoir permanent (bois, métal, plexi) est un investissement plus durable, pensé pour rester en place plusieurs années, avec des matériaux nettoyables et des finitions premium. On combine souvent les deux dans une même enseigne : permanent pour la base, carton pour les temps forts."
+        },
+        {
+          "question": "Quels secteurs utilisent le plus les présentoirs de sol ?",
+          "answer": "La grande distribution alimentaire et spécialisée (GMS, jardineries, magasins de bricolage), la cosmétique et la parfumerie en boutique ou en grande surface, la pharmacie et la parapharmacie pour les compléments alimentaires et la dermo-cosmétique, l'édition et la librairie pour les têtes de gondole littéraires, l'agroalimentaire pour les opérations de lancement, et le secteur des vins et spiritueux qui en utilise massivement en caviste comme en GMS."
+        },
+        {
+          "question": "Combien de temps faut-il pour fabriquer un présentoir de sol sur mesure ?",
+          "answer": "Pour un présentoir carton standard : comptez 3 à 4 semaines entre la validation du BAT et la livraison, prototype 3D inclus. Pour un mobilier permanent (bois, métal, plexi) : 6 à 10 semaines selon la complexité. Pour les opérations urgentes, nous proposons des solutions à partir de gabarits éprouvés, livrables en 10 à 15 jours."
+        },
+        {
+          "question": "Le présentoir peut-il être livré déjà rempli avec mes produits ?",
+          "answer": "Oui — c'est ce qu'on appelle un PAV (prêt-à-vendre). Le présentoir arrive en magasin déjà rempli, prêt à être posé. Idéal pour les opérations courtes où votre distributeur n'a pas le temps de manipuler. À l'inverse, pour les opérations longues à réassortir, on privilégie un présentoir vide à remplir sur place."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Notre engagement éco-responsable",
+      "content": "<p>Le présentoir de sol est <strong>l'une des PLV les plus consommatrices de matière</strong> par opération. C'est aussi celle où l'éco-conception fait le plus de différence. Nos présentoirs carton sont fabriqués en <strong>carton 100 % recyclable</strong>, à partir de fibres certifiées et imprimés avec des encres à l'eau dans nos ateliers certifiés <strong>Imprim'Vert</strong>.</p><p>Pour le mobilier permanent, nous privilégions des matériaux durables (bois certifié, métaux recyclables, plexi sans phtalates) et conçus pour être <strong>démontés et reconditionnés</strong> en fin de vie plutôt que jetés. Notre certification <strong>EcoVadis</strong> et notre engagement <strong>CEC</strong> (Convention des Entreprises pour le Climat) encadrent cette démarche au quotidien.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de présentoir de sol ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h — étude personnalisée, simulation 3D incluse.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

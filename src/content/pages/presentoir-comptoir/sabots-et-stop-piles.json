@@ -1,0 +1,237 @@
+{
+  "seoTitle": "Stop pile en carton : la PLV idéale en librairie",
+  "seoDescription": "Cette PLV en carton est conçue sur-mesure pour sublimer vos ouvrages en librairie. Imprimée à vos couleurs, elle permet un repérage facile en magasin.",
+  "siloSlug": "presentoir-comptoir",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Sabots et stop-piles",
+      "subheading": "La mise en avant qui signale vos piles de produits et vos nouveautés",
+      "intro": "Le sabot et le stop-pile en carton habillent une **pile de produits** pour la sublimer et la rendre immédiatement repérable, une mécanique très prisée en librairie pour signaler les **nouveautés**. Grâce à son **fronton personnalisé** à vos couleurs, le client identifie votre marque de loin. Imprimé sur mesure, il trouve sa place sur un comptoir ou une table de présentation.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/Stop-Pile-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Sabots et stop-piles",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Sabots et stop-piles",
+      "products": [
+        {
+          "title": "Display de comptoir carton",
+          "image": "/assets/produits/display-de-comptoir-carton-sur-mesure.jpg",
+          "imageAlt": "Display de comptoir carton",
+          "description": "Créez un display de comptoir carton personnalisé à votre image ! PLV sur mesure idéale pour mettre en avant vos livres sur les tables des librairies",
+          "href": "/display-plv/display-de-comptoir-carton"
+        },
+        {
+          "title": "Boîte présentoir édition",
+          "image": "/assets/produits/Boite%20pr%C3%A9sentoir%20%C3%A9dition-sur-mesure.jpg",
+          "imageAlt": "Boîte présentoir édition",
+          "description": "Confiez-nous la conception de votre PLV sous forme de boite présentoir édition pour la mise en avant de vos ouvrages ou livres pour enfants",
+          "href": "/display-plv/boite-presentoir-edition"
+        },
+        {
+          "title": "Boîte présentoir pharmacie",
+          "image": "/assets/produits/boite-presentoir-pharmacie-en-carton.jpg",
+          "imageAlt": "Boîte présentoir pharmacie",
+          "description": "Mettez en avant vos produits en magasin avec notre boîte présentoir pharmacie en carton. Son montage est simple et rapide, et sa surface de communication importante grâce à son fronton vous permettra de faire passer votre message efficacement. Optez pour ",
+          "href": "/display-plv/boite-presentoir-pharmacie"
+        },
+        {
+          "title": "Box comptoir en carton",
+          "image": "/assets/produits/box%20plv%20comptoir%20en%20carton.jpg",
+          "imageAlt": "Box comptoir en carton",
+          "description": "Avec Kontfeel, créez des box comptoir en carton pour présenter les produits cosmétiques en caisse ou sur une table. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/box-comptoir-en-carton"
+        },
+        {
+          "title": "PLV de comptoir automobile",
+          "image": "/assets/produits/plv-automobile-de-comptoir.jpg",
+          "imageAlt": "PLV de comptoir automobile",
+          "description": "Découvrez notre PLV de comptoir sur mesure pour promouvoir vos produits automobile dans les caisses ou les linéaires. Un support de communication efficace et personnalisé !",
+          "href": "/display-plv/plv-de-comptoir-automobile"
+        },
+        {
+          "title": "PLV de comptoir sport",
+          "image": "/assets/produits/plv-de-comptoir-marque-de-sport.jpg",
+          "imageAlt": "PLV de comptoir sport",
+          "description": "Découvrez notre présentoir de comptoir en carton, alliant solidité et esthétique. Personnalisable, il met en avant vos produits et attire l'attention des clients.",
+          "href": "/display-plv/plv-de-comptoir-sport"
+        },
+        {
+          "title": "PLV de comptoir sur mesure",
+          "image": "/assets/produits/plv-de-comptoir-sur-mesure.jpg",
+          "imageAlt": "PLV de comptoir sur mesure",
+          "description": "Découvrez nos présentoirs de comptoir sur mesure en carton pour valoriser vos produits et attirer l'attention de vos clients. Optez pour un support efficace et personnalisé !",
+          "href": "/display-plv/plv-de-comptoir-sur-mesure"
+        },
+        {
+          "title": "PLV de table édition",
+          "image": "/assets/produits/PLV%20de%20table%20%C3%A9dition%20de%20mangas.jpg",
+          "imageAlt": "PLV de table édition",
+          "description": "Découvrez nos modèles de PLV de table pour l'édition  sous forme de stop pile en carton conçus sur mesure et pesonnalisable.",
+          "href": "/plv/plv-de-table-edition"
+        },
+        {
+          "title": "Présentoir barquette",
+          "image": "/assets/produits/pr%C3%A9sentoir%20barquette%20en%20carton.jpg",
+          "imageAlt": "Présentoir barquette",
+          "description": "Imprimez votre présentoir barquette spécialement conçu pour des produits cosmétiques auprès de votre fabricant de PLV sur mesure en Normandie.",
+          "href": "/display-plv/presentoir-barquette"
+        },
+        {
+          "title": "Présentoir barquette pharmacie",
+          "image": "/assets/produits/barquette-presentation-produits-sante.jpg",
+          "imageAlt": "Présentoir barquette pharmacie",
+          "description": "Présentoir barquette pharmacie en carton sur mesure. PLV personnalisée idéale pour produits de santé, compléments alimentaires et dispositifs médicaux en officine.",
+          "href": "/display-plv/presentoir-barquette-pharmacie"
+        },
+        {
+          "title": "Présentoir pour produits de bien-être",
+          "image": "/assets/produits/presentoir-pour-produits-de-bien-etre.jpg",
+          "imageAlt": "Présentoir pour produits de bien-être",
+          "description": "Kontfeel : Design d'enseignes, présentoirs & stands sur mesure pour les produits de bien-être. Conception premium et originales.",
+          "href": "/plv/presentoir-bien-etre"
+        },
+        {
+          "title": "Présentoir bio",
+          "image": "/assets/produits/presentoir-bio-carton.png",
+          "imageAlt": "Présentoir bio",
+          "description": "Nos modèles de présentoirs carton sont personnalisables pour représenter fidèlement votre marque, et peuvent être adaptés en termes de forme, de couleur.",
+          "href": "/display-plv/presentoir-bio"
+        },
+        {
+          "title": "Présentoir carton sur mesure",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20carton%20sur%20mesure%20edition.jpg",
+          "imageAlt": "Présentoir carton sur mesure",
+          "description": "Kontfeel fournit des conceptions présentoirs en carton sur mesure et personnalisées. Nous réalisons vos imprimés et PLV, et garantissons les meilleures solutions pour mettre en valeur votre produit. tre en valeur votre produit. ",
+          "href": "/display-plv/presentoir-carton-sur-mesure"
+        },
+        {
+          "title": "Présentoir comptoir laboratoire",
+          "image": "/assets/produits/presentoir-comptoir-laboratoire.jpg",
+          "imageAlt": "Présentoir comptoir laboratoire",
+          "description": "Création sur mesure de Présentoir de comptoir laboratoire pour mettre en valeur les produits phamaceutiques en pharmacie ou magasin.",
+          "href": "/display-plv/presentoir-comptoir-laboratoire"
+        },
+        {
+          "title": "Présentoir comptoir pharmacie",
+          "image": "/assets/produits/Presentoir%20comptoir%20pharmacie%20en%20carton.jpg",
+          "imageAlt": "Présentoir comptoir pharmacie",
+          "description": "Nous concevons sur mesure des présentoirs de comptoir pour améliorer la visibilité des produits cosmétiques en officine.",
+          "href": "/display-plv/presentoir-comptoir-pharmacie"
+        },
+        {
+          "title": "Présentoir de comptoir carton",
+          "image": "/assets/produits/presentoir-de-comptoir-carton.jpg",
+          "imageAlt": "Présentoir de comptoir carton",
+          "description": "Kontfeel conçoit des présentoirs de comptoir carton sur mesure ! Des conceptions personnalisées pour assurer votre message avec efficacité.",
+          "href": "/display-plv/presentoir-de-comptoir-carton"
+        },
+        {
+          "title": "Présentoir de comptoir hydrolats",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20de%20comptoir%20carton%20pour%20hydrolats.jpg",
+          "imageAlt": "Présentoir de comptoir hydrolats",
+          "description": "Notre présentoir de comptoir hydrolats est conçu pour optimiser la présentation et donner à votre marque un avantage esthétique et marketing. ",
+          "href": "/plv/presentoir-de-comptoir-hydrolats"
+        },
+        {
+          "title": "Présentoir huiles essentielles",
+          "image": "/assets/produits/presentoir-huiles-essentielles-sur-mesure.jpg",
+          "imageAlt": "Présentoir huiles essentielles",
+          "description": "Kontfeel crée des présentoirs en carton sur mesure. Profitez de nos conceptions uniques de présentoirs à huiles essentielles pour votre pharmacie.",
+          "href": "/display-plv/presentoir-huiles-essentielles"
+        },
+        {
+          "title": "Présentoir infusions et thés",
+          "image": "/assets/produits/presentoir-carton-pour-infusions-et-thes.jpg",
+          "imageAlt": "Présentoir infusions et thés",
+          "description": "Découvrez notre présentoir pour infusions et thés fabriqué en carton pour une mise en avant en pharmacie. La conception sur mesure de cette PLV permet la mise en avant d'une large gamme d'infusion dans une box en édition limitée. ",
+          "href": "/display-plv/presentoir-infusions-et-thes"
+        },
+        {
+          "title": "Présentoir personnalisable",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20personnalisable%20en%20carton.jpg",
+          "imageAlt": "Présentoir personnalisable",
+          "description": "Vous êtes GMS (Grandes et Moyennes Surfaces). Confiez nous l'impression de vos plv présentoirs personnalisables 100% carton éco-conçu.",
+          "href": "/display-plv/presentoir-personnalisable"
+        },
+        {
+          "title": "Présentoir produits automobile",
+          "image": "/assets/produits/presentoir-comptoir-auto.jpg",
+          "imageAlt": "Présentoir produits automobile",
+          "description": "Confiez nous la fabrication de vos PLV et présentoirs pour produits automobile, contactez nos experts en marketing point de vente",
+          "href": "/display-plv/presentoir-produits-automobile"
+        },
+        {
+          "title": "Présentoir produits de santé",
+          "image": "/assets/produits/presentoir-produit-de-sante-carton.jpg",
+          "imageAlt": "Présentoir produits de santé",
+          "description": "Découvrez notre présentoir produit de santé compacte et personnalisable pour booster vos ventes en magasin. Contactez-nous pour une adaptation sur mesure !",
+          "href": "/display-plv/presentoir-produits-de-sante"
+        },
+        {
+          "title": "Sabot de comptoir",
+          "image": "/assets/produits/PLV-Boite-Sabot-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Sabot de comptoir",
+          "description": "Le sabot de comptoir présente vos produits, goodies ou prospectus directement en caisse ou sur une table. Livré vide ou rempli avec vos produits.",
+          "href": "/display-plv/sabot-de-comptoir"
+        },
+        {
+          "title": "Stop pile de comptoir",
+          "image": "/assets/produits/Stop%20pile%20de%20comptoir%20en%20librairie.jpg",
+          "imageAlt": "Stop pile de comptoir",
+          "description": "Vous désirez présenter un ouvrage dans votre magasin? Faites fabriquer la Stop pile de comptoir pour la mise en avant de vos ouvrages en librairie.",
+          "href": "/plv/stop-pile-de-comptoir"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/Stop-Pile-1170x780px-Kontfeel_1.jpg\"></a><h2>Le stop pile carton pour sublimer un ouvrage en librairie</h2><p>De nombreuses maisons d'édition et éditeurs développent des stop piles en carton pour communiquer sur la sortie de leurs <strong>nouveautés culturelles</strong>. <br><br>Agrémentée de visuels sur-mesure, la PLV stop pile offre une <strong>belle mise en avant de vos ouvrages</strong>. Grâce à son fronton personnalisé à vos couleurs, le client vous identifie facilement en magasin.<br><br>Idéalement placée sur un comptoir de librairie ou sur une table, l’arrêt de pile se distingue parmi d’autres ouvrages. Par sa <strong>cohérence visuelle</strong>, elle attire le regard et séduit le futur lecteur.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet sabots et stop-piles ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

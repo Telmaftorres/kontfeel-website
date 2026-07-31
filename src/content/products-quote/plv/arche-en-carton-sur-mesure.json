@@ -1,0 +1,110 @@
+{
+  "title": "Arche en carton sur mesure",
+  "seoTitle": "Arche en carton sur mesure",
+  "seoDescription": "Découvrez notre arche en carton sur mesure, légère et facile à assembler. Notre arche sur-mesure est un choix idéal pour renforcer votre stratégie de marketing point de vente et assurer une visibilité maximale.",
+  "parentHref": "/plv/totem-arche",
+  "parentLabel": "Arches carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>L’arche en carton sur mesure est un <strong>support publicitaire</strong> qui assure une votre visibilité en point vente. L'arche conçue sur mesure est fabriquée à partir de matériaux de qualité, garantissant robustesse et durabilité. Cette <strong>PLV</strong> est légère, facile à assembler et peut-être entièrement <strong>personnalisée</strong>, de la découpe à l’impression, selon vos spécifications. </p><ul><li>Arche 2300 x 550 x 2750 mm</li><li>Matière : carton micro simple Blanc</li><li>Impression NUMERIQUE HD quadri</li><li>Découpe à la forme</li></ul><p><strong>Astuce </strong>: Notre arche en carton sur mesure est conçue pour être livrée à plat. Cela signifie que nous pouvons expédier votre arche de manière compacte, réduisant ainsi les coûts de transport et minimisant l’<strong>impact environnemental</strong>. De plus, la livraison à plat facilite le stockage de l’arche jusqu’à ce que vous soyez prêt à l’utiliser pour réussir votre implantation magasin. Pour une opération complète, pensez aussi au <a href=\"/plv/totem-carton-elliptique\">mât d'animation pliable</a> conçu sur le même principe.</p><p>Retrouvez d'autres solutions de <a href=\"/display-plv/presentoir-eco-concu\">PLV responsable</a> pour assurer la visibilité de votre marque en point de vente.</p>",
+  "image": "/assets/produits/arche-en-carton-sur-mesure.jpg",
+  "imageAlt": "Arche en carton sur mesure",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Comparatif des arches publicitaires",
+      "subtitle": "Repérez la version d'arche adaptée à votre opération en point de vente.",
+      "columns": [
+        {
+          "label": "Arche en carton sur mesure"
+        },
+        {
+          "label": "Arche télescopique"
+        },
+        {
+          "label": "Arche publicitaire personnalisée"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro simple"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Carton, version gonflable ou textile"
+            }
+          ]
+        },
+        {
+          "criterion": "Format / livraison",
+          "cells": [
+            {
+              "value": "Livrée à plat"
+            },
+            {
+              "value": "Format télescopique ajustable"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Dimensions, découpes et visuels sur-mesure"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Événements en intérieur comme en extérieur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur l'arche en carton sur mesure",
+      "items": [
+        {
+          "question": "L'arche en carton sur mesure est-elle facile à installer ?",
+          "answer": "Oui. Cette PLV est légère et facile à assembler. Elle peut être entièrement personnalisée, de la découpe à l'impression, selon vos spécifications."
+        },
+        {
+          "question": "Comment l'arche est-elle livrée ?",
+          "answer": "L'arche en carton sur mesure est conçue pour être livrée à plat. Elle est ainsi expédiée de manière compacte, ce qui réduit les coûts de transport et minimise l'impact environnemental. La livraison à plat facilite aussi le stockage jusqu'à sa mise en place."
+        },
+        {
+          "question": "Quelles personnalisations sont possibles ?",
+          "answer": "L'arche est personnalisable en dimensions, formes, couleurs, visuels, logos, messages et finitions (pelliculage brillant ou mat). Elle est imprimée en numérique HD quadri et découpée à la forme."
+        },
+        {
+          "question": "L'arche en carton est-elle une solution responsable ?",
+          "answer": "Kontfeel privilégie une fabrication éco-conçue : carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), impression à l'encre végétale en atelier Imprim'Vert et fabrication française. La livraison à plat de l'arche limite par ailleurs le volume de transport."
+        }
+      ]
+    }
+  ]
+}

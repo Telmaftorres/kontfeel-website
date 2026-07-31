@@ -1,0 +1,186 @@
+{
+  "title": "Présentoir Pet Food",
+  "seoTitle": "Présentoir Pet Food | PLV Carton Personnalisée pour Produits Animaliers",
+  "seoDescription": "Présentez vos croquettes et friandises avec un présentoir Pet Food en carton micro cannelure. Personnalisable, léger et robuste, ce box de sol supporte jusqu’à 8 kg par étage. Idéal pour vos implantations en animalerie, GMS ou parapharmacie",
+  "parentHref": "/display-plv/fsdu",
+  "parentLabel": "Présentoirs étagères et FSDU",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le présentoir \"Pet Food\" est un <strong>box de sol</strong> imprimé à la demande pour la mise en avant des<strong> produits alimentaires</strong> pour les animaux de compagnie. Cette PLV en carton sur mesure est facile à installer et supporte une charge jusqu'à 8 kgs par étage.</p><ul><li>Matière : carton micro cannelure</li><li>Format au sol : 358 x 260 mm</li><li>Impression quadri recto seul</li><li>Sous étui avec notice de montage</li></ul><p>Astuce : Le présentoir “Pet Food” s'installe en quelques minutes, ce présentoir de sol est idéal pour réussir des implantations en magasin. Nous fabriquons sur demande votre PLV ou <strong>meuble stockeur </strong>sur mesure. Complétez votre opération avec un <a href=\"/display-plv/presentoir-comptoir-animalerie\">présentoir de comptoir pour animalerie</a> ou un <a href=\"/display-plv/presentoir-de-sol-en-carton\">box de sol grand format</a> pour les gros volumes.</p><p>Découvrez des réalisations de <a href=\"/display-plv/box-automatique\">PLV automatique</a> pour réussir vos mises en avant en point de vente.</p>",
+  "image": "/assets/produits/plv-presentoir-pet-food.jpg",
+  "imageAlt": "Présentoir Pet Food",
+  "gallery": [
+    "/assets/produits/box-de-sol-pet-food.jpg",
+    "/assets/produits/presentoir-pet-food-en-magasin.jpg",
+    "/assets/produits/presentoir-pet-food.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Présentoir Pet Food : quel format pour quelle implantation ?",
+      "subtitle": "Le box de sol Pet Food face aux autres displays carton de la gamme, selon votre volume de produits et l'emplacement visé en magasin.",
+      "columns": [
+        {
+          "label": "Présentoir Pet Food (box de sol)"
+        },
+        {
+          "label": "Présentoir de comptoir"
+        },
+        {
+          "label": "Box de sol grand format / box palette"
+        },
+        {
+          "label": "Bac à fouille"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Carton éco-conçu, recyclable"
+            },
+            {
+              "value": "Carton recyclable, livré sur palette pour produits lourds"
+            },
+            {
+              "value": "Carton éco-conçu, recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Au sol, en rayon ou tête de gondole"
+            },
+            {
+              "value": "Sur comptoir, caisse ou table"
+            },
+            {
+              "value": "Au sol sur palette, allée ou tête de gondole"
+            },
+            {
+              "value": "Au sol, en libre-service"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Mise en avant de produits Pet Food / alimentation animale"
+            },
+            {
+              "value": "Petits produits et achats d'impulsion en caisse"
+            },
+            {
+              "value": "Gros volumes et produits lourds ou volumineux"
+            },
+            {
+              "value": "Produits en vrac, promotions et saisonnier"
+            }
+          ]
+        },
+        {
+          "criterion": "Atout principal",
+          "cells": [
+            {
+              "value": "S'installe en quelques minutes, charge jusqu'à 8 kg par étage"
+            },
+            {
+              "value": "Peu encombrant, idéal en complément d'une opération de sol"
+            },
+            {
+              "value": "Forte capacité de stockage pour les gros volumes"
+            },
+            {
+              "value": "Invite le client à fouiller et à se servir en libre-service"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression quadri recto, fabrication sur mesure à la demande"
+            },
+            {
+              "value": "Fronton et habillage personnalisés à votre image"
+            },
+            {
+              "value": "Format et habillage adaptés à vos produits"
+            },
+            {
+              "value": "Impression et fronton personnalisables"
+            }
+          ]
+        },
+        {
+          "criterion": "Livraison",
+          "cells": [
+            {
+              "value": "Sous étui avec notice de montage"
+            },
+            {
+              "value": "Livré à plat ou monté"
+            },
+            {
+              "value": "Livré monté et rempli, protégé sous coiffe"
+            },
+            {
+              "value": "Livré à monter, rapide à mettre en place"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Présentoir Pet Food",
+      "items": [
+        {
+          "question": "Le présentoir Pet Food est-il éco-conçu ?",
+          "answer": "Oui. Il est fabriqué en carton micro-cannelure, issu de forêts gérées durablement (certifications FSC et PEFC) et recyclable. Nos impressions utilisent une encre végétale dans un atelier certifié Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Quelle charge supporte-t-il et combien de temps pour l'installer ?",
+          "answer": "Ce box de sol supporte jusqu'à 8 kg par étage et s'installe en quelques minutes. Il est livré sous étui avec une notice de montage, ce qui en fait une solution pratique pour réussir vos implantations en point de vente."
+        },
+        {
+          "question": "Peut-on le personnaliser à notre image de marque ?",
+          "answer": "Oui. Le présentoir est fabriqué sur demande, sur mesure, avec une impression quadri recto. Notre studio design (PAO et bureau d'études) prépare le visuel ; la fabrication démarre après validation de votre bon à tirer (BAT)."
+        },
+        {
+          "question": "Pour quels produits et quels points de vente est-il adapté ?",
+          "answer": "Il est dédié à la mise en avant des produits alimentaires pour animaux de compagnie (Pet Food) en magasin et animalerie. Pour les gros volumes, il se complète d'un box de sol grand format ; pour la caisse, d'un présentoir de comptoir. Un devis vous est transmis sous 24 à 48h avec un interlocuteur unique."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — un box de sol carton pour la mise en avant en magasin",
+      "content": "<p>Le principe du box de sol carton du présentoir Pet Food se retrouve dans une réalisation menée pour le secteur de la santé. Le client souhaitait mettre en avant son produit le plus vendu, un stimulateur circulatoire distribué en pharmacie et en grandes enseignes spécialisées. Il fallait un dispositif à la fois pratique et suffisamment solide pour accueillir l'appareil : le box présentoir de sol en carton, conçu et fabriqué sur mesure par nos équipes.</p><p>Comme pour le Pet Food, la réponse a été un display de sol en carton, facile à installer et calibré pour la charge des produits, afin de gagner en visibilité là où elle se travaille vraiment. Découvrez le détail de ce <a href=\"/realisations-plv/le-box-presentoir-de-sol-carton-une-plv-dediee-a-la-sante\">projet de PLV de sol en pharmacie</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anais Roulland",
+          "quote": "Très bonne expérience avec cette société, nos produits finaux correspondent à nos attentes. De plus, il est possible de créer des produits en fonction de nos besoins, entreprise à l'écoute et réactive, je recommande !"
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

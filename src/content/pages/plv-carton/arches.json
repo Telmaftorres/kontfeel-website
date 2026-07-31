@@ -1,0 +1,260 @@
+{
+  "seoTitle": "Totem arche publicitaire de sols grand format - Kontfeel",
+  "seoDescription": "Découvrez nos totems arches publicitaires de sol, conçus pour valoriser votre offre et attirer l'attention de vos clients avec élégance et originalité.",
+  "siloSlug": "plv-carton",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Arches carton",
+      "subheading": "L'arche PLV en carton pour donner de la hauteur à votre offre en point de vente",
+      "image": "/assets/produits/Totem-Arche-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Arche publicitaire en carton personnalisée en magasin",
+      "badges": [
+        {
+          "text": "Carton 100 % recyclable",
+          "green": true
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Découvrez notre gamme d'arches carton",
+      "subtitle": "Légères, faciles à monter et 100 % personnalisables — pour délimiter et théâtraliser vos temps forts magasin.",
+      "products": [
+        {
+          "title": "PLV arche palette",
+          "image": "/assets/produits/plv-arche-tour-palette.jpg",
+          "imageAlt": "PLV arche palette",
+          "description": "Découvrez la PLV arche palette en carton sur mesure pour entourer votre palette europe en magasin et dynamiser votre offre avec une mise en avant de produit unique et mémorable",
+          "href": "/plv/plv-arche-palette"
+        },
+        {
+          "title": "Arche automatique en carton",
+          "image": "/assets/produits/arche%20automatique_1.jpg",
+          "imageAlt": "Arche automatique en carton",
+          "description": "Nous concevons une grande variété de conceptions de produit uniques et haut de gamme telle que l'arche automatique en carton. Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/plv/arche-automatique-en-carton"
+        },
+        {
+          "title": "Arche bouteille en carton",
+          "image": "/assets/produits/arche-bouteille-en-carton.jpg",
+          "imageAlt": "Arche bouteille en carton",
+          "description": "Optez pour l'arche bouteille en carton pour une communication impactante et personnalisée.",
+          "href": "/plv/arche-bouteille-en-carton"
+        },
+        {
+          "title": "Arche carton",
+          "image": "/assets/produits/arche-carton-sur-mesure.jpg",
+          "imageAlt": "Arche carton",
+          "description": "L'arche carton dynamise la visibilité de l'offre en magasin avec un dispositif PLV d'envergure",
+          "href": "/plv/arche-carton"
+        },
+        {
+          "title": "Arche carton boissons/liquides",
+          "image": "/assets/produits/arche-carton-rayon-boissons-et-liquides.jpg",
+          "imageAlt": "Arche carton boissons/liquides",
+          "description": "Découvrez notre arche carton sur mesure pour boissons et liquides. Légère, facile à monter et recyclable, elle valorise votre marque lors d’animations et promotions en magasin. Demandez un devis personnalisé !",
+          "href": "/plv/arche-carton-boissons-et-liquides"
+        },
+        {
+          "title": "Arche carton GMS",
+          "image": "/assets/produits/arche-carton-grande-distribution.jpg",
+          "imageAlt": "Arche carton GMS",
+          "description": "Boostez vos opérations promotionnelles en grande distribution avec notre arche carton GMS sur mesure. Impression personnalisée, montage facile, support 100 % recyclable pour une visibilité maximale en rayon et allée centrale.",
+          "href": "/plv/arche-carton-gms"
+        },
+        {
+          "title": "Arche carton jeu concours",
+          "image": "/assets/produits/arche-carton-jeux-concours.jpg",
+          "imageAlt": "Arche carton jeu concours",
+          "description": "Boostez la visibilité de vos jeux concours avec une arche en carton sur mesure ! Idéale en magasin, elle attire l’attention et peut intégrer une urne et un porte-bulletins. Impression HD, découpe personnalisée – dynamisez vos animations commerciales dès m",
+          "href": "/plv/arche-carton-jeu-concours"
+        },
+        {
+          "title": "Arche en carton grand format",
+          "image": "/assets/produits/arche-en-carton-grand-format-sur-mesure-pour-magasin.jpg",
+          "imageAlt": "Arche en carton grand format",
+          "description": "Découvrez l'arche en carton grand format, un support de communication percutant qui attire l'attention de vos clients dès leur entrée en magasin. Personnalisable et facile à monter, elle met en valeur vos produits et votre marque de manière efficace. Asso",
+          "href": "/plv/arche-en-carton-grand-format"
+        },
+        {
+          "title": "Arche en carton sur mesure",
+          "image": "/assets/produits/arche-en-carton-sur-mesure.jpg",
+          "imageAlt": "Arche en carton sur mesure",
+          "description": "Découvrez notre arche en carton sur mesure, légère et facile à assembler. Notre arche sur-mesure est un choix idéal pour renforcer votre stratégie de marketing point de vente et assurer une visibilité maximale.",
+          "href": "/plv/arche-en-carton-sur-mesure"
+        },
+        {
+          "title": "Arche îlot carton",
+          "image": "/assets/produits/arche-ilot-plv-carton.jpg",
+          "imageAlt": "Arche îlot carton",
+          "description": "Optimisez la visibilité de vos produits en magasin avec l'arche Îlot, une PLV conçue pour attirer l'attention des consommateurs et dynamiser votre espace de vente. Parfaitement dimensionné pour se fixer sur les côtés de vos displays, ce présentoir mettra ",
+          "href": "/plv/arche-ilot-carton"
+        },
+        {
+          "title": "Arche PLV carton",
+          "image": "/assets/produits/arche-plv-theatralisation-ilot-rayon-fruits-et-legumes.png",
+          "imageAlt": "Arche PLV carton",
+          "description": "Vous recherchez une PLV pour être visible de loin en GMS ? Consultez nos équipes pour l'impression d'une Arche PLV en carton ",
+          "href": "/plv/arche-plv-carton"
+        },
+        {
+          "title": "Arche publicitaire personnalisée",
+          "image": "/assets/produits/arche%20publicitaire%20personnalis%C3%A9%20en%20carton.jpg",
+          "imageAlt": "Arche publicitaire personnalisée",
+          "description": "Faites confiance à Kontfeel pour la conception d'une arche publicitaire personnalisée unique et hautement attrayante. Réservez votre produit dès aujourd'hui !",
+          "href": "/plv/arche-publicitaire-personnalisee"
+        },
+        {
+          "title": "Arche publicitaire télescopique",
+          "image": "/assets/produits/arche-publicitaire-telescopique.jpg",
+          "imageAlt": "Arche publicitaire télescopique",
+          "description": "Découvrez notre arche publicitaire télescopique sur mesure, composée de deux pieds et d'une traverse ajustable jusqu'à 1 mètre. Adaptez-la facilement à votre implantation et contraintes terrain.",
+          "href": "/plv/arche-publicitaire-telescopique"
+        },
+        {
+          "title": "Arche télescopique",
+          "image": "/assets/produits/arche-telescopique-pour-bouteilles.jpg",
+          "imageAlt": "Arche télescopique",
+          "description": "Découvrez notre arche télescopique personnalisable, légère et facile à installer en magasin, idéale pour vos événements, lancements de produits et temps forts en magasin",
+          "href": "/plv/arche-telescopique"
+        },
+        {
+          "title": "Arche totem elliptique",
+          "image": "/assets/produits/Arche%20automatique%20carton.jpg",
+          "imageAlt": "Arche totem elliptique",
+          "description": "Découvrez nos arches totems elliptiques pour plus de visibilité sur vos marques et produits ! Excellente visibilité en magasin.",
+          "href": "/plv/arche-totem-elliptique"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Pourquoi choisir KONTFEEL pour votre arche carton ?",
+      "content": "<a href=\"/assets/produits/Totem-Arche-1170x780px-Kontfeel_1.jpg\"></a><h2>L'arche PLV pour donner de la hauteur à votre offre</h2><p>Le totem arche scénarise l'offre marketing en point de vente par la <strong>délimitation de votre espace de marque</strong>. Constituée de deux totems positionnés à la verticale et surmontée d'un totem horizontal, une PLV arche s'installe par une personne seule en magasin mais impressionne par son envergure une fois mise en place.</p><p>Rapide à installer grâce à un <strong>déploiement automatique</strong>, nous imprimons à la demande vos arches en carton éco-conçues pour vos théâtralisations point de vente ou vos corners de marque éphémère.</p>"
+    },
+    {
+      "_template": "realizations",
+      "heading": "Réalisations — Arches carton",
+      "subtitle": "Des arches déployées pour nos clients en point de vente et en événementiel.",
+      "items": [
+        {
+          "image": "/assets/realisations/arche-evenementielle.jpg",
+          "imageAlt": "Arche événementielle en carton sur mesure pour une opération de Noël",
+          "category": "Événementiel · Sur mesure",
+          "heading": "Arche événementielle de Noël",
+          "excerpt": "Arche carton sur mesure avec découpe silhouette pour une animation de fin d'année à fort trafic.",
+          "featured": true,
+          "isNew": false
+        },
+        {
+          "image": "/assets/realisations/arches-en-carton-pour-mise-en-avant-magasin.jpg",
+          "imageAlt": "Arches en carton pour mise en avant produit en magasin",
+          "category": "GMS · Temps fort",
+          "heading": "Mise en avant gamme en GMS",
+          "excerpt": "Arches palette déployées en réseau pour théâtraliser une opération promotionnelle nationale.",
+          "featured": false,
+          "isNew": false
+        },
+        {
+          "image": "/assets/realisations/theatralisation-magasin-avec-plvc-carton-sur-mesure.jpg",
+          "imageAlt": "Théâtralisation magasin avec PLV carton sur mesure",
+          "category": "Spiritueux · Effet de masse",
+          "heading": "Arche bouteille spiritueux",
+          "excerpt": "Arche bouteille en carton double cannelure pour un effet de masse premium en cave.",
+          "featured": false,
+          "isNew": false
+        }
+      ]
+    },
+    {
+      "_template": "client_logos",
+      "eyebrow": "Ils nous font confiance",
+      "subtitle": "Marques et enseignes qui ont déployé nos arches carton en point de vente",
+      "logos": [
+        {
+          "image": "/assets/logo-region-normandie.png",
+          "alt": "Région Normandie"
+        },
+        {
+          "text": "FNAC"
+        },
+        {
+          "text": "CANAL+"
+        },
+        {
+          "text": "HACHETTE"
+        },
+        {
+          "text": "SMEG"
+        },
+        {
+          "text": "SODASTREAM"
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur l'arche carton",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'une arche carton et quels sont ses avantages ?",
+          "answer": "Une arche carton est une structure publicitaire en carton (souvent deux colonnes ou box reliés par une traverse) qui délimite et surplombe un espace de marque en point de vente. Légère, livrée à plat et montable par une seule personne, elle donne de la hauteur à votre offre et crée un repère visible à plusieurs mètres, pour un coût et un impact RSE bien inférieurs à une structure métallique."
+        },
+        {
+          "question": "Quels matériaux utilisez-vous pour fabriquer une arche carton ?",
+          "answer": "Selon l'usage : carton micro-cannelure pour les opérations courtes, micro double-cannelure pour les arches bouteilles soumises à charge, ou carte 400 g pour les arches automatiques. Tous nos cartons sont certifiés FSC et PEFC, l'impression est réalisée avec des encres à base végétale sous certification Imprim'Vert."
+        },
+        {
+          "question": "Peut-on personnaliser entièrement une arche carton ?",
+          "answer": "Oui, l'arche est 100 % personnalisable : dimensions sur mesure, découpe à la forme, impression quadri ou sérigraphie, fronton pop-up à votre marque. Nous adaptons aussi le format au support (palette Europe, îlot, allée centrale)."
+        },
+        {
+          "question": "Quels sont les délais et la zone de livraison ?",
+          "answer": "Devis retourné sous 24 à 48h, fabrication en 10 à 15 jours ouvrés après validation du BAT (service express possible). Livraison à plat partout en France métropolitaine, avec possibilité de livraison multi-points sur votre réseau."
+        }
+      ]
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet d'arche carton ? Obtenez votre devis sous 24h.",
+      "body": "Interlocuteur unique de la conception à la livraison. Fabrication française, carton certifié FSC/PEFC.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

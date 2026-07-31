@@ -1,0 +1,199 @@
+{
+  "seoTitle": "Brochures publicitaires sur mesure — conception et impression | KONTFEEL",
+  "seoDescription": "Brochures sur mesure par KONTFEEL, fabricant français de PLV. Conception, fabrication et logistique. Devis gratuit sous 24h.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Brochures",
+      "subheading": "Le support imprimé qui présente vos produits de façon claire et attractive",
+      "intro": "La gamme Brochures rassemble des **imprimés personnalisés** pensés pour présenter vos produits et services de façon claire et attractive. Conçu sur mesure et imprimé selon vos visuels, chaque support porte votre message en point de vente comme en distribution. La brochure 4 pages, notamment, reste un format pratique et facile à diffuser.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ],
+      "image": "/assets/produits/brochure-4-pages-pour-plv.jpg",
+      "imageAlt": "Brochure 4 pages imprimée Kontfeel pour la communication et le print management en magasin"
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Brochures",
+      "products": [
+        {
+          "title": "Brochure 4 pages",
+          "image": "/assets/produits/brochure-4-pages-pour-plv.jpg",
+          "imageAlt": "Brochure 4 pages",
+          "description": "Découvrez notre brochure 4 pages, un outil de communication efficace pour présenter vos produits et services de manière claire et attractive. Imprimée sur du papier certifié PEFC, elle est à la fois pratique et respectueuse de l'environnement.",
+          "href": "/impression/brochure-4-pages"
+        },
+        {
+          "title": "PLV porte visuel pharmacie",
+          "image": "/assets/produits/porte-visuel-cosmetique.jpg",
+          "imageAlt": "PLV porte visuel pharmacie",
+          "description": "Kontfeel offre des conceptions sur mesure et uniques de PLV pour les pharmacies. Découvrez les avantages de notre PLV porte visuel .",
+          "href": "/plv/plv-porte-visuel-pharmacie"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<p>La gamme <strong>Brochures</strong> regroupe des supports imprimés personnalisés à votre image, pensés pour présenter vos produits et services de manière claire et attractive. Chaque support est conçu sur mesure puis fabriqué et imprimé selon vos visuels, pour porter votre message en point de vente comme en distribution.</p><p>Au cœur de la gamme, la brochure 4 pages est un outil de communication pratique et facile à transporter : format A5 plié, impression numérique, papier 250 gr certifié <strong>PEFC</strong> issu de forêts gérées durablement, finition vernis mat. Une découpe à la forme personnalisée permet de lui donner un contour original qui retient le regard. La gamme s'étend également à des supports de mise en avant dédiés au point de vente.</p><ul><li><strong>Brochure 4 pages</strong> — support d'information clair et attractif, papier certifié PEFC.</li><li><strong>PLV porte-visuel pharmacie</strong> — support sur mesure pour mettre en avant un visuel en officine.</li></ul><p>De la conception à l'impression, ces supports se déclinent à vos couleurs pour assurer une communication cohérente et bien identifiée par vos clients.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Comparer les supports de la gamme Brochures",
+      "subtitle": "Deux supports imprimés sur mesure, à choisir selon votre usage en distribution ou en point de vente.",
+      "columns": [
+        {
+          "label": "Brochure 4 pages"
+        },
+        {
+          "label": "PLV porte-visuel pharmacie"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Support d'information à distribuer ou à présenter, clair et facile à transporter"
+            },
+            {
+              "value": "Mise en avant d'un visuel en officine, sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Format",
+          "cells": [
+            {
+              "value": "A5 plié"
+            },
+            {
+              "value": "Sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Papier / matière",
+          "cells": [
+            {
+              "value": "Papier 250 gr certifié PEFC (forêts gérées durablement)"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Finition",
+          "cells": [
+            {
+              "value": "Vernis mat, découpe à la forme personnalisée"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "À vos couleurs et visuels"
+            },
+            {
+              "value": "À vos couleurs et visuels"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Brochures",
+      "items": [
+        {
+          "question": "Quels papiers et certifications utilisez-vous pour les brochures ?",
+          "answer": "La brochure 4 pages est imprimée sur un papier 250 gr certifié PEFC, issu de forêts gérées durablement. Plus largement, Kontfeel privilégie des supports éco-conçus : carton issu de forêts certifiées FSC et PEFC, impression à l'encre végétale sans solvants nocifs, dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Puis-je personnaliser entièrement ma brochure ?",
+          "answer": "Oui. Chaque support est conçu sur mesure puis imprimé selon vos visuels et vos couleurs. La brochure 4 pages se décline en format A5 plié avec finition vernis mat, et peut recevoir une découpe à la forme personnalisée pour un contour original qui retient le regard."
+        },
+        {
+          "question": "Comment se déroule la fabrication, de la conception à l'impression ?",
+          "answer": "Kontfeel intervient sur toute la chaîne : conseil, design et PAO, puis fabrication et impression. Notre bureau d'études et notre studio créa préparent vos fichiers, et la production démarre après validation du BAT (bon à tirer), pour garantir un rendu conforme à vos attentes."
+        },
+        {
+          "question": "Quel délai pour recevoir un devis ?",
+          "answer": "Le devis sur mesure est établi sous 24 à 48 h. Un interlocuteur unique suit votre projet, de l'étude technique jusqu'à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Communication Centre Social de Tasdon",
+          "quote": "Réactivité au top ! Nous avons commandés des supports pour les brochures du centre qui sont arrivés très vite, bien protégés."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet brochures ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

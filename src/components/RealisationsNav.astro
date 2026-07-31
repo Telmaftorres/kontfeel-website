@@ -1,0 +1,70 @@
+---
+/**
+ * RealisationsNav — barre de navigation par catégorie de réalisations.
+ * Liens réels vers /realisations (Toutes) et /realisations/<slug> (catégories),
+ * comme sur le site d'origine. `active` = 'all' ou le slug de la catégorie courante.
+ */
+import categories from '../data/realisation-categories.json'
+
+interface Props {
+  active?: string
+}
+const { active = 'all' } = Astro.props
+---
+
+<nav class="real-filters" aria-label="Catégories de réalisations">
+  <a href="/realisations" class:list={['real-filter', { 'is-active': active === 'all' }]}>
+    Toutes
+  </a>
+  {categories.map(cat => (
+    <a
+      href={`/realisations/${cat.slug}`}
+      class:list={['real-filter', { 'is-active': active === cat.slug }]}
+    >
+      {cat.label}
+    </a>
+  ))}
+</nav>
+
+<style>
+  .real-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 32px;
+  }
+  @media (max-width: 600px) {
+    .real-filters {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-left: -24px;
+      margin-right: -24px;
+      padding-left: 24px;
+      padding-right: 24px;
+      scrollbar-width: thin;
+    }
+    .real-filter { flex-shrink: 0; }
+  }
+  .real-filter {
+    appearance: none;
+    border: 1.5px solid var(--gray-100, #e5e7eb);
+    background: #fff;
+    color: var(--dark, #1a1a2e);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 18px;
+    border-radius: 99px;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .real-filter:hover { border-color: var(--rose, #E8336D); color: var(--rose, #E8336D); }
+  .real-filter.is-active {
+    background: var(--rose-dark, #C73968);
+    border-color: var(--rose-dark, #C73968);
+    color: #fff;
+  }
+</style>

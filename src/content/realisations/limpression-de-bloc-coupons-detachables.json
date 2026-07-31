@@ -1,0 +1,85 @@
+{
+  "title": "L'impression de bloc coupons détachables",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "PLV de comptoir",
+  "order": 26,
+  "description": "Nous proposons l'impression de bloc coupons dans de multiples formats pour relayer un jeu concours en magasin ou offrir un bon de réduction",
+  "challenge": "Nous proposons l'impression de bloc coupons dans de multiples formats pour relayer un jeu concours en magasin ou offrir un bon de réduction",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/porte-coupons-1170x780-300DPI-3_1.jpg",
+  "imageAlt": "L'impression de bloc coupons détachables",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## Le bloc coupons : l’outil promotionnel indispensable en grande distribution et supermarchés\n\nPar définition, le bloc coupons est composé de plusieurs flyers formant un carnet. Composé de 30 ou 50 feuillets détachables, l’ensemble est généralement agrafé et soutenu par une cartonnette au dos. Nous proposons l’impression de PLV coupons dans de multiples formats pour relayer un jeu concours en magasin ou offrir un bon de réduction valable au passage en caisse.\n\nInstallé en rayon et en libre service, le coupon in-store est idéal pour faire émerger son produit en linéaire. Vous souhaitez imprimer vos flyers sous forme de bloc coupons ? [Contactez-nous](https://www.kontfeel.fr/contact).\n\n## La conception de stop rayon avec bloc coupons détachables\n\nFabricant de PLV stop rayon sur mesure nous imaginons les supports imprimés des plus grandes marques. Nous relayons leurs offres marketing en proposant l’impression de bloc coupons avec accroche spécifique comme le stop rayon clipsable en linéaire. Nous proposons la fabrication de porte coupons en polypro, de PLV sous forme de [réglette ](https://www.kontfeel.fr/impression/reglette-de-lineaire)en plastique, de chevalet carton mais aussi la conception de [stop rayon](https://www.kontfeel.fr/plv/stop-rayon) spécifique pour faciliter la distribution du prospectus ou du flyer en magasin.\n\nConfiez l’impression de vos coupons à Kontfeel : votre fabricant de PLV carton ! [Contactez-nous ](https://www.kontfeel.fr/contact)pour imaginer et concevoir votre prochain stop rayon avec coupons détachables."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Notre méthode pour ce projet de bloc coupons",
+      "subtitle": "De l'analyse de l'offre promotionnelle à la livraison des blocs détachables en magasin, le déroulé suivi par notre bureau d'études et notre atelier.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude de l'offre",
+          "description": "Nous analysons l'objectif de l'opération (jeu concours, bon de réduction valable au passage en caisse) et les contraintes du linéaire. Notre bureau d'études définit le format fini, le mode d'accroche en rayon et le conditionnement adaptés à la distribution en libre service. Devis sur mesure sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & maquette PAO",
+          "description": "Le studio prend en main les visuels de la marque : mise en page du feuillet, gestion de la zone détachable et calage de la finition micro-perfo. La maquette est conçue pour un assemblage en carnet, agrafé et soutenu par une cartonnette au dos, comme défini avec le client."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT",
+          "description": "Avant tout lancement, nous transmettons un bon à tirer pour validation. Le BAT contrôle le rendu de l'impression quadri offset, le format fini 11 x 16 cm et l'emplacement de la découpe micro-perfo détachable. La fabrication ne démarre qu'après votre accord."
+        },
+        {
+          "number": "04",
+          "heading": "Fabrication française & logistique",
+          "description": "Impression et façonnage sont réalisés en France, dans notre atelier certifié Imprim'Vert : papier couché satiné 130 g, découpe micro-perfo, assemblage par paquets de 50 exemplaires. Nous organisons ensuite la logistique vers les points de vente, avec un interlocuteur unique sur tout le projet."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — bloc coupons détachables",
+      "items": [
+        {
+          "question": "Pourquoi un bloc coupons plutôt qu'un simple flyer en rayon ?",
+          "answer": "Le bloc coupons réunit plusieurs feuillets en un carnet (souvent 30 ou 50 feuillets agrafés sur une cartonnette), ce qui permet une mise à disposition en libre service durable au lieu d'une distribution ponctuelle. Installé en rayon, le coupon in-store aide le produit à émerger en linéaire et relaie directement une offre promotionnelle ou un jeu concours valable au passage en caisse."
+        },
+        {
+          "question": "Comment installer le bloc coupons en magasin ?",
+          "answer": "Le bloc se décline avec plusieurs accroches selon le contexte du linéaire : stop rayon clipsable, porte coupons en polypropylène, réglette plastique ou chevalet carton. Nous concevons aussi des stop rayon spécifiques sur mesure pour faciliter la prise du feuillet par le client. Le choix de l'accroche fait partie de l'étude technique en amont."
+        },
+        {
+          "question": "Quelles caractéristiques techniques pour ce type de coupon ?",
+          "answer": "Sur ce projet, le bloc est imprimé en quadri offset sur papier couché satiné 130 g, au format fini 11 x 16 cm, avec une finition de découpe micro-perfo qui rend chaque feuillet détachable proprement. L'assemblage se fait par paquets de 50 exemplaires. Tous ces paramètres restent ajustables à votre offre et à votre format de communication."
+        },
+        {
+          "question": "Combien de temps pour un projet de bloc coupons ?",
+          "answer": "Le planning dépend du volume, du format et du mode d'accroche retenu. Nous établissons un devis sur mesure sous 24 à 48h, puis lançons la fabrication après validation du BAT. Le projet est piloté de bout en bout par un interlocuteur unique, de la conception PAO à la livraison en point de vente."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Ce projet illustre la valeur d'une PLV promotionnelle entièrement <strong>conçue et fabriquée sur mesure</strong> : du format fini au mode d'accroche en linéaire, chaque paramètre du bloc coupons a été calé sur l'offre de la marque plutôt que sur un standard. Le résultat est un support pensé pour le libre service, capable de relayer un jeu concours ou un bon de réduction au plus près de l'acte d'achat.</p><p>L'enseignement clé tient à la maîtrise de la chaîne complète en <strong>fabrication française</strong> : impression quadri offset, finition micro-perfo détachable et assemblage en carnet sont gérés en interne, dans un atelier certifié Imprim'Vert. C'est cette intégration qui permet d'adapter un même outil promotionnel à de multiples formats et d'y associer les bonnes accroches en rayon — stop rayon clipsable, porte coupons polypro, réglette ou chevalet — selon les contraintes de chaque point de vente.</p>"
+    }
+  ]
+}

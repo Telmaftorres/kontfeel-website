@@ -1,0 +1,64 @@
+{
+  "title": "Box palette personnalisé",
+  "seoTitle": "Box Palette Personnalisée Kontfeel: PLV pour Commerces et Magasins",
+  "seoDescription": "Créez vos Box Palettes Personnalisées avec Kontfeel : ???? Des textures uniques pour créer votre image sur mesure. Une solution très puissante pour développer votre marque !",
+  "parentHref": "/display-plv/box-palette",
+  "parentLabel": "Box palettes",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le box palette personnalisé est fabriqué en carton. Matériel 100% recyclable le présentoir de sol s'installe sur une palette et est livré monté et rempli en magasin. Disponible au <a href=\"/display-plv/box-palette-80-x-120-cm\">format Europe 800 x 1200 mm</a>, il se complète idéalement d'une <a href=\"/display-plv/ceinture-de-palette-carton\">habillage de contour de palette</a> pour une mise en avant homogène.</p><ul><li>Matière carton micro double</li><li>Impression quadri offset + vernis</li><li>Découpé à la forme</li><li>Livraison à plat avec coiffe</li></ul>",
+  "image": "/assets/produits/box-palette-avec-fronton.jpg",
+  "imageAlt": "Box palette personnalisé",
+  "gallery": [
+    "/assets/produits/box-palette-personnalise-en-carton.jpg",
+    "/assets/produits/box-palette-en-carton.jpg",
+    "/assets/produits/box-palette-imprime.jpg",
+    "/assets/produits/box-palette-personnalise.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le box palette personnalisé",
+      "items": [
+        {
+          "question": "Comment le box palette personnalisé est-il livré ?",
+          "answer": "Il est livré à plat avec sa coiffe de protection, ou monté et rempli directement en magasin. Posé sur une palette au format Europe 800 × 1200 mm, il s'installe ainsi sans manipulation complexe en point de vente."
+        },
+        {
+          "question": "En quelle matière est fabriqué le box palette ?",
+          "answer": "En carton micro double-cannelure, 100 % recyclable. Chez Kontfeel le carton est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression est réalisée à l'encre végétale dans un atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Peut-on personnaliser l'aspect du présentoir ?",
+          "answer": "Oui. Le box palette est imprimé en quadri offset avec vernis et découpé à la forme. Il se complète idéalement d'un habillage de contour de palette pour une mise en avant homogène, étudié sur mesure par notre bureau d'études et notre studio PAO."
+        },
+        {
+          "question": "Comment obtenir un devis ?",
+          "answer": "Vous recevez un devis sur mesure sous 24 à 48 h. La fabrication, française, démarre après validation du BAT (bon à tirer), avec un interlocuteur unique dédié à votre projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — quand la colonne carton devient une alternative au box palette",
+      "content": "<p>Le box palette personnalisé n'est pas la seule façon d'occuper le sol en grande distribution. Pour un encombrement plus réduit, le présentoir colonne en carton offre une alternative verticale au box palette ou au présentoir de sol de GMS, déclinable sur la forme et les dimensions. Découvrez ce projet mené pour le retail dans notre <a href=\"/realisations-plv/presentoir-colonne\">réalisation de colonne de présentation sur mesure</a>, conçue et fabriquée en France par Kontfeel.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

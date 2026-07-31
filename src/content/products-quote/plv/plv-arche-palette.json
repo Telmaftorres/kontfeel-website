@@ -1,0 +1,144 @@
+{
+  "title": "PLV arche palette",
+  "seoTitle": "PLV arche palette en carton",
+  "seoDescription": "Découvrez la PLV arche palette en carton sur mesure pour entourer votre palette europe en magasin et dynamiser votre offre avec une mise en avant de produit unique et mémorable",
+  "parentHref": "/plv/totem-arche",
+  "parentLabel": "Arches carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>La PLV arche palette est une structure en carton conçue spécifiquement pour s'adapter à vos besoins d’implantation. Légère et facile à monter en GMS, la PLV arche est parfaite pour promouvoir différentes gammes de produits lors d'un temps fort magasin. Son <strong>design personnalisable</strong> permet de mettre en avant vos produits de manière attrayante et professionnelle, attirant ainsi l’attention des consommateurs.</p><ul><li>Matière carton micro cannelure</li><li>Adapter au format palette Europe</li><li>Impression numérique sérigraphie</li><li>Découpe à la forme</li></ul><p><strong>Astuce</strong> : La PLV arche palette peut être complétée d'un <a href=\"/display-plv/habillage-palette-carton\">contour de palette imprimé</a> et d'un <strong>fronton en pop-up</strong> découpés à la forme permettant de sublimer une marque.</p><p>Retrouvez nos solutions de <a href=\"/plv-carton\">PLV carton</a> pour théâtraliser votre offre en point de vente</p>",
+  "image": "/assets/produits/plv-arche-tour-palette.jpg",
+  "imageAlt": "PLV arche palette",
+  "gallery": [
+    "/assets/produits/plv-arche-tour-de-palette.jpg",
+    "/assets/produits/arche-logo-palette.jpg",
+    "/assets/produits/plv-arche-palette.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "PLV arche palette ou totem arche : quel format choisir ?",
+      "subtitle": "Deux structures d'arche en carton, pour deux logiques d'implantation en point de vente.",
+      "columns": [
+        {
+          "label": "PLV arche palette"
+        },
+        {
+          "label": "Totem arche"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro-cannelure"
+            },
+            {
+              "value": "Carton éco-conçu"
+            }
+          ]
+        },
+        {
+          "criterion": "Format d'implantation",
+          "cells": [
+            {
+              "value": "Adapté au format palette Europe"
+            },
+            {
+              "value": "Deux colonnes latérales surmontées d'un totem horizontal"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Impression numérique, sérigraphie"
+            },
+            {
+              "value": "Impression à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe à la forme",
+          "cells": [
+            {
+              "value": "Oui"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Léger et facile à monter en GMS"
+            },
+            {
+              "value": "Déploiement automatique, installation par une personne seule"
+            }
+          ]
+        },
+        {
+          "criterion": "Compléments possibles",
+          "cells": [
+            {
+              "value": "Contour de palette imprimé et fronton en pop-up découpé à la forme"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la PLV arche palette",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la PLV arche palette ?",
+          "answer": "La PLV arche palette est une structure en carton micro-cannelure, conçue pour s'adapter à vos besoins d'implantation."
+        },
+        {
+          "question": "À quel format s'adapte-t-elle ?",
+          "answer": "Elle est adaptée au format palette Europe et s'installe facilement en GMS pour promouvoir différentes gammes de produits lors d'un temps fort magasin."
+        },
+        {
+          "question": "Quelles techniques d'impression et de finition sont possibles ?",
+          "answer": "La PLV arche palette est réalisée en impression numérique et sérigraphie, avec découpe à la forme. Son design est personnalisable pour mettre en avant vos produits."
+        },
+        {
+          "question": "Peut-on compléter la PLV arche palette ?",
+          "answer": "Oui. Elle peut être complétée d'un contour de palette imprimé et d'un fronton en pop-up découpés à la forme, afin de sublimer une marque."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — box palette en grande distribution",
+      "content": "<p>La logique d'implantation au format palette se retrouve dans nos projets de box palette pour la grande distribution. Découvrez notre <a href=\"/realisations-plv/le-box-quart-palette-pour-une-belle-mise-en-avant-de-vos-produits\">box ¼ palette fabriqué sur mesure pour la marque Happy Bio</a>, conçu pour mettre en avant ses gammes de produits et se démarquer en rayon.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "Pauline LARRIEU",
+          "quote": "Julie et son équipe ont été extrêmement réactifs et nous sommes pleinement satisfaits du produit reçu."
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

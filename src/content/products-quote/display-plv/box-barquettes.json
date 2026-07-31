@@ -1,0 +1,54 @@
+{
+  "title": "Box barquettes",
+  "seoTitle": "Box barquette, la PLV Display sur plusieurs niveaux - Kontfeel",
+  "seoDescription": "Découvrez nos box barquettes, une PLV en carton avec plusieurs facings, idéale pour optimiser l'espace de votre magasin et attirer l'attention des clients.",
+  "parentHref": "/presentoir-sol/box-barquettes-emplilables",
+  "parentLabel": "Box barquettes empilables",
+  "siloSlug": "presentoir-sol",
+  "body": "<h2>Le box barquettes : l'art de multiplier le facing produit</h2><p>La PLV constituée de plusieurs niveaux permet de présenter efficacement les produits<strong> hors du linéaire</strong>. Ce display de sol en carton recyclable anime et scénarise le lieu de vente.</p><p>C’est un excellent choix pour celui qui recherche à présenter <strong>un grand nombre de facings produits</strong>. Il vous garantit une excellente visibilité tout en permettant de relayer votre offre sur un fronton par exemple.</p><p>Fournies à plat, la ceinture du box et les barquettes s'assemblent en quelques minutes seulement pour former un <strong>display de sol grande capacité </strong>qui ne passera pas inaperçu en point de vente.</p>",
+  "image": "/assets/produits/box-barquette-1170x780-kontfeel_1.jpg",
+  "imageAlt": "Box barquettes",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le box barquettes",
+      "items": [
+        {
+          "question": "Qu'est-ce qu'un box barquettes ?",
+          "answer": "C'est un display de sol en carton recyclable à plusieurs niveaux, composé d'une ceinture et de barquettes, qui présente les produits hors du linéaire. Sa conception ouverte multiplie le facing produit et invite le chaland à manipuler les articles directement en point de vente."
+        },
+        {
+          "question": "Comment se monte un box barquettes ?",
+          "answer": "Le box est fourni à plat. La ceinture et les barquettes s'assemblent en quelques minutes seulement, sans outillage, pour former un display de sol grande capacité. Selon la version, le montage prend environ une minute et le produit est livré sous étui carton avec sa notice."
+        },
+        {
+          "question": "Quels produits peut-on présenter dans un box barquettes ?",
+          "answer": "Le box barquettes convient à un grand nombre de facings : produits de pharmacie et parapharmacie, mais aussi articles plus lourds. Selon la déclinaison choisie, chaque étage supporte jusqu'à 10 kg, et la version renforcée jusqu'à 30 kg par étagère, ce qui permet d'accueillir des produits lourds et des bouteilles en verre."
+        },
+        {
+          "question": "Le box barquettes est-il écologique ?",
+          "answer": "Oui. Il est fabriqué en carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), avec une impression à l'encre végétale dans un atelier certifié Imprim'Vert. La fabrication est française et le display se plie à plat, ce qui réduit le volume de transport."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        }
+      ]
+    }
+  ]
+}

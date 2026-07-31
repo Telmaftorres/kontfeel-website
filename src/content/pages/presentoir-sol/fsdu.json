@@ -1,0 +1,188 @@
+{
+  "seoTitle": "Présentoir de sol FSDU pour vos produits en magasin - Kontfeel",
+  "seoDescription": "Le FSDU est un support PLV de sol pour magasin plébiscité par la force de vente : il se déploie instantanément et permet une rapidité d'installation.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "FSDU",
+      "subheading": "Le présentoir de sol autonome qui se monte en un geste, sans palette",
+      "intro": "Le FSDU (Floor Standing Display Unit) est un présentoir de sol **autonome** qui se déploie en un instant, sans palette : livré à plat sous étui, il s'installe directement en magasin. Plébiscité par la **force de vente** pour sa rapidité d'implantation, il présente vos produits **hors du linéaire** avec impact. Fabriqué sur mesure et imprimé à votre image.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/FSDU-Box-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Présentoirs étagères et FSDU",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Présentoirs étagères et FSDU",
+      "products": [
+        {
+          "title": "Présentoir gondole",
+          "image": "/assets/produits/Gondole_1.jpg",
+          "imageAlt": "Présentoir gondole",
+          "description": "Équipez le présentoir métal d’ILV ou la gondole de magasin de signalétique favorise également l’essort d’une marque, d’un produit, ou d’une offre promn",
+          "href": "/mobilier-commercial/presentoir-gondole"
+        },
+        {
+          "title": "Présentoir étagère en carton",
+          "image": "/assets/produits/presentoir-etagere-en-carton-pour-magasin.jpg",
+          "imageAlt": "Présentoir étagère en carton",
+          "description": "Optez pour un présentoir en carton à 4 niveaux, 100 % recyclable et personnalisable. Montage rapide, sans outils. Idéal pour vos produits en point de vente ou salon.",
+          "href": "/display-plv/presentoir-etagere-en-carton"
+        },
+        {
+          "title": "Présentoir GMS",
+          "image": "/assets/produits/presentoir-en-gms.jpg",
+          "imageAlt": "Présentoir GMS",
+          "description": "Mettez en valeur vos articles avec notre présentoir GMS en carton. Personnalisable et à trois niveaux, il assure une exposition optimale à l'entrée des rayons de supermarché",
+          "href": "/display-plv/presentoir-gms"
+        },
+        {
+          "title": "Meuble étagères en carton",
+          "image": "/assets/produits/meuble-etageres-en-carton-parapharmacie.jpg",
+          "imageAlt": "Meuble étagères en carton",
+          "description": "Découvrez notre Meuble étagères en carton idéal pour promouvoir vos produits en magasin. Sa conception étroite lui permet d’être implanté dans des espaces réduits",
+          "href": "/plv/meuble-etageres-en-carton"
+        },
+        {
+          "title": "Présentoir casier en carton",
+          "image": "/assets/produits/presentoir%20casier%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir casier en carton",
+          "description": "Fabriquez votre présentoir casier en carton sur mesure auprès de Kontfeel : point de vente magasin et grande surface. ➤ ✆ 02 78 77 53 93",
+          "href": "/display-plv/presentoir-casier-en-carton"
+        },
+        {
+          "title": "PLV cosmétique en carton",
+          "image": "/assets/produits/box-plv-cosmetique.jpg",
+          "imageAlt": "PLV cosmétique en carton",
+          "description": "Découvrez notre PLV cosmétique sur mesure, un meuble display en carton à quatre étages, idéal pour mettre en valeur vos produits de beauté en point de vente",
+          "href": "/display-plv/plv-cosmetique-en-carton"
+        },
+        {
+          "title": "Présentoir carton pharmacie",
+          "image": "/assets/produits/Pr%C3%A9sentoir%20carton%20pharmacie%20PLV%20sur%20mesure.jpg",
+          "imageAlt": "Présentoir carton pharmacie",
+          "description": "Spécialiste PLV, Kontfeel conçoit sur mesure des Présentoirs en carton recyclable pour présenter les produits cosmétiques en pharmacie.",
+          "href": "/display-plv/presentoir-carton-pharmacie"
+        },
+        {
+          "title": "Présentoir colonne en carton personnalisable",
+          "image": "/assets/produits/presentoir-colonne-en-carton-personnalise.jpg",
+          "imageAlt": "Présentoir colonne en carton personnalisable",
+          "description": " Découvrez le présentoir colonne en carton personnalisable, doté de cinq étagères robustes et d'une ceinture personnalisée, idéal pour mettre en avant vos canettes",
+          "href": "/display-plv/presentoir-colonne-en-carton-personnalisable"
+        },
+        {
+          "title": "Présentoir Pet Food",
+          "image": "/assets/produits/plv-presentoir-pet-food.jpg",
+          "imageAlt": "Présentoir Pet Food",
+          "description": "Présentez vos croquettes et friandises avec un présentoir Pet Food en carton micro cannelure. Personnalisable, léger et robuste, ce box de sol supporte jusqu’à 8 kg par étage. Idéal pour vos implantations en animalerie, GMS ou parapharmacie",
+          "href": "/display-plv/presentoir-pet-food"
+        },
+        {
+          "title": "Présentoir carton 3 étagères",
+          "image": "/assets/produits/plv-carton-3-etageres-parapharmacie-personnalisee.jpg",
+          "imageAlt": "Présentoir carton 3 étagères",
+          "description": "Présentoir carton 3 étagères pour pharmacie et parapharmacie. PLV de sol sur mesure, personnalisée et recyclable pour valoriser vos produits santé en point de vente.",
+          "href": "/display-plv/presentoir-carton-3-etageres"
+        },
+        {
+          "title": "Display de sol compact",
+          "image": "/assets/produits/display-de-sol-compact.jpg",
+          "imageAlt": "Display de sol compact",
+          "description": "Découvrez notre display de sol compact en carton pour une visibilité optimale de vos produits en magasin. Stabilité garantie grâce à son pied en alikux !",
+          "href": "/display-plv/display-de-sol-compact"
+        },
+        {
+          "title": "Display de sol laboratoire",
+          "image": "/assets/produits/display-de-sol-laboratoire-plv-carton.jpg",
+          "imageAlt": "Display de sol laboratoire",
+          "description": "Display de sol laboratoire en carton sur mesure pour pharmacies et parapharmacies. Présentoir autoportant, impression quadri HD, montage rapide et visibilité maximale en magasin.",
+          "href": "/display-plv/display-de-sol-laboratoire"
+        },
+        {
+          "title": "Display de sol pharmacie",
+          "image": "/assets/produits/display-de-sol-pharmacie.png",
+          "imageAlt": "Display de sol pharmacie",
+          "description": "Kontfeel est l'endroit idéal pour créer des displays de sol sur mesure et personnalisés pour votre pharmacie: atériaux de qualité et finitions haut de gamme.",
+          "href": "/display-plv/display-de-sol-pharmacie"
+        },
+        {
+          "title": "Présentoir de sol en carton",
+          "image": "/assets/produits/Box%20de%20sol%20en%20carton.jpg",
+          "imageAlt": "Présentoir de sol en carton",
+          "description": "Kontfeel est votre partenaire idéal pour toutes vos conceptions de présentoirs de sol en carton personnalisés. Impression HD!",
+          "href": "/display-plv/presentoir-de-sol-en-carton"
+        },
+        {
+          "title": "Display ⅛ de palette",
+          "image": "/assets/produits/display-18-de-palette-en-carton.jpg",
+          "imageAlt": "Display ⅛ de palette",
+          "description": "Optimisez votre espace de vente avec notre Display ⅛ de palette. Compact et personnalisable, il met en valeur vos produits dans les environnements exigus.",
+          "href": "/display-plv/display-18-de-palette"
+        },
+        {
+          "title": "Colonne FSDU en carton",
+          "image": "/assets/produits/Colonne%20FSDU%20en%20carton.jpg",
+          "imageAlt": "Colonne FSDU en carton",
+          "description": "Conception entièrement personnalisable et sur mesure d'un présentoir colonne FSDU en carton. Le Display magasin stable  grâce à l'installation du pied.",
+          "href": "/display-plv/colonne-fsdu-en-carton"
+        },
+        {
+          "title": "Présentoir cosmétiques BIO",
+          "image": "/assets/produits/presentoir%20PLV%20cosmetique.jpg",
+          "imageAlt": "Présentoir cosmétiques BIO",
+          "description": "Créez des présentoirs produits cosmétiques BIO de qualité et sur mesure avec Kontfeel. Réalisez des designs attractifs et exceptionnels.",
+          "href": "/display-plv/presentoir-produits-cosmetiques-bio"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/FSDU-Box-1170x780-Kontfeel_1.jpg\"></a><h2>Floor standing display unit acronyme du FSDU</h2><p>Le FSDU est un dispositif publicitaire qui <strong>se déploie en un instant </strong>et facilite l'implantation de vos produits sur le terrain. Remis à plat sous étui carton, le FSDU tout comme le box à montage automatique ne nécessite pas de palette et s'installe directement en magasin.</p><p>PLV de sol idéale pour <strong>présenter vos produits en dehors du linéaire</strong>, nos conceptions de FSDU ou shelf display en carton 100% recyclable sont entièrement personnalisables. Grâce à l'ajustement de ses niveaux et à l'impression à votre image des différentes zones du display, nous obtenons un outil éco-conçu pour mener de front vos campagnes de marketing sur le point de vente.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet fsdu ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "seoTitle": "Sticker vitrine personnalisé — Adhésif intérieur et extérieur baie | KONTFEEL",
+  "seoDescription": "Sticker vitrine sur mesure pour boutique, hall, cloison vitrée. Pose intérieur ou extérieur baie, encres opaques ou translucides, découpe à la forme. Impression haute définition.",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Sticker vitrine",
+      "subheading": "L'adhésif imprimé qui transforme une baie vitrée en surface de communication — boutique, hall d'accueil, cloison de bureau, restaurant. Sens de lecture intérieur ou extérieur, encres opaques ou translucides selon l'effet recherché.",
+      "image": "/assets/produits/vitrophanie-avec-decoupe.jpg",
+      "imageAlt": "Sticker vitrine avec découpe sur baie vitrée",
+      "badges": [
+        {
+          "text": "Pose intérieur ou extérieur",
+          "green": false
+        },
+        {
+          "text": "Découpe à la forme",
+          "green": false
+        },
+        {
+          "text": "Fabrication française",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Comment choisir son sticker vitrine ?",
+      "content": "<p>Un <strong>sticker vitrine</strong>, c'est trois décisions à prendre avant la fabrication : le <strong>sens de lecture, l'opacité du visuel, et la durée d'exposition</strong>. Chacune oriente le choix du film.</p><p>Trois cas typiques :</p><ul><li><strong>Boutique avec vitrine sur rue</strong> : visuel imprimé en miroir, posé à l'intérieur de la baie, lu depuis l'extérieur — film transparent avec encres opaques au verso.</li><li><strong>Hall d'accueil entreprise, cloison vitrée bureau</strong> : visuel dépoli ou microperforé qui apporte de l'intimité tout en laissant passer la lumière.</li><li><strong>Opération promo courte (15 jours à 1 mois)</strong> : film économique électrostatique ou faible adhésivité — pose et retrait sans résidu, déploiement multi-magasin facile.</li></ul><p>Tous nos stickers vitrine sont livrés avec un <strong>transfert de pose translucide</strong> qui simplifie l'application — la pose se fait sans bulle et sans expertise particulière.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Quel film vitrine choisir ?",
+      "subtitle": "Trois familles de films pour trois usages, selon l'opacité recherchée et la durée d'exposition.",
+      "columns": [
+        {
+          "label": "Film transparent (pose intérieure)"
+        },
+        {
+          "label": "Film dépoli / microperforé"
+        },
+        {
+          "label": "Film électrostatique"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Vitrine de boutique sur rue, lecture depuis l'extérieur"
+            },
+            {
+              "value": "Hall d'accueil, cloison vitrée de bureau"
+            },
+            {
+              "value": "Opération promotionnelle courte (15 jours à 1 mois)"
+            }
+          ]
+        },
+        {
+          "criterion": "Effet visuel",
+          "cells": [
+            {
+              "value": "Visuel imprimé en miroir, encres opaques au verso"
+            },
+            {
+              "value": "Apporte de l'intimité tout en laissant passer la lumière"
+            },
+            {
+              "value": "Visuel promo économique, déploiement multi-magasin facile"
+            }
+          ]
+        },
+        {
+          "criterion": "Pose et retrait",
+          "cells": [
+            {
+              "value": "Posé à l'intérieur de la baie, transfert translucide fourni"
+            },
+            {
+              "value": "Transfert de pose translucide fourni, application sans bulle"
+            },
+            {
+              "value": "Faible adhésivité, pose et retrait sans résidu"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Sticker vitrine",
+      "items": [
+        {
+          "question": "Quel film choisir pour une vitrine de boutique donnant sur la rue ?",
+          "answer": "Pour une lecture depuis l'extérieur, le visuel est imprimé en miroir et posé à l'intérieur de la baie : on utilise un film transparent avec encres opaques au verso. C'est la solution adaptée aux boutiques dont la vitrine donne sur la rue."
+        },
+        {
+          "question": "Comment apporter de l'intimité sans bloquer la lumière ?",
+          "answer": "Pour un hall d'accueil d'entreprise ou une cloison vitrée de bureau, un film dépoli ou microperforé apporte de l'intimité tout en laissant passer la lumière."
+        },
+        {
+          "question": "Quelle solution pour une opération promotionnelle courte ?",
+          "answer": "Pour une promo de 15 jours à 1 mois, un film économique électrostatique ou à faible adhésivité permet une pose et un retrait sans résidu, et facilite le déploiement sur plusieurs magasins."
+        },
+        {
+          "question": "La pose nécessite-t-elle une expertise particulière ?",
+          "answer": "Non. Tous nos stickers vitrine sont livrés avec un transfert de pose translucide qui simplifie l'application : la pose se fait sans bulle et sans expertise particulière. Côté fabrication, l'impression est réalisée à l'encre végétale dans un atelier certifié Imprim'Vert, avec un interlocuteur unique et un devis sous 24 à 48 h."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Nolwenn Jacoby",
+          "quote": "Nous avons fait appel à Kontfeel pour la réalisation de notre kit vitrine de Noël pour nos 28 magasins de jouets. Très bonne communication et réactivité. Nos équipes et nos clients étaient ravis du résultat ! 😊"
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Une vitrine à habiller ?",
+      "body": "Donnez-nous les dimensions de la baie, le sens de lecture souhaité et la durée prévue — on cale le film, l'opacité et le mode de pose adaptés.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

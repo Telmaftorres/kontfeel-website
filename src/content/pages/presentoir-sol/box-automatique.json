@@ -1,0 +1,183 @@
+{
+  "seoTitle": "Box automatique : la PLV efficace et facile à monter",
+  "seoDescription": "Allez au-delà de la simple attractivité avec Kontfeel ! Nos PLV Box sont conçues sur-mesure pour être montées facilement et rapidement.",
+  "siloSlug": "presentoir-sol",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Box automatique",
+      "subheading": "Le display qui se déploie en un instant, sans outil, pour la force de vente",
+      "intro": "Le box automatique, aussi appelé **display pop**, se déploie en un instant : il prend sa forme et ses niveaux d'étagères d'un seul geste, sans outil. Un atout pour la **force de vente** qui installe la PLV en autonomie sur le terrain. Fabriqué sur mesure et imprimé à l'image de votre marque, il s'adapte à la taille de vos produits.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/box-automatique-1170x780px-kontfeel_2.jpg",
+      "imageAlt": "Box automatique",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Box automatique",
+      "products": [
+        {
+          "title": "Meuble carton automatique",
+          "image": "/assets/produits/Meuble%20carton%20automatique%20%C3%A9co.jpg",
+          "imageAlt": "Meuble carton automatique",
+          "description": "Notre meuble carton automatique est conçu sur mesure, et personnalisable : nombre de niveaux, poids par étage, etc.Contactez kontfeel!",
+          "href": "/display-plv/meuble-carton-automatique"
+        },
+        {
+          "title": "Présentoir carton cabane",
+          "image": "/assets/produits/presentoir-carton-cabane-pour-bouteilles.jpg",
+          "imageAlt": "Présentoir carton cabane",
+          "description": "Vous cherchez l'originalité et la qualité? Kontfeel, fabricant de PLV conçoit des présentoirs carton sous forme de cabane pour magasin. ",
+          "href": "/display-plv/presentoir-carton-cabane"
+        },
+        {
+          "title": "Box carton 4 étages",
+          "image": "/assets/produits/Box%20carton-4-etages-sur-mesure.jpg",
+          "imageAlt": "Box carton 4 étages",
+          "description": "Fabriquée en carton et 100% recyclable, la box carton 4 étages supporte une charge jusqu'à  10 kg par étage. Son Format au sol : box  ¼ palette.",
+          "href": "/display-plv/box-carton-4-etages"
+        },
+        {
+          "title": "Display barquettes en carton",
+          "image": "/assets/produits/display-barquettes-carton.jpg",
+          "imageAlt": "Display barquettes en carton",
+          "description": "Découvrez notre display barquettes en carton pour mettre en valeur vos bouteilles en verre. Robuste et stable, il supporte jusqu'à 30 kilos par étagère.",
+          "href": "/display-plv/display-barquettes-en-carton"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/box-automatique-1170x780px-kontfeel_2.jpg\"></a><h2>PLV automatique, idéale pour l'efficacité de la force de vente</h2><p>Le box automatique aussi appelé \"display pop\" s'installe en un instant. Ce <strong>déploiement instantané</strong> permet de donner sa forme au display carton avec la mise en place des différents niveaux d'étagères. <br><br>Nous réalisons votre box automatique totalement sur-mesure, imprimé à l’image de votre marque. Nous adaptons nos conceptions pour <strong>accueillir vos produits</strong> et les présenter dans les meilleures conditions en point de vente.<br><br>Véritable allié de la force de vente, nos PLV automatiques se montent et se démontent en un clin d'œil et sont fabriquées en carton 100% recyclable.</p>"
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Box automatique : la PLV qui se déploie en quelques secondes",
+      "content": "<p>Nos box automatiques sont conçues pour faciliter la mise en avant de vos produits tout en minimisant l'effort de montage. Réalisées sur-mesure à la forme de vos produits, elles présentent votre offre en linéaires et têtes de gondole.</p><p>Ces displays automatiques sont mis en place rapidement lors de vos opérations commerciales : lancements de produits, promotions saisonnières… Leur système de déploiement automatique les rend opérationnels en quelques secondes, pour une implantation efficace et remarquée en magasin.</p>",
+      "_eeat": true
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Le box automatique en un coup d'œil",
+      "subtitle": "Les caractéristiques de cette PLV de sol à déploiement instantané.",
+      "columns": [
+        {
+          "label": "Box automatique"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton 100 % recyclable et réutilisable."
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Système de déploiement automatique : la PLV se déplie en un seul geste et présente immédiatement vos produits."
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Mise en avant en linéaires et têtes de gondole, lors de lancements de produits et de promotions saisonnières."
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Conception sur-mesure aux dimensions de vos produits ; visuels et messages imprimés en haute définition à l'image de votre marque."
+            }
+          ]
+        },
+        {
+          "criterion": "Logistique",
+          "cells": [
+            {
+              "value": "Conception qui facilite stockage et transport ; réduction des temps d'implantation sur le terrain."
+            }
+          ]
+        },
+        {
+          "criterion": "Éco-responsabilité",
+          "cells": [
+            {
+              "value": "Kontfeel privilégie un carton recyclable issu de filières responsables, dans une démarche de PLV éco-conçue."
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Box automatique",
+      "items": [
+        {
+          "question": "Quels sont les avantages des box automatiques par rapport aux présentoirs traditionnels ?",
+          "answer": "Les box automatiques sont particulièrement rapides à mettre en place, ce qui en fait une PLV très appréciée par les équipes sur le terrain. Se déployant en un seul geste, ces PLV automatiques réduisent les temps d'implantation tout en vous assurant une exposition optimale. Leur conception intelligente offre des possibilités de stockage et de transport qui facilitent le quotidien."
+        },
+        {
+          "question": "Comment personnaliser un box automatique ?",
+          "answer": "Nos équipes élaborent pour vous des displays sur-mesure qui reflètent l'esprit de votre marque et attirent l'œil du consommateur. Cela commence par les dimensions, adaptées à vos produits : bouteilles, flacons, pots, boîtes en carton… Ensuite, les couleurs sont choisies minutieusement pour refléter votre territoire de marque : tons doux, naturels, couleurs vives… Enfin, vos visuels et messages publicitaires sont imprimés en haute définition pour un rendu impeccable des couleurs."
+        },
+        {
+          "question": "Comment monter facilement cette PLV ?",
+          "answer": "C'est la fin des montages de PLV fastidieux, avec parfois son lot de mauvaises surprises, grâce à la PLV carton sous forme de box automatique. Cette publicité sur le lieu de vente se déplie en un instant et présente immédiatement vos produits en surface de vente. Disponibles en différentes tailles, les PLV pop display se distinguent par leur praticité. Conseillées pour gagner du temps, elles sont également 100 % recyclables et réutilisables."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet box automatique ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

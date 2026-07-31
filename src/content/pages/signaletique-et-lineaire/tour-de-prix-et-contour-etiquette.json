@@ -1,0 +1,139 @@
+{
+  "seoTitle": "Tour de prix personnalisé : la PLV de linéaire",
+  "seoDescription": "Boostez la visibilité de vos produits avec les tours de prix et contours d'étiquettes personnalisés. PLV sur-mesure en PVC souple, ils mettent en avant vos produits en linéaire. ",
+  "siloSlug": "signaletique-et-lineaire",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Tour de prix et contour étiquette",
+      "subheading": "Le cadre qui met en scène l'étiquette de prix de votre promotion",
+      "intro": "Le tour de prix **habille l'étiquette de prix** et lui ajoute un message commercial pour signaler une promotion. Aussi appelé stop-étiquette ou entour'étiquette, il met en valeur l'article concerné et joue, comme le stop-rayon, un rôle de **balisage de linéaire**. Fabriqué en PVC souple et personnalisé à votre image, il attire l'œil pile sur votre offre.",
+      "badges": [
+        {
+          "text": "Fabrication française",
+          "green": false
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "image": "/assets/produits/tour-de-prix-sur-mesure.jpg",
+      "imageAlt": "Tour de prix et contour étiquette",
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Tour de prix et contour étiquette",
+      "products": [
+        {
+          "title": "Contour de prix pvc",
+          "image": "/assets/produits/contour-de-prix-pvc-personnalise.jpg",
+          "imageAlt": "Contour de prix pvc",
+          "description": "Kontfeel conçoit sur mesure des PLV linéaires comme le Contour de Prix pour augmenter la visibilité et la notoriété de vos produits.",
+          "href": "/plv/contour-de-prix-pvc"
+        },
+        {
+          "title": "Contour étiquette prix rond",
+          "image": "/assets/produits/contour-etiquette-prix-arrondi.png",
+          "imageAlt": "Contour étiquette prix rond",
+          "description": "Chez Kontfeel, nous concevons des Contours étiquette prix rond sur mesure ! Concevez un look unique à vos produits grâce à nos conceptions créatives Kontfeel.",
+          "href": "/impression/contour-etiquette-prix-rond"
+        },
+        {
+          "title": "Encadrement de prix",
+          "image": "/assets/produits/Encadrement%20de%20prix%20sur%20mesure.jpg",
+          "imageAlt": "Encadrement de prix",
+          "description": "Créez des encadrements de prix sur mesure et personnalisés pour rendre visible une offre.Enrichissez votre image avec nous.",
+          "href": "/impression/encadrement-de-prix"
+        },
+        {
+          "title": "Encadrement tour de prix PVC",
+          "image": "/assets/produits/encadrement-tour-de-prix-pvc-sur-mesure.jpg",
+          "imageAlt": "Encadrement tour de prix PVC",
+          "description": "Conception et Encadrement haut de gamme et sur mesure de PLV:  tour de prix PVC et plus ! Consultez-nous ➤ ✆ 02 78 77 53 93",
+          "href": "/impression/encadrement-tour-de-prix-pvc"
+        },
+        {
+          "title": "Etiquette contour de prix",
+          "image": "/assets/produits/etiquette-contour-de-prix-pvc.jpg",
+          "imageAlt": "Etiquette contour de prix",
+          "description": "Créez votre etiquette contour de prix unique et sur mesure chez Kontfeel ! PLV économique et durable pour être visible en magasin.",
+          "href": "/impression/etiquette-contour-de-prix"
+        },
+        {
+          "title": "Etiquette prix en PVC",
+          "image": "/assets/produits/etiquette-prix-en-pvc-souple.jpg",
+          "imageAlt": "Etiquette prix en PVC",
+          "description": "Optez pour des étiquettes en PVC personnalisées pour afficher les caractéristiques de votre produit et son prix de manière attrayante.",
+          "href": "/impression/etiquette-prix-en-pvc"
+        },
+        {
+          "title": "Étiquette tour de prix avec fenêtre",
+          "image": "/assets/produits/etiquette-tour-de-prix-avec-fenetre-rayon-frais.jpg",
+          "imageAlt": "Étiquette tour de prix avec fenêtre",
+          "description": "Découvrez l'étiquette prix avec fenêtre, un support pratique pour afficher les prix et les promotions des produits. Facile à installer et résistant à l'eau, il met en valeur les informations importantes pour les consommateurs.",
+          "href": "/impression/etiquette-tour-de-prix-avec-fenetre"
+        },
+        {
+          "title": "Stop étiquette prix",
+          "image": "/assets/produits/stop-etiquette-prix-top-affaire.jpg",
+          "imageAlt": "Stop étiquette prix",
+          "description": "Démarquez-vous de la concurrence avec le stop-étiquette prix en PVC souple. Son installation et son retrait sont simples. Il convient à tous les types de produits grâce à sa résistance à l'humidité et aux variations de température.",
+          "href": "/impression/stop-etiquette-prix"
+        },
+        {
+          "title": "Stop rayon pour étiquette prix",
+          "image": "/assets/produits/stop-rayon-pour-etiquette-prix-bio.jpg",
+          "imageAlt": "Stop rayon pour étiquette prix",
+          "description": "Découvrez le stop rayon pour étiquette prix en PVC souple, idéal pour valoriser votre offre en magasin. Fixation facile derrière vos supports de prix électronique.",
+          "href": "/impression/stop-rayon-pour-etiquette-prix"
+        },
+        {
+          "title": "Tour étiquette prix",
+          "image": "/assets/produits/tour-etiquette-prix-en-pvc.jpg",
+          "imageAlt": "Tour étiquette prix",
+          "description": "Nous créons des étiquettes de prix ou stop étiquette originaux, sur mesure et résistant. Idéal pour les rayons de grand magasin.",
+          "href": "/impression/tour-etiquette-prix"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "À propos de cette gamme",
+      "content": "<a href=\"/assets/produits/tour-de-prix-sur-mesure.jpg\"></a><h2>Une mise en scène soignée pour vos étiquettes de prix</h2><p>Le tour de prix<strong> habille l’étiquette de prix</strong> et permet d’apposer un message commercial concernant votre produit. Également appelé <strong>stop-étiquette</strong> ou entour’étiquette, cette PLV met en valeur l’article faisant l’objet d’une promotion.</p><p>Tout comme le stop-rayon, elle joue un rôle de <strong>balisage de linéaire</strong> en soulignant votre offre. Cette signalétique de rayon vous offre une démarcation optimale face à la concurrence.</p><p>Ses dimensions et ses visuels impactants fixent le regard des consommateurs, les incitant à en savoir plus sur vos produits. Le tour de prix se décline sous toutes les formes pour s’adapter à vos besoins en matière de rayonnages et de linéaires.</p>"
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet tour de prix et contour étiquette ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "title": "Cartonnette imprimée en série",
+  "seoTitle": "Impression sur mesure de cartonnette",
+  "seoDescription": "Confiez-nous l'impression sur mesure de vos cartonettes, recyclables (support peut être suspendu en linéaire de magasin). ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/impression/cartonnette",
+  "parentLabel": "Emballages personnalisés et cartonnettes",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<p>L'impression de cette cartonnette sur mesure permet de supporter un produit textile. Grâce au trou européen, le support peut être suspendu en linéaire de magasin. PLV responsable, celle-ci est fabriquée sur un <strong>carton recyclable</strong>.</p><ul><li>Support en carton compact 3 MM recyclé</li><li>Impression quadri numérique</li><li>Découpe numérique</li><li>Remis sous caisse carton en quantité</li></ul><p>Astuce : Offrez une personnalisation complète de l'emballage, avec une découpe à la forme <strong>sur-mesure</strong>. Toutes nos cartonnettes sont conçues pour s'adapter aux mieux à votre produit et à votre image de marque. Pour les volumes plus importants, découvrez aussi notre <a href=\"/plv/cartonnette-emballage\">support carton pour mise en rayon</a> ou un <a href=\"/impression/etui-carton-packaging\">étui d'emballage imprimé</a>.</p><p>Retrouvez l'ensemble de nos solutions de <a href=\"/plv-packaging\">packaging</a>, pour un emballage efficace. </p>",
+  "image": "/assets/produits/cartonnette-petite-serie.jpg",
+  "imageAlt": "Cartonnette imprimée en série",
+  "gallery": [
+    "/assets/produits/cartonnette-petite-serie-sur-mesure.jpg",
+    "/assets/produits/cartonnette-personnalisee-petite-serie.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Cartonnette imprimée en série face aux autres supports carton imprimés",
+      "subtitle": "Repères pour situer cette cartonnette petite série parmi les supports imprimés Kontfeel.",
+      "columns": [
+        {
+          "label": "Cartonnette imprimée en série"
+        },
+        {
+          "label": "Cartonnette d'emballage"
+        },
+        {
+          "label": "Cavalier de comptoir"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton compact 3 mm recyclé"
+            },
+            {
+              "value": "Carton recyclable"
+            },
+            {
+              "value": "Support carton"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique"
+            },
+            {
+              "value": "Quadri offset"
+            },
+            {
+              "value": "Recto verso, à la demande"
+            }
+          ]
+        },
+        {
+          "criterion": "Découpe",
+          "cells": [
+            {
+              "value": "Découpe numérique sur mesure"
+            },
+            {
+              "value": "Découpe adaptée avec trou européen"
+            },
+            {
+              "value": "Découpe sur mesure"
+            }
+          ]
+        },
+        {
+          "criterion": "Implantation",
+          "cells": [
+            {
+              "value": "Suspension en linéaire par trou européen"
+            },
+            {
+              "value": "Accrochage produit, trou européen"
+            },
+            {
+              "value": "Comptoir et tables"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage type",
+          "cells": [
+            {
+              "value": "Supporter un produit textile, articles à suspendre"
+            },
+            {
+              "value": "Emballage prêt à vendre"
+            },
+            {
+              "value": "Menu et nouveautés en restaurant ou café"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Cartonnette imprimée en série",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée cette cartonnette ?",
+          "answer": "Elle est réalisée sur un carton compact 3 mm recyclé. Il s'agit d'une PLV responsable : le carton est recyclable. Plus largement, Kontfeel travaille un carton micro ou double cannelure recyclable issu de forêts gérées durablement (certifications FSC et PEFC), avec une impression à l'encre végétale en atelier certifié Imprim'Vert."
+        },
+        {
+          "question": "Comment la cartonnette se fixe-t-elle en magasin ?",
+          "answer": "Grâce à son trou européen, le support peut être suspendu en linéaire de magasin, sur une broche. Conçue sur mesure, la cartonnette s'adapte à votre produit et à votre image de marque ; elle est remise sous caisse carton en quantité."
+        },
+        {
+          "question": "Quelles options de personnalisation sont possibles ?",
+          "answer": "L'impression est en quadri numérique avec découpe numérique. Vous pouvez bénéficier d'une personnalisation complète de l'emballage, avec une découpe à la forme sur mesure adaptée à votre produit."
+        },
+        {
+          "question": "Quels sont les délais et le déroulé d'un projet ?",
+          "answer": "Kontfeel établit un devis sur mesure sous 24 à 48 h. La fabrication, française, démarre après validation du BAT (bon à tirer). Un bureau d'études et un studio PAO accompagnent le projet, avec un interlocuteur unique dédié."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Impression d'ILV et kakémono suspendu",
+      "content": "<p>Imprimeur de PLV sur mesure spécialisé dans la communication sur le point de vente, Kontfeel imprime une large gamme d'ILV et de kakémonos suspendus. L'Information sur Lieu de Vente se distingue de la PLV par son caractère intemporel : elle délivre un message dans la durée, en magasin, sur un salon ou dans un show-room. La conception, la fabrication et la logistique sont réalisées sur mesure par Kontfeel, en production intégrée et fabrication française. Découvrez le détail de cette <a href=\"/realisations-plv/impression-ilv-et-kakemono-suspendu\">réalisation de supports suspendus en magasin</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Anna Fleury",
+          "quote": "J’ai fait appel à Kontfeel pour la première fois pour l'impression d’un kakemono. Julie a été très réactive et m’a répondu immédiatement à la demande de devis, contrairement à d’autres prestataires où l’on doit attendre plusieurs jours."
+        },
+        {
+          "name": "Julie lieber",
+          "quote": "J'ai fait appel à Kontfeel pour une commande de PLV (Comptoir de caisse pour pharmacies). L'équipe a été extrêmement réactive, les prix tout à fait corrects et la réalisation parfaite (impression et livraison rapides !). Je recommande chaleureusement !"
+        },
+        {
+          "name": "Marie griech",
+          "quote": "Nous avons commandé de la PLV (des box palettes et des urnes sur mesure) pour notre réseau. Kontfeel sait s'adapter, faire du sur mesure de qualité à des prix abordables. L'impression est propre et pro. Vous trouverez chez eux de la"
+        }
+      ]
+    }
+  ]
+}

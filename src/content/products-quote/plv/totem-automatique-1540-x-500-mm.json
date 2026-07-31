@@ -1,0 +1,146 @@
+{
+  "title": "Totem automatique 1540 x 500 mm",
+  "seoTitle": "PLV Totem automatique 1540x500 mm | Des conceptions originales pour magasins",
+  "seoDescription": "Kontfeel fabrique sur mesure des totems automatiques 1540 x 500 mm. Kontfeel pour un produit de qualité professionnelle. Consultez-nous ➤ ✆ 02 78 77 53 93",
+  "parentHref": "/plv/totem-elliptique-en-carton",
+  "parentLabel": "Totems elliptiques",
+  "siloSlug": "plv-carton",
+  "body": "<p>Le totem automatique 1540 x 500 mm fabriqué en carton est une PLV très facile à installer. Livrée pliée elle se déploie en un instant pour laisser apparaitre un visuel recto verso.</p><ul><li>Matière carte 400 gr</li><li>Impression quadri offset + pelliculage</li><li>Remis à plat sous sachet PE</li><li>Système de montage automatique</li></ul><p>En option : pied de stabilisation, porte flyers ou encore forme de découpe sur le haut. Autres formats disponibles : 1900 x 500 mm ou 1900 x 630 mm. Besoin de plus de hauteur ? Optez pour notre <a href=\"/plv/totem-elliptique-pliable\">colonne pliable de 190 cm</a>, ou habillez une entrée de magasin avec une <a href=\"/plv/arche-totem-elliptique\">arche assortie à poser au sol</a>.</p>",
+  "image": "/assets/produits/totem-automatique-carton-1540x500-mm_1.jpg",
+  "imageAlt": "Totem automatique 1540 x 500 mm",
+  "gallery": [
+    "/assets/produits/totem-automatique-1540-x-500-mm.jpg",
+    "/assets/produits/totem-automatique-carton-en-3D.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Totem automatique 1540 x 500 mm : à montage automatique ou autres totems carton",
+      "subtitle": "Repères pour situer le totem automatique 1540 x 500 mm par rapport à d'autres totems carton de la gamme Kontfeel.",
+      "columns": [
+        {
+          "label": "Totem automatique 1540 x 500 mm"
+        },
+        {
+          "label": "Totem 3 faces (triptyque)"
+        },
+        {
+          "label": "Totem biscotte carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Système de montage automatique (livré plié, se déploie en un instant)"
+            },
+            {
+              "value": "Manuel simple"
+            },
+            {
+              "value": "Manuel simple"
+            }
+          ]
+        },
+        {
+          "criterion": "Faces d'affichage",
+          "cells": [
+            {
+              "value": "2 (visuel recto verso)"
+            },
+            {
+              "value": "3"
+            },
+            {
+              "value": "1 (face avant)"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carte 400 gr, impression quadri offset + pelliculage"
+            },
+            {
+              "value": "Carton ou akilux"
+            },
+            {
+              "value": "Carton 100% recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Options",
+          "cells": [
+            {
+              "value": "Pied de stabilisation, porte-flyers, forme de découpe sur le haut"
+            },
+            {
+              "value": "Hauteur, forme, visuels"
+            },
+            {
+              "value": "Découpe, porte-flyers, pochette"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats",
+          "cells": [
+            {
+              "value": "1540 x 500 mm ; aussi 1900 x 500 mm et 1900 x 630 mm"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Totem automatique 1540 x 500 mm",
+      "items": [
+        {
+          "question": "Comment se monte le totem automatique 1540 x 500 mm ?",
+          "answer": "Il dispose d'un système de montage automatique : livré plié dans son sachet PE, il se déploie en un instant pour laisser apparaître un visuel recto verso, sans outillage."
+        },
+        {
+          "question": "En quelle matière est-il fabriqué et comment est-il imprimé ?",
+          "answer": "Il est réalisé en carte 400 gr, avec une impression quadri offset et un pelliculage. Côté éco-conception, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Quelles options et quels formats sont disponibles ?",
+          "answer": "En option : pied de stabilisation, porte-flyers ou forme de découpe sur le haut. Outre le format 1540 x 500 mm, le totem existe aussi en 1900 x 500 mm et 1900 x 630 mm."
+        },
+        {
+          "question": "Quels sont les délais de fabrication ?",
+          "answer": "Le devis est établi sous 24 à 48h ; la fabrication démarre après validation du BAT. Chaque projet est suivi par un interlocuteur unique au sein du bureau d'études."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — Totems automatiques pour la force de vente",
+      "content": "<p>Pour accompagner des professionnels de la communication sur le point de vente, Kontfeel a fabriqué des totems à montage automatique en carton recyclable, intégrés à un kit PLV destiné à la force de vente (podium, présentoir de comptoir et totem automatique). Grâce à son installation sans outillage, ce type de display se met en place rapidement en magasin et offre une visibilité maximale, y compris pour un déploiement en réseau. Conception, fabrication et logistique sont assurées en interne, en fabrication française. <a href=\"/realisations-plv/totem-en-carton\">Voir ce déploiement de PLV à montage automatique</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Oise Tourisme",
+          "quote": "Nous sommes ravis de notre commande de totem personnalisé. L’équipe a fait preuve de professionnalisme et de réactivité, et le produit fini correspond parfaitement à nos attentes."
+        },
+        {
+          "name": "erwan v",
+          "quote": "Un grand merci pour l’accompagnement et la réalisation de notre projet de communication par la réalisation d’un TOTEM de sécurité"
+        }
+      ]
+    }
+  ]
+}

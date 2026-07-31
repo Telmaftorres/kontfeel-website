@@ -1,0 +1,85 @@
+{
+  "title": "Conception de PLV d’aide au choix",
+  "client": "Client confidentiel",
+  "sector": "Retail & GMS",
+  "category": "Signalétique",
+  "order": 30,
+  "description": "La PLV aide au choix permet de guider et informer le visiteur sur une gamme de produits et encourage l'acte d'achat en autonomie en magasin.",
+  "challenge": "La PLV aide au choix permet de guider et informer le visiteur sur une gamme de produits et encourage l'acte d'achat en autonomie en magasin.",
+  "solution": "Conception, fabrication et logistique sur mesure par KONTFEEL — détail du projet ci-dessous.",
+  "results": [
+    {
+      "value": "Sur mesure",
+      "label": "Conception & fabrication"
+    },
+    {
+      "value": "Fabrication française",
+      "label": "Production intégrée"
+    }
+  ],
+  "image": "/assets/realisations/Aide-au-choix-plv.jpg",
+  "imageAlt": "Conception de PLV d’aide au choix",
+  "blocks": [
+    {
+      "_template": "text_editorial",
+      "content": "## La réalisation de PLV d’aide au choix\n\nLa PLV aide au choix est un support de communication qui s’installe en linéaire ou en rayon. Support d’aide à la vente accroché à l’aide de magnétique ou suspendu par une chaînette, il permet de guider et informer le visiteur sur une gamme de produits pour développer l’acte d’achat en autonomie. Nous imprimons votre PLV aide au choix avec disque tournant sur demande. Prenant parfois la forme de [kakémono suspendu](https://www.kontfeel.fr/plv/joue-lineaire) ou encore de totem triptyque, notre large gamme d’ILV guide de choix s’adapte à vos contraintes pour offrir un outil d’aide à la vente ludique pour vos clients. Vous réfléchissez à concevoir votre prochain nuancier de matière, un tableau de compatibilité ou une PLV porte échantillons ? [Contactez-nous](https://www.kontfeel.fr/contact).\n\n## Fournisseur de PLV pour magasin et grande distribution\n\nFabricant de PLV sur mesure, vous pouvez solliciter nos experts en merchandising pour le développement d’une PLV d’aide à la vente spécifique. Complémentaire au balisage de linéaire, à un stop rayon ou à une [réglette de linéaire](https://www.kontfeel.fr/impression/reglette-de-lineaire), nous concevons votre prochaine ILV guide de choix en passant par la réalisation de prototype pour assurer la bonne présentation de vos produits. Imprimé sur différents supports comme le carton recyclé ou le PVC souple, nous assurons la parfaite intégration du matériel dans vos dispositifs merchandising en proposant des fixations spécifiques. Vous cherchez un fabricant pour l’impression d’un panneau magnétique et ainsi installer une tablette aide au choix en magasin ? [Contactez-nous](https://www.kontfeel.fr/contact)."
+    }
+  ],
+  "active": true,
+  "extraBlocks": [
+    {
+      "_template": "process",
+      "heading": "Notre méthode pour une PLV d'aide au choix",
+      "subtitle": "De l'analyse du besoin merchandising à l'intégration en linéaire, le bureau d'études Kontfeel pilote chaque étape en interne.",
+      "steps": [
+        {
+          "number": "01",
+          "heading": "Brief & étude merchandising",
+          "description": "Nos experts en merchandising cadrent l'objectif d'aide à la vente : gamme à présenter, contraintes du linéaire ou du rayon, mode d'accroche (fixation magnétique, chaînette de suspension) et format pertinent — guide de choix, nuancier de matière, tableau de compatibilité ou PLV porte-échantillons. Devis sur mesure remis sous 24 à 48h."
+        },
+        {
+          "number": "02",
+          "heading": "Conception & prototype",
+          "description": "Le studio design / PAO conçoit le support et réalise un prototype pour valider la présentation des produits avant lancement. C'est l'étape où l'on arbitre le matériau selon l'usage : carton recyclé pour un dispositif léger, PVC souple ou impression numérique quadri pour la tenue en rayon, disque tournant sur demande pour les guides interactifs."
+        },
+        {
+          "number": "03",
+          "heading": "Validation BAT & fabrication française",
+          "description": "Après validation du bon à tirer, la fabrication démarre dans notre atelier français certifié Imprim'Vert. Impression numérique, découpe au format requis, intégration des fixations spécifiques (bouton pression, aimant, panneau magnétique) pour une parfaite intégration dans le dispositif merchandising du client."
+        },
+        {
+          "number": "04",
+          "heading": "Conditionnement & logistique",
+          "description": "Mise en carton et logistique adaptée pour une installation rapide en magasin. Un interlocuteur unique suit le projet de bout en bout, garantissant la cohérence entre l'étude initiale et le matériel livré sur le point de vente."
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — PLV d'aide au choix",
+      "items": [
+        {
+          "question": "Pourquoi prévoir un prototype avant de lancer la fabrication ?",
+          "answer": "Une PLV d'aide au choix guide le client sur une gamme : la lisibilité de l'information et la présentation des références conditionnent son efficacité. Le prototype permet de vérifier la bonne présentation des produits, l'ergonomie du support et la pertinence des fixations avant la production de série, ce qui évite les ajustements coûteux une fois en rayon."
+        },
+        {
+          "question": "Quel matériau choisir pour ce type de support ?",
+          "answer": "Le choix dépend de l'usage et de la durée de vie souhaitée. Nous imprimons ces ILV sur carton recyclé pour un dispositif léger et éco-conçu, ou sur PVC souple pour une meilleure résistance en linéaire. Le support se décline aussi en guide de choix avec disque tournant, kakémono suspendu ou totem triptyque selon les contraintes du point de vente."
+        },
+        {
+          "question": "Comment se fixe une PLV d'aide au choix en magasin ?",
+          "answer": "Plusieurs systèmes sont possibles selon le linéaire : accroche magnétique, suspension par chaînette, ou panneau magnétique pour installer une tablette d'aide au choix. Nous proposons des fixations spécifiques adaptées au mobilier existant afin d'assurer l'intégration du matériel dans votre dispositif merchandising."
+        },
+        {
+          "question": "Ce dispositif est-il transposable à d'autres gammes ou secteurs ?",
+          "answer": "Oui. Fabricant de PLV sur mesure, nous adaptons le guide de choix à chaque gamme et à chaque environnement de vente, en magasin comme en grande distribution. Le principe — guider et informer le visiteur pour développer l'achat en autonomie — se décline en nuancier de matière, tableau de compatibilité ou porte-échantillons selon le besoin. Devis sous 24 à 48h, planning établi selon le projet."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Résultats & enseignements",
+      "content": "<p>Conçue, fabriquée et livrée intégralement par Kontfeel, cette PLV d'aide au choix illustre l'apport d'un dispositif <strong>sur mesure</strong> : un support qui ne se contente pas d'exposer, mais qui guide et informe le visiteur sur une gamme pour développer l'acte d'achat en autonomie. La <strong>fabrication française</strong> en production intégrée — du bureau d'études à l'atelier — permet d'arbitrer finement le matériau, le format et la fixation en fonction du linéaire visé.</p><p>L'enseignement clé tient au rôle de l'étude et du prototype : sur un support d'aide à la vente, c'est la justesse de la présentation des produits et de l'information qui fait la différence en rayon. La maîtrise de toute la chaîne — étude merchandising, conception, prototype, impression numérique et conditionnement — garantit une intégration aboutie au dispositif merchandising du client, complémentaire d'un balisage de linéaire, d'un stop rayon ou d'une réglette.</p>"
+    }
+  ]
+}

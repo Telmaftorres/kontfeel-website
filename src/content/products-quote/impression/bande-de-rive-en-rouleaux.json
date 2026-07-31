@@ -1,0 +1,59 @@
+{
+  "title": "Bande de rive en rouleaux",
+  "seoTitle": "Bande de rive en rouleaux baliser l'offre en linéaire de magasin",
+  "seoDescription": "Kontfeel vous propose l'Impression personnalisée de bande de rive en rouleaux ou en bobine pour le merchandising en magasin.Dimensions standardisées ou sur mesure.",
+  "parentHref": "/impression/reglette-de-lineaire",
+  "parentLabel": "Réglette de linéaire",
+  "siloSlug": "signaletique-et-lineaire",
+  "body": "<p>La bande de rive en rouleau permet de <strong>baliser l'offre en linéaire</strong> de magasin. PLV imprimée à la demande, les dimensions sont généralement standardisées entre 30 et 45 mm de hauteur.</p><ul><li>Matière papier 200 gr</li><li>Impression quadri</li><li>Support entièrement recyclable</li><li>Option possible : pelliculage</li></ul><p><br>En savoir + : Le format bobine permet d'<strong>adapter les implantations merchandising</strong> de longueurs variables. Nous adaptons la hauteur selon vos contraintes et l'impression peut se faire sur un support papier ou, pour les rayons frais, sur <a href=\"/plv/bande-de-rive-pvc\">une rive en plastique souple</a>. Complétez le balisage du rayon avec un <a href=\"/impression/stop-rayon-merchandising\">arrêt-rayon promotionnel</a>.</p><p>Découvrez nos solutions de <a href=\"/plv-lineaire\">PLV linéaire</a>, l'allié idéal pour un marketing en point de vente réussi.</p>",
+  "image": "/assets/produits/Bande%20de%20rive%20en%20rouleau%20ou%20bobine.jpg",
+  "imageAlt": "Bande de rive en rouleaux",
+  "gallery": [
+    "/assets/produits/PLV%20bande%20de%20rive%20en%20rouleau.jpg",
+    "/assets/produits/Bande%20de%20rive%20papier%20en%20rouleaux.jpg",
+    "/assets/produits/Bande%20de%20rive%20en%20rouleau%20pour%20merchandising%20magasin.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur la bande de rive en rouleau",
+      "items": [
+        {
+          "question": "Quelle hauteur pour une bande de rive en rouleau ?",
+          "answer": "Les dimensions sont généralement standardisées entre 30 et 45 mm de hauteur. Nous adaptons la hauteur selon vos contraintes et le format bobine permet d'ajuster les implantations merchandising de longueurs variables."
+        },
+        {
+          "question": "Sur quel support la bande de rive est-elle imprimée ?",
+          "answer": "L'impression se fait sur un support papier 200 gr en quadri. Pour les rayons frais, elle peut être réalisée sur une rive en plastique souple. Le support papier est entièrement recyclable."
+        },
+        {
+          "question": "Le pelliculage est-il possible ?",
+          "answer": "Oui, le pelliculage est une option disponible. Sur le format en rouleau, un pelliculage mat ou brillant peut être appliqué."
+        },
+        {
+          "question": "Comment compléter le balisage du rayon ?",
+          "answer": "La bande de rive en rouleau s'accorde avec d'autres supports de PLV linéaire, comme l'arrêt-rayon promotionnel ou le stop rayon, pour un balisage de rayon complet et cohérent."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — balisage de linéaire en magasin",
+      "content": "<p>Le balisage de linéaire mobilise plusieurs techniques de merchandising : PLV, stop rayon, fronton, kakémono suspendu, habillage de tablettes, ou rouleaux pour équiper les bandes de rives des gondoles. Sur ce projet, les équipes Kontfeel sont intervenues pour mettre en avant l'offre et permettre aux consommateurs d'identifier plus rapidement la promotion en tête de gondole ou la nouveauté en linéaire. Découvrez le détail de cette opération de <a href=\"/realisations-plv/balisage-de-lineaire-en-magasin\">mise en avant de l'offre en rayon</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "PATRICIA REMY LEGRAND",
+          "quote": "Laetitia a été à l'écoute de mon projet et m'a fait une offre commerciale intéressante. Mon magasin a pu profiter de caisses en carton à l'effigie de notre logo pour réaliser un podium commerçant et attractif. Objectif atteint ! Merci KONTFEEL, vous êtes au top !"
+        },
+        {
+          "name": "céline tacquet",
+          "quote": "J'ai passé commande de bandes de rive; livraison rapide et très satisfaisante. Je recommande!"
+        }
+      ]
+    }
+  ]
+}

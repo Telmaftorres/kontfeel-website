@@ -1,0 +1,166 @@
+{
+  "title": "Display de sol échantillons",
+  "seoTitle": "Display de sol avec échantillons – PLV carton sur mesure",
+  "seoDescription": "Display de sol avec échantillons en carton personnalisé. PLV pédagogique idéale pour matériaux, décoration et bâtiment en point de vente.",
+  "parentHref": "/display-plv/presentoir-colonne",
+  "parentLabel": "Présentoirs colonne édition",
+  "siloSlug": "presentoir-sol",
+  "body": "<p>Le display de sol avec échantillons est une solution de <strong>PLV carton sur mesure </strong>conçue pour présenter et faire manipuler vos produits directement en point de vente. Particulièrement adapté aux secteurs du bâtiment, de la décoration ou des matériaux, il permet de valoriser textures, finitions et références produits.</p><ul><li>Matière carton micro double cannelure</li><li>Compartiments échantillons en PMMA</li><li>Impression quadri personnalisée</li><li>Conception sur mesure selon vos références</li></ul><p>Avantage : Doté de compartiments intégrés en partie haute, ce display facilite <strong>la prise en main des échantillons</strong> par les clients. Sa structure verticale garantit une forte visibilité, renforcée par un panneau arrière imprimé servant à la fois de <strong>support pédagogique </strong>et de communication de marque. Pour exposer davantage de références par niveau, tournez-vous vers notre <a href=\"/display-plv/colonne-fsdu-en-carton\">colonne à étagères en carton</a>.</p><p>Vous souhaitez valoriser vos produits techniques en magasin ? Découvrez nos solutions de <a href=\"/plv-carton\">PLV magasin sur mesure</a>. Notre bureau d’étude vous accompagne dans la conception de displays échantillons adaptés à vos contraintes terrain.</p>",
+  "image": "/assets/produits/plv-echantillons-materiaux-magasin.jpg",
+  "imageAlt": "Display de sol échantillons",
+  "gallery": [
+    "/assets/produits/presentoir-echantillons-sol-personnalise.jpg",
+    "/assets/produits/plv-sol-carton-echantillons-produits.jpg",
+    "/assets/produits/display-pedagogique-batiment.jpg",
+    "/assets/produits/display-sol-echantillons-carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Display échantillons, bac à fouille ou présentoir colonne : que choisir ?",
+      "subtitle": "Trois displays de sol en carton, pour des usages distincts en point de vente. Comparez avant de lancer votre étude.",
+      "columns": [
+        {
+          "label": "Display de sol échantillons"
+        },
+        {
+          "label": "Bac à fouille"
+        },
+        {
+          "label": "Présentoir colonne à étagères"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Usage principal",
+          "cells": [
+            {
+              "value": "Présenter et faire manipuler des échantillons (textures, finitions, références)"
+            },
+            {
+              "value": "Présenter des produits en vrac en libre-service"
+            },
+            {
+              "value": "Exposer un grand nombre de références par niveau"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière de structure",
+          "cells": [
+            {
+              "value": "Carton micro double cannelure"
+            },
+            {
+              "value": "Carton éco-conçu"
+            },
+            {
+              "value": "Carton micro-cannelure"
+            }
+          ]
+        },
+        {
+          "criterion": "Compartiments échantillons",
+          "cells": [
+            {
+              "value": "Oui — compartiments en PMMA intégrés en partie haute"
+            },
+            {
+              "value": "Non — bac ouvert pour produits en vrac"
+            },
+            {
+              "value": "Non — étagères pour stockage par niveau"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression quadri personnalisée + panneau arrière imprimé"
+            },
+            {
+              "value": "Impression et fronton personnalisables"
+            },
+            {
+              "value": "Fronton personnalisable, étagères modulables"
+            }
+          ]
+        },
+        {
+          "criterion": "Conception",
+          "cells": [
+            {
+              "value": "Sur mesure selon vos références produits"
+            },
+            {
+              "value": "Éco-conçu, rapide à monter"
+            },
+            {
+              "value": "Sur mesure, format vertical"
+            }
+          ]
+        },
+        {
+          "criterion": "Secteurs adaptés",
+          "cells": [
+            {
+              "value": "Bâtiment, décoration, matériaux"
+            },
+            {
+              "value": "Produits en promotion ou de saison"
+            },
+            {
+              "value": "Catalogues, romans, BD, prospectus, point de vente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes sur le display de sol à échantillons",
+      "items": [
+        {
+          "question": "À quoi sert un display de sol à échantillons ?",
+          "answer": "C'est une solution de PLV carton sur mesure conçue pour présenter et faire manipuler vos produits directement en point de vente. Doté de compartiments intégrés en partie haute en PMMA, il facilite la prise en main des échantillons par les clients. Il est particulièrement adapté aux secteurs du bâtiment, de la décoration et des matériaux, pour valoriser textures, finitions et références produits."
+        },
+        {
+          "question": "En quelle matière est fabriqué ce display ?",
+          "answer": "La structure est réalisée en carton micro double cannelure, avec des compartiments échantillons en PMMA. Chez Kontfeel, le carton est issu de forêts gérées durablement (certifications FSC et PEFC) et l'impression est réalisée à l'encre végétale dans un atelier certifié Imprim'Vert, pour une fabrication française et éco-conçue."
+        },
+        {
+          "question": "Le display est-il personnalisable ?",
+          "answer": "Oui. Le display reçoit une impression quadri personnalisée et la conception est faite sur mesure selon vos références. Sa structure verticale garantit une forte visibilité, renforcée par un panneau arrière imprimé qui sert à la fois de support pédagogique et de communication de marque. Notre bureau d'études vous accompagne dans la conception adaptée à vos contraintes terrain."
+        },
+        {
+          "question": "Comment se déroule la commande chez Kontfeel ?",
+          "answer": "Vous recevez un devis sur mesure sous 24 à 48h. Notre bureau d'études et notre studio PAO conçoivent le display selon vos références, puis la fabrication démarre après validation du bon à tirer (BAT). Vous bénéficiez d'un interlocuteur unique tout au long du projet, de la conception à la livraison."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — théâtraliser ses produits en rayon",
+      "content": "<p>Au-delà de la présentation d'échantillons, nos displays de sol servent à créer une véritable zone chaude en magasin. Pour la marque Moulin Roty, reconnue dans l'univers de l'enfant, nous avons conçu et fabriqué un présentoir carton sur mesure permettant de prendre pleine possession de l'espace de marque chez ses distributeurs et revendeurs, en totale autonomie. Conception, fabrication et logistique ont été assurées par nos équipes. Découvrez le détail de cette <a href=\"/realisations-plv/presentoir-pour-la-theatralisation-produit-en-magasin\">opération de mise en avant produit en point de vente</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "olivia trevisiol",
+          "quote": "Très bon accompagnement pour la création d'un présentoir de comptoir sur mesure. A l'écoute, rapidité d'envoi, belle prestation! Je suis ravie de mon produit."
+        },
+        {
+          "name": "Sophie Le Guyader",
+          "quote": "J'ai fait un présentoir pour ma marque de compléments alimentaires Acti'Form, et je suis très contente du résultat tant sur la qualité du carton, des dimensions respectées et du service rapide et efficace. Je recommande !"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+---
+/**
+ * JsonLd — émet un bloc <script type="application/ld+json"> à partir d'un objet.
+ * Échappe `<`, `>` et `&` (en \uXXXX) pour empêcher toute fermeture prématurée de
+ * la balise <script> (</script>, <!--) — les champs proviennent de contenu importé
+ * (CMS), donc on ne fait jamais confiance au stringify brut. Émetteur unique de
+ * ld+json du projet : tous les blocs JSON-LD doivent passer par ce composant.
+ */
+interface Props {
+  schema: unknown;
+}
+const { schema } = Astro.props;
+const json = JSON.stringify(schema)
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/&/g, '\\u0026');
+---
+<script type="application/ld+json" set:html={json} />

@@ -1,0 +1,184 @@
+{
+  "seoTitle": "Tente publicitaire et barnum personnalisé — Événement extérieur | KONTFEEL",
+  "seoDescription": "Tente publicitaire pliable et barnum personnalisé pour vos événements extérieurs : foires, marchés, festivals, journées portes ouvertes. Structure robuste, toile imprimée HD, montage 5-10 min.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Tentes publicitaires",
+      "subheading": "L'abri publicitaire qui résiste aux intempéries",
+      "intro": "Tente pliable accordéon ou barnum à **structure rigide**, personnalisée à vos couleurs sur toute la surface : toit, retombées et bandeaux. Idéale pour les foires, marchés, festivals, journées portes ouvertes et animations extérieures. **Montage par 2 personnes en moins de 10 minutes**.",
+      "image": "/assets/produits/Barnum-1170x780px-Kontfeel_1.jpg",
+      "imageAlt": "Tente publicitaire barnum personnalisé pour événement extérieur",
+      "badges": [
+        {
+          "text": "Résistant pluie & vent",
+          "green": false
+        },
+        {
+          "text": "Montage 2 personnes",
+          "green": false
+        },
+        {
+          "text": "Toile imprimée HD",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Notre gamme — Tentes publicitaires",
+      "products": [
+        {
+          "title": "Tente publicitaire",
+          "image": "/assets/produits/Barnum-1170x780px-Kontfeel_1.jpg",
+          "imageAlt": "Tente publicitaire",
+          "description": "Nos structures de tente publicitaire sont pliantes adaptées aux besoins des professionnels pour une utilisation en salon ou exposition.",
+          "href": "/stand-expo/tente-publicitaire"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Tente publicitaire : votre abri de marque en extérieur",
+      "content": "<p>Quand vous animez un événement en extérieur (foire agricole, marché de Noël, festival, course sportive, journée portes ouvertes), vous avez deux contraintes : <strong>vous protéger des intempéries</strong> (soleil, pluie, vent modéré) et <strong>rester visible</strong> au milieu d'un alignement de stands concurrents. La tente publicitaire répond aux deux.</p><p>Quatre situations où elle s'impose :</p><ul><li><strong>Foire ou marché en plein air</strong> sur plusieurs jours — structure aluminium pliable accordéon, toile 600 g/m² traitée déperlante et anti-UV.</li><li><strong>Journée portes ouvertes</strong> dans votre cour ou parking — abri d'accueil visiteurs avec votre identité visuelle pleine couleur.</li><li><strong>Festival sportif ou culturel</strong> où vous êtes sponsor — zone visible repérable à 50 m grâce au logo grand format sur le toit.</li><li><strong>Animation commerciale extérieure</strong> devant un magasin pour lancer une opération promo saisonnière.</li></ul><p>Formats standards 2×2, 3×3, 4×4 ou 3×4,5 m. Lestes inclus pour ancrer la structure en cas de vent. Parois latérales en option (3 ou 4 côtés). Sac de transport à roulettes pour tout déplacer en une fois.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "La tente publicitaire en bref",
+      "subtitle": "Caractéristiques de la gamme de barnums pliants personnalisables.",
+      "columns": [
+        {
+          "label": "Tente publicitaire"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Type de structure",
+          "cells": [
+            {
+              "value": "Barnum pliant pop-up, à déploiement rapide"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage",
+          "cells": [
+            {
+              "value": "Intérieur et extérieur, utilisation régulière"
+            }
+          ]
+        },
+        {
+          "criterion": "Formats disponibles",
+          "cells": [
+            {
+              "value": "3x3, 3x4, 4x4 et 4x2 m"
+            }
+          ]
+        },
+        {
+          "criterion": "Toit",
+          "cells": [
+            {
+              "value": "Bâche ultra résistante en polyester, montée sur le toit et interchangeable"
+            }
+          ]
+        },
+        {
+          "criterion": "Personnalisation",
+          "cells": [
+            {
+              "value": "Impression personnalisée du toit ; visuel renouvelable au fil des manifestations"
+            }
+          ]
+        },
+        {
+          "criterion": "Murs latéraux",
+          "cells": [
+            {
+              "value": "En option, à installer sur les côtés"
+            }
+          ]
+        },
+        {
+          "criterion": "Réaction au feu",
+          "cells": [
+            {
+              "value": "Matériel d'exposition conforme à la norme M1"
+            }
+          ]
+        },
+        {
+          "criterion": "Usages types",
+          "cells": [
+            {
+              "value": "Événements sportifs ou culturels, rencontres commerciales : abrite produits et prospects"
+            }
+          ]
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Tentes publicitaires",
+      "items": [
+        {
+          "question": "La tente publicitaire s'utilise-t-elle en intérieur comme en extérieur ?",
+          "answer": "Oui. Les structures de tente publicitaire sont adaptées à une utilisation régulière en intérieur comme en extérieur. Faciles et rapides à installer, ces barnums pliants pop-up permettent d'abriter à la fois vos produits et vos prospects lors des rencontres commerciales, sur un événement sportif ou culturel."
+        },
+        {
+          "question": "Quels formats de tente sont disponibles ?",
+          "answer": "La gamme se décline en formats 3x3, 3x4, 4x4 et 4x2 m. Le toit est fourni avec une bâche ultra résistante en polyester, préalablement montée et interchangeable d'une manifestation à l'autre. Des murs latéraux peuvent être ajoutés en option sur les côtés."
+        },
+        {
+          "question": "Peut-on personnaliser le toit de la tente ?",
+          "answer": "Oui. Le toit reçoit une impression personnalisée à votre image et le visuel reste renouvelable au fil des campagnes. Notre studio assure la PAO et le contrôle avant impression ; la fabrication démarre après validation du bon à tirer (BAT)."
+        },
+        {
+          "question": "Le matériel est-il conforme aux normes des salons et événements ?",
+          "answer": "Oui. Le matériel de stand et d'exposition de Kontfeel est conforme à la norme M1 (réaction au feu), adaptée aux salons professionnels et aux manifestations recevant du public."
+        },
+        {
+          "question": "Comment obtenir un devis pour une tente publicitaire ?",
+          "answer": "Indiquez-nous le format souhaité, la présence ou non de murs latéraux et votre visuel : nous établissons un devis sur mesure sous 24 à 48 h. Vous bénéficiez d'un interlocuteur unique qui suit votre projet de l'étude technique à la livraison."
+        }
+      ],
+      "_eeat": true
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet de tente publicitaire ? Parlons-en.",
+      "body": "Conception, fabrication et logistique de A à Z. Devis gratuit sous 24h.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

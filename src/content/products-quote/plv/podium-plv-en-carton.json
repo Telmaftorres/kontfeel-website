@@ -1,0 +1,138 @@
+{
+  "title": "Podium PLV en carton",
+  "seoTitle": "Podium PLV en carton recyclé sous forme de cube personnalisable",
+  "seoDescription": "Fabrication de podium PLV en carton sur mesure: Kontfeel a conçu cette plv en forme de cube entièrement personnalisable avec charge jusqu'à  15 kg.",
+  "parentHref": "/plv/podium-carton",
+  "parentLabel": "Podiums carton",
+  "siloSlug": "plv-carton",
+  "body": "<p>Cette PLV podium en carton est facile à installer et supporte une charge jusqu'à 15 kg par éléments. Fabriqué en carton, le podium carton est 100% recyclable en fin de vie.</p><ul><li>Cube 580 x 580 x 300 mm</li><li>Cube 580 x 580 x 500 mm</li><li>Cube 580 x 580 x 800 mm</li><li>Impression quadri offset + vernis</li></ul><p>Avec un temps de montage d'environ 1 min, la PLV podium est idéale pour réussir des implantations en magasin. Nous fabriquons sur demande votre cube ou présentoir sous forme de podium carton. Pour une configuration aux dimensions libres, optez pour un <a href=\"/plv/podium-sur-mesure\">podium réalisé selon vos contraintes</a>, ou jouez sur le volume avec un <a href=\"/plv/podium-cube-carton\">cube de présentation empilable</a>.</p>",
+  "image": "/assets/produits/Podium%20PLV%20en%20carton%20sur%20mesure.jpg",
+  "imageAlt": "Podium PLV en carton",
+  "gallery": [
+    "/assets/produits/Podium%20PLV%20carton.jpg",
+    "/assets/produits/Podium%20PLV%20en%20carton%20personnalis%C3%A9.jpg",
+    "/assets/produits/Podium%20pr%C3%A9sentoir%20en%20carton.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Podium PLV carton, cube carton et totem cubes : quel support choisir ?",
+      "subtitle": "Trois supports de la gamme PLV carton Kontfeel, comparés sur les caractéristiques documentées.",
+      "columns": [
+        {
+          "label": "Podium PLV en carton"
+        },
+        {
+          "label": "Cube carton"
+        },
+        {
+          "label": "Totem cubes"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Carte, micro-cannelure ou textile certifié M1"
+            },
+            {
+              "value": "Carton ou PVC"
+            }
+          ]
+        },
+        {
+          "criterion": "Recyclabilité",
+          "cells": [
+            {
+              "value": "100% recyclable en fin de vie"
+            },
+            {
+              "value": "Matériaux 100% recyclables (version renforcée)"
+            },
+            {
+              "value": "100% recyclable en fin de vie"
+            }
+          ]
+        },
+        {
+          "criterion": "Charge supportée",
+          "cells": [
+            {
+              "value": "Jusqu'à 15 kg par élément"
+            },
+            {
+              "value": "Charges importantes (version renforcée)"
+            },
+            {
+              "value": "Plusieurs kilos"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri offset + vernis"
+            },
+            {
+              "value": "HD, finitions vernis ou pelliculage"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Montage",
+          "cells": [
+            {
+              "value": "Environ 1 min"
+            },
+            {
+              "value": "Montage automatique"
+            },
+            {
+              "value": "Assemblage par encliquetage, livré en kit à plat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Podium PLV en carton",
+      "items": [
+        {
+          "question": "Quelle charge supporte le podium PLV en carton ?",
+          "answer": "Le podium PLV en carton supporte une charge allant jusqu'à 15 kg par élément, ce qui le rend adapté à des implantations stables en magasin."
+        },
+        {
+          "question": "Quels formats de cubes sont disponibles ?",
+          "answer": "Trois formats de cube sont proposés : 580 x 580 x 300 mm, 580 x 580 x 500 mm et 580 x 580 x 800 mm. Pour une configuration aux dimensions libres, le podium peut être réalisé sur mesure selon vos contraintes."
+        },
+        {
+          "question": "Combien de temps faut-il pour installer le podium ?",
+          "answer": "Le temps de montage est d'environ 1 minute, ce qui rend la PLV podium idéale pour réussir rapidement des implantations en magasin."
+        },
+        {
+          "question": "Le podium carton est-il recyclable ?",
+          "answer": "Oui. Fabriqué en carton, le podium est 100% recyclable en fin de vie. Plus largement, Kontfeel privilégie une fabrication éco-conçue : carton recyclable issu de forêts gérées durablement (certifications FSC et PEFC), impression à l'encre végétale et atelier certifié Imprim'Vert."
+        }
+      ]
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "PATRICIA REMY LEGRAND",
+          "quote": "Laetitia a été à l'écoute de mon projet et m'a fait une offre commerciale intéressante. Mon magasin a pu profiter de caisses en carton à l'effigie de notre logo pour réaliser un podium commerçant et attractif. Objectif atteint ! Merci KONTFEEL, vous êtes au top !"
+        }
+      ]
+    }
+  ]
+}

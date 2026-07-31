@@ -1,0 +1,229 @@
+{
+  "seoTitle": "Objets publicitaires personnalisés — Goodies, sacs, objets recyclés | KONTFEEL",
+  "seoDescription": "Objets publicitaires personnalisés pour salons et événements : goodies classiques, sacs cabas, sacs en papier kraft, objets en matériaux recyclés. Personnalisation HD, fabrication française.",
+  "siloSlug": "stand-evenementiel",
+  "blocks": [
+    {
+      "_template": "hero",
+      "heading": "Objets publicitaires",
+      "subheading": "Le souvenir tangible que le visiteur emporte chez lui",
+      "intro": "L'objet publicitaire fait **travailler votre marque après l'événement**. Deux logiques selon votre positionnement : **goodies classiques** peu coûteux à grande diffusion, ou **objets éco-responsables** en matériaux recyclés qui portent votre engagement RSE. Le prolongement concret de votre présence, une fois le salon terminé.",
+      "image": "/assets/produits/Sac-Papier-1170x780-Kontfeel_1.jpg",
+      "imageAlt": "Sac papier publicitaire personnalisé",
+      "gallery": [
+        "/assets/produits/Sac-Papier-1170x780-Kontfeel_1.jpg",
+        "/assets/produits/sac-cabas-recycle-en-bache.jpg",
+        "/assets/produits/sac-cabas-en-pvc-recycle.jpg",
+        "/assets/produits/sac-cabas-recycle-en-bache-imprirme.jpg"
+      ],
+      "badges": [
+        {
+          "text": "Personnalisation HD",
+          "green": false
+        },
+        {
+          "text": "Matériaux recyclés disponibles",
+          "green": true
+        },
+        {
+          "text": "Devis sous 24h",
+          "green": false
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Demandez une étude →",
+          "href": "#devis",
+          "variant": "primary"
+        },
+        {
+          "label": "Voir nos solutions →",
+          "href": "#gamme",
+          "variant": "secondary"
+        }
+      ],
+      "certifs": [
+        {
+          "image": "/assets/footer/logo-footer-imprim-vert.webp",
+          "alt": "Imprim'Vert"
+        },
+        {
+          "image": "/assets/footer/logo-footer-cec.webp",
+          "alt": "Convention des Entreprises pour le Climat (CEC)"
+        },
+        {
+          "image": "/assets/footer/logo-footer-ecovadis.webp",
+          "alt": "EcoVadis"
+        }
+      ]
+    },
+    {
+      "_template": "products_grid",
+      "heading": "Deux familles d'objets publicitaires",
+      "subtitle": "Le bon objet dépend de votre cible et de votre récit de marque.",
+      "products": [
+        {
+          "title": "Sac de tri recyclé",
+          "image": "/assets/produits/sac-de-tri-recycle.jpg",
+          "imageAlt": "Sac de tri recyclé",
+          "description": "Découvrez nos sacs de tri recyclés Kontfeel  pour déchets et détritus! Nos produits publicitaires sont personnalisés et sur mesure.",
+          "href": "/plv/sac-de-tri-recycle"
+        },
+        {
+          "title": "Pochette PVC personnalisée",
+          "image": "/assets/produits/pochette-en-pvc-personnalisee.jpg",
+          "imageAlt": "Pochette PVC personnalisée",
+          "description": "Découvrez la pochette PVC personnalisé, un support publicitaire fabriqué en bâche recyclée, 100% personnalisable et écologique. Kontfeel 02.78.77.53.93",
+          "href": "/impression/pochette-pvc-personnalisee"
+        },
+        {
+          "title": "Chaise chilienne personnalisée",
+          "image": "/assets/produits/PLV-chaise-chilienne.png",
+          "imageAlt": "Chaise chilienne personnalisée",
+          "description": "Kontfeel propose des conceptions uniques et personnalisées de chaise chilienne. Notre équipe d'experts vous accompagne et conseille.",
+          "href": "/mobilier-commercial/chaise-chilienne-personnalisee"
+        },
+        {
+          "title": "Pochette publicitaire recyclée",
+          "image": "/assets/produits/pochette-publicitaire-recyclee.jpg",
+          "imageAlt": "Pochette publicitaire recyclée",
+          "description": "Découvrez notre pochette publicitaire recyclée et personnalisable, soigneusement confectionnée à partir d'anciennes bâches publicitaires recyclées.",
+          "href": "/plv/pochette-publicitaire-recyclee"
+        },
+        {
+          "title": "Pouf personnalisé",
+          "image": "/assets/produits/pouf-personnalise-upcycling.jpg",
+          "imageAlt": "Pouf personnalisé",
+          "description": "Designez de manière unique et personnalisée vos poufs publicitaires! Découvrez maintenant les possibilités uniques de Kontfeel! ➤ ✆ 02 78 77 53 93",
+          "href": "/mobilier-commercial/pouf-personnalise"
+        },
+        {
+          "title": "Pouf publicitaire recyclé",
+          "image": "/assets/produits/pouf-publicitaire-recycle-en-bache-recyclee.jpg",
+          "imageAlt": "Pouf publicitaire recyclé",
+          "description": "Chez Kontfeel, nous proposons des conceptions exclusives de poufs publicitaires recyclés à partir de bâche plastique. Produit original et durable.",
+          "href": "/mobilier-commercial/pouf-publicitaire-recycle"
+        },
+        {
+          "title": "Sac de course recyclé",
+          "image": "/assets/produits/sac-de-course-recycle-en-pvc.jpg",
+          "imageAlt": "Sac de course recyclé",
+          "description": "Notre sac de course recyclé est fabriqué à partir de bâches publicitaires PVC obsolètes.  Retrouvez nos autres modèles de sac, cabas et bagagerie éco-friendly sur kontfeel.fr",
+          "href": "/stand-expo/sac-de-course-recycle"
+        },
+        {
+          "title": "Sac personnalisé",
+          "image": "/assets/produits/Sac-Papier-1170x780-Kontfeel_1.jpg",
+          "imageAlt": "Sac personnalisé",
+          "description": "Pour un évènement lors d'un salon ou pour la distribution de vos produits en magasin, nous imprimons votre pubicité sur un sac papier personnalisé 100% recyclable.",
+          "href": "/impression/sac-personnalise"
+        },
+        {
+          "title": "Trousse en bâche avec élastique",
+          "image": "/assets/produits/trousse-en-bache-pvc-avec-elastique.jpg",
+          "imageAlt": "Trousse en bâche avec élastique",
+          "description": "Trousse en bâche avec élastique : un produit éco-responsable et tendance, fabriquée à partir de bâches publicitaires usagées.",
+          "href": "/stand-expo/trousse-en-bache-avec-elastique"
+        },
+        {
+          "title": "Trousse publicitaire recyclée",
+          "image": "/assets/produits/trousse-publicitaire-en-bache-recyclee.jpg",
+          "imageAlt": "Trousse publicitaire recyclée",
+          "description": "Chez Kontfeel, nous créons des produits publicitaires uniques comme la trousse publicitaire recyclée 100% sur mesure  Commandez dès aujourd'hui votre modèle unique!",
+          "href": "/mobilier-commercial/trousse-publicitaire-recyclee"
+        },
+        {
+          "title": "Porte-document en PVC recyclé",
+          "image": "/assets/produits/porte-documents-en-bache-recycle.jpg",
+          "imageAlt": "Porte-document en PVC recyclé",
+          "description": "Créez un porte-documents durable en PVC recyclé, sur mesure et personnalisables par Kontfeel pour une utilisation optimale.",
+          "href": "/impression/porte-document-en-pvc-recycle"
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Goodies classique ou objet recyclé — quel positionnement ?",
+      "content": "<p>L'objet publicitaire est l'un des supports les plus rentables en coût-par-impression : un sac ou un goodie utilisé pendant 6 mois génère plus de vues qu'un panneau publicitaire d'une semaine. Mais le choix dépend de votre <strong>positionnement de marque</strong> et de votre <strong>cible</strong>.</p><p>Deux logiques à arbitrer :</p><ul><li><strong>Vous voulez maximiser la diffusion à coût maîtrisé</strong> ? → <strong>goodies classiques</strong> (sacs papier kraft, sacs textile, stylos, mugs, tote-bags). Production en série, prix unitaire bas, distribution massive sur salon.</li><li><strong>Vous voulez incarner un engagement RSE</strong> ou cibler une clientèle premium / écolo ? → <a href=\"/stand-evenementiel/objets-publicitaires/objets-recycles\">objets recyclés</a> (sacs en bâche publicitaire upcyclée, accessoires en plastique océan, textile bio). Prix unitaire plus élevé mais récit de marque renforcé.</li></ul><p>Dans les deux cas, la personnalisation est la clé : impression HD couleurs, marquage à chaud, broderie. Quantités à partir de 250 unités selon l'objet — quantités supérieures pour les objets très techniques.</p>"
+    },
+    {
+      "_template": "comparison_table",
+      "heading": "Classique ou recyclé — comment trancher ?",
+      "subtitle": "Les deux familles répondent à des objectifs différents.",
+      "columns": [
+        {
+          "label": "Goodies classiques"
+        },
+        {
+          "label": "Objets recyclés"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Coût unitaire",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Diffusion massive",
+          "cells": [
+            {
+              "value": "✓✓"
+            },
+            {
+              "value": "✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Récit RSE",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓✓"
+            }
+          ]
+        },
+        {
+          "criterion": "Pièce unique",
+          "cells": [
+            {
+              "value": "—"
+            },
+            {
+              "value": "✓ (bâche)"
+            }
+          ]
+        },
+        {
+          "criterion": "Idéal pour",
+          "cells": [
+            {
+              "value": "Foires grand public"
+            },
+            {
+              "value": "Marques premium / engagées"
+            }
+          ]
+        }
+      ],
+      "featureLabel": "Critère",
+      "highlightFirst": false
+    },
+    {
+      "_template": "cta_banner",
+      "heading": "Un projet d'objets publicitaires ? Parlons-en.",
+      "body": "Sélection, personnalisation et logistique de A à Z. Devis gratuit sous 24h selon volumes et délais.",
+      "btnLabel": "Demander un devis gratuit →",
+      "btnHref": "#devis"
+    }
+  ]
+}

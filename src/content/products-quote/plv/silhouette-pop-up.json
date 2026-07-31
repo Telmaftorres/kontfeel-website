@@ -1,0 +1,146 @@
+{
+  "title": "Silhouette pop-up",
+  "seoTitle": "Silhouette pop-up à taille réelle",
+  "seoDescription": "Découvrez la silhouette pop-up en carton personnalisable avec chevalet de soutien. Mettez en valeur vos produits de manière attrayante et en relief grâce à cette PLV de sol unique.",
+  "parentHref": "/plv/silhouette-decoupee",
+  "parentLabel": "Silhouettes découpées",
+  "siloSlug": "plv-carton",
+  "body": "<p>La silhouette pop-up est une PLV de sol en carton comprenant une silhouette découpée et un <strong>chevalet </strong>de soutien au dos. Le panneau peut être personnalisée selon votre design et vos besoins spécifiques. Cette PLV est complétée de pop-up en carton qui mettent en valeur les produits de la marque en les présentant de manière attrayante et en <strong>relief</strong>. Sans effet pop-up, la <a href=\"/plv/pancarte-en-carton-personnalisee\">pancarte sur chevalet</a> offre une alternative plane et économique.</p><ul><li>Matière carton micro cannelure</li><li>Impression quadri numérique</li><li>Découpé à la forme</li><li>Remis sous étui carton plié en deux</li></ul><p><strong>Astuce : </strong>Les éléments pop-up de la silhouette sont livrés non collés sur le support pour vous permettre de les positionner selon le besoin du client et les accessoires disponibles à la vente en magasin.</p><p>Découvrez l’ensemble de nos solutions de <a href=\"/mobilier-commercial/kit-plv-vitrine\">PLV kit</a> pour rendre votre opération un succès !</p>",
+  "image": "/assets/produits/silhouette-pop-up-en-carton.jpg",
+  "imageAlt": "Silhouette pop-up",
+  "gallery": [
+    "/assets/produits/silhouette-pop-up-avec-chevalet.jpg",
+    "/assets/produits/silhouette-pop-up-sur-panneau-carton.jpg",
+    "/assets/produits/silhouette-pop-up-avec-chevalet-au-dos.jpg",
+    "/assets/produits/silhouette-pop-up-carton.jpg",
+    "/assets/produits/silhouette-pop-up.jpg"
+  ],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Silhouette pop-up : ce qui la distingue",
+      "subtitle": "Repères pour situer la silhouette pop-up parmi les silhouettes carton de Kontfeel.",
+      "columns": [
+        {
+          "label": "Silhouette pop-up"
+        },
+        {
+          "label": "Silhouette comptoir personnalisée"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton micro cannelure"
+            },
+            {
+              "value": "Carton recyclable"
+            }
+          ]
+        },
+        {
+          "criterion": "Impression",
+          "cells": [
+            {
+              "value": "Quadri numérique"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Forme",
+          "cells": [
+            {
+              "value": "Découpée à la forme"
+            },
+            {
+              "value": "Mini silhouette"
+            }
+          ]
+        },
+        {
+          "criterion": "Maintien",
+          "cells": [
+            {
+              "value": "Chevalet de soutien au dos"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Élément en relief",
+          "cells": [
+            {
+              "value": "Pop-up en carton livrés non collés"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        },
+        {
+          "criterion": "Usage cité",
+          "cells": [
+            {
+              "value": "Mise en valeur des produits en point de vente"
+            },
+            {
+              "value": "Univers de la librairie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Silhouette pop-up",
+      "items": [
+        {
+          "question": "En quelle matière est fabriquée la silhouette pop-up ?",
+          "answer": "Elle est réalisée en carton micro cannelure, avec une impression quadri numérique et une découpe à la forme. Le panneau est complété d'éléments pop-up en carton qui mettent les produits en relief. Plus largement, Kontfeel privilégie des cartons certifiés FSC/PEFC et une impression à l'encre végétale dans un atelier Imprim'Vert, en fabrication française."
+        },
+        {
+          "question": "Les éléments pop-up sont-ils livrés montés ?",
+          "answer": "Non. Les éléments pop-up de la silhouette sont livrés non collés sur le support, pour vous permettre de les positionner selon le besoin du client et les accessoires disponibles à la vente en magasin. La silhouette est remise sous étui carton plié en deux."
+        },
+        {
+          "question": "Peut-on personnaliser la silhouette pop-up ?",
+          "answer": "Oui. Le panneau peut être personnalisé selon votre design et vos besoins spécifiques. Le bureau d'études et le studio PAO de Kontfeel accompagnent la conception, la fabrication démarrant après validation du BAT, avec un interlocuteur unique dédié au projet."
+        },
+        {
+          "question": "Existe-t-il une version sans effet pop-up ?",
+          "answer": "Oui. Sans effet pop-up, la pancarte sur chevalet offre une alternative plane et économique, tout en conservant la silhouette découpée et le chevalet de soutien au dos."
+        }
+      ]
+    },
+    {
+      "_template": "text_editorial",
+      "heading": "Cas client — une silhouette carton grandeur nature",
+      "content": "<p>Pour le secteur Retail & GMS, Kontfeel a imprimé une silhouette en carton sur mesure d'une célébrité puis réalisé la découpe de la PLV afin de présenter la marque en point de vente. Le support, maintenu par un chevalet positionné au dos, intègre sur demande un porte-leaflets, des barquettes et différents accessoires. La conception, la fabrication et la logistique ont été assurées sur mesure par Kontfeel, en production intégrée et fabrication française. <a href=\"/realisations-plv/plv-silhouette-carton-sur-mesure\">Voir cette découpe carton taille humaine</a>.</p>"
+    },
+    {
+      "_template": "testimonials",
+      "heading": "Ils nous ont fait confiance",
+      "items": [
+        {
+          "name": "Gouget Samuelle",
+          "quote": "Je recommande chaudement Kontfeel. Ils ont réalisé pour un event une silhouette à taille humaine d'une illustration de deux personnages d'un de nos livres ! Elle était magnifique, l'auteure super contente (elle l'a exposé dans son salon) et la réalisation / fabrication était très rapide !"
+        },
+        {
+          "name": "Olivia",
+          "quote": "Julie a été parfaite avec nous, et le produit (un présentoir) est très réussi. Je recommande !"
+        },
+        {
+          "name": "Pauline LARRIEU",
+          "quote": "Julie et son équipe ont été extrêmement réactifs et nous sommes pleinement satisfaits du produit reçu."
+        }
+      ]
+    }
+  ]
+}

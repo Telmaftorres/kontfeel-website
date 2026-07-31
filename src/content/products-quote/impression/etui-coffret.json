@@ -1,0 +1,142 @@
+{
+  "title": "Etui coffret",
+  "seoTitle": "Fabricant d'étui, coffret ou boîte en carton sur mesure à votre image",
+  "seoDescription": "L’étui coffret est un packaging en carton pouvant s’adapter à tous types de produits : bouteilles, accessoires, produits High Tech, etc.",
+  "parentHref": "/impression/coffret-carton",
+  "parentLabel": "Coffrets cartons",
+  "siloSlug": "packaging-et-coffrets",
+  "body": "<h2>L'étui coffret : la boîte sur mesure imprimée à votre image</h2><p>Nos fabrications d'étui coffret sont réalisées pour accueillir des produits pharmaceutiques, des produits High Tech, des accessoires ou des échantillons divers. Le système d'ouverture de l'étui coffret peut se faire par un couvercle ou par le glissement d'un fourreau sur le fond. Suivant l'utilisation du packaging nous adaptons nos conceptions soit avec un couvercle indépendant ou rattaché à l’étui soit avec un étui coulissant.</p><p>Pour obtenir un packaging unique nous pouvons équiper nos réalisations d'étui coffret de finitions spécifiques soit avec vernis, pelliculage ou gaufrage mais aussi découpe d'une fenêtre en PVC pour voir le produit à l'intérieur. Pour un rendu encore plus prestigieux, découvrez notre <a href=\"/impression/coffret-ecrin\">écrin cartonné haut de gamme</a>, ou habillez vos cosmétiques d'un <a href=\"/impression/fourreau-packaging-produits-cosmetiques\">manchon imprimé sur mesure</a>.</p>",
+  "image": "/assets/produits/Etui-1170x780-Kontfeel_1.jpg",
+  "imageAlt": "Etui coffret",
+  "gallery": [],
+  "extraBlocks": [
+    {
+      "_template": "comparison_table",
+      "heading": "Étui coffret face aux autres packagings en carton",
+      "subtitle": "Repères pour choisir le bon emballage selon le produit à protéger et le système d'ouverture recherché. Comparatif établi à partir des caractéristiques décrites pour chaque solution.",
+      "columns": [
+        {
+          "label": "Étui coffret"
+        },
+        {
+          "label": "Coffret écrin"
+        },
+        {
+          "label": "Coffret bouteille"
+        },
+        {
+          "label": "Coffret carton"
+        }
+      ],
+      "rows": [
+        {
+          "criterion": "Produits visés",
+          "cells": [
+            {
+              "value": "Produits pharmaceutiques, High Tech, accessoires, échantillons"
+            },
+            {
+              "value": "Produits haut de gamme, cadeaux clients, partenaires et employés"
+            },
+            {
+              "value": "Bouteilles d'excellence (vin, spiritueux)"
+            },
+            {
+              "value": "Coffret cadeau, packaging produit, e-commerce (cosmétiques inclus)"
+            }
+          ]
+        },
+        {
+          "criterion": "Système d'ouverture",
+          "cells": [
+            {
+              "value": "Couvercle indépendant ou rattaché, ou fourreau coulissant"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Montage par encliquetage, livré à plat"
+            }
+          ]
+        },
+        {
+          "criterion": "Matière",
+          "cells": [
+            {
+              "value": "Carton sur mesure"
+            },
+            {
+              "value": "Carton"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Carton micro-cannelure ou carte graphique"
+            }
+          ]
+        },
+        {
+          "criterion": "Finitions disponibles",
+          "cells": [
+            {
+              "value": "Vernis, pelliculage, gaufrage, découpe fenêtre PVC"
+            },
+            {
+              "value": "Pelliculage, vernis sélectif, fermeture aimantée, calage mousse, marquage à chaud, dorure or/argent"
+            },
+            {
+              "value": "Découpe de fenêtre, pelliculage, vernis sélectif, impression or/argent, dorure à chaud"
+            },
+            {
+              "value": "Pelliculage mat/brillant, vernis sélectif, anti-rayures, rabat aimanté, velcro, calage carton/mousse"
+            }
+          ]
+        },
+        {
+          "criterion": "Visualisation du produit",
+          "cells": [
+            {
+              "value": "Découpe d'une fenêtre en PVC"
+            },
+            {
+              "value": "Non précisé"
+            },
+            {
+              "value": "Découpe de fenêtre"
+            },
+            {
+              "value": "Non précisé"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_template": "faq",
+      "heading": "Questions fréquentes — Étui coffret",
+      "items": [
+        {
+          "question": "Pour quels produits l'étui coffret est-il adapté ?",
+          "answer": "L'étui coffret est conçu pour accueillir des produits pharmaceutiques, des produits High Tech, des accessoires ou des échantillons divers. Chaque conception est étudiée sur mesure, à votre image, selon l'usage du packaging."
+        },
+        {
+          "question": "Quels systèmes d'ouverture sont possibles ?",
+          "answer": "L'ouverture peut se faire par un couvercle ou par le glissement d'un fourreau sur le fond. Selon l'utilisation, nous adaptons la conception avec un couvercle indépendant, un couvercle rattaché à l'étui, ou un étui coulissant."
+        },
+        {
+          "question": "Quelles finitions peut-on appliquer sur un étui coffret ?",
+          "answer": "Plusieurs finitions sont possibles pour un packaging unique : vernis, pelliculage ou gaufrage. La découpe d'une fenêtre en PVC permet également de laisser voir le produit à l'intérieur."
+        },
+        {
+          "question": "Comment se déroule la fabrication ?",
+          "answer": "Nos étuis coffrets sont fabriqués en France dans notre atelier. Après votre demande, un devis vous est adressé sous 24 à 48 h ; le bureau d'études et la PAO préparent le projet, et la fabrication démarre uniquement après validation du bon à tirer (BAT), avec un interlocuteur unique pour suivre le dossier."
+        }
+      ]
+    }
+  ]
+}
